@@ -1,4 +1,4 @@
-// Anapana catalogue: planning prices per guest, excluding GST, to be tested in the 2027 pilots.
+// Anapana catalogue: planning prices per guest, excluding GST, to be tested in the 2028 pilots.
 // GST rates follow the plan's working assumptions and are confirmed on the invoice.
 
 export type Gst = 'package' | 'wellness' | 'exempt' | 'class' | 'stay' | 'goods' | 'transport';
@@ -17,7 +17,7 @@ export interface Product {
 export const products: Product[] = [
   {
     slug: 'days', photo: 'place-monsoon-2', name: 'Days', kicker: 'One day out of the city', price: 7500, unit: 'a guest', usd: 'about $85', practice: '4 hours of guided Anapana', practiceHours: 4,
-    format: 'One day, up to 16 guests. About 07:00 to 19:00 from Pune, 06:00 to 20:00 from Mumbai.', season: 'All year', from: 'Monsoon Days from June 2027',
+    format: 'One day, up to 16 guests. About 07:00 to 19:00 from Pune, 06:00 to 20:00 from Mumbai.', season: 'All year', from: 'Monsoon Days from June 2028',
     line: 'Leave before light. Walk a ridge, sit four times, eat well, be home for dinner.',
     includes: ['Return transport from Mumbai or Pune', 'A 2 to 3 hour guided walk', 'Four 45-minute guided sits with walking practice between', 'Breakfast and lunch', 'Route briefing and Fort stories in the app'],
     formats: [
@@ -29,7 +29,7 @@ export const products: Product[] = [
   },
   {
     slug: 'weekends', photo: 'place-rajgad', name: 'Weekends', kicker: 'Friday to Sunday in the hills', price: 30000, unit: 'a guest', usd: 'about $340', practice: '10 hours of guided Anapana', practiceHours: 10,
-    format: 'Three days, two nights, up to 14 guests. Silence from 21:00 to breakfast.', season: 'All year', from: 'Monsoon Weekends from June 2027. Full season from October 2027',
+    format: 'Three days, two nights, up to 14 guests. Silence from 21:00 to breakfast.', season: 'All year', from: 'Monsoon Weekends from June 2028. Full season from October 2028',
     line: 'Two nights, two dawns, one long walk and a great deal of quiet.',
     includes: ['Transport from Mumbai or Pune', 'Two nights twin-share at a partner lodge, all meals', 'Two guided activities: a hike, and a paddle or a ride', 'Two yoga sessions', '10 hours of guided practice'],
     formats: [
@@ -42,12 +42,12 @@ export const products: Product[] = [
       { name: 'Silent Weekend', text: 'The walking and the practice without conversation.' },
       { name: 'Firefly Nights', text: 'Late May and early June, before the rains.' }
     ],
-    note: '₹35,000 at Anapana Vihara, the basecamp, from October 2029.',
+    note: '₹35,000 at Anapana Vihara, the basecamp, from October 2030.',
     art: 'ridge'
   },
   {
     slug: 'journeys', photo: 'place-ajanta', name: 'Journeys', kicker: 'Forts, Caves and Ghats', price: 246000, unit: 'a guest', usd: 'about $2,800', practice: '20 hours of guided Anapana', practiceHours: 20,
-    format: 'Seven days, six nights, up to 12 guests. Silent mornings.', season: 'October to March', from: 'First departures November 2027',
+    format: 'Seven days, six nights, up to 12 guests. Silent mornings.', season: 'October to March', from: 'First departures December 2028',
     line: 'Seven days from Mumbai to the painted caves of Ajanta and back, on foot, by kayak and by bicycle.',
     includes: ['All transport, lodges and meals', 'An art historian at Ellora and Ajanta', '20 hours of guided practice, including a five-hour sit near Igatpuri', 'One 60-minute abhyanga on day five', 'One Baithak evening'],
     days: [
@@ -64,7 +64,7 @@ export const products: Product[] = [
   },
   {
     slug: 'short-retreats', name: 'Short retreats', kicker: 'Three days, midweek', price: 45000, unit: 'a guest', usd: 'about $510', practice: '15 hours on the Practice focus', practiceHours: 15,
-    format: 'Three days, two nights, midweek, up to 12 guests.', season: 'All year', from: 'From 2028 at a partner wellness lodge',
+    format: 'Three days, two nights, midweek, up to 12 guests.', season: 'All year', from: 'From 2029 at a partner wellness lodge',
     line: 'For people who cannot take five nights. Choose one focus and go deep.',
     includes: ['Two nights full board', 'Daily yoga and guided practice', 'One focus: Practice, Yoga or Ayurveda', 'Walks between sessions'],
     formats: [
@@ -72,26 +72,26 @@ export const products: Product[] = [
       { name: 'Yoga focus', text: 'A long daily practice with alignment work.' },
       { name: 'Ayurveda focus', text: 'A consultation with an Ayurvedic doctor and two treatments.' }
     ],
-    note: '₹50,000 at Anapana Vihara from October 2029.',
+    note: '₹50,000 at Anapana Vihara from October 2030.',
     art: 'dawn'
   },
   {
     slug: 'retreats', name: 'Retreats', kicker: 'Five nights at the basecamp', price: 75000, unit: 'a guest', usd: 'about $850', practice: '30 hours of guided Anapana', practiceHours: 30,
-    format: 'Five nights at Anapana Vihara. One fully silent day.', season: 'Monsoon, March to May, festive weeks', from: 'From October 2029',
+    format: 'Five nights at Anapana Vihara. One fully silent day.', season: 'Monsoon, March to May, festive weeks', from: 'From October 2030',
     line: 'About six hours of practice a day, a silent day, and a valley that does most of the teaching.',
     includes: ['Five nights full board', '30 hours of guided practice and a one-to-one talk with the teacher', 'Daily yoga', 'A consultation with an Ayurvedic doctor and one abhyanga', 'A Baithak evening and an optional bhajan circle'],
     art: 'night'
   },
   {
     slug: 'teams', name: 'Teams', kicker: 'Offsites for leadership teams', price: 15000, unit: 'a guest-day', usd: 'about $170', practice: '1 hour a day, or a 4-hour day on request', practiceHours: 1,
-    format: 'Two to three midweek days, designed with you.', season: 'All year', from: 'From October 2027',
+    format: 'Two to three midweek days, designed with you.', season: 'All year', from: 'From October 2028',
     line: 'Hard conversations go better after a hard walk and an hour of quiet.',
     includes: ['Facilitation and design', 'Guided activities by ability', 'Transport, stay and food', 'An optional Seva visit: direct your company CSR to the project your team saw'],
     art: 'water'
   },
   {
     slug: 'schools', name: 'Schools', kicker: 'Outdoor learning', price: 6000, unit: 'a student-day', practice: 'Short sits suited to age',
-    format: 'Three days of outdoor learning for international and premium schools.', season: 'November to February', from: 'From 2029',
+    format: 'Three days of outdoor learning for international and premium schools.', season: 'November to February', from: 'From 2030',
     line: 'Forts as history lessons, rivers as science, and a climbing wall for courage.',
     includes: ['Trained instructors and safeguarding lead', 'Climbing-wall session at the basecamp', 'Fort stories and field science', 'Short guided sits'],
     art: 'rock'
@@ -101,7 +101,7 @@ export const products: Product[] = [
 export interface Option { id: string; name: string; dev?: string; detail: string; price: number; per: 'guest' | 'group' | 'day'; gst: Gst; avail: string; group: string; }
 
 export const optionGroups = [
-  { key: 'body', name: 'Body', title: 'Ayurveda and massage', note: 'Four treatments at launch by travelling therapists; the full menu at the basecamp from October 2029.' },
+  { key: 'body', name: 'Body', title: 'Ayurveda and massage', note: 'Four treatments at launch by travelling therapists; the full menu at the basecamp from October 2030.' },
   { key: 'mind', name: 'Mind', title: 'Practice', note: 'Private teaching on any trip.' },
   { key: 'rock', name: 'Rock', title: 'Climbing classes', note: 'October to May. Closed in the monsoon. All kit included.' },
   { key: 'culture', name: 'Culture', title: 'Kitchens, talks and art', note: 'Taught by local cooks, scholars, musicians and Warli artists.' },
@@ -113,23 +113,23 @@ export const options: Option[] = [
   { id: 'shiro', group: 'body', name: 'Shiro abhyanga', detail: 'Head, neck and shoulder oil massage. 30 minutes.', price: 2000, per: 'guest', gst: 'wellness', avail: 'From launch' },
   { id: 'recovery', group: 'body', name: "Trekker's recovery", detail: 'Deep-tissue work for legs and back. 60 minutes.', price: 4500, per: 'guest', gst: 'wellness', avail: 'From launch' },
   { id: 'abhyanga', group: 'body', name: 'Abhyanga', dev: 'अभ्यंग', detail: 'Full-body warm-oil massage. 60 minutes.', price: 4500, per: 'guest', gst: 'wellness', avail: 'From launch, where the lodge has a room' },
-  { id: 'swedana', group: 'body', name: 'Abhyanga with steam', detail: 'Warm-oil massage followed by herbal steam. 90 minutes.', price: 6500, per: 'guest', gst: 'wellness', avail: 'Basecamp, from October 2029' },
-  { id: 'shirodhara', group: 'body', name: 'Shirodhara', dev: 'शिरोधारा', detail: 'Warm oil poured in a steady stream on the forehead. 45 minutes.', price: 5500, per: 'guest', gst: 'wellness', avail: 'Basecamp, from October 2029' },
-  { id: 'potli', group: 'body', name: 'Potli', dev: 'पोटली', detail: 'Warm herbal poultice massage. 75 minutes.', price: 6000, per: 'guest', gst: 'wellness', avail: 'Basecamp, from October 2029' },
-  { id: 'doctor', group: 'body', name: 'Ayurvedic doctor consultation', detail: 'Constitution, seasonal routine and diet with a BAMS doctor. 45 minutes.', price: 2500, per: 'guest', gst: 'exempt', avail: 'Basecamp, from October 2029' },
-  { id: 'reset', group: 'body', name: 'Seasonal reset', detail: 'Consultation, abhyanga with steam, shirodhara and a meal for the season. Half day.', price: 12000, per: 'guest', gst: 'wellness', avail: 'Basecamp, from October 2029' },
+  { id: 'swedana', group: 'body', name: 'Abhyanga with steam', detail: 'Warm-oil massage followed by herbal steam. 90 minutes.', price: 6500, per: 'guest', gst: 'wellness', avail: 'Basecamp, from October 2030' },
+  { id: 'shirodhara', group: 'body', name: 'Shirodhara', dev: 'शिरोधारा', detail: 'Warm oil poured in a steady stream on the forehead. 45 minutes.', price: 5500, per: 'guest', gst: 'wellness', avail: 'Basecamp, from October 2030' },
+  { id: 'potli', group: 'body', name: 'Potli', dev: 'पोटली', detail: 'Warm herbal poultice massage. 75 minutes.', price: 6000, per: 'guest', gst: 'wellness', avail: 'Basecamp, from October 2030' },
+  { id: 'doctor', group: 'body', name: 'Ayurvedic doctor consultation', detail: 'Constitution, seasonal routine and diet with a BAMS doctor. 45 minutes.', price: 2500, per: 'guest', gst: 'exempt', avail: 'Basecamp, from October 2030' },
+  { id: 'reset', group: 'body', name: 'Seasonal reset', detail: 'Consultation, abhyanga with steam, shirodhara and a meal for the season. Half day.', price: 12000, per: 'guest', gst: 'wellness', avail: 'Basecamp, from October 2030' },
 
   { id: 'sit', group: 'mind', name: 'Private sit with a teacher', detail: 'One to one. 60 minutes.', price: 3000, per: 'guest', gst: 'class', avail: 'From launch' },
   { id: 'yoga', group: 'mind', name: 'Private yoga', detail: '60 minutes. ₹1,500 each for two to four guests.', price: 3000, per: 'guest', gst: 'class', avail: 'From launch' },
   { id: 'breath', group: 'mind', name: 'Breath clinic', detail: 'Pranayama in a small group. 90 minutes.', price: 1500, per: 'guest', gst: 'class', avail: 'From launch' },
-  { id: 'silent', group: 'mind', name: 'Silent extension', detail: 'One more night and a fully silent day after a Weekend.', price: 12000, per: 'guest', gst: 'package', avail: 'Basecamp, from October 2029' },
+  { id: 'silent', group: 'mind', name: 'Silent extension', detail: 'One more night and a fully silent day after a Weekend.', price: 12000, per: 'guest', gst: 'package', avail: 'Basecamp, from October 2030' },
 
-  { id: 'first', group: 'rock', name: 'First Climb', detail: 'Knots, belaying, top-rope climbs, a first rappel. Half day, four guests to one instructor.', price: 5000, per: 'guest', gst: 'class', avail: 'October to May, from October 2027' },
-  { id: 'skills', group: 'rock', name: 'Rock Skills', detail: 'Movement, anchors, following on multi-pitch, rappelling. One day, 4:1.', price: 9000, per: 'guest', gst: 'class', avail: 'October to May, from October 2027' },
-  { id: 'lead', group: 'rock', name: 'Lead and Trad', detail: 'Leading, placing protection, anchors, self-rescue. Two days, 2:1.', price: 24000, per: 'guest', gst: 'class', avail: 'October to May, from 2028' },
-  { id: 'pinnacle', group: 'rock', name: 'Pinnacle Day', detail: 'A guided ascent of a Sahyadri pinnacle, by assessment. One day, 2:1.', price: 18000, per: 'guest', gst: 'class', avail: 'October to May, from 2028' },
-  { id: 'gorge', group: 'rock', name: 'Gorge Descent', detail: 'Guided rappels through a basalt gorge. One day, 4:1.', price: 8000, per: 'guest', gst: 'class', avail: 'November to May, from 2027' },
-  { id: 'mountain', group: 'rock', name: 'Mountain Foundations', detail: 'Navigation, rope work on steep ground, a night out, self-rescue. Three days, 4:1.', price: 36000, per: 'guest', gst: 'class', avail: 'October to May, from 2028' },
+  { id: 'first', group: 'rock', name: 'First Climb', detail: 'Knots, belaying, top-rope climbs, a first rappel. Half day, four guests to one instructor.', price: 5000, per: 'guest', gst: 'class', avail: 'October to May, from October 2028' },
+  { id: 'skills', group: 'rock', name: 'Rock Skills', detail: 'Movement, anchors, following on multi-pitch, rappelling. One day, 4:1.', price: 9000, per: 'guest', gst: 'class', avail: 'October to May, from October 2028' },
+  { id: 'lead', group: 'rock', name: 'Lead and Trad', detail: 'Leading, placing protection, anchors, self-rescue. Two days, 2:1.', price: 24000, per: 'guest', gst: 'class', avail: 'October to May, from 2029' },
+  { id: 'pinnacle', group: 'rock', name: 'Pinnacle Day', detail: 'A guided ascent of a Sahyadri pinnacle, by assessment. One day, 2:1.', price: 18000, per: 'guest', gst: 'class', avail: 'October to May, from 2029' },
+  { id: 'gorge', group: 'rock', name: 'Gorge Descent', detail: 'Guided rappels through a basalt gorge. One day, 4:1.', price: 8000, per: 'guest', gst: 'class', avail: 'November to May, from 2028' },
+  { id: 'mountain', group: 'rock', name: 'Mountain Foundations', detail: 'Navigation, rope work on steep ground, a night out, self-rescue. Three days, 4:1.', price: 36000, per: 'guest', gst: 'class', avail: 'October to May, from 2029' },
 
   { id: 'kitchen', group: 'culture', name: 'Kitchens of India', detail: 'Demonstration, then you eat what is cooked. 2.5 hours. Maharashtrian, Malvani-Konkani and Parsi every week; a guest chef each month.', price: 3500, per: 'guest', gst: 'class', avail: 'From launch' },
   { id: 'kitchenhands', group: 'culture', name: 'Kitchens of India, hands-on', detail: 'Cook it yourself. 3 hours, up to eight people.', price: 5000, per: 'guest', gst: 'class', avail: 'From launch' },
@@ -140,13 +140,13 @@ export const options: Option[] = [
   { id: 'sanskrit', group: 'culture', name: 'Five verses', detail: 'Learn to recite five Sanskrit verses, with their meaning. 90 minutes.', price: 2500, per: 'guest', gst: 'class', avail: 'From launch' },
   { id: 'sanskritcourse', group: 'culture', name: 'Sanskrit recitation course', detail: 'Four sessions.', price: 8000, per: 'guest', gst: 'class', avail: 'On Journeys and Retreats' },
   { id: 'warli', group: 'culture', name: 'Warli painting studio', detail: 'The tribal art of the northern Sahyadris, with a Warli artist. 3 hours. Take your piece home.', price: 4000, per: 'guest', gst: 'class', avail: 'From launch' },
-  { id: 'village', group: 'culture', name: 'Village half day', detail: 'Farm work by season, an hour at a village cowshed, lunch in a farm home. ₹500 goes to the village fund.', price: 4500, per: 'guest', gst: 'package', avail: 'From June 2027' },
+  { id: 'village', group: 'culture', name: 'Village half day', detail: 'Farm work by season, an hour at a village cowshed, lunch in a farm home. ₹500 goes to the village fund.', price: 4500, per: 'guest', gst: 'package', avail: 'From June 2028' },
 
   { id: 'single', group: 'comfort', name: 'Single room', detail: 'Weekend ₹8,000 · Retreat ₹20,000 · Journey ₹45,000. Priced here for a Weekend.', price: 8000, per: 'guest', gst: 'package', avail: 'With the trip' },
   { id: 'car', group: 'comfort', name: 'Private car from the city', detail: 'Up to four guests, return.', price: 9000, per: 'group', gst: 'transport', avail: 'With the trip' },
   { id: 'night', group: 'comfort', name: 'Extra night', detail: 'Full board, twin-share.', price: 12000, per: 'guest', gst: 'stay', avail: 'With the trip' },
   { id: 'ebike', group: 'comfort', name: 'E-bike upgrade', detail: 'Per day.', price: 2500, per: 'day', gst: 'goods', avail: 'With the trip' },
-  { id: 'kit', group: 'comfort', name: 'Trail kit rental', detail: 'Poles, rain shell, daypack, headlamp. Per Weekend; ₹6,000 per Journey.', price: 2500, per: 'guest', gst: 'goods', avail: 'From June 2027' },
+  { id: 'kit', group: 'comfort', name: 'Trail kit rental', detail: 'Poles, rain shell, daypack, headlamp. Per Weekend; ₹6,000 per Journey.', price: 2500, per: 'guest', gst: 'goods', avail: 'From June 2028' },
   { id: 'monsoonkit', group: 'comfort', name: 'Monsoon kit', detail: 'Poncho, gaiters, leech socks. Per trip.', price: 800, per: 'guest', gst: 'goods', avail: 'June to September' },
   { id: 'film', group: 'comfort', name: 'Trip film and photo set', detail: 'Per group.', price: 15000, per: 'group', gst: 'goods', avail: 'With the trip' }
 ];
@@ -154,14 +154,14 @@ export const options: Option[] = [
 export const terms = [
   'Children 8 to 15 sharing with parents: 30% off the base price.',
   'Private departure, your group and your dates: list price from 6 guests.',
-  'Prices are per guest and exclude GST. They are planning prices for the 2027 pilots.'
+  'Prices are per guest and exclude GST. They are planning prices for the 2028 pilots.'
 ];
 
 export const passes = [
-  { name: 'Ritu Pass', dev: 'ऋतु', holds: 'Six Days, one in each of the six Indian seasons.', price: 39000, list: 45000, from: 'October 2027' },
-  { name: 'Rock Card', holds: 'First Climb, Rock Skills, then Lead and Trad.', price: 33000, list: 38000, from: 'October 2027' },
-  { name: 'Wellbeing Card', holds: 'Five 60-minute treatments on any visit.', price: 20000, list: 22500, from: 'October 2029' },
-  { name: 'Anapana Circle', holds: 'A year: two Weekends, four Days, six treatments, 10% off the rest, first call on dated editions. Per person.', price: 105000, list: 117000, from: 'October 2029' }
+  { name: 'Ritu Pass', dev: 'ऋतु', holds: 'Six Days, one in each of the six Indian seasons.', price: 39000, list: 45000, from: 'October 2028' },
+  { name: 'Rock Card', holds: 'First Climb, Rock Skills, then Lead and Trad.', price: 33000, list: 38000, from: 'October 2028' },
+  { name: 'Wellbeing Card', holds: 'Five 60-minute treatments on any visit.', price: 20000, list: 22500, from: 'October 2030' },
+  { name: 'Anapana Circle', holds: 'A year: two Weekends, four Days, six treatments, 10% off the rest, first call on dated editions. Per person.', price: 105000, list: 117000, from: 'October 2030' }
 ];
 
 export const foundations = [

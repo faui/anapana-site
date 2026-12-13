@@ -7,7 +7,7 @@ export const markers = [
   { name: 'Khadakwasla', sub: 'lake', lon: 73.77, lat: 18.443, kind: 'lake' },
   { name: 'Mulshi', sub: 'lake', lon: 73.46, lat: 18.505, kind: 'lake' },
   { name: 'Tamhini ghat', sub: 'the edge of the plateau', lon: 73.425, lat: 18.455, kind: 'pass' },
-  { name: 'Basecamp area', sub: 'to be scouted, 2027', lon: 73.49, lat: 18.47, kind: 'area' },
+  { name: 'Basecamp area', sub: 'to be scouted, 2028–29', lon: 73.49, lat: 18.47, kind: 'area' },
   { name: 'Pune', sub: '', lon: 73.855, lat: 18.52, kind: 'city' },
   { name: 'To the Konkan', sub: 'and the sea', lon: 73.395, lat: 18.31, kind: 'edge' }
 ];

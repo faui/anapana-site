@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
 import { products } from '../data/catalogue';
 ---
-<Base title="Enquire" description="Enquire about an Anapana Day, Weekend, Journey, Short retreat, Retreat, Teams offsite or Schools programme. Monsoon pilots from June 2027.">
+<Base title="Enquire" description="Enquire about an Anapana Day, Weekend, Journey, Short retreat, Retreat, Teams offsite or Schools programme. Monsoon pilots from June 2028.">
   <PageHead label="Enquire" lines={['Begin with', 'a <em>conversation.</em>']} lede="Tell us a little. A person replies within two working days, not a bot." />
   <section class="sec-s">
     <div class="wrap eq">
@@ -20,7 +20,7 @@ import { products } from '../data/catalogue';
           <label><span class="label">Interested in</span><select name="trip" id="trip">{products.map((p) => <option value={p.slug}>{p.name}</option>)}<option value="private">A private departure</option><option value="unsure">Not sure yet</option></select></label>
           <label><span class="label">Guests</span><input name="guests" type="number" min="1" max="200" value="2" /></label>
         </div>
-        <label class="f-row"><span class="label">When, roughly</span><input name="when" placeholder="For example: a monsoon weekend in July 2027" maxlength="160" /></label>
+        <label class="f-row"><span class="label">When, roughly</span><input name="when" placeholder="For example: a monsoon weekend in July 2028" maxlength="160" /></label>
         <label class="f-row"><span class="label">Anything else</span><textarea name="message" rows="5" maxlength="4000"></textarea></label>
         <input type="hidden" name="plan" id="plan" />
         <p class="plan-note small muted" id="plan-note" hidden></p>
@@ -31,9 +31,9 @@ import { products } from '../data/catalogue';
       </form>
       <aside class="eq-side">
         <p class="label">Dates</p>
-        <p>Monsoon pilots: Days and Weekends from June 2027.</p>
-        <p>Full season from October 2027. Journeys from November 2027.</p>
-        <p>The basecamp, Anapana Vihara, from October 2029.</p>
+        <p>Monsoon pilots: Days and Weekends from June 2028.</p>
+        <p>Full season from October 2028. Journeys from December 2028.</p>
+        <p>The basecamp, Anapana Vihara, from October 2030.</p>
         <p class="dev side-bl">सर्वे भवन्तु सुखिनः</p>
       </aside>
     </div>
