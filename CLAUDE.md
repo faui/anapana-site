@@ -50,5 +50,5 @@ Pre-launch 2027: −17. Investment 745 (₹7.45 crore, ≈ $850,000); revenue 14
 - Plain, short sentences in the brand voice. Prices exclude GST.
 
 ## Open items
-- Enquiry form emails via Resend once RESEND_API_KEY and ENQUIRY_TO are set in the Vercel project (see api/enquire.js); until then it only logs.
+- Enquiry form: RESEND_API_KEY, ENQUIRY_TO and ENQUIRY_FROM are set in Vercel, but the borrowed Resend key is rejected as invalid (13 Dec 2026); needs a new key. The API reply includes `mailed: true/false` for testing.
 - Map marker positions approximate; Devanagari and Telugu text need a native reader.

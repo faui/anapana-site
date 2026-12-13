@@ -21,6 +21,7 @@ export default async function handler(req, res) {
   console.log('ENQUIRY', JSON.stringify({ ...e, at }));
 
   const key = process.env.RESEND_API_KEY, to = process.env.ENQUIRY_TO;
+  let mailed = false;
   if (key && to) {
     const rows = [['Name', e.name], ['Email', e.email], ['Phone', e.phone], ['Travelling from', e.from], ['Trip', e.trip], ['Guests', e.guests], ['When', e.when], ['Plan from Build your trip', e.plan], ['Message', e.message], ['Received', at]].filter(([, v]) => v);
     const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -32,11 +33,12 @@ export default async function handler(req, res) {
         headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
         body: JSON.stringify({ from: process.env.ENQUIRY_FROM || 'Anapana enquiries <onboarding@resend.dev>', to: to.split(',').map((s) => s.trim()), reply_to: e.email, subject: `Enquiry: ${e.trip || 'general'} · ${e.name}`, html, text }),
       });
-      if (!r.ok) console.error('ENQUIRY EMAIL FAILED', r.status, (await r.text()).slice(0, 300));
+      mailed = r.ok;
+      if (!r.ok) { const t = (await r.text()).slice(0, 300); console.error('ENQUIRY EMAIL FAILED', r.status, t); }
     } catch (err) {
       console.error('ENQUIRY EMAIL FAILED', String(err).slice(0, 300));
     }
   }
   // The guest always gets a success reply once the enquiry is valid and logged; delivery problems show in the logs.
-  return res.status(200).json({ ok: true });
+  return res.status(200).json({ ok: true, mailed });
 }
