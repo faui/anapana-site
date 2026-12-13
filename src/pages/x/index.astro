@@ -8,6 +8,11 @@
 import Base from '../../layouts/Base.astro';
 import Mark from '../../components/Mark.astro';
 import shared from '../../data/shared-docs.json';
+import short from '../../data/short-links.json';
+const SITE = 'https://anapana.gozaika.in';
+// Short share link for a document: /d/<code>/ (rewritten to the copy; /x never shows).
+const codes = short.links as Record<string, string>;
+const link = (key: string, href: string) => { const e = docs[key]; return codes[key] ? href.replace(e.href, `/d/${codes[key]}/`) : href; };
 
 type Entry = { href: string; claude: string; exportedAt: string; files: { label: string; href: string; bytes: number }[] };
 const docs = shared.docs as Record<string, Entry>;
@@ -45,7 +50,7 @@ const updated = day(shared.updatedAt);
     <header class="xh">
       <a href="/" class="xm" aria-label="Anapana home"><Mark size={30} /></a>
       <h1>Documents</h1>
-      <p>Copies of the Anapana project documents, last exported on {updated}. Please keep this link to yourself.</p>
+      <p>Copies of the Anapana project documents, last exported on {updated}. Each opens in a new tab. “Share link” gives a short address for that one document; it never shows this page.</p>
     </header>
     {groups.map((g) => (
       <section class="xg">
@@ -55,9 +60,10 @@ const updated = day(shared.updatedAt);
             const e = docs[key];
             return (
               <li>
-                <a class="xa" href={e.href}><span class="t">{t}</span><span class="d">{d}</span><span class="ar" aria-hidden="true">→</span></a>
+                <a class="xa" href={link(key, e.href)} target="_blank" rel="noopener"><span class="t">{t}</span><span class="d">{d}</span><span class="ar" aria-hidden="true">→</span></a>
                 <div class="xs">
-                  {e.files.map((f) => <a href={f.href} download>{f.label} · {size(f.bytes)}</a>)}
+                  {e.files.map((f) => <a href={link(key, f.href)} download>{f.label} · {size(f.bytes)}</a>)}
+                  <button class="sh" type="button" data-url={SITE + link(key, e.href)} data-title={t}>Share link</button>
                   <span class="dt">Exported {day(e.exportedAt)}</span>
                   <a class="cl" href={e.claude} target="_blank" rel="noopener noreferrer" title="The live version in Claude (owner only)">Claude ↗</a>
                 </div>
@@ -66,7 +72,7 @@ const updated = day(shared.updatedAt);
           })}
           {g.name === 'Brand and web' && (
             <li>
-              <a class="xa" href="/"><span class="t">{preview.title}</span><span class="d">{preview.desc}</span><span class="ar" aria-hidden="true">→</span></a>
+              <a class="xa" href="/" target="_blank" rel="noopener"><span class="t">{preview.title}</span><span class="d">{preview.desc}</span><span class="ar" aria-hidden="true">→</span></a>
               <div class="xs"><a class="cl" href={preview.claude} target="_blank" rel="noopener noreferrer" title="The private preview in Claude (owner only)">Claude ↗</a></div>
             </li>
           )}
@@ -98,4 +104,17 @@ const updated = day(shared.updatedAt);
   .xs .dt { padding: 6px 0 2px; }
   .xs .cl { margin-left: auto; opacity: .7; }
   .xf { margin-top: 48px; font-family: var(--dev); color: var(--muted); font-size: 18px; text-align: center; }
+  .sh { font: inherit; color: var(--brass); background: none; border: 0; padding: 10px 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(214,174,99,.4); }
+  .sh.done { color: var(--chuna); text-decoration: none; }
 </style>
+<script>
+  // Share: the phone's share sheet where there is one (WhatsApp, Mail…), otherwise copy to the clipboard.
+  document.querySelectorAll<HTMLButtonElement>('.sh').forEach((b) => b.addEventListener('click', async () => {
+    const url = b.dataset.url!, title = b.dataset.title!;
+    try {
+      if (navigator.share && matchMedia('(pointer: coarse)').matches) { await navigator.share({ title: `Anapana · ${title}`, url }); return; }
+      await navigator.clipboard.writeText(url); b.textContent = 'Copied ✓'; b.classList.add('done');
+      setTimeout(() => { b.textContent = 'Share link'; b.classList.remove('done'); }, 2200);
+    } catch { /* share sheet dismissed */ }
+  }));
+</script>

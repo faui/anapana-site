@@ -29,6 +29,19 @@
       ]
     },
     {
+      "source": "/d/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
       "source": "/photos/(.*)",
       "headers": [
         {
@@ -80,6 +93,68 @@
           "value": "camera=(), microphone=(), geolocation=()"
         }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/d",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/d/",
+      "destination": "/",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/d/assets/:path*",
+      "destination": "/x/dvy24z37ezfd/assets/:path*"
+    },
+    {
+      "source": "/d/ghxgs3/:path*",
+      "destination": "/x/dvy24z37ezfd/business-plan/:path*"
+    },
+    {
+      "source": "/d/g3w3ze/:path*",
+      "destination": "/x/dvy24z37ezfd/roadmap/:path*"
+    },
+    {
+      "source": "/d/cmm635/:path*",
+      "destination": "/x/dvy24z37ezfd/geography-scorecard/:path*"
+    },
+    {
+      "source": "/d/ytd5h9/:path*",
+      "destination": "/x/dvy24z37ezfd/business-idea/:path*"
+    },
+    {
+      "source": "/d/d47mft/:path*",
+      "destination": "/x/dvy24z37ezfd/catalogue/:path*"
+    },
+    {
+      "source": "/d/ursfef/:path*",
+      "destination": "/x/dvy24z37ezfd/app-spec/:path*"
+    },
+    {
+      "source": "/d/puyrfh/:path*",
+      "destination": "/x/dvy24z37ezfd/financial-model/:path*"
+    },
+    {
+      "source": "/d/bxu3z7/:path*",
+      "destination": "/x/dvy24z37ezfd/model-walkthrough/:path*"
+    },
+    {
+      "source": "/d/k4wuy9/:path*",
+      "destination": "/x/dvy24z37ezfd/investor-deck/:path*"
+    },
+    {
+      "source": "/d/y7jurs/:path*",
+      "destination": "/x/dvy24z37ezfd/brand-kit/:path*"
+    },
+    {
+      "source": "/d/fhn7u7/:path*",
+      "destination": "/x/dvy24z37ezfd/website-spec/:path*"
     }
   ]
 }

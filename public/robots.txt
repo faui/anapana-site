@@ -1,4 +1,5 @@
 User-agent: *
 Disallow: /x/
 Disallow: /x
+Disallow: /d/
 Disallow: /api/
