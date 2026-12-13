@@ -113,48 +113,136 @@
       "destination": "/x/dvy24z37ezfd/assets/:path*"
     },
     {
-      "source": "/d/ghxgs3/:path*",
-      "destination": "/x/dvy24z37ezfd/business-plan/:path*"
+      "source": "/d/ghxgs3",
+      "destination": "/x/dvy24z37ezfd/business-plan/index.html"
     },
     {
-      "source": "/d/g3w3ze/:path*",
-      "destination": "/x/dvy24z37ezfd/roadmap/:path*"
+      "source": "/d/ghxgs3/",
+      "destination": "/x/dvy24z37ezfd/business-plan/index.html"
     },
     {
-      "source": "/d/cmm635/:path*",
-      "destination": "/x/dvy24z37ezfd/geography-scorecard/:path*"
+      "source": "/d/ghxgs3/:path+",
+      "destination": "/x/dvy24z37ezfd/business-plan/:path+"
     },
     {
-      "source": "/d/ytd5h9/:path*",
-      "destination": "/x/dvy24z37ezfd/business-idea/:path*"
+      "source": "/d/g3w3ze",
+      "destination": "/x/dvy24z37ezfd/roadmap/index.html"
     },
     {
-      "source": "/d/d47mft/:path*",
-      "destination": "/x/dvy24z37ezfd/catalogue/:path*"
+      "source": "/d/g3w3ze/",
+      "destination": "/x/dvy24z37ezfd/roadmap/index.html"
     },
     {
-      "source": "/d/ursfef/:path*",
-      "destination": "/x/dvy24z37ezfd/app-spec/:path*"
+      "source": "/d/g3w3ze/:path+",
+      "destination": "/x/dvy24z37ezfd/roadmap/:path+"
     },
     {
-      "source": "/d/puyrfh/:path*",
-      "destination": "/x/dvy24z37ezfd/financial-model/:path*"
+      "source": "/d/cmm635",
+      "destination": "/x/dvy24z37ezfd/geography-scorecard/index.html"
     },
     {
-      "source": "/d/bxu3z7/:path*",
-      "destination": "/x/dvy24z37ezfd/model-walkthrough/:path*"
+      "source": "/d/cmm635/",
+      "destination": "/x/dvy24z37ezfd/geography-scorecard/index.html"
     },
     {
-      "source": "/d/k4wuy9/:path*",
-      "destination": "/x/dvy24z37ezfd/investor-deck/:path*"
+      "source": "/d/cmm635/:path+",
+      "destination": "/x/dvy24z37ezfd/geography-scorecard/:path+"
     },
     {
-      "source": "/d/y7jurs/:path*",
-      "destination": "/x/dvy24z37ezfd/brand-kit/:path*"
+      "source": "/d/ytd5h9",
+      "destination": "/x/dvy24z37ezfd/business-idea/index.html"
     },
     {
-      "source": "/d/fhn7u7/:path*",
-      "destination": "/x/dvy24z37ezfd/website-spec/:path*"
+      "source": "/d/ytd5h9/",
+      "destination": "/x/dvy24z37ezfd/business-idea/index.html"
+    },
+    {
+      "source": "/d/ytd5h9/:path+",
+      "destination": "/x/dvy24z37ezfd/business-idea/:path+"
+    },
+    {
+      "source": "/d/d47mft",
+      "destination": "/x/dvy24z37ezfd/catalogue/index.html"
+    },
+    {
+      "source": "/d/d47mft/",
+      "destination": "/x/dvy24z37ezfd/catalogue/index.html"
+    },
+    {
+      "source": "/d/d47mft/:path+",
+      "destination": "/x/dvy24z37ezfd/catalogue/:path+"
+    },
+    {
+      "source": "/d/ursfef",
+      "destination": "/x/dvy24z37ezfd/app-spec/index.html"
+    },
+    {
+      "source": "/d/ursfef/",
+      "destination": "/x/dvy24z37ezfd/app-spec/index.html"
+    },
+    {
+      "source": "/d/ursfef/:path+",
+      "destination": "/x/dvy24z37ezfd/app-spec/:path+"
+    },
+    {
+      "source": "/d/puyrfh",
+      "destination": "/x/dvy24z37ezfd/financial-model/index.html"
+    },
+    {
+      "source": "/d/puyrfh/",
+      "destination": "/x/dvy24z37ezfd/financial-model/index.html"
+    },
+    {
+      "source": "/d/puyrfh/:path+",
+      "destination": "/x/dvy24z37ezfd/financial-model/:path+"
+    },
+    {
+      "source": "/d/bxu3z7",
+      "destination": "/x/dvy24z37ezfd/model-walkthrough/index.html"
+    },
+    {
+      "source": "/d/bxu3z7/",
+      "destination": "/x/dvy24z37ezfd/model-walkthrough/index.html"
+    },
+    {
+      "source": "/d/bxu3z7/:path+",
+      "destination": "/x/dvy24z37ezfd/model-walkthrough/:path+"
+    },
+    {
+      "source": "/d/k4wuy9",
+      "destination": "/x/dvy24z37ezfd/investor-deck/index.html"
+    },
+    {
+      "source": "/d/k4wuy9/",
+      "destination": "/x/dvy24z37ezfd/investor-deck/index.html"
+    },
+    {
+      "source": "/d/k4wuy9/:path+",
+      "destination": "/x/dvy24z37ezfd/investor-deck/:path+"
+    },
+    {
+      "source": "/d/y7jurs",
+      "destination": "/x/dvy24z37ezfd/brand-kit/index.html"
+    },
+    {
+      "source": "/d/y7jurs/",
+      "destination": "/x/dvy24z37ezfd/brand-kit/index.html"
+    },
+    {
+      "source": "/d/y7jurs/:path+",
+      "destination": "/x/dvy24z37ezfd/brand-kit/:path+"
+    },
+    {
+      "source": "/d/fhn7u7",
+      "destination": "/x/dvy24z37ezfd/website-spec/index.html"
+    },
+    {
+      "source": "/d/fhn7u7/",
+      "destination": "/x/dvy24z37ezfd/website-spec/index.html"
+    },
+    {
+      "source": "/d/fhn7u7/:path+",
+      "destination": "/x/dvy24z37ezfd/website-spec/:path+"
     }
   ]
 }
