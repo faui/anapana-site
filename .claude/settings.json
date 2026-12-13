@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git push:*)",
+      "Bash(git -c push.negotiate=true push:*)",
+      "Bash(GIT_TERMINAL_PROMPT=0 git -c push.negotiate=true push:*)"
+    ]
+  }
+}

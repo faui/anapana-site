@@ -4,7 +4,7 @@ Anapana is a planned luxury adventure-and-practice outfitter in the Sahyadri hil
 
 ## This repository
 - The marketing website: Astro static site (GSAP, Lenis, three.js), deployed on Vercel at https://anapana.gozaika.in (Vercel team `team_NAkhZyT8h7dhd1PVj6teXKVd`, project `anapana`).
-- Business planning files (decision log, financial model script, brand rules) are deliberately NOT in this repository: they hold private business and personal details. The published documents below are the reference; the founder decides where the planning sources live.
+- `planning/`: source of truth for the business decisions and the model (private repository; contains business and personal details, never publish it). Read `planning/update-v3.md` first (section 0 = verdicts on ideas; 11 = current base case; 12 = Trail Fellows; 13 = app decisions). Model: `node planning/model-v31.js` (base case = `{ai:1}`). `planning/brand.md` = brand rules. `planning/sources/` and `planning/deck/` = editable sources of the published pages and deck. The deploy script skips `planning/`, so it never reaches Vercel.
 - `/x` route: private list of links to all published documents (noindex).
 
 ## Published documents (claude.ai artifacts; links always open the latest version)
@@ -22,7 +22,7 @@ Anapana is a planned luxury adventure-and-practice outfitter in the Sahyadri hil
 | Geography scorecard | https://claude.ai/artifact/8LsbtrSKbyZT9DAmNRr99o | 3b76495f-0f21-48ff-af3e-cd47046a41e6 |
 | Website preview | https://claude.ai/artifact/CWtrgL273bWwTiZ62Ans6L | – |
 
-When a decision changes, record it in the business plan first, then update every affected document, so they never drift apart. Before republishing an artifact, read its live version: the founder may have edited it.
+When a decision changes, update `planning/update-v3.md` (or add a new section) first, then every affected document, so they never drift apart. Before republishing an artifact, read its live version: the founder may have edited it.
 
 ## Base-case figures (v3.1, ₹ lakh)
 Investment 728 (₹7.3 crore, ≈ $830,000); revenue 148 / 636 / 1,499 / 2,605 / 3,483 (2027–31); EBITDA −76 / −64 / 39 / 393 / 654 (19% in 2031); asset-light (no basecamp) ₹3.2 crore; bookings 35% lower ₹9.3 crore; payback 2032.

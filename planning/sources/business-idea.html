@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anapana business idea</title>
+<meta name="claude:search" content="A one-page presentation of Anapana, a planned luxury adventure and wellbeing outfitter in the Sahyadri hills between Mumbai and Pune. The reader scrolls through the idea, the place, a sample day, the journeys and prices, the options menus, the free Foundations, the Seva community programme, the planned app, the numbers and the roadmap. Dark, cinematic design with an animated mountain landscape, a breathing ring and phone mock-ups. Also a concept deck or vision page for an India adventure travel startup.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..500,0..100;1,9..144,300..500,0..100&family=Anek+Latin:wght@300..700&family=Anek+Devanagari:wght@300..600&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* One visual world: a Sahyadri day seen from before dawn to night. Single dark theme by choice.
+     Layout idea: a living ridge-line hero, then quiet text columns; the sky behind the page moves through one day as you scroll. */
+  color-scheme: dark;
+  --basalt:#14181A; --basalt-2:#1C2226; --monsoon:#174036; --ghat:#6FA387; --mist:#E9EEEA; --chuna:#F7F6F1;
+  --brass:#D6AE63; --karvi:#A99ADB; --laterite:#C97A5B;
+  --text:#EEF1EC; --muted:#A7B1AB; --line:rgba(233,238,234,.14); --glass:rgba(28,34,38,.58);
+  --display:"Fraunces", Georgia, serif;
+  --body:"Anek Latin", system-ui, sans-serif;
+  --deva:"Tiro Devanagari Sanskrit", "Noto Serif Devanagari", serif;
+  --sky-a:#0F1316; --sky-b:#14181A;
+  --wrap:1160px; --gut:clamp(18px,4vw,40px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--basalt);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.sky{position:fixed;inset:0;z-index:-2;background:linear-gradient(180deg,var(--sky-a),var(--sky-b))}
+.grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:var(--brass);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+h1,h2,h3{font-family:var(--display);font-weight:300;font-variation-settings:"SOFT" 100,"opsz" 144;letter-spacing:-.012em;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,4.6vw,60px);line-height:1.04}
+h3{font-size:clamp(21px,2vw,26px);line-height:1.2;font-variation-settings:"SOFT" 100,"opsz" 40}
+em{font-style:italic;color:var(--brass)}
+p{margin:0}
+.label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--muted)}
+.label b{color:var(--brass);font-weight:500}
+.lede{font-size:clamp(19px,1.7vw,23px);line-height:1.5;color:var(--text);max-width:60ch}
+.muted{color:var(--muted)}
+.num{font-variant-numeric:tabular-nums}
+section{padding:clamp(64px,9vw,128px) 0;position:relative}
+.head{display:grid;gap:18px;margin-bottom:clamp(32px,4vw,56px);max-width:820px}
+.rule{height:1px;background:linear-gradient(90deg,var(--brass),transparent 70%);opacity:.6;width:min(420px,60%)}
+.rv{transform:translateY(16px);transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{transform:none}
+
+/* nav */
+.nav{position:absolute;top:0;left:0;right:0;z-index:5;padding:22px 0}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.wordmark{font-family:var(--display);font-weight:300;letter-spacing:.32em;font-size:17px;color:var(--chuna);text-decoration:none;display:flex;align-items:center;gap:12px}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;flex-wrap:wrap;justify-content:flex-end}
+.nav ul a{color:var(--muted);text-decoration:none;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.nav ul a:hover{color:var(--chuna)}
+@media(max-width:820px){.nav ul{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:clamp(600px,86vh,860px);display:flex;align-items:flex-end;padding:120px 0 0;overflow:hidden;isolation:isolate}
+#land{position:absolute;inset:0;width:100%;height:100%;z-index:-1;display:block}
+.hero-in{padding-bottom:clamp(40px,6vw,76px);width:100%}
+.hero h1{font-size:clamp(64px,11.5vw,168px);line-height:.9;letter-spacing:-.03em;margin:14px 0 26px}
+.hero h1 span{display:block}
+.hero h1 .in{font-style:italic;color:var(--brass);padding-left:.62em}
+.hero .lede{max-width:44ch;text-shadow:0 1px 18px rgba(10,13,14,.8)}
+.deva{font-family:var(--deva);letter-spacing:0}
+.breath-cap{position:absolute;left:74%;top:40%;pointer-events:none;z-index:1}
+.breath-cap span{font-family:var(--display);font-style:italic;font-size:22px;color:var(--brass)}
+.breath-cap small{display:block;color:var(--muted);font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-top:2px}
+@media(max-width:720px){.breath-cap{text-align:center}.breath-cap span{font-size:18px}.breath-cap small{display:none}}
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(15,19,21,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.strip div{padding:22px 20px 20px 0;border-left:1px solid var(--line);padding-left:20px}
+.strip div:first-child{border-left:0;padding-left:0}
+.strip strong{display:block;font-family:var(--display);font-weight:300;font-size:clamp(26px,2.6vw,36px);line-height:1.1;font-variation-settings:"SOFT" 100,"opsz" 72}
+.strip span{color:var(--muted);font-size:14px;line-height:1.4;display:block;margin-top:4px}
+@media(max-width:820px){.strip .wrap{grid-template-columns:1fr 1fr}.strip div:nth-child(3){border-left:0;padding-left:0}.strip div{border-top:1px solid var(--line)}.strip div:nth-child(-n+2){border-top:0}}
+
+/* idea */
+.pitch{font-family:var(--display);font-weight:300;font-size:clamp(26px,3.1vw,42px);line-height:1.22;font-variation-settings:"SOFT" 100,"opsz" 60;max-width:26ch;text-wrap:balance}
+.idea-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(32px,6vw,90px);align-items:start}
+@media(max-width:900px){.idea-grid{grid-template-columns:minmax(0,1fr)}}
+.pillars{display:grid;gap:0}
+.pillar{display:grid;grid-template-columns:92px 1fr;gap:20px;padding:24px 0;border-top:1px solid var(--line)}
+.pillar:last-child{border-bottom:1px solid var(--line)}
+.pillar .k{font-family:var(--display);font-size:34px;font-weight:300;line-height:1;color:var(--brass);font-variation-settings:"SOFT" 100,"opsz" 72}
+.pillar .k small{display:block;font-family:var(--body);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.pillar p{color:var(--muted)}
+.pillar p b{color:var(--text);font-weight:500}
+
+/* gap */
+.gap{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:0;align-items:stretch}
+.gap > div{padding:30px 28px;border:1px solid var(--line);display:grid;gap:10px;align-content:start}
+.gap > div:first-child{border-right:0;border-radius:18px 0 0 18px}
+.gap > div:last-child{border-left:0;border-radius:0 18px 18px 0}
+.gap .mid{border-color:rgba(214,174,99,.6);background:linear-gradient(180deg,rgba(214,174,99,.13),rgba(23,64,54,.28));border-radius:18px;transform:scale(1.03);box-shadow:0 30px 80px -30px rgba(214,174,99,.35);z-index:1}
+.gap .price{font-family:var(--display);font-weight:300;font-size:clamp(28px,3vw,40px);line-height:1.05}
+.gap ul{margin:6px 0 0;padding:0;list-style:none;color:var(--muted);font-size:15.5px;display:grid;gap:6px}
+.gap .mid ul{color:var(--text)}
+@media(max-width:860px){.gap{grid-template-columns:1fr;gap:14px}.gap > div,.gap > div:first-child,.gap > div:last-child{border:1px solid var(--line);border-radius:18px}.gap .mid{transform:none;border-color:rgba(214,174,99,.6)}}
+
+/* place */
+.place{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media(max-width:940px){.place{grid-template-columns:minmax(0,1fr)}}
+.mapbox{border:1px solid var(--line);border-radius:18px;background:rgba(15,19,21,.55);padding:14px;position:relative}
+.mapbox svg{display:block;width:100%;height:auto}
+#map text{paint-order:stroke;stroke:#11161a;stroke-width:4px;stroke-linejoin:round}
+.mapbox figcaption{color:var(--muted);font-size:13px;padding:8px 6px 2px}
+figure{margin:0}
+.notes{display:grid;gap:0}
+.note{display:grid;grid-template-columns:118px 1fr;gap:18px;padding:16px 0;border-top:1px solid var(--line)}
+.note:last-child{border-bottom:1px solid var(--line)}
+.note .v{font-family:var(--display);font-size:25px;font-weight:300;line-height:1.1;color:var(--chuna);font-variation-settings:"SOFT" 100,"opsz" 48}
+.note p{color:var(--muted);font-size:15.5px;line-height:1.5}
+.note p b{color:var(--text);font-weight:500}
+
+/* day */
+.day{display:grid;gap:0;position:relative;max-width:900px}
+.day::before{content:"";position:absolute;left:91px;top:8px;bottom:8px;width:1px;background:linear-gradient(180deg,var(--brass),var(--ghat) 55%,var(--karvi))}
+.hr{display:grid;grid-template-columns:72px 40px 1fr;align-items:start;padding:17px 0}
+.hr time{font-family:var(--display);font-size:24px;font-weight:300;color:var(--chuna);font-variant-numeric:tabular-nums;line-height:1.25}
+.hr i{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--brass);background:var(--basalt);margin:10px 0 0 14px;position:relative;z-index:1}
+.hr h3{font-size:21px;margin-bottom:3px}
+.hr p{color:var(--muted);max-width:58ch;font-size:16px}
+.tag{display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);border-radius:99px;padding:2px 10px;margin-left:8px;color:var(--muted);vertical-align:3px;font-family:var(--body)}
+.tag.o{color:var(--brass);border-color:rgba(214,174,99,.45)}.tag.i{color:var(--ghat);border-color:rgba(111,163,135,.5)}.tag.e{color:var(--karvi);border-color:rgba(169,154,219,.5)}
+@media(max-width:560px){.day::before{left:71px}.hr{grid-template-columns:54px 34px 1fr}.hr time{font-size:19px}.hr i{margin-left:12px}}
+
+/* journeys */
+.lines{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.lines article{padding:26px 24px 24px;display:grid;gap:10px;align-content:start;background:#171c20}
+.lines .p{font-family:var(--display);font-weight:300;font-size:30px;line-height:1.05;color:var(--brass);font-variation-settings:"SOFT" 100,"opsz" 60}
+.lines .p small{display:block;font-family:var(--body);font-size:13px;color:var(--muted);letter-spacing:0;margin-top:6px;line-height:1.35}
+.lines p{color:var(--muted);font-size:15px;line-height:1.5}
+.lines .hrs{color:var(--text);font-size:14.5px;border-top:1px solid var(--line);padding-top:10px;margin-top:2px}
+.lines .hrs b{color:var(--ghat);font-weight:500;font-variant-numeric:tabular-nums}
+.lines .when{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ghat);margin-top:2px}
+@media(max-width:1100px){.lines{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lines article.found{background:linear-gradient(160deg,#174036,#12302a)}
+.lines .found h3{color:var(--chuna)}
+.lines .found ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.lines .found li{color:#cfe0d6;font-size:14.5px;line-height:1.45;border-top:1px solid rgba(233,238,234,.16);padding-top:9px}
+.lines .found li b{color:var(--chuna);font-weight:500;display:block}
+.seva{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.seva article{padding:26px 24px 28px 0;border-bottom:1px solid var(--line);display:grid;gap:10px;align-content:start}
+.seva article+article{padding-left:24px;border-left:1px solid var(--line)}
+.seva .k{font-family:var(--display);font-weight:300;font-size:34px;line-height:1;color:var(--ghat);font-variant-numeric:tabular-nums}
+.seva p{color:var(--muted);font-size:15px}
+.seva-note{margin-top:20px;color:var(--muted);font-size:15px;max-width:70ch}
+@media(max-width:1000px){.seva{grid-template-columns:repeat(2,minmax(0,1fr))}.seva article:nth-child(3){padding-left:0;border-left:0}}
+@media(max-width:560px){.seva{grid-template-columns:minmax(0,1fr)}.seva article,.seva article+article{padding:22px 0;border-left:0}}
+@media(max-width:560px){.lines{grid-template-columns:minmax(0,1fr)}}
+.sub{margin:clamp(44px,6vw,76px) 0 22px;display:grid;gap:10px;max-width:760px}
+.alc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(22px,3vw,40px)}
+@media(max-width:1180px){.alc{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:820px){.alc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.alc{grid-template-columns:minmax(0,1fr)}}
+.alc h3{margin-bottom:4px}
+.alc .who{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);margin-bottom:12px}
+.alc dl{margin:0;display:grid}
+.alc dl div{display:flex;justify-content:space-between;gap:14px;align-items:baseline;border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.alc dt{color:var(--text)}
+.alc dt small{display:block;color:var(--muted);font-size:13px}
+.alc dd{margin:0;color:var(--brass);font-variant-numeric:tabular-nums;white-space:nowrap}
+.passes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.passes div{background:linear-gradient(180deg,rgba(23,64,54,.55),#171c20);padding:22px 22px 20px;display:grid;gap:6px;align-content:start}
+.passes strong{font-family:var(--display);font-weight:300;font-size:26px;line-height:1.1;font-variant-numeric:tabular-nums}
+.passes span{color:var(--muted);font-size:14.5px;line-height:1.45}
+@media(max-width:900px){.passes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.passes{grid-template-columns:minmax(0,1fr)}}
+.sig{margin-top:clamp(36px,5vw,64px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,70px);align-items:start}
+@media(max-width:900px){.sig{grid-template-columns:minmax(0,1fr)}}
+.sig ol{list-style:none;margin:0;padding:0;counter-reset:d;display:grid}
+.sig li{counter-increment:d;display:grid;grid-template-columns:64px 1fr;gap:14px;padding:13px 0;border-top:1px solid var(--line);color:var(--muted);font-size:16px}
+.sig li::before{content:"Day " counter(d);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);padding-top:4px}
+.sig li b{color:var(--text);font-weight:500}
+
+/* year */
+.year{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:clamp(28px,6vw,90px);align-items:center}
+@media(max-width:900px){.year{grid-template-columns:minmax(0,1fr)}}
+.year svg{width:100%;height:auto;display:block;max-width:440px;margin:0 auto}
+.seasons{display:grid;gap:0}
+.season{display:grid;grid-template-columns:86px 1fr;gap:18px;padding:20px 0;border-top:1px solid var(--line)}
+.season:last-child{border-bottom:1px solid var(--line)}
+.season .s{font-family:var(--display);font-size:38px;font-weight:300;line-height:1;font-variant-numeric:tabular-nums}
+.season h3{font-size:20px;margin-bottom:4px}
+.season p{color:var(--muted);font-size:15.5px}
+
+/* app */
+.appgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(18px,3vw,36px)}
+.stage{perspective:1500px;display:flex;justify-content:center;gap:clamp(8px,2vw,22px);padding:26px 0 40px;--rx:0deg;--ry:0deg}
+.phone{width:clamp(150px,21vw,236px);aspect-ratio:9/19.2;border-radius:32px;background:#07090a;border:1px solid rgba(233,238,234,.2);padding:9px;box-shadow:0 50px 90px -30px rgba(0,0,0,.9),0 0 0 1px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.04);transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.2,1);flex:none}
+.phone:nth-child(1){transform:rotateX(var(--rx)) rotateY(calc(22deg + var(--ry))) translateZ(-60px) translateY(22px)}
+.phone:nth-child(2){transform:rotateX(var(--rx)) rotateY(var(--ry)) translateZ(40px)}
+.phone:nth-child(3){transform:rotateX(var(--rx)) rotateY(calc(-22deg + var(--ry))) translateZ(-60px) translateY(22px)}
+.scr{height:100%;border-radius:24px;overflow:hidden;background:linear-gradient(180deg,#182024,#101416);padding:14px 12px;display:flex;flex-direction:column;gap:9px;font-size:10.5px;line-height:1.35;color:var(--muted);position:relative}
+.scr .t{font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass)}
+.scr h4{margin:0;font-family:var(--display);font-weight:300;font-size:17px;line-height:1.1;color:var(--chuna)}
+.scr .row{display:grid;grid-template-columns:34px 1fr;gap:8px;padding:7px 0;border-top:1px solid rgba(233,238,234,.1)}
+.scr .row b{color:var(--chuna);font-weight:500;font-variant-numeric:tabular-nums}
+.scr .row span{color:var(--text)}
+.scr .pill{border:1px solid rgba(214,174,99,.5);color:var(--brass);border-radius:99px;padding:5px 9px;text-align:center;margin-top:auto;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase}
+.scr svg{display:block;width:100%;height:auto}
+.ring{width:74%;aspect-ratio:1;margin:8px auto 4px;border-radius:50%;border:1px solid rgba(214,174,99,.7);display:grid;place-items:center;position:relative;animation:breathe 10s infinite cubic-bezier(.45,0,.3,1)}
+.ring::before{content:"";position:absolute;inset:16%;border-radius:50%;border:1px solid rgba(169,154,219,.6)}
+.ring::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--brass)}
+@keyframes breathe{0%{transform:scale(.78)}40%{transform:scale(1)}100%{transform:scale(.78)}}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 36px}
+.feat div{display:grid;gap:4px;align-content:start;padding:16px 0 18px;border-top:1px solid var(--line);font-size:15.5px;color:var(--muted)}
+.feat b{color:var(--chuna);font-weight:500;font-family:var(--display);font-size:19px;font-weight:300}
+@media(max-width:560px){.stage{gap:6px}.phone{width:31%;border-radius:20px;padding:5px}.scr{border-radius:15px;padding:8px 7px;font-size:7px;gap:5px}.scr h4{font-size:11px}.scr .t{font-size:6px}.scr .pill{font-size:6px;padding:3px}.scr .row{grid-template-columns:22px 1fr;gap:4px;padding:4px 0}}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.why article{padding:28px 26px 30px 0;border-bottom:1px solid var(--line);display:grid;gap:10px;align-content:start}
+.why article:not(:nth-child(3n+1)){padding-left:26px;border-left:1px solid var(--line)}
+.why .n{font-family:var(--display);font-size:44px;font-weight:300;line-height:1;color:var(--brass);font-variant-numeric:tabular-nums}
+.why p{color:var(--muted);font-size:15.5px}
+@media(max-width:900px){.why{grid-template-columns:minmax(0,1fr)}.why article,.why article:not(:nth-child(3n+1)){padding:24px 0;border-left:0}}
+
+/* numbers */
+.nums{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media(max-width:940px){.nums{grid-template-columns:minmax(0,1fr)}}
+.big{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line)}
+.big div{padding:22px 18px 22px 0;border-bottom:1px solid var(--line)}
+.big div:nth-child(even){padding-left:22px;border-left:1px solid var(--line)}
+.big strong{display:block;font-family:var(--display);font-weight:300;font-size:clamp(34px,3.8vw,52px);line-height:1;font-variation-settings:"SOFT" 100,"opsz" 96;font-variant-numeric:tabular-nums}
+.big span{display:block;color:var(--muted);font-size:14.5px;margin-top:8px;line-height:1.4}
+.chart{border:1px solid var(--line);border-radius:18px;padding:22px 20px 14px;background:rgba(15,19,21,.5)}
+.chart svg{width:100%;height:auto;display:block}
+.chart text{font-family:var(--body);fill:var(--muted);font-size:15px}
+.legend{display:flex;gap:20px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);margin-bottom:8px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:7px;vertical-align:-1px}
+.tablewrap{overflow-x:auto;margin-top:26px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:520px}
+th,td{text-align:left;padding:11px 14px 11px 0;border-top:1px solid var(--line);vertical-align:top}
+th{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500;border-top:0}
+td{font-variant-numeric:tabular-nums;color:var(--muted)}
+td:first-child{color:var(--text)}
+
+/* road */
+.road{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px 0}
+.road li{border-top:1px solid rgba(214,174,99,.5);padding:20px 20px 8px 0;position:relative;color:var(--muted);font-size:15px;line-height:1.45}
+.road li::before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:var(--basalt);border:1.5px solid var(--brass)}
+.road li.gate::before{background:var(--brass);transform:rotate(45deg);border-radius:1px}
+.road time{display:block;font-family:var(--display);font-size:23px;font-weight:300;color:var(--chuna);margin-bottom:4px}
+.road b{color:var(--text);font-weight:500}
+
+.nums>*,.place>*,.year>*,.appgrid>*,.sig>*,.idea-grid>*,.two>*{min-width:0}
+/* honest + close */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.list{list-style:none;margin:0;padding:0;display:grid}
+.list li{padding:14px 0;border-top:1px solid var(--line);color:var(--muted);font-size:16px}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.list li b{color:var(--text);font-weight:500}
+.close{text-align:center;padding:clamp(80px,12vw,170px) 0 60px}
+.close .q{font-family:var(--display);font-weight:300;font-style:italic;font-size:clamp(28px,4vw,54px);line-height:1.15;max-width:20ch;margin:0 auto 22px;text-wrap:balance;font-variation-settings:"SOFT" 100,"opsz" 96}
+.close .sa{font-family:var(--deva);font-size:clamp(24px,3vw,38px);color:var(--brass);margin-top:44px}
+.foot{border-top:1px solid var(--line);padding:26px 0 44px;color:var(--muted);font-size:13.5px;line-height:1.55}
+.foot .wrap{display:grid;gap:10px;max-width:900px}
+@media (prefers-reduced-motion: reduce){.rv{transform:none;transition:none}.ring{animation:none}html{scroll-behavior:auto}.phone{transition:none}}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
+
+<header class="hero" id="top">
+  <canvas id="land" aria-hidden="true"></canvas>
+  <nav class="nav" aria-label="Sections"><div class="wrap">
+    <a class="wordmark" href="#top"><svg width="26" height="26" viewBox="0 0 48 48" fill="none" stroke="#D6AE63" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M37.4 37.4A19 19 0 1 1 43 24"/><path d="M15.5 15.5A12 12 0 1 1 12 24"/><circle cx="24" cy="24" r="1.6" fill="#D6AE63" stroke="none"/></svg>ANAPANA</a>
+    <ul><li><a href="#idea">Idea</a></li><li><a href="#place">Place</a></li><li><a href="#day">A day</a></li><li><a href="#journeys">Journeys</a></li><li><a href="#app">App</a></li><li><a href="#seva">Seva</a></li><li><a href="#numbers">Numbers</a></li><li><a href="#road">Road</a></li></ul>
+  </div></nav>
+  <div class="breath-cap" aria-hidden="true"><span id="bw">out</span><small>one breath</small></div>
+  <div class="hero-in"><div class="wrap">
+    <p class="label"><b>Anapana</b> &nbsp;·&nbsp; <span class="deva" style="font-size:15px;letter-spacing:0;text-transform:none">आनापान</span> &nbsp;·&nbsp; Sahyadri hills, India</p>
+    <h1><span>Go out.</span><span class="in">Go in.</span></h1>
+    <p class="lede">Small-group journeys in the hills between Mumbai and Pune. A climb at dawn, hours of guided meditation, a paddle at sunset, silence under the stars. Adventure and practice, planned as one thing.</p>
+  </div></div>
+</header>
+<div class="strip"><div class="wrap">
+  <div><strong class="num">2–3 hours</strong><span>from Mumbai and Pune, by road</span></div>
+  <div><strong class="num">7 lines</strong><span>from one day to seven, busy in all 12 months</span></div>
+  <div><strong class="num">Jun 2027</strong><span>paid monsoon pilots; full launch in October, using partner lodges</span></div>
+  <div><strong class="num">Oct 2029</strong><span>our own basecamp of 12 tented suites, if bookings prove it</span></div>
+</div></div>
+<main>
+<section id="idea"><div class="wrap">
+  <div class="idea-grid">
+    <div class="rv">
+      <p class="label" style="margin-bottom:22px">The idea</p>
+      <p class="pitch">Anapana means <em>breathing in and out</em>. It also reads the same in both directions. The journey out into the hills and the journey inward are one movement.</p>
+      <div class="rule" style="margin:34px 0 26px"></div>
+      <p class="lede muted" style="font-size:18px">We take up to 14 guests at a time into the Sahyadri. Certified guides, proper food, quiet places, and every detail included: transport from the city, kit, meals, stays. Each day joins something for the body, something for the mind, and time with the land and the people who live on it.</p>
+    </div>
+    <div class="pillars rv">
+      <div class="pillar"><div class="k">Out<small>Body</small></div><p><b>Ridges, forts, lakes and rock.</b> Hiking, kayaking, gravel cycling and rafting, plus climbing classes from a first rope to a Sahyadri pinnacle.</p></div>
+      <div class="pillar"><div class="k">In<small>Mind</small></div><p><b>Guided Anapana meditation in every trip.</b> Four hours in a day, ten in a weekend, twenty in a week, thirty on retreat. With yoga, and silence at night.</p></div>
+      <div class="pillar"><div class="k">One<small>Spirit</small></div><p><b>Care, for you and for the place.</b> Ayurvedic massage after the climb. Village cooks, farmers and historians as hosts. Fair pay, clean camps. Each trip closes with one line: may all be well.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="gap" style="padding-top:0"><div class="wrap">
+  <div class="head rv"><p class="label">The gap</p><h2>Between the bus trek and the spa resort, <em>nothing</em>.</h2><p class="lede muted">Mumbai and Pune have two choices in these hills today. Nobody offers guided days outdoors with real comfort.</p></div>
+  <div class="gap rv">
+    <div><p class="label">Budget trek groups</p><p class="price num">₹700–1,700</p><p class="muted">a trek</p><ul><li>Bus loads of 40 and more</li><li>The same crowded forts each weekend</li><li>Little safety cover, basic food</li></ul></div>
+    <div class="mid"><p class="label"><b>Anapana weekend</b></p><p class="price num">₹30,000</p><p>a guest, Friday to Sunday, everything included</p><ul><li>Up to 14 guests, one guide for every 6</li><li>Hike, paddle or climb, with ten hours of guided meditation</li><li>Good beds, regional cooking, quiet routes</li><li>Door to door from the city</li></ul></div>
+    <div><p class="label">Luxury resorts</p><p class="price num">₹15,000+</p><p class="muted">a room-night, before food and activities</p><ul><li>Comfort and spa programmes</li><li>Adventure means an activity park</li><li>You stay inside the gate</li></ul></div>
+  </div>
+</div></section>
+
+<section id="place"><div class="wrap">
+  <div class="head rv"><p class="label">The place</p><h2>Black rock, green rain, <em>two thousand years</em> of retreat.</h2><p class="lede muted">The Sahyadri is the northern Western Ghats: a wall of stepped basalt that runs behind Mumbai. Monks cut caves into it, kings built forts on it, and two of India's great practice traditions settled at its foot.</p></div>
+  <div class="place">
+    <figure class="mapbox rv"><svg id="map" viewBox="0 0 680 720" role="img" aria-label="Sketch map of the Sahyadri between Mumbai, Pune and the Ajanta caves, showing the two circuits and the seven-day journey"></svg><figcaption>Sketch map drawn from real coordinates. Dotted line: the seven-day signature journey. Rings: the two circuits to be scouted in early 2027.</figcaption></figure>
+    <div class="notes rv">
+      <div class="note"><div class="v num">59,400</div><p><b>Millionaires live in Mumbai</b> by Henley's count, all within three hours. The city buys year round, so the business does not depend on foreign arrivals.</p></div>
+      <div class="note"><div class="v num">11 forts</div><p><b>On the UNESCO list</b> in Maharashtra, among them Rajgad, Shivaji's first capital, and Raigad. Hundreds more stand unvisited on weekdays.</p></div>
+      <div class="note"><div class="v num">1,646 m</div><p><b>Kalsubai</b>, the highest point in the state. Around it: Harishchandragad, the Sandhan valley and Arthur Lake.</p></div>
+      <div class="note"><div class="v">2 schools</div><p><b>Kaivalyadhama</b> in Lonavala, teaching yoga since 1924, and <b>Dhamma Giri</b> in Igatpuri, the world centre of Vipassana meditation.</p></div>
+      <div class="note"><div class="v">Caves</div><p><b>Ajanta and Ellora</b>, plus the older rock-cut halls at Karla and Bhaja, where monks sat out the monsoon.</p></div>
+      <div class="note"><div class="v" style="color:var(--karvi)">Karvi</div><p><b>A shrub that flowers once in about eight years</b> and turns whole slopes violet. Fireflies fill the Bhandardara forest in late May and June. Some things here cannot be scheduled, only waited for.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="day"><div class="wrap">
+  <div class="head rv"><p class="label">A day with Anapana</p><h2>Saturday, on the <em>Forts and Ghats</em> weekend.</h2><p class="lede muted">A sample day from the core weekend. Routes and timings will be fixed after the scouting trips.</p></div>
+  <div class="day">
+    <div class="hr rv"><time>05:30</time><i></i><div><h3>Guided sitting at first light <span class="tag i">In</span></h3><p>Tea in the dark, then ninety minutes of guided Anapana: sitting, and slow walking as the valley fills with light.</p></div></div>
+    <div class="hr rv"><time>07:30</time><i></i><div><h3>The climb to Rajgad <span class="tag o">Out</span></h3><p>About two and a half hours up stone steps and ridge to the citadel. A historian walks with the group. The guide carries a satellite messenger; nobody carries more than water.</p></div></div>
+    <div class="hr rv"><time>11:30</time><i></i><div><h3>Yoga in the shade <span class="tag i">In</span></h3><p>Forty minutes to undo the climb, taught by a teacher trained in Lonavala.</p></div></div>
+    <div class="hr rv"><time>13:00</time><i></i><div><h3>Lunch at the farm <span class="tag e">One</span></h3><p>Pithla and bhakri off the wood fire, thecha, buttermilk. The family who cooked it eats with you.</p></div></div>
+    <div class="hr rv"><time>14:15</time><i></i><div><h3>Rest, or a treatment <span class="tag">Option</span></h3><p>A sixty-minute massage for tired legs, ₹4,500, or a foot massage with a bronze bowl, ₹2,000. Or sleep.</p></div></div>
+    <div class="hr rv"><time>15:30</time><i></i><div><h3>Afternoon practice <span class="tag i">In</span></h3><p>Two guided hours. The body is tired enough to sit still.</p></div></div>
+    <div class="hr rv"><time>17:45</time><i></i><div><h3>Paddle at sunset <span class="tag o">Out</span></h3><p>Kayaks on still water as the ridge turns to silhouette. On a Rock Weekend this slot is a first climb on basalt.</p></div></div>
+    <div class="hr rv"><time>19:30</time><i></i><div><h3>Dinner by lamplight <span class="tag e">One</span></h3><p>A long table, brass lamps, no screens.</p></div></div>
+    <div class="hr rv"><time>21:00</time><i></i><div><h3>Evening sit, then silence <span class="tag i">In</span></h3><p>One more hour, then quiet until breakfast. The app goes dark too.</p></div></div>
+  </div>
+</div></section>
+
+<section id="journeys"><div class="wrap">
+  <div class="head rv"><p class="label">The catalogue</p><h2>A base journey. Then <em>make it yours</em>.</h2><p class="lede muted">Seven lines on fixed dates. Each price covers transport from the city, guides, food, kit, the stay and the guided practice. Options are added at booking or on the trip. Prices exclude GST and are the first thing the 2027 pilots will test.</p></div>
+  <div class="lines rv">
+    <article><h3>Days</h3><p class="p num">₹7,500<small>a guest · about $85</small></p><p>One day out of the city, up to 16 guests: a guided walk, breakfast and lunch, and the practice.</p><p class="hrs"><b>4 hours</b> of guided Anapana</p><p class="when">All year · from Jun 2027</p></article>
+    <article><h3>Weekends</h3><p class="p num">₹30,000<small>a guest · about $340</small></p><p>Friday to Sunday, up to 14 guests. Forts and Ghats, Sea Forts, Paddle and Pedal, Rock Weekend, Monsoon Weekend, Silent Weekend, Firefly Nights.</p><p class="hrs"><b>10 hours</b> of guided Anapana</p><p class="when">All year · monsoon pilots Jun 2027</p></article>
+    <article><h3>Journeys</h3><p class="p num">₹2.46 lakh<small>a guest · about $2,800</small></p><p>Seven days, up to 12 guests: forts, caves and ghats, from Mumbai to Ajanta and back. One massage included.</p><p class="hrs"><b>20 hours</b> of guided Anapana</p><p class="when">Oct–Mar · from Dec 2027</p></article>
+    <article><h3>Retreats</h3><p class="p num">₹75,000<small>a guest · about $850</small></p><p>Five nights at the basecamp: daily yoga, a full day of silence, a doctor's consultation and a massage.</p><p class="hrs"><b>30 hours</b> of guided Anapana</p><p class="when">Monsoon, spring · from Oct 2029</p></article>
+    <article><h3>Short retreats</h3><p class="p num">₹45,000<small>a guest · about $510 · ₹50,000 at the basecamp</small></p><p>Three midweek days for people who cannot take five nights: a practice, yoga or Ayurveda focus.</p><p class="hrs"><b>Up to 15 hours</b> of guided Anapana</p><p class="when">All year · from 2028</p></article>
+    <article><h3>Teams</h3><p class="p num">₹15,000<small>a guest-day · about $170</small></p><p>Two to three midweek days for leadership teams from Mumbai and Pune companies.</p><p class="hrs"><b>1 hour</b> a day, or the 4-hour day on request</p><p class="when">All year · from Oct 2027</p></article>
+    <article><h3>Schools</h3><p class="p num">₹6,000<small>a student-day</small></p><p>Three days of outdoor learning for international and premium schools, with a climbing-wall session.</p><p class="hrs"><b>Short sits</b> suited to age</p><p class="when">Nov–Feb · from 2029</p></article>
+    <article class="found"><h3>Foundations</h3><p style="color:#cfe0d6">Free with every booking, in the app before you arrive.</p><ul><li><b>Circle-up</b>30 minutes together at the start: who is here, what to expect, how we keep safe.</li><li><b>Route briefing</b>Distance, climb, water, exits and timing.</li><li><b>Trail craft</b>Footing on basalt, poles, layers, monsoon kit.</li><li><b>Fort stories</b>How the forts were built and what happened on them.</li></ul></article>
+  </div>
+
+  <div class="sub rv"><p class="label">À la carte</p><h3 style="font-size:clamp(26px,2.8vw,36px)">Five menus of options</h3><p class="muted">A few from each. Simple treatments, culture classes and the first climbing classes start at launch; the full treatment menu arrives with the basecamp in October 2029. Climbing closes for the monsoon.</p></div>
+  <div class="alc rv">
+    <div><p class="who">Body</p><h3>Ayurveda and massage</h3><dl>
+      <div><dt>Pada abhyanga<small>foot massage, bronze bowl · 30 min</small></dt><dd>₹2,000</dd></div>
+      <div><dt>Abhyanga<small>full-body warm oil · 60 min</small></dt><dd>₹4,500</dd></div>
+      <div><dt>Shirodhara<small>45 min · basecamp</small></dt><dd>₹5,500</dd></div>
+      <div><dt>Seasonal reset<small>doctor, two treatments, a meal · half day</small></dt><dd>₹12,000</dd></div></dl></div>
+    <div><p class="who">Mind</p><h3>Practice</h3><dl>
+      <div><dt>Breath clinic<small>small group · 90 min</small></dt><dd>₹1,500</dd></div>
+      <div><dt>Private sit with a teacher<small>60 min</small></dt><dd>₹3,000</dd></div>
+      <div><dt>Private yoga<small>60 min</small></dt><dd>₹3,000</dd></div>
+      <div><dt>Silent extension<small>one more night, a silent day</small></dt><dd>₹12,000</dd></div></dl></div>
+    <div><p class="who">Rock</p><h3>Climbing classes</h3><dl>
+      <div><dt>First Climb<small>beginner · half day · 4 to a guide</small></dt><dd>₹5,000</dd></div>
+      <div><dt>Rock Skills<small>improver · 1 day</small></dt><dd>₹9,000</dd></div>
+      <div><dt>Lead and Trad<small>advanced · 2 days · 2 to a guide</small></dt><dd>₹24,000</dd></div>
+      <div><dt>Pinnacle Day<small>strong climbers, by assessment</small></dt><dd>₹18,000</dd></div></dl></div>
+    <div><p class="who">Comfort</p><h3>Stay and travel</h3><dl>
+      <div><dt>Single room<small>weekend</small></dt><dd>₹8,000</dd></div>
+      <div><dt>Private car from the city<small>up to 4, return</small></dt><dd>₹9,000</dd></div>
+      <div><dt>Trail kit<small>poles, shell, pack · at cost</small></dt><dd>₹2,500</dd></div>
+      <div><dt>Children 8 to 15<small>sharing with parents</small></dt><dd>30% off</dd></div></dl></div>
+    <div><p class="who">Culture</p><h3>Kitchens, talks, art</h3><dl>
+      <div><dt>Kitchens of India<small>demonstration, then lunch · 2.5 h</small></dt><dd>₹3,500</dd></div>
+      <div><dt>Darshana talk<small>history, Upanishads, ragas · 2 h</small></dt><dd>₹3,000</dd></div>
+      <div><dt>Warli painting<small>art of the northern Sahyadris · 3 h</small></dt><dd>₹4,000</dd></div>
+      <div><dt>Village half day<small>farm work by season, a farm lunch</small></dt><dd>₹4,500</dd></div></dl></div>
+  </div>
+
+  <div class="sub rv"><p class="label">For people who live nearby</p><h3 style="font-size:clamp(26px,2.8vw,36px)">Reasons to come back each season</h3><p class="muted">Twenty minutes a day in the app. A Day each month or each season. A weekend or retreat each year. Levels to climb through, and practice that deepens from 4 hours to 30. Passes last 12 months and are shared by a household; the Circle is per person.</p></div>
+  <div class="passes rv">
+    <div><p class="label"><b>Ritu Pass</b></p><strong>₹39,000</strong><span>Six Days, one in each of the six Indian seasons.</span></div>
+    <div><p class="label"><b>Rock Card</b></p><strong>₹33,000</strong><span>First Climb, Rock Skills, then Lead and Trad.</span></div>
+    <div><p class="label"><b>Wellbeing Card</b></p><strong>₹20,000</strong><span>Five 60-minute treatments, on any visit.</span></div>
+    <div><p class="label"><b>Anapana Circle</b></p><strong>₹1.05 lakh</strong><span>A year: two Weekends, four Days, six treatments, 10% off the rest.</span></div>
+  </div>
+  <div class="sig">
+    <div class="rv"><p class="label" style="margin-bottom:14px">Signature journey</p><h3 style="font-size:clamp(28px,3vw,40px);line-height:1.08">Forts, Caves and Ghats</h3><p class="muted" style="margin-top:16px;max-width:42ch">Seven days for travellers from abroad and the diaspora, at about $400 a day, with twenty hours of guided practice and a half-day sit near Igatpuri. In line with good small-group cycling and walking trips elsewhere in Asia, and well under India's luxury wellness resorts.</p><p class="muted" style="margin-top:14px;max-width:42ch">Dated editions follow the six Indian seasons: fireflies in Grishma, the Wari pilgrimage walk in Varsha, a Diwali journey on the Konkan coast in Hemant, fort walks in Shishir.</p></div>
+    <ol class="rv">
+      <li><span><b>Mumbai to Bhandardara.</b> Lakeside camp.</span></li>
+      <li><span><b>Kalsubai at sunrise,</b> then a kayak on Arthur Lake.</span></li>
+      <li><span><b>A meditation morning at Igatpuri,</b> then the road to Ellora.</span></li>
+      <li><span><b>Ellora and Ajanta</b> with an art historian.</span></li>
+      <li><span><b>To the basecamp near Pune.</b> Yoga, a massage and rest.</span></li>
+      <li><span><b>Rajgad on foot,</b> then the Tamhini ghat by bicycle.</span></li>
+      <li><span><b>Rafting at Kolad</b> or a farm cooking class. Back to Mumbai.</span></li>
+    </ol>
+  </div>
+</div></section>
+
+<section id="year"><div class="wrap">
+  <div class="head rv"><p class="label">The year</p><h2>The monsoon is not the off-season. <em>It is a season.</em></h2><p class="lede muted">When foreign travellers stay away, the cities come out for the rain. Share of planned 2031 revenue by season:</p></div>
+  <div class="year">
+    <svg id="wheel" class="rv" viewBox="0 0 440 440" role="img" aria-label="Wheel of the year: October to February 58 percent of revenue, March to May 15 percent, June to September 27 percent"></svg>
+    <div class="seasons rv">
+      <div class="season"><div class="s num" style="color:var(--brass)">58%</div><div><h3>October to February</h3><p>Clear, cool days. Signature journeys, weekends, school programmes, offsites. Travellers from abroad, families, schools.</p></div></div>
+      <div class="season"><div class="s num" style="color:var(--laterite)">15%</div><div><h3>March to May</h3><p>Heat. Dawn hikes, the Konkan coast by kayak, firefly weekends, retreats, and from 2030 a partner-run Himalayan trip for past guests.</p></div></div>
+      <div class="season"><div class="s num" style="color:var(--ghat)">27%</div><div><h3>June to September</h3><p>Rain. Monsoon retreats, rafting, offsites and the Wari walk, on private land and vetted routes, away from the banned and crowded forts.</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="app"><div class="wrap">
+  <div class="head rv"><p class="label">The app</p><h2>Built by a technology founder. <em>Quiet by design.</em></h2><p class="lede muted">One app carries a guest from booking to the last evening, and it knows when to switch itself off. Planned for launch; the screens below are illustrations.</p></div>
+  <div class="appgrid">
+    <div class="stage rv" id="stage" aria-label="Three illustrative app screens: today, trail and breath">
+      <div class="phone"><div class="scr"><span class="t">Today · Sat</span><h4>Forts and Ghats</h4>
+        <div class="row"><b>05:30</b><span>Guided sitting · 1h 30</span></div><div class="row"><b>07:30</b><span>Rajgad climb · 2h 30</span></div><div class="row"><b>11:30</b><span>Yoga in the shade</span></div><div class="row"><b>14:15</b><span>Massage · booked</span></div><div class="row"><b>15:30</b><span>Practice · 2h</span></div><div class="row"><b>17:45</b><span>Sunset paddle</span></div>
+        <div class="pill">Ready · slept 7h 40</div></div></div>
+      <div class="phone"><div class="scr"><span class="t">Trail · offline</span><h4>Suvela ridge</h4>
+        <svg viewBox="0 0 160 150" fill="none" aria-hidden="true"><g stroke="rgba(111,163,135,.55)" stroke-width=".8"><path d="M10 120c20-30 50-48 82-44s46 26 58 52"/><path d="M24 118c16-22 40-34 66-31s38 18 46 36"/><path d="M40 116c12-15 30-22 48-20s26 11 32 24"/><path d="M56 112c8-8 20-12 31-11s17 6 20 14"/><path d="M70 106c5-4 11-6 17-5s9 3 10 7"/></g><path d="M8 140C30 128 44 122 60 104s20-10 26-4" stroke="#D6AE63" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="1 4"/><path d="M8 140C30 128 44 122 60 104" stroke="#D6AE63" stroke-width="1.8" stroke-linecap="round"/><circle cx="60" cy="104" r="3.4" fill="#D6AE63"/><circle cx="60" cy="104" r="7" stroke="#D6AE63" stroke-opacity=".4"/><path d="M83 98l3-6 3 6z" fill="#EEF1EC"/></svg>
+        <div class="row"><b>1.4</b><span>km to the citadel</span></div><div class="row"><b>210</b><span>metres still to climb</span></div>
+        <div class="pill">Guide 40 m ahead</div></div></div>
+      <div class="phone"><div class="scr"><span class="t">Breath · here</span><h4>Sit. Ten minutes.</h4>
+        <div class="ring"></div><p style="text-align:center;color:var(--text)">Out for four. Back for six.</p><p style="text-align:center">This ledge faces east. Monks sat on ledges like it for two thousand years.</p>
+        <div class="pill">Screen dims in 10 s</div></div></div>
+    </div>
+    <div class="feat rv">
+      <div><b>Plan</b><span>Dates, live availability and booking, with UPI and international cards.</span></div>
+      <div><b>Ready</b><span>The free Foundations before you arrive, and a preparation plan shaped by your watch data.</span></div>
+      <div><b>Trail</b><span>Offline contour maps, your position, the climb ahead, and stories that play where they happened.</span></div>
+      <div><b>Breath</b><span>Guided breathing, yoga and timed sits tied to places on the route.</span></div>
+      <div><b>Safe</b><span>Live group tracking to our operations desk, weather and district alerts, satellite fallback, one-touch help.</span></div>
+      <div><b>Share</b><span>Post a trip and friends can join your departure. A highlights reel after each trip, private until you share it.</span></div>
+      <div><b>After</b><span>Twelve months of home practice, your passes, a treatment on the house when a friend you invited completes a first trip, and the Seva projects you joined.</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="why" style="padding-top:0"><div class="wrap">
+  <div class="head rv"><p class="label">Why it holds</p><h2>Six things a resort or a trek club <em>cannot copy quickly</em>.</h2></div>
+  <div class="why rv">
+    <article><div class="n">1</div><h3>One programme, not a menu</h3><p>The climb, the guided meditation, the massage, the food and the silence are designed together by one team, for body, mind and spirit in the same day.</p></article>
+    <article><div class="n">2</div><h3>Safety as the product</h3><p>One guide for every six guests on trails, one for every two to four on rock, all certified. A written go or no-go rule for monsoon routes. Satellite messengers. A yearly outside audit.</p></article>
+    <article><div class="n">3</div><h3>Twelve months, and reasons to return</h3><p>City households and companies fill the months foreign travellers avoid. Seasonal passes, climbing levels and a practice that deepens bring them back.</p></article>
+    <article><div class="n">4</div><h3>Software from day one</h3><p>Booking, readiness, offline trails and live safety in one app, built by a founder who has built technology companies.</p></article>
+    <article><div class="n">5</div><h3>Our own basecamp, in time</h3><p>Anapana Vihara: 12 tented suites on leased land, with a yoga hall, a silent room, treatment rooms and a training wall. It lifts the margin on a weekend from 38% to 69%, and nobody else can use it.</p></article>
+    <article><div class="n">6</div><h3>A founder from both worlds</h3><p>Raised in Mumbai, 25 years building companies in the United States, a lifelong hiker, 15 years of yoga and meditation practice.</p></article>
+  </div>
+</div></section>
+
+<section id="seva" style="padding-top:0"><div class="wrap">
+  <div class="head rv"><p class="label">Seva · सेवा</p><h2>The hills host us. <em>We give back.</em></h2><p class="lede muted">A community programme built into the business, run with an established NGO, and modest about what it claims.</p></div>
+  <div class="seva rv">
+    <article><div class="k">70%</div><h3>Local first</h3><p>Of field staff from within 30 km by 2031, with paid apprenticeships for young guides from the villages we walk through.</p></article>
+    <article><div class="k">1%</div><h3>Of revenue</h3><p>Goes to the Seva fund every year, about ₹35 lakh by 2031, for projects the NGO has vetted.</p></article>
+    <article><div class="k">4</div><h3>Kinds of project</h3><p>School libraries and labs, water and toilets, scholarships for girls, care of the fort trails. Guests join one and follow it in the app after they go home.</p></article>
+    <article><div class="k">₹500</div><h3>From every village day</h3><p>Goes to that village's fund. Food and crafts come from village suppliers.</p></article>
+  </div>
+  <p class="seva-note rv">Donations go straight to the NGO, never through Anapana. Companies can direct their CSR budget to the project their team visited.</p>
+</div></section>
+
+<section id="numbers"><div class="wrap">
+  <div class="head rv"><p class="label">The numbers</p><h2>A plan that spends in <em>stages</em>.</h2><p class="lede muted">Base case, from the financial model. These are planning assumptions, not results. Volumes and prices get tested with paying guests in 2027 before any large sum is committed.</p></div>
+  <div class="nums">
+    <div class="rv">
+      <div class="big">
+        <div><strong>₹34.8 cr</strong><span>revenue in 2031, about $4.0 million</span></div>
+        <div><strong>19%</strong><span>operating margin in 2031: ₹6.5 crore</span></div>
+        <div><strong>₹7.3 cr</strong><span>founder investment in all, about $830,000, with a ₹75 lakh buffer and the app</span></div>
+        <div><strong>2032</strong><span>the investment is paid back, after founder draws</span></div>
+        <div><strong>₹3.2 cr</strong><span>the most needed if the basecamp is never built</span></div>
+        <div><strong>1.2%</strong><span>of the reachable market is all the 2031 plan needs</span></div>
+      </div>
+    </div>
+    <div class="rv">
+      <div class="chart">
+        <div class="legend"><span><i style="background:#6FA387"></i>Revenue, ₹ crore</span><span><i style="background:#D6AE63"></i>Operating profit, ₹ crore</span></div>
+        <svg viewBox="0 0 560 300" role="img" aria-label="Revenue rises from 1.5 crore rupees in 2027 to 34.8 crore in 2031. Operating profit moves from a loss of 0.8 crore to a profit of 6.5 crore.">
+          <line x1="20" y1="244" x2="548" y2="244" stroke="rgba(233,238,234,.3)"/>
+          <g fill="#6FA387"><rect x="42" y="235.5" width="40" height="8.5" rx="2"/><rect x="148" y="207.5" width="40" height="36.5" rx="2"/><rect x="254" y="157.9" width="40" height="86.1" rx="2"/><rect x="360" y="94.4" width="40" height="149.6" rx="2"/><rect x="466" y="44" width="40" height="200" rx="2"/></g>
+          <g fill="#D6AE63"><rect x="86" y="244" width="22" height="4.4" rx="1.5"/><rect x="192" y="244" width="22" height="3.7" rx="1.5"/><rect x="298" y="241.8" width="22" height="2.2" rx="1"/><rect x="404" y="221.4" width="22" height="22.6" rx="2"/><rect x="510" y="206.4" width="22" height="37.6" rx="2"/></g>
+          <g text-anchor="middle" style="fill:#EEF1EC"><text x="62" y="228">1.5</text><text x="168" y="200">6.4</text><text x="274" y="151">15.0</text><text x="380" y="87">26.1</text><text x="486" y="37">34.8</text></g>
+          <g text-anchor="middle" style="fill:#D6AE63"><text x="97" y="266">−0.8</text><text x="203" y="266">−0.6</text><text x="309" y="235">0.4</text><text x="415" y="214">3.9</text><text x="521" y="199">6.5</text></g>
+          <g text-anchor="middle"><text x="75" y="290">2027</text><text x="181" y="290">2028</text><text x="287" y="290">2029</text><text x="393" y="290">2030</text><text x="499" y="290">2031</text></g>
+        </svg>
+      </div>
+      <div class="tablewrap"><table>
+        <thead><tr><th>If</th><th>Money in</th><th>2031 revenue</th><th>2031 margin</th></tr></thead>
+        <tbody>
+          <tr><td>The plan holds</td><td>₹7.3 crore</td><td>₹34.8 crore</td><td>19%</td></tr>
+          <tr><td>Bookings run 35% lower</td><td>₹9.3 crore</td><td>₹22.6 crore</td><td>11%</td></tr>
+          <tr><td>The basecamp is never built</td><td>₹3.2 crore</td><td>₹28.2 crore</td><td>9%</td></tr>
+        </tbody></table></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="road" style="padding-top:0"><div class="wrap">
+  <div class="head rv"><p class="label">The road</p><h2>Three gates. The big money waits for <em>the second</em>.</h2><p class="lede muted">If a gate is missed, the next phase waits and the business keeps running on partner lodges.</p></div>
+  <ol class="road rv">
+    <li><time>Jan–Apr 2027</time><b>Set up from the US.</b> The company, lawyer and accountant, the app's first version and the video library; scouting visits.</li>
+    <li><time>May 2027</time><b>On the ground.</b> Partner lodges signed, a head of operations and the first guides hired.</li>
+    <li><time>Jun 2027</time><b>Monsoon pilots.</b> Paid Days and weekends from Mumbai and Pune, testing demand at real prices.</li>
+    <li class="gate"><time>Sep 2027</time><b>Gate A.</b> 40 paying pilot guests, a head of operations hired, insurance and registration in place.</li>
+    <li><time>Oct 2027</time><b>Launch.</b> Days, weekends and team offsites from partner lodges, with first treatments, culture and climbing classes. Journeys from December.</li>
+    <li class="gate"><time>Jun 2028</time><b>Gate B.</b> 300 guests booked in nine months, a quarter of them repeat or referred, and a lease site with clear title.</li>
+    <li><time>Nov 2028</time><b>Build.</b> The basecamp goes up in the dry season, for about ₹4.2 crore.</li>
+    <li><time>Oct 2029</time><b>Anapana Vihara opens.</b> Retreats and the full treatment menu begin. School programmes follow.</li>
+    <li class="gate"><time>Dec 2030</time><b>Gate C.</b> Basecamp 40% full and a 10% operating margin, before any expansion.</li>
+    <li><time>2031</time><b>Scale.</b> Four more suites, and a partner-run Himalayan season for past guests.</li>
+  </ol>
+</div></section>
+
+<section id="honest" style="padding-top:0"><div class="wrap">
+  <div class="two">
+    <div class="rv"><p class="label" style="margin-bottom:16px">What could go wrong</p>
+      <ul class="list">
+        <li><b>A serious accident, in the monsoon or on rock.</b> The guide ratios, certified instructors, the go or no-go rule and vetted routes exist for this.</li>
+        <li><b>Building before demand is proven.</b> The basecamp waits for Gate B.</li>
+        <li><b>Land rules.</b> A founder with overseas citizenship cannot buy farmland, so the company leases, on a lawyer's advice.</li>
+        <li><b>The app.</b> The founder builds it with AI coding tools from January to April 2027; the risk is his time, not the budget.</li>
+      </ul></div>
+    <div class="rv"><p class="label" style="margin-bottom:16px">What comes next</p>
+      <ul class="list">
+        <li><b>January to April 2027.</b> Company set-up and the app build from the US; scouting at Mulshi–Tamhini and Bhandardara–Igatpuri.</li>
+        <li><b>Advisers.</b> An Indian lawyer and accountant on structure, funding, the lease and tax.</li>
+        <li><b>People.</b> The search for a head of operations begins.</li>
+        <li><b>Proof.</b> Paid monsoon pilots from June 2027, 15 conversations with companies, 10 with US travel advisers.</li>
+      </ul>
+      <p class="muted" style="margin-top:22px;font-size:15px">Read more: <a href="https://claude.ai/artifact/U8kZsYHagAKGWpKJYvrDWe">the product catalogue</a>, <a href="https://claude.ai/artifact/Me9VJ2CBPU2HgsGCPAfzkH">the business plan</a>, <a href="https://claude.ai/artifact/4hFW2xDKeL3zNvNoMJcLmo">the numbers explained</a>, <a href="https://claude.ai/artifact/81SCyndpY4GnY76TDiTABV">the financial model</a> and <a href="https://claude.ai/artifact/DWbSFXuDfo2SecA4ujHA8X">the brand kit</a>.</p></div>
+  </div>
+</div></section>
+
+<section class="close"><div class="wrap">
+  <svg width="64" height="64" viewBox="0 0 48 48" fill="none" stroke="#D6AE63" stroke-width="1.4" stroke-linecap="round" aria-hidden="true" style="margin-bottom:34px"><path d="M37.4 37.4A19 19 0 1 1 43 24"/><path d="M15.5 15.5A12 12 0 1 1 12 24"/><circle cx="24" cy="24" r="1.4" fill="#D6AE63" stroke="none"/></svg>
+  <p class="q">As vast as the space outside, so vast is the space within.</p>
+  <p class="label">After the Chandogya Upanishad, 8.1.3</p>
+  <p class="sa" lang="sa">सर्वे भवन्तु सुखिनः</p>
+  <p class="muted" style="margin-top:6px">May all be well.</p>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <p>Anapana is a working name and has not yet been checked for trademark or web domain. This page describes a business in planning, written in December 2026. Figures are planning assumptions drawn from web research and a financial model, and several legal points still need professional advice.</p>
+  <p>Currency: ₹88 to the US dollar. 1 lakh is 100,000 rupees; 1 crore is 100 lakh.</p>
+</div></footer>
+<script>
+(function(){
+"use strict";
+var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function rng(s){return function(){s|=0;s=s+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+
+/* ---------- hero landscape: stepped basalt ridges, mist, fireflies, one breath ---------- */
+var cv=document.getElementById('land'), ctx=cv.getContext('2d'), W=0,H=0,DPR=1, px=0,py=0,tx=0,ty=0, sc=0;
+function mkRidge(seed,rough,pin){var r=rng(seed),pts=[],x=-0.2,h=0.35+r()*0.4;
+  while(x<1.25){var w=0.025+r()*0.09; pts.push([x,h]); x+=w; pts.push([x,h+(r()-.5)*0.03]);
+    x+=0.006+r()*0.025; h=clamp(h+(r()-.5)*rough,0.08,1);
+    if(r()<pin){pts.push([x,h]);x+=0.004;var ph=h+0.1+r()*0.16;pts.push([x,ph]);x+=0.008+r()*0.01;pts.push([x,ph-0.01]);x+=0.004;}
+  } return pts;}
+var layers=[
+ {pts:mkRidge(11,.50,.12),base:.60,amp:.22,col:'#3b4f55',c2:'#22312f',d:.010},
+ {pts:mkRidge(23,.55,.14),base:.70,amp:.22,col:'#2d3f42',c2:'#1a2727',d:.020},
+ {pts:mkRidge(37,.58,.10),base:.80,amp:.21,col:'#213032',c2:'#131d1e',d:.034},
+ {pts:mkRidge(53,.60,.16),base:.92,amp:.20,col:'#162021',c2:'#0c1213',d:.052},
+ {pts:mkRidge(71,.50,.06),base:1.04,amp:.17,col:'#0b1011',c2:'#070a0b',d:.080}];
+var R=rng(7), stars=[], flies=[], mists=[];
+for(var i=0;i<90;i++)stars.push([R(),R()*.5,R()*1.1+.2,R()*6.28]);
+for(i=0;i<46;i++)flies.push({x:R(),y:.62+R()*.36,ph:R()*6.28,sp:.7+R()*.9,dx:(R()-.5)*.006,r:1+R()*1.6});
+for(i=0;i<5;i++)mists.push({x:R(),y:.56+i*.085,w:.5+R()*.4,sp:.004+R()*.006,a:.07+R()*.06});
+var cap=document.querySelector('.breath-cap');
+function size(){var b=cv.getBoundingClientRect();DPR=Math.min(window.devicePixelRatio||1,2);W=Math.max(320,b.width);H=Math.max(320,b.height);cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0);
+  if(cap){var nw=W<720,cx=nw?W*.78:W*.74,cy=nw?H*.24:H*.40,Rm=nw?46:Math.min(W,H)*.105; if(nw){cap.style.left=(cx-60)+'px';cap.style.width='120px';cap.style.top=(cy+Rm+8)+'px';}else{cap.style.left=(cx+Rm+26)+'px';cap.style.width='auto';cap.style.top=(cy-26)+'px';}}}
+function breath(t){var c=t%10; return c<4 ? .5-.5*Math.cos(Math.PI*c/4) : .5+.5*Math.cos(Math.PI*(c-4)/6);}
+var bw=document.getElementById('bw'), lastWord='';
+function draw(ts){var t=ts/1000; px+=(tx-px)*.04; py+=(ty-py)*.04;
+  ctx.clearRect(0,0,W,H);
+  var g=ctx.createLinearGradient(0,0,0,H); g.addColorStop(0,'#0b0f13'); g.addColorStop(.45,'#131b22'); g.addColorStop(.7,'#2a2a26'); g.addColorStop(1,'#14181A'); ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
+  var narrow=W<720, cx=narrow?W*.78:W*.74, cy=narrow?H*.24:H*.40;
+  var glow=ctx.createRadialGradient(cx,H*.62,0,cx,H*.62,Math.max(W,H)*.62); glow.addColorStop(0,'rgba(214,174,99,.34)'); glow.addColorStop(.35,'rgba(201,122,91,.12)'); glow.addColorStop(1,'rgba(20,24,26,0)'); ctx.fillStyle=glow; ctx.fillRect(0,0,W,H);
+  for(var i=0;i<stars.length;i++){var s=stars[i]; ctx.globalAlpha=.25+.35*Math.abs(Math.sin(t*.4+s[3])); ctx.fillStyle='#E9EEEA'; ctx.fillRect(s[0]*W+px*4,s[1]*H,s[2],s[2]);}
+  ctx.globalAlpha=1;
+  /* the breath mark */
+  var p=breath(t), Rr=(narrow?46:Math.min(W,H)*.105)*(.74+.26*p);
+  ctx.save(); ctx.translate(cx+px*10,cy+py*6); ctx.lineCap='round'; ctx.shadowColor='rgba(214,174,99,.7)'; ctx.shadowBlur=18*p+4;
+  ctx.strokeStyle='rgba(214,174,99,'+(.55+.4*p)+')'; ctx.lineWidth=1.6; ctx.beginPath(); ctx.arc(0,0,Rr,Math.PI*.25,Math.PI*2); ctx.stroke();
+  ctx.strokeStyle='rgba(233,238,234,'+(.35+.3*(1-p))+')'; ctx.lineWidth=1.2; ctx.beginPath(); ctx.arc(0,0,Rr*(.62-.08*p),Math.PI*1.25,Math.PI*3); ctx.stroke();
+  ctx.fillStyle='#D6AE63'; ctx.beginPath(); ctx.arc(0,0,2.2,0,6.29); ctx.fill(); ctx.restore();
+  var word=(t%10)<4?'out':'in'; if(word!==lastWord){lastWord=word; if(bw)bw.textContent=word;}
+  /* ridges with mist between */
+  for(i=0;i<layers.length;i++){var L=layers[i], ox=px*W*L.d*6 - sc*L.d*3, oy=sc*L.d*5 + py*L.d*60;
+    var lg=ctx.createLinearGradient(0,L.base*H-L.amp*H+oy,0,L.base*H+H*.1+oy); lg.addColorStop(0,L.col); lg.addColorStop(1,L.c2); ctx.fillStyle=lg; ctx.beginPath(); ctx.moveTo(-50,H+50);
+    for(var k=0;k<L.pts.length;k++){ctx.lineTo(L.pts[k][0]*W*1.15+ox, L.base*H - L.pts[k][1]*L.amp*H + oy);}
+    ctx.lineTo(W+50,H+50); ctx.closePath(); ctx.fill();
+    var m=mists[i]; if(m){var mx=((m.x+t*m.sp)%1.6-.3)*W, my=m.y*H+oy, mw=m.w*W;
+      var mg=ctx.createRadialGradient(mx,my,0,mx,my,mw); mg.addColorStop(0,'rgba(233,238,234,'+m.a+')'); mg.addColorStop(1,'rgba(233,238,234,0)');
+      ctx.save(); ctx.translate(0,my); ctx.scale(1,.22); ctx.translate(0,-my); ctx.fillStyle=mg; ctx.fillRect(mx-mw,my-mw,mw*2,mw*2); ctx.restore();
+      var hz=ctx.createLinearGradient(0,L.base*H-L.amp*H*.2,0,L.base*H+H*.12); hz.addColorStop(0,'rgba(120,150,150,0)'); hz.addColorStop(1,'rgba(120,150,150,.07)'); ctx.fillStyle=hz; ctx.fillRect(0,L.base*H-L.amp*H*.2,W,H*.3);}
+  }
+  /* fireflies */
+  for(i=0;i<flies.length;i++){var f=flies[i], a=Math.pow(Math.max(0,Math.sin(t*f.sp+f.ph)),3);
+    var fx=((f.x+t*f.dx)%1+1)%1*W+px*30, fy=f.y*H+Math.sin(t*.5+f.ph)*8;
+    if(a>.02){var fg=ctx.createRadialGradient(fx,fy,0,fx,fy,f.r*7); fg.addColorStop(0,'rgba(222,232,130,'+(.85*a)+')'); fg.addColorStop(1,'rgba(222,232,130,0)'); ctx.fillStyle=fg; ctx.fillRect(fx-f.r*7,fy-f.r*7,f.r*14,f.r*14);}
+  }
+  var fade=ctx.createLinearGradient(0,H*.5,0,H); fade.addColorStop(0,'rgba(15,19,21,0)'); fade.addColorStop(1,'rgba(15,19,21,.88)'); ctx.fillStyle=fade; ctx.fillRect(0,H*.5,W,H*.5);
+}
+var running=false, vis=true;
+function loop(ts){ if(!running) return; draw(ts); requestAnimationFrame(loop); }
+function start(){ if(reduce){draw(2600);return;} if(!running&&vis){running=true;requestAnimationFrame(loop);} }
+size(); start();
+window.addEventListener('resize',function(){size(); if(reduce||!running)draw(2600);});
+if('IntersectionObserver' in window){new IntersectionObserver(function(e){vis=e[0].isIntersecting; if(vis)start(); else running=false;}).observe(cv);}
+document.querySelector('.hero').addEventListener('pointermove',function(e){tx=e.clientX/W-.5; ty=e.clientY/H-.5;});
+
+/* ---------- the sky moves through one day as the page scrolls ---------- */
+var stops=[[0,[15,19,22],[20,24,26]],[.22,[20,27,34],[40,36,31]],[.5,[17,31,28],[21,43,37]],[.78,[25,23,38],[35,27,42]],[1,[13,16,19],[20,24,26]]];
+function mix(a,b,f){return 'rgb('+Math.round(a[0]+(b[0]-a[0])*f)+','+Math.round(a[1]+(b[1]-a[1])*f)+','+Math.round(a[2]+(b[2]-a[2])*f)+')';}
+function onScroll(){sc=window.scrollY||0; var max=document.documentElement.scrollHeight-window.innerHeight, f=max>0?clamp(sc/max,0,1):0;
+  for(var i=1;i<stops.length;i++){ if(f<=stops[i][0]){var a=stops[i-1],b=stops[i],u=(f-a[0])/(b[0]-a[0]);
+    document.documentElement.style.setProperty('--sky-a',mix(a[1],b[1],u)); document.documentElement.style.setProperty('--sky-b',mix(a[2],b[2],u)); break;}}
+}
+window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+/* ---------- reveal (content is visible at rest; it only settles into place) ---------- */
+var rv=document.querySelectorAll('.rv');
+if(reduce||!('IntersectionObserver' in window)){rv.forEach(function(el){el.classList.add('in');});}
+else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'}); rv.forEach(function(el){io.observe(el);});}
+
+/* ---------- phones tilt toward the pointer ---------- */
+var stage=document.getElementById('stage');
+if(stage&&!reduce){stage.addEventListener('pointermove',function(e){var b=stage.getBoundingClientRect();
+  stage.style.setProperty('--ry',((e.clientX-b.left)/b.width-.5)*16+'deg'); stage.style.setProperty('--rx',(.5-(e.clientY-b.top)/b.height)*10+'deg');});
+  stage.addEventListener('pointerleave',function(){stage.style.setProperty('--ry','0deg');stage.style.setProperty('--rx','0deg');});}
+
+/* ---------- sketch map from real coordinates ---------- */
+(function(){var svg=document.getElementById('map'); if(!svg)return; var NS='http://www.w3.org/2000/svg', MW=680, MH=720, L0=72.55, L1=74.45, T0=19.95, T1=18.05;
+  function X(lon){return (lon-L0)/(L1-L0)*MW} function Y(lat){return (T0-lat)/(T0-T1)*MH}
+  function el(n,a,txt){var e=document.createElementNS(NS,n); for(var k in a)e.setAttribute(k,a[k]); if(txt!=null)e.textContent=txt; svg.appendChild(e); return e;}
+  function path(c){return c.map(function(p,i){return (i?'L':'M')+X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)}).join(' ')}
+  var F='Anek Latin, system-ui, sans-serif';
+  var coast=[[72.74,19.95],[72.78,19.4],[72.82,19.1],[72.95,18.9],[72.90,18.6],[72.95,18.3],[73.02,18.05]];
+  el('path',{d:path(coast)+' L0 '+MH+' L0 0 Z',fill:'rgba(70,104,120,.2)'});
+  el('path',{d:path(coast),fill:'none',stroke:'rgba(233,238,234,.4)','stroke-width':1.2});
+  el('text',{x:34,y:Y(18.72),fill:'#A7B1AB','font-size':13,'letter-spacing':'.16em','font-family':F,transform:'rotate(-90 34 '+Y(18.72)+')'},'ARABIAN SEA');
+  var crest=[[73.6,19.95],[73.6,19.7],[73.7,19.4],[73.5,19.1],[73.4,18.75],[73.4,18.45],[73.5,18.1],[73.52,18.05]];
+  for(var o=-2;o<=2;o++){el('path',{d:path(crest.map(function(p){return [p[0]+o*.035,p[1]]})),fill:'none',stroke:'rgba(111,163,135,'+(.55-Math.abs(o)*.15)+')','stroke-width':1.2,'stroke-linejoin':'round'});}
+  el('text',{x:X(73.6)+34,y:Y(19.86),fill:'#6FA387','font-size':13,'letter-spacing':'.16em','font-family':F},'SAHYADRI CREST');
+  var route='M'+X(72.88)+' '+Y(19.08)+' L'+X(73.75)+' '+Y(19.55)+' L'+X(73.56)+' '+Y(19.70)+' L'+(MW-26)+' 96 L'+X(73.51)+' '+Y(18.50)+' L'+X(73.68)+' '+Y(18.25)+' L'+X(73.42)+' '+Y(18.45)+' L'+X(73.32)+' '+Y(18.41)+' Z';
+  el('path',{d:route,fill:'none',stroke:'#D6AE63','stroke-width':1.6,'stroke-dasharray':'1 7','stroke-linecap':'round','stroke-linejoin':'round',opacity:.95});
+  el('ellipse',{cx:X(73.68),cy:Y(19.57),rx:92,ry:62,fill:'rgba(214,174,99,.07)',stroke:'rgba(214,174,99,.6)','stroke-width':1});
+  el('ellipse',{cx:X(73.45),cy:Y(18.45),rx:66,ry:40,fill:'rgba(214,174,99,.07)',stroke:'rgba(214,174,99,.6)','stroke-width':1});
+  el('text',{x:X(73.68),y:Y(19.57)+84,fill:'#D6AE63','font-size':13,'letter-spacing':'.14em','text-anchor':'middle','font-family':F},'NORTHERN CIRCUIT');
+  el('text',{x:X(73.45)+10,y:Y(18.45)-50,fill:'#D6AE63','font-size':13,'letter-spacing':'.14em','text-anchor':'middle','font-family':F},'MULSHI–TAMHINI · BASECAMP AREA');
+  var pts=[['Mumbai',72.88,19.08,'city',14,-12,'start'],['Pune',73.86,18.52,'city',14,6,'start'],
+   ['Igatpuri · Dhamma Giri',73.56,19.70,'',-12,-12,'end'],['Kalsubai 1,646 m',73.71,19.60,'peak',15,5,'start'],['Bhandardara',73.75,19.55,'',14,20,'start'],
+   ['Lonavala · Kaivalyadhama',73.41,18.75,'',13,-9,'start'],['Rajgad fort',73.68,18.25,'',13,6,'start'],['Kolad',73.32,18.41,'',-12,20,'end']];
+  pts.forEach(function(p){var x=X(p[1]),y=Y(p[2]);
+    if(p[3]==='city'){el('rect',{x:x-5,y:y-5,width:10,height:10,fill:'#EEF1EC'});}
+    else if(p[3]==='peak'){el('path',{d:'M'+(x-7)+' '+(y+6)+'L'+x+' '+(y-7)+'L'+(x+7)+' '+(y+6)+'Z',fill:'#EEF1EC'});}
+    else{el('circle',{cx:x,cy:y,r:4.5,fill:'#14181A',stroke:'#D6AE63','stroke-width':1.6});}
+    el('text',{x:x+p[4],y:y+p[5],'text-anchor':p[6],fill:p[3]==='city'?'#F7F6F1':'#D5DBD6','font-size':p[3]==='city'?19:15.5,'font-family':F,'font-weight':p[3]==='city'?500:400},p[0]);});
+  el('circle',{cx:MW-26,cy:96,r:4.5,fill:'#14181A',stroke:'#D6AE63','stroke-width':1.6});
+  el('text',{x:MW-22,y:56,'text-anchor':'end',fill:'#D5DBD6','font-size':15.5,'font-family':F},'to Ellora and Ajanta');
+  el('text',{x:MW-22,y:76,'text-anchor':'end',fill:'#A7B1AB','font-size':13,'font-family':F},'175 and 245 km north-east');
+  var km50=50/104.8/(L1-L0)*MW, bx=MW-30-km50, by=MH-30;
+  el('path',{d:'M'+bx+' '+(by-5)+'V'+by+'H'+(bx+km50)+'V'+(by-5),fill:'none',stroke:'#A7B1AB','stroke-width':1.2});
+  el('text',{x:bx+km50/2,y:by-10,'text-anchor':'middle',fill:'#A7B1AB','font-size':13,'font-family':F},'50 km');
+})();
+
+/* ---------- wheel of the year ---------- */
+(function(){var svg=document.getElementById('wheel'); if(!svg)return; var NS='http://www.w3.org/2000/svg', C=220;
+  function el(n,a,txt){var e=document.createElementNS(NS,n); for(var k in a)e.setAttribute(k,a[k]); if(txt!=null)e.textContent=txt; svg.appendChild(e); return e;}
+  function pt(r,deg){var a=(deg-90)*Math.PI/180; return [C+r*Math.cos(a),C+r*Math.sin(a)]}
+  function arc(r1,r2,d0,d1){var a=pt(r2,d0),b=pt(r2,d1),c=pt(r1,d1),d=pt(r1,d0),lg=(d1-d0)>180?1:0;
+    return 'M'+a[0].toFixed(1)+' '+a[1].toFixed(1)+'A'+r2+' '+r2+' 0 '+lg+' 1 '+b[0].toFixed(1)+' '+b[1].toFixed(1)+'L'+c[0].toFixed(1)+' '+c[1].toFixed(1)+'A'+r1+' '+r1+' 0 '+lg+' 0 '+d[0].toFixed(1)+' '+d[1].toFixed(1)+'Z'}
+  var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var col=['#D6AE63','#D6AE63','#C97A5B','#C97A5B','#C97A5B','#6FA387','#6FA387','#6FA387','#6FA387','#D6AE63','#D6AE63','#D6AE63'];
+  for(var i=0;i<12;i++){el('path',{d:arc(118,158,i*30+1.2,i*30+28.8),fill:col[i],opacity:.9});
+    var p=pt(138,i*30+15); el('text',{x:p[0],y:p[1]+4.5,'text-anchor':'middle','font-size':13,'font-weight':600,fill:'#14181A','font-family':'Anek Latin, system-ui, sans-serif'},M[i]);}
+  var ritu=[['Shishir',0],['Vasant',60],['Grishma',120],['Varsha',180],['Sharad',240],['Hemant',300]];
+  ritu.forEach(function(r){el('path',{d:arc(170,171.2,r[1]+3,r[1]+57),fill:'rgba(233,238,234,.4)'});
+    var p=pt(190,r[1]+30); el('text',{x:p[0],y:p[1]+4,'text-anchor':'middle','font-size':12,'letter-spacing':'.12em',fill:'#A7B1AB',transform:'rotate('+((r[1]+30)>90&&(r[1]+30)<270?r[1]+30+180:r[1]+30)+' '+p[0]+' '+p[1]+')'},r[0].toUpperCase());});
+  el('circle',{cx:C,cy:C,r:104,fill:'rgba(15,19,21,.5)',stroke:'rgba(233,238,234,.14)'});
+  el('text',{x:C,y:C-6,'text-anchor':'middle','font-size':46,fill:'#F7F6F1','font-family':'Fraunces, Georgia, serif','font-weight':300},'12');
+  el('text',{x:C,y:C+22,'text-anchor':'middle','font-size':12,'letter-spacing':'.16em',fill:'#A7B1AB'},'WORKING MONTHS');
+  el('text',{x:C,y:C+44,'text-anchor':'middle','font-size':12,fill:'#A7B1AB'},'outer ring: the six Indian seasons');
+})();
+})();
+</script>
+</body>
+</html>

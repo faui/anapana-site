@@ -1,0 +1,145 @@
+/* Anapana deck. Palette from the Sahyadri: basalt, mist, monsoon, brass; karvi once. */
+section {
+  --basalt:#14181A; --basalt2:#1C2226; --monsoon:#174036; --ghat:#4C7A63;
+  --mist:#E9EEEA; --chuna:#F7F6F1; --brass:#D6AE63; --brass-deep:#8A6420;
+  --karvi:#A99ADB; --laterite:#9A4A30;
+  padding:128px 128px 160px;
+  font-family:'Anek Latin', Arial, sans-serif;
+  counter-increment: page;
+  display:flex; flex-direction:column;
+  background:#14181A; color:#EEF1EC;
+}
+section.dark { background:#14181A; color:#EEF1EC; }
+section.light { background:#E9EEEA; color:#1B2420; }
+section.brass { background:#D6AE63; color:#14181A; }
+
+h1 { font-family:'Fraunces', Georgia, serif; font-size:120px; font-weight:300; line-height:1.05; }
+h2 { font-family:'Fraunces', Georgia, serif; font-size:64px; font-weight:400; line-height:1.1; margin-bottom:48px; }
+h3 { font-family:'Fraunces', Georgia, serif; font-size:40px; font-weight:400; line-height:1.2; }
+p { font-size:30px; line-height:1.4; font-weight:400; }
+
+.eyebrow { font-size:24px; font-weight:600; letter-spacing:4px; margin-bottom:24px; }
+.dark .eyebrow { color:#D6AE63; }
+.light .eyebrow { color:#174036; }
+.brass .eyebrow { color:#14181A; }
+.light h2 { color:#174036; }
+
+.soft { font-size:30px; line-height:1.4; }
+.dark .soft { color:#A7B1AB; }
+.light .soft { color:#5B6862; }
+.small { font-size:24px; line-height:1.4; }
+.dark .small { color:#A7B1AB; }
+.light .small { color:#5B6862; }
+.brass .small { color:#14181A; }
+.spacer { flex:1; }
+
+/* footer band */
+.foot { position:absolute; left:128px; bottom:64px; width:1664px; display:flex; flex-direction:row; justify-content:space-between; align-items:center; }
+.foot .mark { font-size:24px; font-weight:600; letter-spacing:8px; }
+.dark .foot .mark { color:#A7B1AB; }
+.light .foot .mark { color:#5B6862; }
+.brass .foot .mark { color:#14181A; }
+.pg { font-size:24px; font-variant-numeric:tabular-nums; }
+.pg::after { content: counter(page); }
+.dark .pg { color:#A7B1AB; }
+.light .pg { color:#5B6862; }
+.brass .pg { color:#14181A; }
+
+/* cover */
+.cover-rings { position:absolute; left:940px; top:90px; }
+.wordmark { font-family:'Fraunces', Georgia, serif; font-size:120px; font-weight:300; letter-spacing:32px; line-height:1.05; color:#EEF1EC; }
+.deva { font-family:'Tiro Devanagari Sanskrit', Georgia, serif; font-size:40px; line-height:1.4; }
+.dark .deva { color:#D6AE63; }
+.tagline { font-family:'Fraunces', Georgia, serif; font-style:italic; font-size:64px; font-weight:300; line-height:1.2; color:#D6AE63; }
+.cover-desc { font-size:30px; line-height:1.4; color:#EEF1EC; width:900px; }
+
+/* statement */
+.statement { font-family:'Fraunces', Georgia, serif; font-size:40px; font-weight:400; line-height:1.4; }
+.light .statement { color:#1B2420; }
+.oneliner { font-size:30px; line-height:1.4; padding-top:32px; border-top:2px solid #B4873A; }
+
+/* cards */
+.cards { display:flex; flex-direction:row; gap:32px; }
+.card { flex:1; padding:40px; border-radius:8px; display:flex; flex-direction:column; gap:16px; }
+.dark .card { background:#1C2226; }
+.light .card { background:#F7F6F1; }
+.card .ctext { font-size:30px; line-height:1.4; }
+.dark .card .ctext { color:#A7B1AB; }
+.light .card .ctext { color:#5B6862; }
+.card.key { background:#D6AE63; }
+.card.key h3 { color:#14181A; }
+.card.key .ctext { color:#14181A; }
+.card.key .tag { color:#14181A; }
+.tag { font-size:24px; font-weight:600; letter-spacing:4px; }
+.dark .tag { color:#D6AE63; }
+.light .tag { color:#174036; }
+
+/* big numbers */
+.num { font-family:'Fraunces', Georgia, serif; font-size:120px; font-weight:300; line-height:1; }
+.dark .num { color:#D6AE63; }
+.light .num { color:#174036; }
+.num-mid { font-family:'Fraunces', Georgia, serif; font-size:64px; font-weight:400; line-height:1.1; }
+.dark .num-mid { color:#D6AE63; }
+.light .num-mid { color:#174036; }
+.cols { display:flex; flex-direction:row; gap:64px; }
+.col { flex:1; display:flex; flex-direction:column; gap:16px; }
+.rule-top { padding-top:32px; border-top:2px solid #D6AE63; }
+.light .rule-top { border-top:2px solid #174036; }
+
+/* tables */
+table { width:100%; font-size:28px; line-height:1.3; }
+.dark table { color:#EEF1EC; }
+.light table { color:#1B2420; }
+table.t26 { font-size:26px; }
+.dark th { color:#D6AE63; font-weight:600; text-align:left; }
+.light th { color:#174036; font-weight:600; text-align:left; }
+.dark .hl { background:#1C2226; }
+.light .hl { background:#F7F6F1; }
+.r { text-align:right; }
+.total { font-weight:600; }
+
+/* pill */
+.pill { font-size:24px; font-weight:600; letter-spacing:4px; padding:8px 24px; border-radius:32px; display:inline-block; align-self:flex-start; }
+.pill.karvi { background:#A99ADB; color:#14181A; }
+
+/* chart */
+.chart { position:relative; width:960px; height:560px; }
+.chart .lab { position:absolute; font-size:24px; font-variant-numeric:tabular-nums; text-align:center; width:120px; color:#1B2420; }
+.chart .lab.e { color:#8A6420; font-weight:600; }
+.chart .yr { position:absolute; font-size:24px; text-align:center; width:160px; color:#5B6862; }
+.legend { display:flex; flex-direction:row; gap:40px; align-items:center; }
+.legend .key { display:flex; flex-direction:row; gap:12px; align-items:center; }
+.sw { width:28px; height:28px; border-radius:4px; }
+.sw.rev { background:#174036; }
+.sw.ebi { background:#B4873A; }
+
+/* roadmap */
+.road { display:flex; flex-direction:row; gap:0; }
+.yearcol { flex:1; padding:24px 24px 24px 0; border-top:4px solid #174036; display:flex; flex-direction:column; gap:8px; }
+.yearcol .y { font-family:'Fraunces', Georgia, serif; font-size:40px; line-height:1.1; color:#174036; }
+.yearcol .ytext { font-size:24px; line-height:1.4; color:#1B2420; }
+
+/* blessing */
+.bless { font-family:'Tiro Devanagari Sanskrit', Georgia, serif; font-size:64px; line-height:1.3; color:#14181A; }
+.ask-line { font-family:'Fraunces', Georgia, serif; font-size:40px; line-height:1.4; font-weight:400; color:#14181A; }
+.brass p { color:#14181A; }
+.brass h2 { color:#14181A; }
+.brass .rule-top { border-top:2px solid #14181A; }
+
+/* arrival motion: plain rule is the finished look */
+@keyframes rise { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:translateY(0); } }
+@keyframes fadein { from { opacity:0; } to { opacity:1; } }
+.rise { animation: rise 600ms ease-out both; animation-delay: calc(var(--i) * 120ms); }
+.fadein { animation: fadein 900ms ease-out both; }
+
+/* closing slide */
+.steps { font-size:30px; line-height:1.5; color:#14181A; }
+.bless-en { font-family:'Fraunces', Georgia, serif; font-style:italic; font-size:40px; line-height:1.3; color:#14181A; }
+.light .who { font-size:30px; line-height:1.4; color:#1B2420; }
+
+/* option rows: name left, price right */
+.opt { display:flex; flex-direction:row; justify-content:space-between; gap:16px; padding-top:12px; border-top:1px solid #3A444A; }
+.opt p { font-size:24px; line-height:1.3; }
+.dark .opt p { color:#EEF1EC; }
+.opt .pr { font-weight:600; white-space:nowrap; }
+.dark .opt .pr { color:#D6AE63; }

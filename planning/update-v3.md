@@ -1,0 +1,337 @@
+# Anapana v3: source of truth for this round
+
+v3 builds on v2 (`planning/update-v2.md`); everything there still holds unless changed below. Model: `node planning/model-v3.js` (base case now `planning/model-v31.js` with {ai:1}). All money in ₹ lakh unless stated; prices exclude GST.
+
+## 0. Verdicts on the founder's ideas (CMO and COO judgement)
+
+The founder asked for ideas that do not make business or operating sense to be rejected. Verdicts:
+
+| Idea | Verdict | Reason |
+|---|---|---|
+| Health, meditation and yoga "booster" message for wealthy Indians | Keep, as short retreats | Fits the evidence on wellness spending; a 3-day midweek format fills basecamp weekdays |
+| Value-seeking Indians as a target | Keep as secondary, no discounts | Our cost base (small groups, senior guides, practice teachers) cannot serve the mass-market ₹1,000–2,000 trek price; serve them through free app content, Days, First Climb and group pricing for six, not price cuts |
+| Personal app accounts, trip posts, "join me", highlights reel | Keep | The core growth loop; friends and followers join departures, not strangers by default (safety and group fit) |
+| Free treatment as a referral gift | Keep, as a gift from the house | Costs about ₹1,800 at cost price per referred guest; cheaper than paid ads |
+| Free Maratha history orientation | Keep, reframed | Told as heritage and architecture, vetted by historians, not as patriotic content: Shivaji's legacy is politically charged in Maharashtra, and international guests want history, not politics |
+| Free hiking-technique and route videos | Keep | Cheap, cuts safety incidents and guide time |
+| Mandatory group orientation | Keep, 30 minutes | |
+| In-person video catch-up in a hall with a TV | Change | Run it on the coach or in the lodge common room; a hall session costs a one-day trip an hour |
+| Cooking classes, one cuisine a day | Change | Three house cuisines with local cooks plus one guest chef a month; ten cuisines daily is not deliverable at luxury quality |
+| 2–3 hour lectures daily for 3–4 days | Change | Only in Journeys, Retreats and a dedicated Darshana Weekend |
+| Astrology | Drop | Credibility risk with international and science-minded guests and claims risk; widely available elsewhere |
+| Classical dance and music lectures | Keep, as Baithak evenings | Performance with explanation sells better than a lecture |
+| Bhajan and kirtan | Keep, free and optional | Too small to sell, and selling devotion jars with the brand |
+| Sanskrit recitation | Keep | Fits the practice and Advaita roots |
+| Warli painting | Keep | Native to the northern Sahyadris; authentic |
+| Block printing, miniature painting, Taj-style inlay | Drop | They belong to Rajasthan, Gujarat and Agra; selling another region's craft undercuts a luxury brand built on place |
+| Gear rental | Keep, at cost | Removes a barrier; boots limited for hygiene |
+| Konkan | Keep, as a coastal arm | See section 3 |
+| Daman and Diu | Drop | See section 3 |
+| Local employment | Keep | |
+| Guests teaching at a local school | Change | Staff and the partner run a steady school programme; guests may join a planned hour. One-off teaching by tourists is classic voluntourism |
+| Giving projects run by guests, wiki-style | Change | Curated, NGO-vetted projects; NGO publishes money and progress; guests contribute and propose |
+| Hospital fundraising | Change | Only small village-clinic support through the partner; hospitals need capital far beyond guest giving |
+| Foster-care style projects | Drop | Tourist involvement with vulnerable children harms them (the orphanage-tourism problem) and is a safeguarding and legal risk |
+| Village half day | Keep | |
+| Cow hugging | Change | An hour at a village cowshed inside the village day, never marketed as "cow hugging": cows are religiously and politically sensitive in India and the gimmick cheapens the brand |
+| In-app collaborative music recording | Drop | A separate, costly product with rights and moderation burden for a tiny audience; replaced by recorded basecamp Sessions |
+| Start in May 2027 | Keep | Monsoon pilots test demand four months early |
+| Website on anapana.gozaika.in | Keep for now | Fine for preview and launch; a luxury brand should own its own domain before international marketing (trademark and domain search are on the verification list) |
+
+## 1. Timeline: project starts May 2027
+
+- **Before May 2027 (founder, remotely from the US, with family in India):** incorporate the private limited company with a resident director (brother or another family member), bank account, GST and Shops & Establishments registration, trademark filing for "Anapana" (classes 39, 41, 43, 44), accountant and lawyer appointed, app MVP and website built with contractors, video library scripted and shot in the dry season (Feb–Apr 2027), partner lodges and climbing school contacted, 2–3 scouting visits.
+- **May 2027:** founder on the ground. Sign partner lodges and transport, hire the operations lead and first guides, Adventure Tourism registration, insurance.
+- **June–September 2027 (monsoon): paid pilots.** Monsoon Days (waterfalls, fort walks in the clouds, village rice transplanting) and four Monsoon Weekends from Mumbai and Pune at partner lodges. The monsoon is the region's busiest domestic leisure season, so this tests demand at real prices four months earlier than before. Sea-facing and climbing products stay closed.
+- **October 2027:** full launch (Weekends, Teams, Days, first Rock classes). Journeys from November 2027 (two December departures in the model; was January 2028).
+- Gates, basecamp opening (October 2029) and the rest of the roadmap are unchanged. Gate A moves to end-September 2027 and now includes monsoon-pilot results.
+
+## 2. Catalogue additions
+
+### 2a. Foundations: free, included with every booking (new)
+
+| Name | Format | What it covers |
+|---|---|---|
+| Circle-up (mandatory) | In person, 30 min, at the start of every trip, led by the trip lead | Introductions, what to expect, house rules, safety, photo consent |
+| Route briefing | In the app, about 45–60 min per route; in person for anyone who has not finished it | Trail numbers (distance, ascent, time, water, exits), logistics, what to expect |
+| Trail craft | In the app, 30 min video series | Walking on basalt and laterite, monsoon footing, poles, layering, footwear, packing, heat, leeches |
+| Fort stories | In the app, about 40 min per fort; also told at the trailhead | Maratha fort architecture (machi, buruj, gomukhi gates, cisterns) and each fort's role in the campaigns of Chhatrapati Shivaji Maharaj and after; content vetted by historians; told as heritage for a global audience, not politics |
+
+Guests who have not completed the app modules watch them on the coach from Mumbai or Pune (a 2–3 hour drive) with the trip lead answering questions, or in the lodge's common room on arrival. A dedicated hall session would eat into a one-day trip. The app records completion. Video library cost: ₹15 lakh in 2027 (in capex).
+
+### 2b. Culture: new fifth à la carte menu (paid)
+
+| Item | Format | Price per guest |
+|---|---|---|
+| Kitchens of India, demonstration | 2.5 h, one regional cuisine per session, you eat what is cooked | ₹3,500 |
+| Kitchens of India, hands-on | 3 h, up to 8 people | ₹5,000 |
+| Private family kitchen | up to 6 people | ₹18,000 per group |
+| Darshana talk | single 2 h talk | ₹3,000 |
+| Darshana series | 4 days × 2.5 h, one track | ₹10,000 |
+| Baithak evening | music or dance recital with explanation | ₹2,500 (one included in each Journey and Retreat) |
+| Sanskrit recitation, five verses | 90 min: Shanti mantras, Sarve bhavantu sukhinah, Asato ma, Purnamadah, a Gita verse, with meaning | ₹2,500 |
+| Sanskrit recitation course | 4 sessions | ₹8,000 |
+| Warli painting studio | 3 h, the tribal art of the northern Sahyadris, take your piece home | ₹4,000 |
+| Village half day | farm work by season (rice transplanting July, harvest October–November), an hour helping at a village cowshed, lunch in a farm home; ₹500 goes to the village fund | ₹4,500 |
+
+- Kitchens: three house cuisines taught by local home cooks every week (Maharashtrian, Malvani-Konkani, Parsi from Mumbai); one guest chef a month brings another region (Andhra, Chettinad, Kerala, Bengali, Kashmiri, Awadhi and so on). Not one cuisine a day: that needs chefs and ingredients for ten cuisines and would be uneven in quality.
+- Darshana tracks: India's history through its forts and caves; the Upanishads and Advaita Vedanta; the Bhagavad Gita; Buddhism and the caves of Karla, Bhaja and Ajanta; Jainism; Yoga as philosophy (Patanjali); classical dance (Bharatanatyam, Kathak, Kuchipudi, Mohiniattam) as lecture-demonstration; ragas in Hindustani and Carnatic music; the sitar and India's instruments. Series run in Journeys, Retreats and a dedicated Darshana Weekend; a normal Weekend has no room for 2–3 h of lectures a day beside the walking and 10 h of practice.
+- Bhajan and kirtan: a free, optional evening in Retreats and basecamp Weekends, not a paid item (too small to sell, and selling devotion jars with the brand). Sanskrit recitation stays paid and is framed as language and meaning, always optional, so non-Hindu guests feel welcome.
+
+### 2c. Other additions
+
+- **Gear rental (Comfort menu):** priced to remove a barrier, not to make money. Trail kit (poles, rain shell, daypack, headlamp; boots only in limited sizes with new insoles) ₹2,500 a Weekend or ₹6,000 a Journey; poles ₹300/day; boots ₹600/day; headlamp ₹150/day; monsoon kit (poncho, gaiters, leech socks) ₹800 a trip.
+- **Short retreats (new product, the "booster"):** 3 days, 2 nights, midweek, for professionals who cannot take five nights. Three focuses: Practice booster (15 h guided Anapana), Yoga booster (daily long practice and alignment), Ayurveda reset (doctor consultation and two treatments). ₹45,000 at a partner wellness lodge from 2028; ₹50,000 at the basecamp from October 2029. Up to 12 guests. Model: 60 / 200 / 350 / 450 guests 2028–31 (asset-light: 60 / 150 / 250 / 300 at ₹45,000).
+- **Sea Forts Weekend (Konkan, new weekend format):** Murud-Janjira, Korlai and Revdanda, a creek kayak, Konkani food; October–May; ₹30,000; reached by road over the Atal Setu bridge or by ferry to Alibag.
+- **Warli Day (new Day variant):** Dahanu–Jawhar, Warli painting with a village artist, chikoo orchards, a fort or waterfall walk; ₹7,500.
+- **Monsoon editions:** Monsoon Days (₹7,500) and Monsoon Weekend (₹30,000) run June–September from 2027.
+
+## 3. Konkan and Daman–Diu (verdict)
+
+- **Konkan: yes, as a coastal arm of the same region, not a new base.** Drivable: Alibag about 1.5 h from Mumbai via Atal Setu or by ferry; Murud-Janjira 3–4 h; Dapoli and Harihareshwar 4–5 h from Mumbai or Pune; Ganpatipule and Ratnagiri 6–7 h; Sindhudurg (Malvan, Tarkarli) 8–9 h or by air to Sindhudurg airport. It adds sea forts and the Maratha navy story (Kanhoji Angre), creek kayaking, mangroves, Malvani food and a winter beach season, which complements the hills. Monsoon closes the sea, so it fits October–May. Products: Sea Forts Weekend and the Konkan coast Journey edition.
+- **Daman: no.** About 3–4 h north of Mumbai, but its market identity is the drinking getaway for dry Gujarat; brand mismatch.
+- **Diu: not now.** Quiet with a fine Portuguese fort, but about 900 km away and not drivable. Possible later as an add-on to a Gujarat itinerary.
+- **Better northern alternative: Dahanu–Bordi–Jawhar** (2.5–3 h from Mumbai): Warli tribal art heartland, orchards, quiet beaches, Jawhar palace and waterfalls. Products: Warli Day and Warli painting studio.
+
+## 4. Community (new programme)
+
+Names: **Seva** = giving projects; **Sangha** = the guest community in the app.
+
+1. **Local first.** Target 70% of field staff from within 30 km by 2031. Guide apprenticeship from 2028 (8 apprentices a year, paid). Therapists trained through a partner programme, preferring local women.
+2. **Teach one hour.** On each Journey and Retreat, an optional hour at a partner zilla parishad (government) school, planned with the teacher (English conversation, science, music, sport). Safeguarding rules: background-checked staff always present, no one-to-one contact, no photos of children on social media, the school's curriculum leads. Avoid "voluntourism": the hour serves the school, not the guest's photo.
+3. **Seva projects (the giving instrument).**
+   - A curated portfolio of projects vetted by the partner NGO; guests join one during the trip and keep supporting it remotely afterwards, and can propose new ones that the NGO assesses. Guests do not start projects unilaterally: school library, science lab or maker space, water tank and toilets, girls' scholarships, the guide apprenticeship fund, fort-trail cleanup and restoration (with Archaeology and Forest Department permission), village clinic support.
+   - In the app: project pages where members post updates, ideas and tasks, while budgets, progress and photos are published only by the NGO (accountability; an open wiki invites errors and disputes over money). Roles: champion, contributor, remote skills volunteer.
+   - **Money never passes through Anapana.** Donations go straight to the implementing NGO.
+   - Structure: start with an established NGO that already has 12A/80G (tax deduction for Indian donors), CSR-1 (can receive company CSR funds) and FCRA registration (needed for any foreign donation, including from OCI holders). Later form an Anapana Foundation (Section 8 company); FCRA registration usually needs about three years of activity, so the partner NGO stays the route for foreign donors.
+   - **Anapana commits 1% of revenue to the Seva fund** (in the model: ₹1.5 / 6 / 15 / 26 / 35 lakh, 2027–31).
+   - **Corporate CSR link:** companies above the Companies Act thresholds must spend 2% of profit on CSR. A Teams client can direct CSR money to the project their team visited, through the partner NGO. This is a selling point for the Teams line.
+4. **Village half day** (paid, ₹500 per guest to the village fund) and village suppliers for food and crafts.
+5. **Anapana Sessions.** One recorded music evening a season at the basecamp, with guest musicians invited to join and every artist credited; shared as brand content. Not an in-app collaborative recording tool (see verdicts).
+- Community lead: 0.5 FTE in 2028, 1 FTE from 2029 at ₹10 lakh.
+
+## 5. Growth and virality (CMO view, feeds the app spec)
+
+- **Personal account and profile** (private by default), departure groups, alumni circles per departure.
+- **Trip posts and open seats:** a guest posts an upcoming booked trip; friends and followers can book into the same departure ("Join me"). Private departures for 6+.
+- **Gifts, not discounts:** when someone you invite completes their first trip, you both receive a 60-minute abhyanga on your next stay (capped at four a year). Circle members bring a guest to one Day a year. Copy reads as a gift from the house, never as a deal.
+- **Highlights reel:** an automatic 30–45 s reel after each trip from guide and guest photos, route-map animation and house music; private until the guest shares it to Instagram or WhatsApp.
+- **Seasons and progress:** Ritu season marks, practice-hour ladder and climbing level, visible to the guest, shared only if they choose.
+- **WhatsApp first** for India: every share is a WhatsApp-ready link that deep-links into the app.
+- **Creators:** about 20 credible voices a year (climbers, yoga teachers, chefs, historians), comped and disclosed.
+- **Targets:** referral share of bookings 25% by 2030; viral coefficient about 0.3; 35% of domestic guests rebook within 12 months.
+- Privacy: India's Digital Personal Data Protection Act 2023: consent for each purpose, parental consent under 18, easy deletion.
+
+## 6. Market segmentation (framework for the plan)
+
+Use STP (segmentation, targeting, positioning). Segment on geography, demographics, psychographics and behaviour (occasion, benefit sought). Score attractiveness (size, spend, growth, fit, cost to reach) to pick primary, secondary and opportunistic targets. Then a positioning statement and proof points per segment, a marketing-mix (product, price, place, promotion) matrix, a channel matrix, and the growth funnel (acquisition, activation, retention, referral, revenue).
+
+Starting segments (the plan helper refines and sizes them):
+
+| Code | Segment | Spend | Time off | Lead time | Price sensitivity | Sharing | Priority | From |
+|---|---|---|---|---|---|---|---|---|
+| S1 | Mumbai–Pune affluent professionals, 30–55 ("city resetters") | 4 | weekends, 2–3 short breaks a year | 1–3 weeks | low–mid | high | Primary | 2027 |
+| S2 | Affluent families, kids 8–15 | 4 | school holidays, long weekends | 4–8 weeks | mid | high | Primary | 2027 |
+| S3 | Value-seeking young professionals, 24–34 ("experience collectors") | 2 | weekends | 1–2 weeks | high | very high | Secondary (reach, not margin) | 2027 |
+| S4 | Corporate teams: Mumbai and Pune corporates, global capability centres, startups | 4 (company) | weekdays | 6–12 weeks | mid | medium | Primary | 2027 |
+| S5 | Diaspora (NRI and OCI, US, UK, Gulf) visiting family | 4–5 | 1–3 weeks in India, Dec–Jan and summer | 1–4 months | low–mid | high | Primary | 2027 |
+| S6 | International wellness-adventure travellers, 45–70 | 5 | 1–3 weeks | 4–9 months | low | medium | Primary (slower to build) | 2028 |
+| S7 | Seekers and practitioners (yoga and meditation), Indian and international | 3–4 | 3–10 days | 1–3 months | mid | medium | Secondary | 2028 |
+| S8 | Celebrations: milestone birthdays, anniversaries, pre-wedding friend groups, reunions, graduations, festival editions | 4–5 | 2–4 days | 2–4 months | low | very high | Secondary | 2028 |
+| S9 | Schools (international and premium) | 2 per student | term time Nov–Feb | 6–9 months | mid | low | Secondary | 2029 |
+| S10 | Climbers and athletes progressing | 3 | weekends | 1–4 weeks | mid | high | Secondary (credibility) | 2028 |
+
+Founder hypotheses to test: wealthy Indians respond to health, practice and "booster" messages (S1, S2, S7 → short retreats, Wellbeing Card, Circle); value-seeking Indians respond to memorable, tangible experiences and value (S3 → Days, First Climb, Monsoon Days, group-of-6 pricing, Ritu Pass), served without discounting the brand.
+
+## 7. Model v3 changes (all in model3.js)
+
+- 2027 volumes: Weekends 160 guests (was 120: four monsoon weekend pilots); Days 220 (was 40: monsoon Days), then 350 / 650 / 950 / 1,250.
+- New short-retreat line (see 2c), gross margin 40% at partner lodges, 50–52% at the basecamp.
+- À la carte spend per guest now includes Culture and gear rental: Weekend 3,000 / 3,500 / 4,000 / 5,000 / 5,000; Journey 5,000 / 15,000 / 15,000 / 18,000 / 18,000; Retreat 0 / 0 / 8,000 / 10,000 / 10,000; Day 1,300 / 1,300 / 1,500 / 1,800 / 1,800; Short retreat 0 / 4,000 / 5,000 / 6,000 / 6,000; Teams 0 / 800 / 800 / 1,000 / 1,000 per guest-day (culture and CSR add-ons). Margin unchanged (50%, 60% at basecamp).
+- **App and digital, now costed:** app MVP ₹45 lakh and video library ₹15 lakh in 2027; app releases ₹25 lakh 2028 and ₹15 lakh a year after (4-year capex; total 4-year capex 128 / 44 / 34 / 34 / 34). Product engineer 0 / 1 / 1 / 1.5 / 2 FTE at ₹24 lakh. Cloud and tools ₹4 / 6 / 8 / 10 / 12 lakh.
+- 2027 costs start in May: operations lead, sales and marketing 0.67 FTE (was 0.5), guides 1.4; admin ₹28 lakh (pre-launch legal, trademark, accounting); fixed marketing ₹30 lakh.
+- Community: Seva fund 1% of revenue; community lead as above.
+- Tax unchanged in method: 25.17% with losses carried forward (see section 8).
+
+### Model v3 outputs (₹ lakh)
+
+| | 2027 | 2028 | 2029 | 2030 | 2031 |
+|---|---|---|---|---|---|
+| Revenue | 148 | 636 | 1,499 | 2,605 | 3,483 |
+| Gross margin | 38% | 38% | 40% | 46% | 47% |
+| Operating costs | 139 | 320 | 562 | 829 | 1,015 |
+| EBITDA | −83 | −79 | 37 | 377 | 636 |
+| EBITDA margin | −56% | −12% | 2% | 14% | 18% |
+| Corporate tax | 0 | 0 | 0 | 0 | 120 |
+| Capex | 128 | 124 | 374 | 79 | 104 |
+| Free cash flow | −211 | −203 | −337 | 298 | 412 |
+| Cumulative after founder draw | −211 | −414 | −750 | −493 | −161 |
+
+- Lines 2027–31: Weekends 48 / 159 / 337 / 584 / 751; Journeys 39 / 183 / 387 / 586 / 776; Teams 36 / 191 / 404 / 572 / 720; Retreats 0 / 0 / 34 / 223 / 360; Schools 0 / 0 / 54 / 107 / 151; Days 17 / 28 / 55 / 85 / 118; Short retreats 0 / 29 / 112 / 208 / 284; À la carte 8 / 47 / 116 / 240 / 323. 2031 shares: 22 / 22 / 21 / 10 / 4 / 3 / 8 / 9%.
+- Team cost 43 / 153 / 215 / 272 / 316. Seva fund 1.5 / 6 / 15 / 26 / 35. Guests (excluding Teams and Schools) 396 / 980 / 2,030 / 3,150 / 4,030; Teams guest-days 240 / 1,200 / 2,400 / 3,200 / 3,800.
+- **Investment (peak need incl. ₹75 lakh buffer): ₹8.25 crore (about $940,000)**, low point −₹7.5 crore in 2029. Uses: basecamp 420; app, content, gear, brand, website 206; operating losses before breakeven 125; buffer 75.
+- Payback 2032.
+- Bookings 35% lower: investment ₹10.5 crore, 2031 revenue ₹22.6 crore, EBITDA ₹2.4 crore (10%).
+- Asset-light (never build the basecamp): investment ₹4.1 crore, 2031 revenue ₹28.2 crore, EBITDA ₹2.4 crore (8%), payback 2033.
+- Asset-light and 35% lower: ₹8.5 crore, never pays back on this path. Severe (half volume, 20% lower prices): ₹16.2 crore, loss-making.
+
+### v2 → v3
+
+| | v2 | v3 | Why |
+|---|---|---|---|
+| Investment | ₹6.9 crore | ₹8.25 crore | App, video library and tech team now costed (+~₹1.3 crore by 2029), earlier start |
+| 2031 revenue | ₹30.6 crore | ₹34.8 crore | Short retreats, Culture classes, monsoon Days |
+| 2031 EBITDA | ₹5.7 crore (19%) | ₹6.4 crore (18%) | More profit, slightly lower margin after app team and Seva fund |
+| Asset-light investment | ₹2.8 crore | ₹4.1 crore | Same app and content costs |
+| Downside investment | ₹8.8 crore | ₹10.5 crore | |
+
+- **Lean app option (COO note):** a white-label booking engine plus a lighter app (no social features until 2029) would cut about ₹0.8 crore from the peak. Not recommended as the base case, because the app is the virality engine and the founder's edge, but it is the first lever if money is tight.
+- **Hyderabad plot (₹4 crore, less tax):** now roughly covers the asset-light path (₹4.1 crore). The basecamp needs about ₹4.2 crore more from a second source (investor, partner or bank loan against the lease and cash flow) at the June 2028 gate.
+
+## 8. Tax: approach and the numbers used
+
+**Corporate income tax: 25.17%.** The company opts for the concessional regime under section 115BAA: 22% + 10% surcharge + 4% cess = 25.168%. No minimum alternate tax under this regime, and most incentives are given up (none apply to us anyway). Business losses carry forward for 8 years, which is why the model pays no tax until 2031: cumulative operating profit after depreciation turns positive only then. Simplification: tax depreciation is taken equal to book depreciation (straight line, 4 and 8 years); Indian tax uses written-down-value rates (tents and plant 15%, computers and software 40%, buildings 10%), which front-loads deductions and would push tax slightly later. The ₹120 lakh in 2031 is a conservative estimate.
+
+**GST: a pass-through in the model, not a cost line.** All prices exclude GST and the model counts revenue net of GST. What guests pay on top:
+
+| Supply | Rate the plan uses | Notes |
+|---|---|---|
+| Tour packages (Days, Weekends, Journeys, Retreats, Teams) | 5% without input tax credit | Tour operator rate since 2017, not changed by the 2025 reform as far as reporting shows on the gross package. Input GST on lodges, transport and food is not recoverable, so the cost assumptions already include it. Alternative is 18% with credit; 5% is cheaper for guests. |
+| Accommodation sold on its own at the basecamp (extra nights) | 5% up to ₹7,500 a night without credit (from 22 September 2025, was 12%); 18% with credit above | Extra night is ₹12,000, so 18% |
+| Wellness treatments (massage, abhyanga) sold on their own | 5% without credit | Beauty and physical wellbeing services (group 99972: salons, gyms, spas, yoga centres) moved from 18% to a mandatory 5% without credit on 22 September 2025 (Notification 15/2025-CT(R), per secondary sources); confirm Ayurvedic massage sits inside it |
+| Ayurvedic doctor consultation by a registered practitioner | Exempt | Health care by an authorised practitioner |
+| Classes sold on their own (climbing, cooking, Darshana, art, Sanskrit) | 18% | Commercial training and coaching; inside a package they take the package rate |
+| Passes | GST charged when payment is received, at the rate of what the pass covers | Treated as an advance for services; confirm |
+| Seva donations | Outside GST | Paid directly to the NGO |
+
+- Foreign guests: GST applies on tours they take in India. Whether some inbound sales through foreign agents count as exports (zero-rated) is uncertain; the model assumes they do not.
+- **Founder's personal tax (illustrative, to verify):** profit reaches the founder as dividends after the 25.17% corporate tax. As a non-resident, Indian tax withheld on dividends is about 20% plus surcharge and cess (treaty rate with the US is 25%); as an Indian resident (more than 182 days a year in India), dividends are taxed at slab rates, about 36% at the top. As a US citizen the founder also files in the US and claims credit for Indian tax; the 3.8% net investment income tax may not be creditable. Rough result: of ₹100 of company profit before tax, about ₹48–57 reaches the founder after Indian corporate and dividend tax, before any US top-up. Salary for work done in India is the alternative; a cross-border adviser should design the mix.
+- Other: TDS on payments to contractors and guides, payroll contributions (provident fund 12%, ESIC for low wages, gratuity), Maharashtra professional tax, stamp duty on the basecamp lease. Team costs in the model are cost-to-company, so these are included.
+
+## 9. Legal and accounting verification list (consolidated, new)
+
+Columns for the plan: item, why it matters, who confirms (chartered accountant, Indian lawyer, cross-border tax adviser, insurer, or government office), by when, status. Items:
+
+Before May 2027
+1. Company structure: private limited with a resident director; OCI shareholding and the foreign investment route (tour operation and hotels are on the automatic route); founder's shares, brother's terms (lawyer).
+2. Trademark search and filing for "Anapana" in classes 39, 41, 43, 44, and domain (lawyer).
+3. GST registration, the 5% tour-operator rate on packages, and whether any inbound sales qualify as exports (CA).
+4. GST on standalone treatments (5% or 18%), classes (18%), passes and gift cards, and the doctor-consultation exemption (CA).
+5. Corporate tax regime choice (115BAA) and tax depreciation (CA).
+6. Founder income: dividends versus salary, Indian residency timing, US filing and foreign tax credit, FBAR and Form 8938/5471 for the Indian company (cross-border adviser).
+7. Selling the Hyderabad plot: capital gains, TDS by the buyer if the founder is non-resident, reinvestment options, US tax on the gain (CA and cross-border adviser).
+8. DPDP Act 2023 compliance for the app and website: consent, children's data, data location, breach reporting (lawyer).
+9. Payment collection from abroad (FEMA, foreign cards, refunds) (CA and bank).
+
+Before the October 2027 launch
+10. Maharashtra Adventure Tourism Policy registration for trekking, climbing, rappelling and kayaking; operator standards and insurance (lawyer and Tourism Department).
+11. Whether guided trekking or climbing counts as "mountaineering" needing special permission for an OCI holder (lawyer).
+12. Forest Department and Archaeological Survey or state archaeology permissions for fort routes, group sizes, drones and filming (lawyer).
+13. Liability waiver and risk acknowledgement wording; public liability and guest accident insurance; climbing and water cover (lawyer and insurer).
+14. Ayurveda: the line between wellness massage and clinical treatment, any AYUSH or clinical-establishment registration, the doctor's registration, and claims wording (lawyer).
+15. Food licence (FSSAI) for cooking classes and catering; Shops & Establishments; labour registrations (CA).
+16. Child safeguarding policy for Schools and the school hour; background checks (lawyer).
+17. Seva: due diligence on the partner NGO (12A, 80G, CSR-1, FCRA), the agreement, and keeping donations out of Anapana's accounts (lawyer and CA).
+18. Music and content rights for the highlights reel and Anapana Sessions; photo consent; guest terms of use (lawyer).
+
+Before the basecamp gate (June 2028)
+19. Whether an OCI holder's company can lease farmland and run a tented camp, or whether it must run under the Maharashtra Agro-Tourism Policy with the landowner as the registered operator; zoning, non-agricultural permission, building rules for tents and treatment rooms (lawyer).
+20. Lease terms, stamp duty and registration (lawyer).
+21. Fire, water, sewage and pollution consents for the basecamp (lawyer and local authorities).
+
+## 10. What to change in each artifact
+
+- **Business plan:** new sections "Market segmentation and targeting" (STP, matrices), "Growth and virality", "Community and Seva", "Konkan and Daman–Diu", "Tax: how the numbers are built", "Legal and accounting verification list"; products updated with Foundations, Culture, short retreats, Sea Forts, Warli Day, gear rental; timeline to May 2027; all v3 figures; land advice updated.
+- **Product catalogue:** add Foundations, Culture menu, short retreats, Sea Forts Weekend, Warli Day, Monsoon editions, gear rental; GST note per category; "what opens when" with May 2027 pilots.
+- **App specification (new living doc):** guest app, guide app, operations console; sections from 5 and 4 above plus bookings, options, passes, practice, Foundations modules, safety, privacy, architecture, phasing, metrics, costs (as in the model).
+- **Financial model and walkthrough:** v3 numbers and new lines.
+- **Investor deck and business idea page:** v3 numbers, Culture and Foundations, community, segments in brief, May 2027.
+- **Website spec:** segments, catalogue v3, Seva, Sangha, Foundations in the app, May 2027 timing, deployment (Vercel, anapana.gozaika.in), media plan.
+- **Brand kit:** naming for Foundations, Culture, Seva, Sangha, Anapana Sessions; voice rules for heritage content (respectful, non-political) and for giving (no poverty imagery, no children's photos).
+
+## Sources for v3 tax checks (search summaries, not opened)
+- PIB factsheet on the GST rate reform: https://pib.gov.in/FactsheetDetails.aspx?Id=150304
+- Taxguru summary of 56th GST Council services rates: https://taxguru.in/?p=987720
+- Business Today on 5% for salons, gyms and yoga centres: https://www.businesstoday.in/india/story/gst-rate-cut-salon-visits-gyms-yoga-classes-to-get-cheaper-from-sept-22-says-cbic-494193-2025-09-16
+- Deccan Herald on hotel rooms up to ₹7,500: https://www.deccanherald.com/business/gst-bonanza-hotel-rooms-up-to-rs-7500-tariff-to-become-cheaper-drive-tourism-3711814
+
+## 11. v3.1: AI-assisted, founder-built digital work (NEW BASE CASE, replaces section 7 figures)
+
+The founder asked to assume AI tools and his own work for the app, website and marketing build-out. Model: `node planning/model-v31.js` with `{ai:1}` (now the base case for all artifacts).
+
+Changes against v3:
+- App MVP built by the founder with AI coding tools and one contractor: ₹12 lakh (was ₹45 lakh). Releases ₹8 lakh a year (was ₹25 lakh in 2028 and ₹15 lakh after).
+- Website and brand assets built in-house with AI: saves about ₹10 lakh of 2027 capex. Video library ₹8 lakh (was ₹15 lakh): a real crew is still needed for forts, guides and drone shots; AI cannot film real places.
+- 4-year capex: 78 / 27 / 27 / 27 / 27 (was 128 / 44 / 34 / 34 / 34).
+- Product engineer: 0 / 0.5 / 1 / 1 / 1.5 FTE (was 0 / 1 / 1 / 1.5 / 2). One engineer is kept from 2028: a payments, offline-maps and safety app needs someone accountable in India while the founder runs operations.
+- Fixed marketing (creative production with AI): 20 / 15 / 15 / 15 / 15 (was 30 / 20 / 20 / 20 / 20). Paid media stays at 8% of revenue: AI cuts the cost of making ads, not of buying reach.
+- AI tools and subscriptions: +₹3 lakh a year (cloud and tools now 7 / 9 / 11 / 13 / 15).
+- Founder's time is not costed (no salary until the draw in 2030). The risk is time: the build must happen January–April 2027 from the US, before he is on the ground in May.
+
+### v3.1 outputs (₹ lakh), base case
+
+| | 2027 | 2028 | 2029 | 2030 | 2031 |
+|---|---|---|---|---|---|
+| Revenue | 148 | 636 | 1,499 | 2,605 | 3,483 |
+| Operating costs | 132 | 305 | 560 | 812 | 997 |
+| EBITDA | −76 | −64 | 39 | 393 | 654 |
+| EBITDA margin | −51% | −10% | 3% | 15% | 19% |
+| Corporate tax | 0 | 0 | 0 | 14 | 141 |
+| Capex | 78 | 107 | 367 | 72 | 97 |
+| Free cash flow | −154 | −171 | −328 | 308 | 416 |
+| Cumulative after founder draw | −154 | −325 | −653 | −385 | −48 |
+
+- **Investment ₹7.3 crore (about $830,000)**, low point −₹6.5 crore in 2029. Uses: basecamp 420; app, content, gear, brand, website 132; operating losses before breakeven 101; buffer 75 = 728. Payback 2032.
+- Bookings 35% lower: ₹9.3 crore, 2031 revenue ₹22.6 crore, EBITDA ₹2.6 crore (11%).
+- Asset-light: **₹3.2 crore**, 2031 revenue ₹28.2 crore, EBITDA ₹2.5 crore (9%), payback 2032.
+- Asset-light and 35% lower: ₹7.0 crore, never pays back. Severe: ₹14.8 crore, loss-making.
+- Revenue lines are unchanged from section 7.
+
+| | v3 | v3.1 (AI and founder build) |
+|---|---|---|
+| Investment | ₹8.25 crore | ₹7.3 crore |
+| 2031 EBITDA | ₹6.4 crore (18%) | ₹6.5 crore (19%) |
+| Asset-light investment | ₹4.1 crore | ₹3.2 crore |
+| Downside investment | ₹10.5 crore | ₹9.3 crore |
+
+- **Hyderabad plot:** the asset-light path (₹3.2 crore) now fits inside the plot's proceeds after tax with some room; the basecamp still needs about ₹4 crore more at the June 2028 gate.
+- App cost over 2027–31 falls from about ₹3.3 crore to about ₹2.0 crore (capex 12 + 8×4 = 44 lakh; engineer about ₹1.3 crore; AI tools and cloud in operating costs).
+- The "lean app" option from v3 is now mostly the base case; the remaining lever is to delay social features to 2029.
+
+## 12. Crew beyond the paid guides: Trail Fellows and volunteers (NEW, founder question A)
+
+Founder asked whether volunteer crew should be certified, past clients, or meet minimum criteria. COO view:
+
+**Principle: no unpaid volunteers in safety or service roles on commercial trips.**
+- Unpaid work for a for-profit company is employment in all but name under Indian labour law (Code on Wages 2019 minimum wages), creates insurance gaps (most liability and accident policies cover employees and guests, not informal helpers), and blurs who is accountable in an emergency. It also reads badly ("the luxury company that uses free labour").
+- Foreign nationals on tourist or e-tourist visas cannot work for an Indian company; even unpaid help in a commercial operation is risky (verify).
+
+**Instead: Trail Fellows, a paid, part-time crew drawn from alumni and locals.**
+- Roles (never counted in the guide-to-guest safety ratio): sweep and second walker, trail photographer (feeds the highlights reel), host (arrivals, meals, treatment slots), practice assistant (sets up the hall, keeps time; does not teach), Seva and school-hour coordinator, Rock class belay assistant (only with the certification below).
+- Who qualifies (all of):
+  1. Has travelled with Anapana at least twice, or completed one Journey or Retreat, or is a local apprentice in the guide programme (this keeps the culture and the guest's-eye view).
+  2. Age 21+, fitness check on a set trail (e.g. a fort ascent in a set time with a pack), and a short interview.
+  3. Certifications: Wilderness First Aid (16-hour, recognised provider) for every Fellow; Wilderness First Responder for anyone who sweeps; a Basic Mountaineering Course from a recognised Indian institute (e.g. HMI Darjeeling, NIM Uttarkashi, JIM&WS, ABVIMAS Manali) plus in-house belay sign-off for climbing roles; lifeguard or swiftwater cert for water days.
+  4. Police verification and the child-safeguarding course (mandatory for Schools and school-hour work).
+  5. Anapana training weekend (safety system, incident reporting, house style, guest privacy and photo consent) and two shadow trips with a lead guide before working alone.
+- Pay and terms: day rate ₹2,500–4,000 depending on role and certification, plus travel, food and stay; written casual-crew agreement; covered by the company's insurance; ratings after each trip; annual re-check of certifications.
+- Pipeline: alumni invited through the app (Sangha) after their second trip; local youth through the apprenticeship; Anapana pays for the first-aid course for Fellows who commit to 15 days a year.
+- Size: about 1 Fellow per departure of 10+ guests. Cost sits inside the model's guide line (guides 1.4 / 4 / 6 / 8 / 9 FTE at ₹7 lakh): about 400–600 Fellow-days a year by 2031 ≈ ₹12–20 lakh, which is roughly two guide FTEs, so no change to the model; instead the core guide team grows a little more slowly.
+- Why it is worth it: Fellows are the brand's best ambassadors and referral source, they make the community real, and they are the hiring pool for full-time guides and trip leads.
+
+**Where unpaid volunteering is fine:** Seva projects (with the partner NGO, outside trips), Anapana Sessions music evenings, trail cleanups organised with the Forest Department, and mentoring local apprentices remotely. These are guest activities, not crew work.
+
+Add to the verification list: casual-crew contracts and minimum wage; insurance cover for Fellows; whether foreign alumni can be Fellows (visa) — assume no.
+
+## 13. App decisions (founder answers to the app spec's open questions, plus calls delegated to Claude)
+
+1. **Who builds the MVP:** built with Claude Code, managed by the founder (CTO). Budget stays at ₹12 lakh for design, QA devices, a security review, store accounts and short specialist contracts.
+2. **Platform (founder asked whether a web app is better):** one TypeScript codebase with **Expo (React Native) and Expo Router**, producing iOS, Android and a web app (installable PWA) from the same code. A web-only app is not enough: background GPS tracking, offline maps in the hills, SOS, reliable push and watch companions need native apps, and iOS limits all of these on the web. TypeScript and React are where Claude Code is strongest. Backend: TypeScript on Postgres (e.g. Supabase in the Mumbai region, for auth, storage and row-level security), so the website, app and operations console share one guest record.
+3. **Product ownership:** founder is CTO and hands-on product owner; no product lead hire planned.
+4. **Music for reels:** free licensed music (royalty-free) at launch → a paid library licence → commission a house catalogue from Indian musicians once profitable (₹5–8 lakh).
+5. **International payments (delegated):** one Indian gateway (Razorpay or equivalent) for UPI, Indian cards, EMI and international cards, showing prices in USD, GBP and EUR and charging in the guest's currency; PayPal as a second option for US guests. No US entity or US gateway account until international revenue passes about 30% or card fees and chargebacks justify it (a US company adds tax filings, transfer pricing and FEMA work). Add to verification list: cross-border fees, settlement and export realisation rules.
+6. **Home practice after 12 months:** free for anyone who books at least once a year; a paid subscription for everyone else (about ₹499 a month or $8 a month), sold as a stand-alone product and used as a customer-acquisition channel. Not in the model's revenue (upside).
+7. **Seva partner:** to research; take the most cost-efficient path and ladder it (see the Seva research note when written).
+8. **Telugu:** concierge chat only; no Telugu interface. The programme is in Maharashtra, so Marathi and Hindi come before Telugu (Hindi and Marathi interface from Release 2; English at launch).
+9. **Watch companions:** yes, Apple Watch and Wear OS in Release 3 (check-ins, practice timer, SOS shortcut), written natively (SwiftUI, Kotlin) inside the Expo project.
+10. **Operations console:** built in-house with Claude Code from the start, on the same backend.
