@@ -5,15 +5,15 @@
     "business-plan": {
       "href": "/x/dvy24z37ezfd/business-plan/",
       "claude": "https://claude.ai/artifact/Me9VJ2CBPU2HgsGCPAfzkH",
-      "bytes": 147399,
+      "bytes": 157776,
       "exportedAt": "2026-12-13",
-      "source": "rev 313",
+      "source": "rev 323",
       "figures": "2/2",
       "files": [
         {
           "label": "PDF",
           "href": "/x/dvy24z37ezfd/business-plan/anapana-business-plan.pdf",
-          "bytes": 633143
+          "bytes": 650842
         }
       ]
     },
@@ -125,7 +125,7 @@
         {
           "label": "Excel",
           "href": "/x/dvy24z37ezfd/financial-model/anapana-financial-model.xlsx",
-          "bytes": 17697
+          "bytes": 17698
         }
       ]
     },
