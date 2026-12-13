@@ -32,9 +32,15 @@ const DIR = path.join(ROOT, 'media/pixabay');
 const LICENCE = 'Pixabay Content License', LICENCE_URL = 'https://pixabay.com/service/license-summary/';
 const FFMPEG = process.env.FFMPEG || 'ffmpeg';
 
+// Queries lean towards Western Ghats material (basalt, monsoon green, mist) and generic close-ups.
+// `search` with extra arguments runs only those queries; results are merged into candidates.json.
 export const QUERIES = [
-  'yoga at dawn', 'meditation outdoors India', 'Ayurvedic massage', 'Indian thali', 'monsoon rain forest',
-  'mist mountains India', 'tent camp night', 'hikers ridge India', 'rock climbing', 'kayaking river',
+  'western ghats', 'maharashtra monsoon', 'sahyadri', 'waterfall india monsoon', 'misty plateau',
+  'mist mountains india', 'clouds moving mountains', 'monsoon rain leaves', 'rain drops leaf', 'forest stream india',
+  'ayurveda oil massage', 'ayurveda oil', 'chai cup', 'indian thali', 'campfire', 'tent interior lantern',
+  'glamping tent', 'rappelling', 'rock climbing hands', 'meditation outdoors india', 'meditation silhouette',
+  'candle flame dark', 'diya lamp', 'incense smoke', 'rice planting india', 'hiking boots trail', 'hikers ridge india',
+  'kayak lake mist', 'yoga at dawn', 'singing bowl', 'basalt cliff', 'lake mist sunrise india',
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -70,8 +76,9 @@ async function sheet(name, items) {
 
 async function cmdSearch() {
   await fs.mkdir(DIR, { recursive: true });
-  const out = {};
-  for (const q of QUERIES) {
+  const out = JSON.parse(await fs.readFile(path.join(DIR, 'candidates.json'), 'utf8').catch(() => '{}'));
+  const queries = process.argv.slice(3).length ? process.argv.slice(3) : QUERIES;
+  for (const q of queries) {
     const p = await get(api('photo', q, { image_type: 'photo', min_width: '1800', orientation: 'horizontal' }));
     const photos = (p.hits || []).map((h) => ({
       id: h.id, type: 'photo', page: h.pageURL, author: h.user, tags: h.tags, width: h.imageWidth, height: h.imageHeight,
@@ -86,6 +93,7 @@ async function cmdSearch() {
     console.log(`${q}: ${photos.length} photos, ${videos.length} videos`);
     await sheet(slug(q), photos);
     await sheet(`${slug(q)}-video`, videos);
+    await fs.writeFile(path.join(DIR, 'candidates.json'), JSON.stringify(out, null, 1));
   }
   await fs.writeFile(path.join(DIR, 'candidates.json'), JSON.stringify(out, null, 1));
 }
