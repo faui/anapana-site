@@ -397,3 +397,4 @@ All dated text moves to this timeline: business plan (roadmap, gates, model tabl
 - **Video before Gate 0:** the founder films the Foundations videos himself on the dry-season stay (phone and gimbal, zero cost). The paid shoot (about ₹8 lakh) moves after Gate 0: February–May 2028 plus July 2028 for the monsoon.
 - **The ₹1.5 crore for 2028:** the founder's cash. The Hyderabad plot is not sold before Gate A; its sale is weighed at Gate B, when the basecamp needs the money.
 - **Team start dates:** only the operations head (February 2028) and guides (from March 2028) start before launch; every other hire in the business plan's team table moves one year later than in v3.1.
+- **Guide apprenticeship:** a first intake of two or three paid local apprentices starts with the guides in March 2028, inside the guide budget, so the monsoon pilots have local Trail Fellows. The full intake of eight a year starts in 2029.
