@@ -126,22 +126,37 @@ async function cmdFetch() {
       const small = await img.clone().resize(24).blur(1.2).jpeg({ quality: 40 }).toBuffer();
       const w = Math.min(1920, meta.width), h = Math.round(meta.height * w / meta.width);
       photos[slot] = { title: `Pixabay ${c.id}`, src: `/photos/${slot}`, width: w, height: h, alt: pick.alt || '', focus: pick.focus || 'center', ...credit, lqip: `data:image/jpeg;base64,${small.toString('base64')}` };
+      if (media[slot]?.ai) { // the photo replaces an AI still: drop it so /credits/ stops listing it
+        for (const ext of ['avif', 'webp', 'jpg']) await fs.unlink(path.join(mediaDir, `${slot}.${ext}`)).catch(() => {});
+        delete media[slot];
+      }
       console.log(`${slot}: photo ${c.id} by ${c.author}`);
     } else {
       if (!ff) { console.warn(`${slot}: ffmpeg not found, video skipped`); continue; }
       if (media[slot]?.pixabay === c.id && !process.argv.includes('--force')) { console.log(`${slot}: up to date`); continue; }
       const raw = path.join(DIR, `_${c.id}.mp4`);
       await fs.writeFile(raw, await get(c.url, { binary: true }));
-      const start = String(Math.max(0, Math.min(2, c.duration - 8))), dur = String(Math.min(10, Math.max(6, c.duration - 2)));
-      const scale = 'scale=-2:min(1080\\,ih)';
+      // A 6-10 s loop that cross-fades its last second into its first, so the cut is invisible.
+      // picks.json may set "start" and "dur" (seconds) per video; "maxWidth" overrides the 1280 px cap.
+      const F = 1;
+      const start = pick.start ?? Math.max(0, Math.min(2, c.duration - 9));
+      const dur = Math.min(10, Math.max(6, pick.dur ?? Math.min(10, c.duration - start - F)));
+      const vf = `trim=0:${dur + F},setpts=PTS-STARTPTS,scale='min(${pick.maxWidth || 1280},iw)':-2,fps=25,split[a][b];`
+        + `[a]trim=${F}:${dur + F},setpts=PTS-STARTPTS[m];[b]trim=0:${F},setpts=PTS-STARTPTS[h];`
+        + `[m][h]xfade=transition=fade:duration=${F}:offset=${dur - F},format=yuv420p`;
       const base = path.join(mediaDir, slot);
-      execFileSync(FFMPEG, ['-y', '-ss', start, '-t', dur, '-i', raw, '-an', '-vf', scale, '-c:v', 'libx264', '-preset', 'slow', '-crf', '27', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', base + '.mp4'], { stdio: 'ignore' });
-      try { execFileSync(FFMPEG, ['-y', '-ss', start, '-t', dur, '-i', raw, '-an', '-vf', scale, '-c:v', 'libvpx-vp9', '-crf', '38', '-b:v', '0', '-row-mt', '1', base + '.webm'], { stdio: 'ignore' }); } catch { console.warn('  webm encode failed; mp4 only'); }
-      execFileSync(FFMPEG, ['-y', '-ss', start, '-i', raw, '-frames:v', '1', '-vf', scale, base + '-poster.jpg'], { stdio: 'ignore' });
-      await sharp(base + '-poster.jpg').webp({ quality: 72 }).toFile(base + '-poster.webp');
-      await fs.unlink(raw);
+      const input = ['-y', '-ss', String(start), '-t', String(dur + F + 0.5), '-i', raw, '-an', '-filter_complex', vf];
+      execFileSync(FFMPEG, [...input, '-c:v', 'libx264', '-preset', 'slow', '-crf', String(pick.crf || 27), '-profile:v', 'high', '-movflags', '+faststart', base + '.mp4'], { stdio: 'ignore' });
+      try { execFileSync(FFMPEG, [...input, '-c:v', 'libvpx-vp9', '-crf', '38', '-b:v', '0', '-row-mt', '1', base + '.webm'], { stdio: 'ignore' }); } catch { console.warn('  webm encode failed; mp4 only'); }
+      // Poster = first frame of the loop, so the switch from still to motion is seamless.
+      execFileSync(FFMPEG, ['-y', '-i', base + '.mp4', '-frames:v', '1', base + '-poster.png'], { stdio: 'ignore' });
+      await sharp(base + '-poster.png').webp({ quality: 72 }).toFile(base + '-poster.webp');
+      const pm = await sharp(base + '-poster.png').metadata();
+      const lqip = await sharp(base + '-poster.png').resize(24).blur(1.2).jpeg({ quality: 40 }).toBuffer();
+      await fs.unlink(base + '-poster.png'); await fs.unlink(raw);
+      for (const ext of ['avif', 'webp', 'jpg']) await fs.unlink(path.join(mediaDir, `${slot}.${ext}`)).catch(() => {}); // the AI still it replaces
       const webm = await fs.access(base + '.webm').then(() => true, () => false);
-      media[slot] = { video: `/media/${slot}.mp4`, ...(webm ? { webm: `/media/${slot}.webm` } : {}), poster: `/media/${slot}-poster.webp`, alt: pick.alt || '', ai: false, pixabay: c.id, ...credit };
+      media[slot] = { video: `/media/${slot}.mp4`, ...(webm ? { webm: `/media/${slot}.webm` } : {}), poster: `/media/${slot}-poster.webp`, w: pm.width, h: pm.height, alt: pick.alt || '', ai: false, pixabay: c.id, ...credit, lqip: `data:image/jpeg;base64,${lqip.toString('base64')}` };
       console.log(`${slot}: video ${c.id} by ${c.author} (${dur} s)`);
     }
     await fs.writeFile(photosPath, JSON.stringify(photos, null, 1));

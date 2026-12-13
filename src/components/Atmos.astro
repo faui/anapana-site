@@ -13,7 +13,7 @@ const ph: any = photo ? (photos as any)[photo] : ((photos as any)[k]?.provider =
 const m: any = ph ? null : (media as any)[k];
 const pic = (base: string, ext: string) => `${base}-960.${ext} 960w, ${base}-1920.${ext} 1920w`;
 ---
-<figure class={`atmos ${cls}${ph ? ' is-photo' : ''}${m && m.ai && !m.video ? ' is-ai' : ''}`} style={style} data-media={k}>
+<figure class={`atmos ${cls}${ph ? ' is-photo' : ''}${m && m.ai && !m.video ? ' is-ai' : ''}${m && m.video ? ' is-video' : ''}`} style={style} data-media={k}>
   {ph ? (
     <picture>
       <source srcset={pic(ph.src, 'avif')} sizes={sizes} type="image/avif" />
@@ -21,7 +21,10 @@ const pic = (base: string, ext: string) => `${base}-960.${ext} 960w, ${base}-192
       <img src={`${ph.src}-960.webp`} alt={alt || ph.alt || ''} loading={eager ? 'eager' : 'lazy'} decoding="async" width={ph.width} height={ph.height} style={`object-position: ${ph.focus || 'center'}; background-image: url(${ph.lqip}); background-size: cover;`} />
     </picture>
   ) : m && m.video ? (
-    <video autoplay muted loop playsinline preload="none" poster={m.poster} aria-hidden="true">{m.webm && <source src={m.webm} type="video/webm" />}<source src={m.video} type="video/mp4" /></video>
+    <>
+      <picture><img src={m.poster} alt={alt || m.alt || ''} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" width={m.w || 1280} height={m.h || 720} style={m.lqip ? `background-image: url(${m.lqip}); background-size: cover;` : undefined} /></picture>
+      <video class="loop" muted loop playsinline disablepictureinpicture preload="none" aria-hidden="true" tabindex="-1">{m.webm && <source src={m.webm} type="video/webm" />}<source src={m.video} type="video/mp4" /></video>
+    </>
   ) : m ? (
     <picture>
       {m.avif && <source srcset={m.avif} type="image/avif" />}
@@ -38,3 +41,26 @@ const pic = (base: string, ext: string) => `${base}-960.${ext} 960w, ${base}-192
     ? <span class="credit">{credit(ph)}</span>
     : <a class="credit" href={ph.source} target="_blank" rel="noopener">{credit(ph)}</a>)}
 </figure>
+
+<script>
+  // Video loops: the poster image is the content; motion is a quiet extra.
+  // Plays only while on screen, never with reduced motion or Save-Data / 2G, and nothing loads until then.
+  const vids = document.querySelectorAll<HTMLVideoElement>('.atmos video.loop');
+  const conn = (navigator as any).connection;
+  const lean = conn && (conn.saveData || /(^|-)2g$/.test(conn.effectiveType || ''));
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  if (vids.length && !lean && !reduce.matches && 'IntersectionObserver' in window) {
+    const seen = new Set<HTMLVideoElement>();
+    const io = new IntersectionObserver((es) => es.forEach((e) => {
+      const v = e.target as HTMLVideoElement;
+      if (e.isIntersecting) { seen.add(v); if (!document.hidden) v.play().catch(() => {}); }
+      else { seen.delete(v); v.pause(); }
+    }), { threshold: 0.2 });
+    vids.forEach((v) => {
+      v.addEventListener('playing', () => v.classList.add('on'), { once: true });
+      io.observe(v);
+    });
+    document.addEventListener('visibilitychange', () => seen.forEach((v) => { if (document.hidden) v.pause(); else v.play().catch(() => {}); }));
+    reduce.addEventListener?.('change', (q) => { if (q.matches) { io.disconnect(); seen.clear(); vids.forEach((v) => { v.pause(); v.classList.remove('on'); }); } });
+  }
+</script>

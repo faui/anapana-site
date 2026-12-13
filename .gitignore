@@ -6,3 +6,7 @@ dist/
 .env*
 media/commons/preview/
 media/generated/
+
+# Pixabay working files (contact sheets, raw search results)
+media/pixabay/sheet-*.jpg
+media/pixabay/candidates.json
