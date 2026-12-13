@@ -30,7 +30,8 @@ import Mark from './Mark.astro';
   .bl-en { font-size: clamp(30px, 3.4vw, 46px); color: var(--chuna); font-weight: 300; }
   .cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
   .cols ul { list-style: none; padding: 0; margin: 16px 0 0; }
-  .cols li { margin: 0 0 10px; }
+  .cols li { margin: 0; }
+  .cols a:not(.link) { display: inline-block; padding: 11px 0; }
   .cols a:not(.link) { color: #CBD2CD; transition: color .3s; } .cols a:not(.link):hover { color: var(--chuna); }
   .cols .small { margin-top: 16px; }
   .foot-bot { display: flex; flex-wrap: wrap; gap: 12px 40px; padding-top: 28px; }

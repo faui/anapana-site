@@ -115,3 +115,7 @@ html.js .split.in .split-line:nth-child(3) > span { transition-delay: .28s; }
 ::view-transition-new(root) { animation: vt-in .9s var(--ease) both; }
 @keyframes vt-out { to { opacity: 0; filter: blur(6px); transform: scale(.985); } }
 @keyframes vt-in { from { opacity: 0; filter: blur(8px); } }
+
+/* Larger touch area for small text links, without changing their look */
+.link, a.credit { position: relative; }
+.link::before, a.credit::before { content: ""; position: absolute; inset: -12px -4px; }

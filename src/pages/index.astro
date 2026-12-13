@@ -247,9 +247,9 @@ const arts = ['mist', 'ridge', 'cave', 'dawn', 'night', 'water', 'rock'];
 </Base>
 
 <style>
-  .hero { position: relative; height: 100svh; min-height: 620px; overflow: hidden; }
+  .hero { position: relative; min-height: 100svh; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; padding: 112px 0 clamp(36px, 7vh, 80px); }
   .hero-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15,19,21,.55) 0%, rgba(15,19,21,0) 30%, rgba(15,19,21,0) 50%, rgba(15,19,21,.86) 100%); pointer-events: none; }
-  .hero-in { position: absolute; left: 0; right: 0; bottom: clamp(36px, 7vh, 80px); }
+  .hero-in { position: relative; z-index: 1; width: 100%; }
   .hero h1 { margin: 18px 0 28px; text-shadow: 0 2px 40px rgba(0,0,0,.35); font-size: clamp(86px, 12vw, 190px); }
   .hero-h .hl { display: block; animation: heroIn 1.8s var(--ease) both; } .hero-h .hl + .hl { animation-delay: .15s; }
   .hero-l, .hero-l2 { animation: heroIn 1.8s var(--ease) both .3s; }
@@ -263,7 +263,13 @@ const arts = ['mist', 'ridge', 'cave', 'dawn', 'night', 'water', 'rock'];
   .cue { position: absolute; left: 50%; bottom: 18px; width: 1px; height: 54px; background: rgba(233,238,234,.16); overflow: hidden; }
   .cue i { position: absolute; left: 0; top: -40%; width: 1px; height: 40%; background: var(--brass); animation: cue 3s var(--ease) infinite; }
   @keyframes cue { to { top: 100%; } }
-  @media (max-width: 700px) { .breath { width: 84px; height: 84px; top: 15vh; } .cue { display: none; } }
+  @media (max-width: 700px) {
+    .hero { padding-top: 176px; }
+    .hero h1 { font-size: clamp(64px, 19vw, 86px); margin: 14px 0 22px; }
+    .breath { width: 72px; height: 72px; top: 84px; }
+    .cue { display: none; }
+  }
+  @media (max-width: 700px) and (max-height: 700px) { .hero { padding-top: 164px; } .hero h1 { font-size: clamp(56px, 16vw, 72px); } .hero-foot { gap: 18px; } .status { margin-top: 18px; } }
 
   .st-grid { display: grid; grid-template-columns: 1fr minmax(0, 520px); gap: clamp(40px, 6vw, 96px) clamp(40px, 6vw, 96px); align-items: end; }
   .st-big { grid-column: 1 / -1; }
