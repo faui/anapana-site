@@ -398,3 +398,30 @@ All dated text moves to this timeline: business plan (roadmap, gates, model tabl
 - **The ₹1.5 crore for 2028:** the founder's cash. The Hyderabad plot is not sold before Gate A; its sale is weighed at Gate B, when the basecamp needs the money.
 - **Team start dates:** only the operations head (February 2028) and guides (from March 2028) start before launch; every other hire in the business plan's team table moves one year later than in v3.1.
 - **Guide apprenticeship:** a first intake of two or three paid local apprentices starts with the guides in March 2028, inside the guide budget, so the monsoon pilots have local Trail Fellows. The full intake of eight a year starts in 2029.
+
+
+## 15. Founder ideas round 5 (13 Dec 2026): verdicts
+
+Founder note that frames this round: well-travelled, affluent guests do not come for the best nature (they have better options); the draw has to be deep, unique experiences with nature as the canvas. **Adopted as a positioning line: "Nature is the canvas. Depth is the product."**
+
+| Idea | Verdict | What changes |
+|---|---|---|
+| Optional 30-minute evening satsang | **Yes.** Free, optional, after dinner. | "Satsang: sitting with a question." A short reading (Upanishads, Kabir, Tukaram, Rumi), a question, silence. Non-devotional; bhajan stays separate. Saturday night on Weekends; nightly on Journeys and Retreats; led by the practice lead. No cost line. |
+| Kit rental: boots and poles | **Poles yes, boots no.** | Rented boots fit badly and cause blisters; luxury guests will not wear them. Instead: a boot check before the trip and a partner store (e.g., Decathlon, to verify) that delivers trail shoes at cost. Poles rent on their own (₹500 a trip). New **Monsoon kit** (leech socks, gaiters, dry bags, poncho) ₹1,000 a trip, June–September. |
+| Photography and drone footage | **Photography yes; drones later and only on private land.** | Every trip's highlights reel stays free (it drives sharing). Paid: **Portrait hour** ₹7,500 a group or family (a Trail Fellow photographer, about 30 edited photos); **Trip film** for Teams ₹45,000 a group. Drones: Indian drone rules need a registered drone, a certified remote pilot and zone permission; forts are protected monuments and parts of the area sit near defence and airport zones. Drone filming only at the basecamp or private land, by a certified partner, from October 2030. Revenue small; margin about 50%. Not in the model (upside). |
+| WhatsApp group QR at Circle-up (Sangha) | **Yes, opt-in only.** | At Circle-up the app shows the trip group's invite QR to guests who opted in. Consent text says phone numbers are visible to members. The host leaves the group 30 days after the trip; guests keep it. Groups are made by hand on the Anapana WhatsApp Business account. |
+| Iconography: breath, mountain, hidden ॐ | **Worth exploring; not adopted yet.** | Explorations go in the brand kit: (1) breath mark: two forms expanding and collapsing around a still point (the gap between breaths); (2) mountain wordmark: A-N-A rising, the P as a flat-topped peak, A-N-A falling (the palindrome makes it symmetric); a real Sinhagad profile from our elevation data; (3) a tiny ॐ in the negative space of the P, visible only to those who look. The ॐ stays an easter egg, never the primary mark. |
+| Dubai and the Gulf | **Yes: the first international target.** | Mumbai is about three hours from Dubai, with many daily flights and no jet lag; the UAE has India's largest overseas community; Gulf residents travel for the monsoon (the khareef habit); Navi Mumbai's new airport sits on the Pune side of Mumbai (facts to verify with sources). New segment S11 "Gulf residents" (NRIs in the UAE first; Gulf families for the monsoon second). Product: Monsoon Weekends and a four-day "Gulf long weekend" (Thursday night to Sunday night). Two pilot weekends sold in the Gulf in 2028. Add Mumbai's connectivity to "why the Sahyadris". Model unchanged (the foreign share of 22% already covers it); upside. |
+| Sitar lessons | **Yes.** | Culture menu: **First sitar** 90 minutes with a Pune musician, ₹4,500 a guest (up to 6; the teacher brings instruments), private ₹9,000; from launch. A December Journey edition around Pune's Sawai Gandharva festival (dates to verify). A five-day raga retreat at the basecamp from October 2030. |
+| Merchandise | **Yes, small and later.** | "Anapana Goods" from 2029, made by local artisans on consignment (no stock risk): kansa bowl, therapists' oils, Warli prints by named artists, a meditation shawl, a kokum and spice box. Sold in the app and at lodges. No branded fast fashion. Not in the model (upside). |
+| Devanagari आनापान → आनापाना | **Kept आनापान** (founder agreed). | Standard Pali/Sanskrit spelling. |
+
+### Infrastructure borrowed from the founder's other startup (env vars reviewed 13 Dec 2026)
+- **Used now:** Resend (enquiry emails; key copied to Vercel as an encrypted variable, ENQUIRY_FROM uses the existing anapana.in sender), Pixabay.
+- **Reuse the pattern, not the account:** Supabase (Anapana needs its own project: guest data must stay separate under the DPDP Act), Razorpay (the merchant account belongs to the other company's legal entity and GST; Anapana gets its own after incorporation), Meta WhatsApp Cloud API (needs Anapana's own business number), Google OAuth and Analytics (users would see the other brand), Firebase, Twilio SMS.
+- **Useful soon:** Cloudflare Turnstile (spam protection on the enquiry form: add anapana.gozaika.in to the widget or make a new free widget), Upstash Redis (rate limiting).
+- **Not needed:** OpenAI key, Google Maps key, site verification, pickup secret.
+- **Risk:** service-role keys, database URLs and payment secrets of the other company sit as plain-text variables in this Claude environment; remove the ones Anapana does not use.
+
+### Shared documents on the website
+Founder choice: secret link (no password). Exported copies of the published documents live under `/x/dvy24z37ezfd/` on the website (noindex, not linked anywhere); `/x` itself shows nothing. Re-export after every document change.

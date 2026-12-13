@@ -1,9 +1,41 @@
 {
   "permissions": {
     "allow": [
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
       "Bash(git push:*)",
-      "Bash(git -c push.negotiate=true push:*)",
-      "Bash(GIT_TERMINAL_PROMPT=0 git -c push.negotiate=true push:*)"
+      "Bash(git -c:*)",
+      "Bash(GIT_TERMINAL_PROMPT=0 git:*)",
+      "Bash(npm install:*)",
+      "Bash(npm ci:*)",
+      "Bash(npm run:*)",
+      "Bash(npx astro:*)",
+      "Bash(node:*)",
+      "Bash(NODE_USE_ENV_PROXY=1 node:*)",
+      "Bash(ffmpeg:*)",
+      "Bash(python3:*)",
+      "mcp__claude-artifacts__publish_files",
+      "mcp__claude-artifacts__publish_version",
+      "mcp__claude-artifacts__edit_version",
+      "mcp__claude-artifacts__read_artifact",
+      "mcp__claude-artifacts__get_artifact",
+      "mcp__claude-artifacts__list_artifacts",
+      "mcp__claude-artifacts__list_files",
+      "mcp__claude-artifacts__read_file",
+      "mcp__claude-artifacts__describe_type",
+      "mcp__claude-artifacts__create_from_type",
+      "mcp__claude-artifacts__upload_asset",
+      "mcp__claude-artifacts__guide",
+      "mcp__Claude_Docs__batch",
+      "mcp__Claude_Docs__update",
+      "mcp__Claude_Docs__read",
+      "mcp__Claude_Docs__export",
+      "mcp__Claude_Docs__guide",
+      "mcp__Claude_Docs__query",
+      "Agent"
     ]
   }
 }

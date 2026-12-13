@@ -1,176 +1,176 @@
 {
- "style": "Editorial travel photograph on 35mm film, natural muted colour, soft light, fine grain, unposed and documentary, nothing glossy. Setting: the Sahyadri hills (Western Ghats) of Maharashtra, India: flat-topped basalt plateaus, stepped dark basalt cliffs, red laterite paths, monsoon-green grass, mist in the valleys. No text, no logos, no watermark, no famous landmarks.",
- "stills": [
-  {
-   "key": "hero-days",
-   "ratio": "16:9",
-   "prompt": "Pre-dawn on a flat-topped basalt ridge in the Western Ghats in the monsoon, a small group of six walkers with headlamps off, valley below filled with cloud, first light warming the horizon.",
-   "skip": "covered by a Wikimedia Commons photograph of the real place"
-  },
-  {
-   "key": "hero-weekends",
-   "ratio": "16:9",
-   "prompt": "Late afternoon on a grassy plateau edge in the Sahyadri hills after rain, two walkers in rain shells looking across layered stepped ridges fading into mist, warm low sun breaking through.",
-   "skip": "covered by a Wikimedia Commons photograph of the real place"
-  },
-  {
-   "key": "hero-journeys",
-   "ratio": "16:9",
-   "prompt": "Inside an ancient rock-cut Buddhist cave hall in the Deccan, carved pillars, warm light falling through the entrance, a single visitor standing small and still. Generic, not a specific identifiable cave.",
-   "skip": "covered by a Wikimedia Commons photograph of the real place"
-  },
-  {
-   "key": "hero-short-retreats",
-   "ratio": "16:9",
-   "prompt": "Early morning on the teak deck of a small low stone-and-timber lodge above a misty reservoir in the Sahyadri hills, two cotton yoga mats and a small brass lamp on the deck, a woman in her fifties seated cross-legged facing the valley, seen from behind, flat-topped basalt hills in soft mist beyond.",
-   "alt": "A woman seated on a teak deck at dawn above a misty reservoir"
-  },
-  {
-   "key": "hero-retreats",
-   "ratio": "16:9",
-   "prompt": "Dusk at a small camp of six canvas bell tents on a grassy basalt shoulder in the Western Ghats, warm lantern light glowing inside the tents, fireflies among the trees, last violet light over a flat-topped ridge, nobody in view.",
-   "alt": "Canvas tents glowing at dusk on a grassy hillside"
-  },
-  {
-   "key": "hero-teams",
-   "ratio": "16:9",
-   "prompt": "Seen from behind and a little above: eight colleagues aged 30 to 55, Indian and European, in ordinary outdoor clothes and small daypacks, walking in a loose single-file line along a narrow red laterite path through tall green grass at the edge of a plateau, clear winter morning light, small in the frame, wide valley and layered flat-topped hills beyond, the ground green and grassy, not black rock.",
-   "alt": "A group walking single file along a plateau edge in winter light"
-  },
-  {
-   "key": "hero-schools",
-   "ratio": "16:9",
-   "prompt": "Teenage students in helmets and harnesses at the foot of a dark basalt crag watching an instructor tie a climbing knot, seen from behind and the side, faces not visible, green grass after the monsoon.",
-   "alt": "Students in helmets watching an instructor at the foot of a basalt crag"
-  },
-  {
-   "key": "pillar-out",
-   "ratio": "4:5",
-   "prompt": "A climber with rope and helmet high on a dark basalt pinnacle in the Western Ghats, small in the frame, a sea of cloud filling the valley below, early morning light.",
-   "alt": "A climber on a basalt pinnacle above the clouds"
-  },
-  {
-   "key": "pillar-in",
-   "ratio": "4:5",
-   "prompt": "A man in his sixties seated in meditation on a flat basalt ledge at dusk, seen from behind, a handwoven cotton shawl around his shoulders, layered ridges and a violet sky beyond.",
-   "alt": "A man meditating on a basalt ledge at dusk, seen from behind"
-  },
-  {
-   "key": "pillar-one",
-   "ratio": "4:5",
-   "prompt": "Close view of a woman’s hands patting out a jowar bhakri flatbread on a wooden board in a village kitchen in Maharashtra, brass and clay vessels, a small wood fire, warm window light, flour on the board.",
-   "alt": "Hands patting out a jowar bhakri in a village kitchen"
-  },
-  {
-   "key": "line-days",
-   "ratio": "4:3",
-   "prompt": "A waterfall pouring off a basalt cliff in the monsoon, a footpath through bright green grass in the foreground, low cloud.",
-   "skip": "covered by a Wikimedia Commons photograph of the real place"
-  },
-  {
-   "key": "line-weekends",
-   "ratio": "4:3",
-   "prompt": "Two kayaks on a still reservoir at sunrise in the Sahyadri hills, mist on the water, forested slopes.",
-   "skip": "covered by a Wikimedia Commons photograph of the real place"
-  },
-  {
-   "key": "line-journeys",
-   "ratio": "4:3",
-   "prompt": "A winding ghat road through the Western Ghats seen from above, a few cyclists, monsoon green, clouds pouring over the escarpment.",
-   "skip": "covered by a Wikimedia Commons photograph of the real place"
-  },
-  {
-   "key": "line-short-retreats",
-   "ratio": "4:3",
-   "prompt": "An Ayurvedic treatment room with lime-washed terracotta walls, a plain carved wooden massage table, warm sesame oil in a brass bowl, folded cotton towels, soft daylight from a window looking onto green hills, nobody present.",
-   "alt": "An empty Ayurvedic treatment room with oil in a brass bowl"
-  },
-  {
-   "key": "line-retreats",
-   "ratio": "4:3",
-   "prompt": "A large quiet meditation hall in the Indian hills seen from the back of the room: lime-plastered walls, a warm teak floor, three tall simple rectangular windows open to a misty forested valley, twelve small round meditation cushions with folded cotton shawls set out in neat rows on the floor, nobody present, soft morning light, minimal and calm.",
-   "alt": "An empty meditation hall with windows onto a misty valley"
-  },
-  {
-   "key": "line-teams",
-   "ratio": "4:3",
-   "prompt": "A circle of eight people aged 30 to 60, Indian and international, sitting on the grass of a basalt plateau in late afternoon, talking, a few notebooks, relaxed, wide view of the hills.",
-   "alt": "A group sitting in a circle on a grassy plateau"
-  },
-  {
-   "key": "line-schools",
-   "ratio": "4:3",
-   "prompt": "A group of school students with small backpacks learning to read a map with an outdoor instructor on a laterite path, monsoon-green hills behind, documentary, faces small and not prominent.",
-   "alt": "Students reading a map with an instructor on a hill path"
-  },
-  {
-   "key": "seva-village",
-   "ratio": "16:11",
-   "prompt": "Villagers transplanting rice seedlings in small flooded paddy fields with low earth bunds on a gentle valley floor in July, in the hills of Maharashtra, figures bent over at middle distance, a few mango trees, low monsoon cloud on flat-topped hills behind, documentary and dignified, no steep terraces.",
-   "alt": "Villagers planting rice in flooded terraces under monsoon cloud"
-  },
-  {
-   "key": "place-sea",
-   "ratio": "5:4",
-   "prompt": "A Maratha-era sea fort on a rocky island off the Konkan coast at golden hour, calm sea, a small fishing boat, generic, not a specific fort.",
-   "skip": "covered by a Wikimedia Commons photograph of the real place"
-  },
-  {
-   "key": "practice-mist",
-   "ratio": "4:5",
-   "prompt": "Morning mist rising from a forested valley below stepped dark basalt cliffs in the Western Ghats, a single bird in flight, a very quiet composition with much empty space.",
-   "alt": "Morning mist rising below basalt cliffs"
-  },
-  {
-   "key": "seva-band",
-   "ratio": "21:9",
-   "prompt": "A small village school in the Sahyadri hills at the end of the monsoon: a whitewashed single-storey building with a tin roof, a young neem tree, a few children far away and small in the frame, soft overcast light.",
-   "alt": "A whitewashed village school under a neem tree"
-  },
-  {
-   "key": "about-ridge",
-   "ratio": "3:2",
-   "prompt": "A lone walker seen from behind on a grassy ridge path at dawn, soft green grass and a red earth path, layered flat-topped ridges fading into blue mist, warm brass light along the horizon, wide and quiet.",
-   "alt": "A lone walker on a ridge at dawn"
-  }
- ],
- "clips": [
-  {
-   "key": "clip-hero",
-   "seconds": 8,
-   "ratio": "16:9",
-   "prompt": "Slow aerial drift over flat-topped basalt ridges of the Western Ghats at dawn, cloud filling the valleys, warm light on the ridge tops, gentle and steady, no fast moves."
-  },
-  {
-   "key": "clip-monsoon",
-   "seconds": 6,
-   "ratio": "16:9",
-   "prompt": "Monsoon rain sweeping across a green plateau in the Sahyadri hills, a waterfall in the distance, low cloud moving, static camera."
-  },
-  {
-   "key": "clip-breath",
-   "seconds": 8,
-   "ratio": "9:16",
-   "prompt": "Close view of a brass oil lamp flame in a dark room, flickering softly, slow breath-like rhythm, static camera."
-  },
-  {
-   "key": "clip-kayak",
-   "seconds": 6,
-   "ratio": "16:9",
-   "prompt": "A kayak paddle dipping into a mist-covered reservoir at sunrise, slow motion ripples, quiet."
-  },
-  {
-   "key": "clip-fireflies",
-   "seconds": 6,
-   "ratio": "16:9",
-   "prompt": "Fireflies blinking among trees on a Western Ghats hillside at night before the monsoon, long exposure feel, static camera."
-  },
-  {
-   "key": "clip-kitchen",
-   "seconds": 6,
-   "ratio": "16:9",
-   "prompt": "Steam rising from a pot of dal on a wood fire in a village kitchen, brass vessels, warm light, static camera."
-  }
- ],
- "note": "Generated images are labelled AI-generated on the site. They show people, practice, treatments, camps, light and food; never real forts or named places as fact (Commons photographs cover those)."
+  "style": "Editorial travel photograph on 35mm film, natural muted colour, soft light, fine grain, unposed and documentary, nothing glossy. Setting: the Sahyadri hills (Western Ghats) of Maharashtra, India: flat-topped basalt plateaus, stepped dark basalt cliffs, red laterite paths, monsoon-green grass, mist in the valleys. No text, no logos, no watermark, no famous landmarks.",
+  "stills": [
+    {
+      "key": "hero-days",
+      "ratio": "16:9",
+      "prompt": "Pre-dawn on a flat-topped basalt ridge in the Western Ghats in the monsoon, a small group of six walkers with headlamps off, valley below filled with cloud, first light warming the horizon.",
+      "skip": "covered by a Wikimedia Commons photograph of the real place"
+    },
+    {
+      "key": "hero-weekends",
+      "ratio": "16:9",
+      "prompt": "Late afternoon on a grassy plateau edge in the Sahyadri hills after rain, two walkers in rain shells looking across layered stepped ridges fading into mist, warm low sun breaking through.",
+      "skip": "covered by a Wikimedia Commons photograph of the real place"
+    },
+    {
+      "key": "hero-journeys",
+      "ratio": "16:9",
+      "prompt": "Inside an ancient rock-cut Buddhist cave hall in the Deccan, carved pillars, warm light falling through the entrance, a single visitor standing small and still. Generic, not a specific identifiable cave.",
+      "skip": "covered by a Wikimedia Commons photograph of the real place"
+    },
+    {
+      "key": "hero-short-retreats",
+      "ratio": "16:9",
+      "prompt": "Early morning on the teak deck of a small low stone-and-timber lodge above a misty reservoir in the Sahyadri hills, two cotton yoga mats and a small brass lamp on the deck, a woman in her fifties seated cross-legged facing the valley, seen from behind, flat-topped basalt hills in soft mist beyond.",
+      "alt": "A woman seated on a teak deck at dawn above a misty reservoir"
+    },
+    {
+      "key": "hero-retreats",
+      "ratio": "16:9",
+      "prompt": "Dusk at a small camp of six canvas bell tents on a grassy basalt shoulder in the Western Ghats, warm lantern light glowing inside the tents, fireflies among the trees, last violet light over a flat-topped ridge, nobody in view.",
+      "alt": "Canvas tents glowing at dusk on a grassy hillside"
+    },
+    {
+      "key": "hero-teams",
+      "ratio": "16:9",
+      "prompt": "Seen from behind and a little above: eight colleagues aged 30 to 55, Indian and European, in ordinary outdoor clothes and small daypacks, walking in a loose single-file line along a narrow red laterite path through tall green grass at the edge of a plateau, clear winter morning light, small in the frame, wide valley and layered flat-topped hills beyond, the ground green and grassy, not black rock.",
+      "alt": "A group walking single file along a plateau edge in winter light"
+    },
+    {
+      "key": "hero-schools",
+      "ratio": "16:9",
+      "prompt": "Teenage students in helmets and harnesses at the foot of a dark basalt crag watching an instructor tie a climbing knot, seen from behind and the side, faces not visible, green grass after the monsoon.",
+      "alt": "Students in helmets watching an instructor at the foot of a basalt crag"
+    },
+    {
+      "key": "pillar-out",
+      "ratio": "4:5",
+      "prompt": "A climber with rope and helmet high on a dark basalt pinnacle in the Western Ghats, small in the frame, a sea of cloud filling the valley below, early morning light.",
+      "alt": "A climber on a basalt pinnacle above the clouds"
+    },
+    {
+      "key": "pillar-in",
+      "ratio": "4:5",
+      "prompt": "A man in his sixties seated in meditation on a flat basalt ledge at dusk, seen from behind, a handwoven cotton shawl around his shoulders, layered ridges and a violet sky beyond.",
+      "alt": "A man meditating on a basalt ledge at dusk, seen from behind"
+    },
+    {
+      "key": "pillar-one",
+      "ratio": "4:5",
+      "prompt": "Close view of a woman’s hands patting out a jowar bhakri flatbread on a wooden board in a village kitchen in Maharashtra, brass and clay vessels, a small wood fire, warm window light, flour on the board.",
+      "alt": "Hands patting out a jowar bhakri in a village kitchen"
+    },
+    {
+      "key": "line-days",
+      "ratio": "4:3",
+      "prompt": "A waterfall pouring off a basalt cliff in the monsoon, a footpath through bright green grass in the foreground, low cloud.",
+      "skip": "covered by a Wikimedia Commons photograph of the real place"
+    },
+    {
+      "key": "line-weekends",
+      "ratio": "4:3",
+      "prompt": "Two kayaks on a still reservoir at sunrise in the Sahyadri hills, mist on the water, forested slopes.",
+      "skip": "covered by a Wikimedia Commons photograph of the real place"
+    },
+    {
+      "key": "line-journeys",
+      "ratio": "4:3",
+      "prompt": "A winding ghat road through the Western Ghats seen from above, a few cyclists, monsoon green, clouds pouring over the escarpment.",
+      "skip": "covered by a Wikimedia Commons photograph of the real place"
+    },
+    {
+      "key": "line-short-retreats",
+      "ratio": "4:3",
+      "prompt": "An Ayurvedic treatment room with lime-washed terracotta walls, a plain carved wooden massage table, warm sesame oil in a brass bowl, folded cotton towels, soft daylight from a window looking onto green hills, nobody present.",
+      "alt": "An empty Ayurvedic treatment room with oil in a brass bowl"
+    },
+    {
+      "key": "line-retreats",
+      "ratio": "4:3",
+      "prompt": "A large quiet meditation hall in the Indian hills seen from the back of the room: lime-plastered walls, a warm teak floor, three tall simple rectangular windows open to a misty forested valley, twelve small round meditation cushions with folded cotton shawls set out in neat rows on the floor, nobody present, soft morning light, minimal and calm.",
+      "alt": "An empty meditation hall with windows onto a misty valley"
+    },
+    {
+      "key": "line-teams",
+      "ratio": "4:3",
+      "prompt": "A circle of eight people aged 30 to 60, Indian and international, sitting on the grass of a basalt plateau in late afternoon, talking, a few notebooks, relaxed, wide view of the hills.",
+      "alt": "A group sitting in a circle on a grassy plateau"
+    },
+    {
+      "key": "line-schools",
+      "ratio": "4:3",
+      "prompt": "A group of school students with small backpacks learning to read a map with an outdoor instructor on a laterite path, monsoon-green hills behind, documentary, faces small and not prominent.",
+      "alt": "Students reading a map with an instructor on a hill path"
+    },
+    {
+      "key": "seva-village",
+      "ratio": "16:11",
+      "prompt": "Villagers transplanting rice seedlings in small flooded paddy fields with low earth bunds on a gentle valley floor in July, in the hills of Maharashtra, figures bent over at middle distance, a few mango trees, low monsoon cloud on flat-topped hills behind, documentary and dignified, no steep terraces.",
+      "alt": "Villagers planting rice in flooded terraces under monsoon cloud"
+    },
+    {
+      "key": "place-sea",
+      "ratio": "5:4",
+      "prompt": "A Maratha-era sea fort on a rocky island off the Konkan coast at golden hour, calm sea, a small fishing boat, generic, not a specific fort.",
+      "skip": "covered by a Wikimedia Commons photograph of the real place"
+    },
+    {
+      "key": "practice-mist",
+      "ratio": "4:5",
+      "prompt": "Morning mist rising from a forested valley below stepped dark basalt cliffs in the Western Ghats, a single bird in flight, a very quiet composition with much empty space.",
+      "alt": "Morning mist rising below basalt cliffs"
+    },
+    {
+      "key": "seva-band",
+      "ratio": "21:9",
+      "prompt": "A quiet village lane in the Sahyadri hills at the end of the monsoon: a freshly whitewashed single-storey village library with a blue wooden door and tiled roof, a stone water well, an old mango tree, a bicycle leaning on the wall, no people, flat-topped basalt hills in soft mist behind, calm overcast light, well kept and dignified.",
+      "alt": "A whitewashed village library on a quiet lane under a mango tree"
+    },
+    {
+      "key": "about-ridge",
+      "ratio": "3:2",
+      "prompt": "A lone walker seen from behind on a grassy ridge path at dawn, soft green grass and a red earth path, layered flat-topped ridges fading into blue mist, warm brass light along the horizon, wide and quiet.",
+      "alt": "A lone walker on a ridge at dawn"
+    }
+  ],
+  "clips": [
+    {
+      "key": "clip-hero",
+      "seconds": 8,
+      "ratio": "16:9",
+      "prompt": "Slow aerial drift over flat-topped basalt ridges of the Western Ghats at dawn, cloud filling the valleys, warm light on the ridge tops, gentle and steady, no fast moves."
+    },
+    {
+      "key": "clip-monsoon",
+      "seconds": 6,
+      "ratio": "16:9",
+      "prompt": "Monsoon rain sweeping across a green plateau in the Sahyadri hills, a waterfall in the distance, low cloud moving, static camera."
+    },
+    {
+      "key": "clip-breath",
+      "seconds": 8,
+      "ratio": "9:16",
+      "prompt": "Close view of a brass oil lamp flame in a dark room, flickering softly, slow breath-like rhythm, static camera."
+    },
+    {
+      "key": "clip-kayak",
+      "seconds": 6,
+      "ratio": "16:9",
+      "prompt": "A kayak paddle dipping into a mist-covered reservoir at sunrise, slow motion ripples, quiet."
+    },
+    {
+      "key": "clip-fireflies",
+      "seconds": 6,
+      "ratio": "16:9",
+      "prompt": "Fireflies blinking among trees on a Western Ghats hillside at night before the monsoon, long exposure feel, static camera."
+    },
+    {
+      "key": "clip-kitchen",
+      "seconds": 6,
+      "ratio": "16:9",
+      "prompt": "Steam rising from a pot of dal on a wood fire in a village kitchen, brass vessels, warm light, static camera."
+    }
+  ],
+  "note": "Generated images are labelled AI-generated on the site. They show people, practice, treatments, camps, light and food; never real forts or named places as fact (Commons photographs cover those)."
 }

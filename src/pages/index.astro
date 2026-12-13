@@ -363,7 +363,9 @@ const arts = ['mist', 'ridge', 'cave', 'dawn', 'night', 'water', 'rock'];
   @media (max-width: 1000px) { .mk-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
   .seva-band { position: relative; min-height: 100vh; display: flex; align-items: center; overflow: hidden; }
-  .seva-band :global(.sb-art) { position: absolute; inset: 0; border-radius: 0; }
+  .seva-band :global(.sb-art) { position: absolute; inset: 0; border-radius: 0; -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 22%, #000 78%, transparent 100%); mask-image: linear-gradient(180deg, transparent 0%, #000 22%, #000 78%, transparent 100%); }
+  .seva-band::after { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; background: linear-gradient(90deg, rgba(15,19,21,.78) 0%, rgba(15,19,21,.45) 45%, rgba(15,19,21,0) 75%); }
+  @media (max-width: 700px) { .seva-band::after { background: linear-gradient(180deg, rgba(15,19,21,.2) 0%, rgba(15,19,21,.7) 40%, rgba(15,19,21,.7) 75%, rgba(15,19,21,.2) 100%); } }
   .sb-in { position: relative; z-index: 3; padding-top: 120px; padding-bottom: 120px; }
   .sb-in h2 { margin: 18px 0 40px; }
   .sb-list { list-style: none; padding: 0; margin: 0 0 36px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; max-width: 1000px; }
@@ -417,6 +419,7 @@ const arts = ['mist', 'ridge', 'cave', 'dawn', 'night', 'water', 'rock'];
   addEventListener('scroll', drive, { passive: true });
   if (!reduce) {
     gsap.to('.hero-in', { yPercent: -18, opacity: 0.2, ease: 'none', scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true } });
-    gsap.fromTo('#wheel-rot', { rotation: -30 }, { rotation: 30, svgOrigin: '260 260', ease: 'none', scrollTrigger: { trigger: '.seasons', start: 'top bottom', end: 'bottom top', scrub: true } });
+    gsap.set('#wheel-rot', { svgOrigin: '260 260' });
+    gsap.fromTo('#wheel-rot', { rotation: -30 }, { rotation: 30, ease: 'none', scrollTrigger: { trigger: '.seasons', start: 'top bottom', end: 'bottom top', scrub: true } });
   }
 </script>
