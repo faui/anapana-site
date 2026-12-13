@@ -9,7 +9,8 @@
 // Step 2, look at the sheets and list the chosen items in media/pixabay/picks.json:
 //   { "pillar-in": { "id": 12345, "type": "photo", "alt": "..." },
 //     "hero-retreats": { "id": 67890, "type": "video", "alt": "..." } }
-//   (key = the image slot used by the site)
+//   (key = the image slot used by the site; optional "focus" = CSS object-position, and for videos
+//   "start"/"dur" in seconds to choose the loop, "maxWidth", "crf", "hflip": true, "grade": an ffmpeg filter such as eq=gamma=0.85)
 // Step 3, fetch and convert:  node scripts/fetch-pixabay.mjs fetch [--force]
 //   Photos -> public/photos/<slot>-{960,1920}.{avif,webp}, recorded in src/data/photos.json
 //   Videos -> public/media/<slot>.{mp4,webm} + poster, recorded in src/data/media.json
@@ -141,13 +142,13 @@ async function cmdFetch() {
       const F = 1;
       const start = pick.start ?? Math.max(0, Math.min(2, c.duration - 9));
       const dur = Math.min(10, Math.max(6, pick.dur ?? Math.min(10, c.duration - start - F)));
-      const vf = `trim=0:${dur + F},setpts=PTS-STARTPTS,scale='min(${pick.maxWidth || 1280},iw)':-2,fps=25,split[a][b];`
+      const vf = `trim=0:${dur + F},setpts=PTS-STARTPTS,scale='min(${pick.maxWidth || 1280},iw)':-2,fps=25${pick.hflip ? ',hflip' : ''}${pick.grade ? ',' + pick.grade : ''},split[a][b];`
         + `[a]trim=${F}:${dur + F},setpts=PTS-STARTPTS[m];[b]trim=0:${F},setpts=PTS-STARTPTS[h];`
         + `[m][h]xfade=transition=fade:duration=${F}:offset=${dur - F},format=yuv420p`;
       const base = path.join(mediaDir, slot);
       const input = ['-y', '-ss', String(start), '-t', String(dur + F + 0.5), '-i', raw, '-an', '-filter_complex', vf];
       execFileSync(FFMPEG, [...input, '-c:v', 'libx264', '-preset', 'slow', '-crf', String(pick.crf || 27), '-profile:v', 'high', '-movflags', '+faststart', base + '.mp4'], { stdio: 'ignore' });
-      try { execFileSync(FFMPEG, [...input, '-c:v', 'libvpx-vp9', '-crf', '38', '-b:v', '0', '-row-mt', '1', base + '.webm'], { stdio: 'ignore' }); } catch { console.warn('  webm encode failed; mp4 only'); }
+      try { execFileSync(FFMPEG, [...input, '-c:v', 'libvpx-vp9', '-crf', String((pick.crf || 27) + 11), '-b:v', '0', '-row-mt', '1', base + '.webm'], { stdio: 'ignore' }); } catch { console.warn('  webm encode failed; mp4 only'); }
       // Poster = first frame of the loop, so the switch from still to motion is seamless.
       execFileSync(FFMPEG, ['-y', '-i', base + '.mp4', '-frames:v', '1', base + '-poster.png'], { stdio: 'ignore' });
       await sharp(base + '-poster.png').webp({ quality: 72 }).toFile(base + '-poster.webp');
@@ -156,7 +157,7 @@ async function cmdFetch() {
       await fs.unlink(base + '-poster.png'); await fs.unlink(raw);
       for (const ext of ['avif', 'webp', 'jpg']) await fs.unlink(path.join(mediaDir, `${slot}.${ext}`)).catch(() => {}); // the AI still it replaces
       const webm = await fs.access(base + '.webm').then(() => true, () => false);
-      media[slot] = { video: `/media/${slot}.mp4`, ...(webm ? { webm: `/media/${slot}.webm` } : {}), poster: `/media/${slot}-poster.webp`, w: pm.width, h: pm.height, alt: pick.alt || '', ai: false, pixabay: c.id, ...credit, lqip: `data:image/jpeg;base64,${lqip.toString('base64')}` };
+      media[slot] = { video: `/media/${slot}.mp4`, ...(webm ? { webm: `/media/${slot}.webm` } : {}), poster: `/media/${slot}-poster.webp`, w: pm.width, h: pm.height, alt: pick.alt || '', focus: pick.focus || 'center', ai: false, pixabay: c.id, ...credit, lqip: `data:image/jpeg;base64,${lqip.toString('base64')}` };
       console.log(`${slot}: video ${c.id} by ${c.author} (${dur} s)`);
     }
     await fs.writeFile(photosPath, JSON.stringify(photos, null, 1));

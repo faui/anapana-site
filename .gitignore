@@ -10,3 +10,8 @@ media/generated/
 # Pixabay working files (contact sheets, raw search results)
 media/pixabay/sheet-*.jpg
 media/pixabay/candidates.json
+
+# Pixabay search output (contact sheets and candidate list; regenerate with fetch-pixabay.mjs search)
+media/pixabay/sheet-*.jpg
+media/pixabay/candidates.json
+media/pixabay/_*.mp4

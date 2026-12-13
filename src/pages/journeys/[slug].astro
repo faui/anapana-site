@@ -114,10 +114,13 @@ import { credit } from '../../data/photo';
 <style>
   .ph { position: relative; min-height: 100svh; display: flex; align-items: flex-end; overflow: hidden; }
   .ph :global(.ph-art) { position: absolute; inset: 0; border-radius: 0; }
-  @media (max-width: 700px) { .ph-shade { background: linear-gradient(180deg, rgba(15,19,21,.5), rgba(15,19,21,.1) 25%, rgba(15,19,21,.7) 48%, rgba(15,19,21,.94)); } }
   .ph-credit { position: absolute; right: 12px; bottom: 10px; z-index: 4; font: 400 10px/1.3 var(--ui); color: rgba(238,241,236,.8); background: rgba(15,19,21,.5); padding: 3px 6px; border-radius: 2px; text-decoration: none; max-width: calc(100% - 24px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .ph-credit:hover, .ph-credit:focus-visible { color: var(--chuna); }
   .ph-shade { position: absolute; inset: 0; z-index: 2; background: linear-gradient(180deg, rgba(15,19,21,.5), rgba(15,19,21,0) 30%, rgba(15,19,21,.15) 55%, rgba(15,19,21,.92)); }
+  /* a video loop moves under the text: add a soft left-hand shade on wide screens */
+  @media (min-width: 701px) { .ph:has(.is-video) .ph-shade { background: linear-gradient(90deg, rgba(15,19,21,.5), rgba(15,19,21,0) 62%), linear-gradient(180deg, rgba(15,19,21,.5), rgba(15,19,21,0) 30%, rgba(15,19,21,.15) 55%, rgba(15,19,21,.92)); } }
+  /* after the base rule, so it wins on phones */
+  @media (max-width: 700px) { .ph-shade { background: linear-gradient(180deg, rgba(15,19,21,.5), rgba(15,19,21,.1) 25%, rgba(15,19,21,.7) 48%, rgba(15,19,21,.94)); } }
   .ph-in { position: relative; z-index: 3; padding-bottom: clamp(40px, 8vh, 90px); padding-top: 140px; }
   .ph h1 { margin: 18px 0 22px; }
   .ph-meta { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: flex-end; margin-top: 32px; }

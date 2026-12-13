@@ -1,0 +1,9 @@
+{
+  "head-practice": {"id": 105828, "type": "video", "start": 4, "dur": 8, "focus": "86% 50%", "alt": "A single oil-lamp flame moving in the dark", "maxWidth": 1920, "crf": 24, "hflip": true},
+  "hero-retreats": {"id": 148594, "type": "video", "start": 6, "dur": 8, "focus": "38% 50%", "alt": "Tea poured from a kettle beside a campfire at dusk, by the water", "maxWidth": 1920, "crf": 25},
+  "hero-short-retreats": {"id": 177223, "type": "video", "start": 1, "dur": 9, "alt": "Mist lifting off a still lake at sunrise", "maxWidth": 1920, "crf": 24, "grade": "eq=gamma=0.82:saturation=1.05"},
+  "head-about": {"id": 369302, "type": "video", "start": 2, "dur": 10, "alt": "Monsoon mist drifting over a forested hill", "grade": "eq=contrast=1.08:gamma=0.9"},
+  "head-seva": {"id": 152265, "type": "video", "start": 2, "dur": 9, "alt": "Monsoon rain falling through bamboo leaves", "crf": 30},
+  "pillar-out": {"id": 1867087, "type": "photo", "focus": "38% 50%", "alt": "A climber's chalked hands beside the rope, against dark rock"},
+  "line-short-retreats": {"id": 3949746, "type": "photo", "focus": "45% 50%", "alt": "Warm oil poured in a thin stream during an oil treatment"}
+}

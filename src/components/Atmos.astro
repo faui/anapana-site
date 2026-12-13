@@ -22,8 +22,8 @@ const pic = (base: string, ext: string) => `${base}-960.${ext} 960w, ${base}-192
     </picture>
   ) : m && m.video ? (
     <>
-      <picture><img src={m.poster} alt={alt || m.alt || ''} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" width={m.w || 1280} height={m.h || 720} style={m.lqip ? `background-image: url(${m.lqip}); background-size: cover;` : undefined} /></picture>
-      <video class="loop" muted loop playsinline disablepictureinpicture preload="none" aria-hidden="true" tabindex="-1">{m.webm && <source src={m.webm} type="video/webm" />}<source src={m.video} type="video/mp4" /></video>
+      <picture><img src={m.poster} alt={alt || m.alt || ''} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" width={m.w || 1280} height={m.h || 720} style={`object-position: ${m.focus || 'center'};${m.lqip ? ` background-image: url(${m.lqip}); background-size: cover;` : ''}`} /></picture>
+      <video class="loop" style={`object-position: ${m.focus || 'center'}`} muted loop playsinline disablepictureinpicture preload="none" aria-hidden="true" tabindex="-1">{m.webm && <source src={m.webm} type="video/webm" />}<source src={m.video} type="video/mp4" /></video>
     </>
   ) : m ? (
     <picture>

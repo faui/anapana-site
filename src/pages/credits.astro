@@ -36,7 +36,7 @@ const name = (t: string) => t.replace(/^File:/, '').replace(/\.[a-z]+$/i, '');
           <h2 class="ai-h">Video</h2>
           <ul class="cr">
             {clips.map(([k, m]) => (
-              <li><img src={m.poster} alt="" loading="lazy" decoding="async" width="240" height="160" /><div><p class="cr-t">{m.alt || k}</p><p class="small">By {m.author} · <a href={m.licenceUrl} target="_blank" rel="noopener">{m.licence}</a> · <a href={m.source} target="_blank" rel="noopener">Source</a></p></div></li>
+              <li><img src={m.poster} alt="" loading="lazy" decoding="async" width="240" height="160" /><div><p class="cr-t">{m.alt || k}</p><p class="small muted">Video loop{m.pixabay ? ` · Pixabay ${m.pixabay}` : ''} · {m.provider || 'Pixabay'}</p><p class="small">By {m.author} · <a href={m.licenceUrl} target="_blank" rel="noopener">{m.licence}</a> · <a href={m.source} target="_blank" rel="noopener">Source</a></p></div></li>
             ))}
           </ul>
         </>
