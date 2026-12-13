@@ -12,7 +12,7 @@
 Names evaluated (score /10 = meaning fit, wordplay, sound abroad, distinctiveness, comfort for non-Hindus):
 | Name | Meaning | For | Against | Verdict |
 |---|---|---|---|---|
-| Anapana आनापान | in-and-out breath | palindrome = "get out to get in"; breath is universal; Igatpuri link; no travel brand found in search | meditation purists may dislike commercial use; near-sound of Annapurna; meditation pages dominate search | **Pick (placeholder)** |
+| Anapana आनापान | in-and-out breath | palindrome = "go out to go in"; breath is universal; Igatpuri link; no travel brand found in search | meditation purists may dislike commercial use; near-sound of Annapurna; meditation pages dominate search | **Pick (placeholder)** |
 | Dahara दहर | "the small space" in the heart that is as vast as the space outside (Chandogya Upanishad 8.1) | most exact Advaita fit; soft sound; rhymes with Sahara; "aha" hidden inside | one letter-shuffle from Dharana at Shillim, a wellness resort in the same hills | Runner-up → used for the silent hall |
 | Antar अंतर | both "distance" and "within"; sounds like "enter" | every Hindi/Marathi/Telugu speaker gets it instantly | Antara Cruises (luxury Indian travel, name from "antar") and Antara senior living | Third |
 | Vihara विहार | outing/excursion in Hindi, Marathi, Telugu; also a monastic retreat (the Sahyadri rock-cut viharas); brahmavihāra = goodwill to all | hits all three ideas | generic, crowded, reads as a Buddhist temple abroad | Used for the basecamp |
@@ -27,8 +27,8 @@ Three pillars = the whole person: **OUT** (body: trails, ridges, water, bikes) �
 In the catalogue (v2): OUT = the trails of every Day, Weekend and Journey, and six Rock classes · IN = 4 to 30 hours of guided practice, from a Day to a Retreat · ONE = the treatments, the hosts and the land in its six seasons.
 
 ## Taglines
-- Primary: **Go out. Go in.**
-- Hindi: बाहर निकलो। भीतर उतरो।  · Marathi: बाहेर पडा. आत उतरा.  · Telugu: బయటికి వెళ్ళు. లోపలికి రా.  (all three need a native-speaker polish)
+- Primary: **Go out to go in.** (13 Dec 2026; was "Go out. Go in."). Going out is the means of going in, so the "to" stays. As a display headline, two lines: "Go out / to go *in.*" (italic on "in." only). Not "Get out to go in": "get out" reads as a dismissal in Indian English.
+- Hindi: बाहर निकलो। भीतर उतरो।  · Marathi: बाहेर पडा. आत उतरा.  · Telugu: బయటికి వెళ్ళు. లోపలికి రా.  (these render the old two-part line; all three need a native speaker, who should say whether to recast them with "to")
 - Secondary: "The long way in." · "Wander far. Arrive within." · "Two hours from the city. A long way from it." (Mumbai–Pune ads)
 - Philosophy line: "As vast as the space outside, so vast is the space within." — after Chandogya Upanishad 8.1.3 (यावान्वा अयमाकाशस्तावानेषोऽन्तर्हृदय आकाशः)
 - Closing blessing on every itinerary, email and last evening: सर्वे भवन्तु सुखिनः — "May all be well."
@@ -62,19 +62,27 @@ In the catalogue (v2): OUT = the trails of every Day, Weekend and Journey, and s
 Ratio: ~60% ground (basalt or mist), 25% green, 10% chuna, 5% brass; karvi under 1%. No saffron-as-brand, no purple-blue gradients.
 
 ## Type (all Google Fonts, open licence)
-- **Fraunces** — display, Latin. Weight 300–400, large optical size, soft terminals (font-variation-settings "SOFT" 100, "opsz" 144). Italic for the one emphasised word. Wordmark: ANAPANA in Fraunces 300 caps, letter-spacing 0.32em.
+- **Fraunces** — display, Latin. Weight 300–400, large optical size, soft terminals (font-variation-settings "SOFT" 100, "opsz" 144). Italic for the one emphasised word. Wordmark letters: ANAPANA in Fraunces 300 caps, letter-spacing 0.32em (now drawn as paths inside the One breath wordmark; see Mark).
 - **Anek Latin / Anek Devanagari / Anek Telugu** (Ek Type, Mumbai) — interface and body in three scripts from one design. 400 body, 500–600 labels; labels in caps with 0.14em spacing; tabular numbers for km, metres, ₹.
 - **Tiro Devanagari Sanskrit** (plus Tiro Devanagari Marathi / Hindi for regional copy, **Tiro Telugu**) — display and quotations in Indian scripts; correct Sanskrit conjuncts; Marathi letterforms for ल and श.
 - Scale (px): 72 · 48 · 32 · 22 · 17 (body, line 1.6) · 14 · 12 label.
 - Fallbacks: Fraunces → Georgia, serif; Anek → system-ui, sans-serif; Tiro → "Noto Serif Devanagari", serif.
 
 ## Mark
-"The breath mark": two open arcs around a still point — the outer arc is the out-breath (going out), the inner arc the return, the dot the stillness between. It also reads as contour lines round a summit. Always thin line (1.5–2px at 48px), never filled. Placeholder to brief a designer.
+Two marks, two jobs (decided 13 Dec 2026, `planning/update-v3.md` section 16).
+- **The symbol** ("the breath mark"): two open arcs around a still point — the outer arc is the out-breath (going out), the inner arc the return, the dot the stillness between. It also reads as contour lines round a summit. Always thin line (1.5–2px at 48px), never filled. It is the icon: favicon, app icon, footer, stamp.
+- **The wordmark ("One breath")**: wherever the name is spelled as a logo. One breath line over ANAPANA: it climbs, holds on the summit and comes down; the pause on the summit is a still point set over the P, the axis of the palindrome. Website nav: symbol + wordmark. Single colour (currentColor); never outlined, filled in or recoloured in parts.
+- **Even letters.** The letters sit on one baseline at one height. The mountain wordmark's rising letters are not borrowed: the breath line already draws the climb, the summit and the descent, and at nav size (about 110 px wide) uneven letters read as poor kerning. The mountain wordmark stays an exploration for one-off art (a basecamp sign, a print, merchandise).
+- **Two cuts.** Fine cut at 200 px wide and above: line 1.6 units, dot radius 2.72. "Nav" cut below about 200 px: line 4.6 units, dot radius 5.4, pause widened (the summit line stops at x −13.5 and restarts at x 14.74) so the dot never touches the line. The fine line drops below 1 px at nav size. Sources: `src/components/Wordmark.astro` (both cuts), `planning/sources/marks/05-one-breath-lockup.svg` (fine).
+- Both are placeholders to brief a designer.
 
 ## Visual direction
 - Photography: real light, wide land, small human figure; monsoon mist, black basalt, wet green, brass lamps, hands and food. Hosts and guides shown by name as experts. Never: over-saturated drone shots, yoga-pose-on-a-cliff clichés, poverty as backdrop, "mystical India".
 - Graphic language: contour lines / breath rings; mirror symmetry (the palindrome); one horizon line; a lot of empty space.
-- Motion: breath-paced. One cycle = 4s out, 6s back; slow ease; nothing bounces or flashes. Honour reduced-motion.
+- Motion: breath-paced. **One breath = in 4 s, still 2 s, out 6 s** (12 s, 5 breaths a minute), used by every breathing animation on the site and in the app; slow ease; nothing bounces or flashes. Why: slow breathing near 6 a minute has the best evidence for calm (Steffen et al. 2017); a 4 : 6 in-to-out ratio beat box and 4-7-8 breathing (PubMed 39864026); the longer exhale is convention, not proven; the 2 s pause makes "stillness" readable without a strained hold. Anapana observes the natural breath, so the copy says "Breathe with it, or just watch".
+  - Home breathing guide: "in" (the ring opens), "stillness" (the word curved over the ring, a dot inside), "out" (the ring closes). It is a button: tap to pause (WCAG 2.2.2: motion over 5 s beside other content needs a pause). It rests off screen and in background tabs. With reduced motion it shows still: the ring, "stillness" and the dot.
+  - The symbol takes one breath, never a loop: on page load and on hover or focus, 4.8 s at the same 4 : 2 : 6 proportions (the arcs open, the inner arc turns, the dot swells in the pause). Under 5 s and started by the guest, it stays a quiet signature.
+  - Honour reduced motion everywhere: nothing moves on its own.
 - Materials (basecamp, kit, print): basalt, brass, khadi cotton, teak, terracotta, indigo. Warli art only as paid, credited commissions from Warli artists.
 - Icons: 1.5px rounded line, drawn from trail markers.
 
