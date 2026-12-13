@@ -424,7 +424,7 @@ Founder note that frames this round: well-travelled, affluent guests do not come
 - **Risk:** service-role keys, database URLs and payment secrets of the other company sit as plain-text variables in this Claude environment; remove the ones Anapana does not use.
 
 ### Shared documents on the website
-Founder choice: secret link (no password). Exported copies of the published documents live under `/x/dvy24z37ezfd/` on the website (noindex, not linked anywhere); `/x` itself shows nothing. Re-export after every document change.
+Founder choice: secret link (no password); then (13 Dec 2026) keep the /x route: the list is at `/x/`, copies under `/x/dvy24z37ezfd/<key>/` (noindex, not linked anywhere). Re-export after every document change.
 
 ### Sources for section 15 (checked 13 Dec 2026)
 All are **search summaries, not opened pages**: page fetches were blocked by this session's network (thebridgechronicle.com, indembassyuae.gov.in, flightconnections.com, wikipedia.org all failed to resolve). Open the official pages before quoting figures to investors.
