@@ -391,3 +391,9 @@ v3.1 operating assumptions shifted one year later (first trading year 2028), in 
 
 ### What changes in each artifact
 All dated text moves to this timeline: business plan (roadmap, gates, model tables, payback, founder income, timeline in risks and verification list), product catalogue (pilot and launch dates, "from launch" vs basecamp October 2030), app specification (release dates: MVP beta April 2028, launch release October 2028; later releases one year later), website specification and website (status line, enquire, app, place, about, journeys), financial model sheet and walkthrough (year columns 2027 pre-launch + 2028–2032), investor deck (roadmap slide, numbers slides, ask), business idea page, brand kit (dates only).
+
+### Section 14 follow-up decisions (13 Dec 2026)
+- **If Gate A is missed:** safety, insurance or registration missing → no launch until fixed. Fewer than 40 paying pilot guests but everything else in place → launch on 6 October 2028 with Days and Weekends only; Teams and Journeys open when 40 paying guests are reached; Journey sales pause.
+- **Video before Gate 0:** the founder films the Foundations videos himself on the dry-season stay (phone and gimbal, zero cost). The paid shoot (about ₹8 lakh) moves after Gate 0: February–May 2028 plus July 2028 for the monsoon.
+- **The ₹1.5 crore for 2028:** the founder's cash. The Hyderabad plot is not sold before Gate A; its sale is weighed at Gate B, when the basecamp needs the money.
+- **Team start dates:** only the operations head (February 2028) and guides (from March 2028) start before launch; every other hire in the business plan's team table moves one year later than in v3.1.
