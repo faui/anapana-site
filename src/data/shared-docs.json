@@ -1,0 +1,148 @@
+{
+  "token": "dvy24z37ezfd",
+  "base": "/x/dvy24z37ezfd/",
+  "docs": {
+    "business-plan": {
+      "href": "/x/dvy24z37ezfd/business-plan/",
+      "claude": "https://claude.ai/artifact/Me9VJ2CBPU2HgsGCPAfzkH",
+      "bytes": 147399,
+      "exportedAt": "2026-12-13",
+      "source": "rev 313",
+      "figures": "2/2",
+      "files": [
+        {
+          "label": "PDF",
+          "href": "/x/dvy24z37ezfd/business-plan/anapana-business-plan.pdf",
+          "bytes": 633143
+        }
+      ]
+    },
+    "roadmap": {
+      "href": "/x/dvy24z37ezfd/roadmap/",
+      "claude": "https://claude.ai/artifact/EngsM6kP24UFEhoe5XPSNm",
+      "bytes": 50214,
+      "exportedAt": "2026-12-13",
+      "source": "rev 33",
+      "figures": "1/1",
+      "files": [
+        {
+          "label": "PDF",
+          "href": "/x/dvy24z37ezfd/roadmap/anapana-launch-roadmap.pdf",
+          "bytes": 358392
+        }
+      ]
+    },
+    "catalogue": {
+      "href": "/x/dvy24z37ezfd/catalogue/",
+      "claude": "https://claude.ai/artifact/U8kZsYHagAKGWpKJYvrDWe",
+      "bytes": 40015,
+      "exportedAt": "2026-12-13",
+      "source": "rev 102",
+      "figures": "2/2",
+      "files": [
+        {
+          "label": "PDF",
+          "href": "/x/dvy24z37ezfd/catalogue/anapana-product-catalogue.pdf",
+          "bytes": 469510
+        }
+      ]
+    },
+    "app-spec": {
+      "href": "/x/dvy24z37ezfd/app-spec/",
+      "claude": "https://claude.ai/artifact/P2WhHGgopfdNXWNCyY7fai",
+      "bytes": 47583,
+      "exportedAt": "2026-12-13",
+      "source": "rev 47",
+      "figures": "1/1",
+      "files": [
+        {
+          "label": "PDF",
+          "href": "/x/dvy24z37ezfd/app-spec/anapana-app-specification.pdf",
+          "bytes": 247323
+        }
+      ]
+    },
+    "website-spec": {
+      "href": "/x/dvy24z37ezfd/website-spec/",
+      "claude": "https://claude.ai/artifact/DSqvt2qnvAnDZCHhgYTdpj",
+      "bytes": 90998,
+      "exportedAt": "2026-12-13",
+      "source": "rev 118",
+      "figures": "2/2",
+      "files": [
+        {
+          "label": "PDF",
+          "href": "/x/dvy24z37ezfd/website-spec/anapana-website-specification.pdf",
+          "bytes": 520836
+        }
+      ]
+    },
+    "business-idea": {
+      "href": "/x/dvy24z37ezfd/business-idea/",
+      "claude": "https://claude.ai/artifact/SPXbSrq4urZFnrX44UucNW",
+      "bytes": 71511,
+      "exportedAt": "2026-12-13",
+      "source": "planning/sources/business-idea.html",
+      "files": []
+    },
+    "model-walkthrough": {
+      "href": "/x/dvy24z37ezfd/model-walkthrough/",
+      "claude": "https://claude.ai/artifact/4hFW2xDKeL3zNvNoMJcLmo",
+      "bytes": 57966,
+      "exportedAt": "2026-12-13",
+      "source": "planning/sources/model-walkthrough.html",
+      "files": []
+    },
+    "brand-kit": {
+      "href": "/x/dvy24z37ezfd/brand-kit/",
+      "claude": "https://claude.ai/artifact/DWbSFXuDfo2SecA4ujHA8X",
+      "bytes": 134253,
+      "exportedAt": "2026-12-13",
+      "source": "planning/sources/brand-kit.html",
+      "files": []
+    },
+    "investor-deck": {
+      "href": "/x/dvy24z37ezfd/investor-deck/",
+      "claude": "https://claude.ai/artifact/EtFG1LmYUQC916DtZW8NRr",
+      "bytes": 33767,
+      "exportedAt": "2026-12-13",
+      "source": "21 slides",
+      "files": [
+        {
+          "label": "PDF",
+          "href": "/x/dvy24z37ezfd/investor-deck/anapana-investor-deck.pdf",
+          "bytes": 626085
+        }
+      ]
+    },
+    "financial-model": {
+      "href": "/x/dvy24z37ezfd/financial-model/",
+      "claude": "https://claude.ai/artifact/81SCyndpY4GnY76TDiTABV",
+      "bytes": 30861,
+      "exportedAt": "2026-12-13",
+      "source": "revision 24, 227 formulas",
+      "files": [
+        {
+          "label": "Excel",
+          "href": "/x/dvy24z37ezfd/financial-model/anapana-financial-model.xlsx",
+          "bytes": 17697
+        }
+      ]
+    },
+    "geography-scorecard": {
+      "href": "/x/dvy24z37ezfd/geography-scorecard/",
+      "claude": "https://claude.ai/artifact/8LsbtrSKbyZT9DAmNRr99o",
+      "bytes": 20462,
+      "exportedAt": "2026-12-13",
+      "source": "revision 6, 40 formulas",
+      "files": [
+        {
+          "label": "Excel",
+          "href": "/x/dvy24z37ezfd/geography-scorecard/anapana-geography-scorecard.xlsx",
+          "bytes": 14534
+        }
+      ]
+    }
+  },
+  "updatedAt": "2026-12-13"
+}

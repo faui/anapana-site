@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anapana brand kit</title>
+<meta name="claude:search" content="Brand kit for Anapana, a placeholder name for a premium adventure and wellbeing outfitter in the Sahyadri hills of India. It sets out the name and the names it beat, taglines in four languages, naming for products, options, free Foundations, culture classes and the Seva and Sangha community programmes, the colour palette, typefaces in Latin, Devanagari and Telugu, the breath mark and five mark explorations not yet adopted, visual direction, voice, sample layouts and copyable design tokens. A long editorial page in deep green, basalt and brass, also called a brand book or style guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..500,0..100;1,9..144,300..500,0..100&family=Anek+Latin:wght@300..700&family=Anek+Devanagari:wght@300..700&family=Anek+Telugu:wght@300..700&family=Tiro+Devanagari+Sanskrit:ital@0;1&family=Tiro+Devanagari+Marathi&family=Tiro+Devanagari+Hindi&family=Tiro+Telugu&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: the cover is centred on the palindrome's axis; every section after it hangs from one hairline horizon, with a narrow label column and a wide reading column. */
+:root{
+  /* fixed brand colours */
+  --basalt:#14181A; --basalt-2:#1C2226; --monsoon:#174036; --ghat:#4C7A63; --mist:#E9EEEA; --chuna:#F7F6F1;
+  --brass:#B4873A; --brass-d:#D6AE63; --karvi:#7460AE; --karvi-d:#A99ADB; --laterite:#9A4A30;
+  --ink:#1B2420; --ink-muted:#5B6862; --text-d:#EEF1EC; --muted-d:#A7B1AB;
+  /* semantic, light theme */
+  --bg:var(--mist); --surface:var(--chuna); --fg:var(--ink); --muted:var(--ink-muted); --head:var(--monsoon);
+  --link:var(--monsoon); --metal:var(--brass); --rare:var(--karvi); --rule:rgba(27,36,32,.18); --rule-2:rgba(27,36,32,.09);
+  --display:"Fraunces",Georgia,serif;
+  --body:"Anek Latin","Anek Devanagari","Anek Telugu",system-ui,sans-serif;
+  --indic:"Tiro Devanagari Sanskrit","Tiro Telugu","Noto Serif Devanagari",serif;
+  --ease-breath:cubic-bezier(.4,0,.2,1);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:var(--basalt); --surface:var(--basalt-2); --fg:var(--text-d); --muted:var(--muted-d); --head:var(--text-d);
+    --link:var(--brass-d); --metal:var(--brass-d); --rare:var(--karvi-d); --rule:rgba(238,241,236,.2); --rule-2:rgba(238,241,236,.09);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:var(--basalt); --surface:var(--basalt-2); --fg:var(--text-d); --muted:var(--muted-d); --head:var(--text-d);
+  --link:var(--brass-d); --metal:var(--brass-d); --rare:var(--karvi-d); --rule:rgba(238,241,236,.2); --rule-2:rgba(238,241,236,.09);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.6;font-weight:400}
+img,svg,canvas{max-width:100%}
+a{color:var(--link)}
+:focus-visible{outline:2px solid var(--metal);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);font-weight:300;font-variation-settings:"SOFT" 100,"opsz" 144;color:var(--head);text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.6vw,48px);line-height:1.08;letter-spacing:-.01em}
+h3{font-size:22px;line-height:1.25;font-variation-settings:"SOFT" 100,"opsz" 40;font-weight:400}
+p{margin:0;max-width:65ch}
+.label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+.muted{color:var(--muted)}
+.small{font-size:14px;line-height:1.5}
+.indic{font-family:var(--indic)}
+.stack{display:flex;flex-direction:column;gap:16px}
+.stack-l{display:flex;flex-direction:column;gap:40px}
+
+/* cover */
+.cover{position:relative;overflow:hidden;border-bottom:1px solid var(--rule)}
+.cover canvas{position:absolute;inset:0;width:100%;height:100%;color:var(--head);opacity:.5}
+.cover-in{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:28px;padding:72px 24px 64px}
+.cover .mark{width:72px;height:72px;color:var(--metal)}
+.wordmark{font-family:var(--display);font-weight:300;font-variation-settings:"SOFT" 100,"opsz" 144;text-transform:uppercase;letter-spacing:.32em;margin-right:-.32em;color:var(--head)}
+h1.wordmark{font-size:clamp(34px,8.2vw,92px);line-height:1}
+.cover .deva{font-family:var(--indic);font-size:clamp(24px,3.4vw,38px);color:var(--head);line-height:1.2}
+.cover .tag{font-family:var(--display);font-style:italic;font-weight:300;font-variation-settings:"SOFT" 100,"opsz" 72;font-size:clamp(22px,2.8vw,30px);color:var(--fg)}
+.cover .meta{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px}
+.note{border:1px solid var(--rule);border-radius:2px;padding:8px 14px;font-size:14px;color:var(--muted);background:var(--bg)}
+
+/* sections */
+section.sec{padding:64px 0 72px;border-bottom:1px solid var(--rule)}
+.sec-grid{display:grid;grid-template-columns:168px minmax(0,1fr);gap:24px 40px}
+.sec-head{grid-column:2;display:flex;flex-direction:column;gap:14px}
+.sec-no{grid-column:1;grid-row:1;padding-top:14px}
+.sec-body{grid-column:2;display:flex;flex-direction:column;gap:40px;min-width:0}
+.lede{font-size:20px;line-height:1.5;color:var(--fg);max-width:58ch}
+@media (max-width:820px){
+  .sec-grid{grid-template-columns:minmax(0,1fr)}
+  .sec-head,.sec-body,.sec-no{grid-column:1}
+  .sec-no{grid-row:auto;padding-top:0}
+  section.sec{padding:48px 0 56px}
+}
+.cols{display:grid;gap:28px 40px}
+.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:820px){.c3,.c4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.c2,.c3,.c4{grid-template-columns:minmax(0,1fr)}}
+.item{display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--rule);padding-top:14px;min-width:0}
+.panel{background:var(--surface);border:1px solid var(--rule-2);border-radius:10px;padding:28px}
+
+/* palindrome */
+.pal{display:flex;flex-direction:column;align-items:center;gap:18px;padding:40px 16px 32px}
+.pal-row{display:flex;align-items:flex-end;justify-content:center;gap:clamp(8px,2.6vw,28px);font-family:var(--display);font-weight:300;font-variation-settings:"SOFT" 100,"opsz" 144;font-size:clamp(34px,7vw,76px);line-height:1;color:var(--head)}
+.pal-row .axis{position:relative;padding:0 clamp(6px,1.6vw,18px)}
+.pal-row .axis::before{content:"";position:absolute;left:50%;top:-22px;bottom:-34px;width:1px;background:var(--metal)}
+.pal-row .axis::after{content:"";position:absolute;left:50%;bottom:-44px;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;background:var(--rare)}
+.pal-legend{display:flex;justify-content:center;gap:clamp(40px,14vw,220px);margin-top:36px}
+
+/* table */
+.scroll{overflow-x:auto;border:1px solid var(--rule-2);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:860px;font-size:15px;line-height:1.45}
+th,td{text-align:left;vertical-align:top;padding:14px 16px;border-bottom:1px solid var(--rule-2)}
+th{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+td.nm{white-space:nowrap}
+td.nm b{display:block;font-family:var(--display);font-weight:400;font-size:20px;font-variation-settings:"SOFT" 100,"opsz" 40;color:var(--head)}
+td.nm span{font-family:var(--indic);color:var(--muted)}
+.pill{display:inline-block;border:1px solid var(--rule);border-radius:999px;padding:3px 12px;font-size:13px;font-weight:500;white-space:nowrap}
+.pill.pick{background:var(--monsoon);border-color:var(--monsoon);color:var(--chuna)}
+.pill.no{color:var(--muted)}
+tr.pick td{background:color-mix(in srgb,var(--ghat) 10%,transparent)}
+
+/* pillars */
+.pillar b{font-family:var(--display);font-weight:300;font-variation-settings:"SOFT" 100,"opsz" 144;font-size:clamp(44px,6vw,72px);line-height:1;color:var(--head);letter-spacing:.04em}
+
+/* taglines */
+.tag-primary{font-family:var(--display);font-weight:300;font-variation-settings:"SOFT" 100,"opsz" 144;font-size:clamp(44px,8vw,96px);line-height:1;color:var(--head)}
+.tag-primary i{font-weight:300}
+.lang{display:flex;flex-direction:column;gap:4px}
+.lang .t{font-size:26px;line-height:1.35;color:var(--head)}
+.quote{font-family:var(--display);font-style:italic;font-weight:300;font-variation-settings:"SOFT" 100,"opsz" 72;font-size:clamp(24px,3.2vw,32px);line-height:1.3;color:var(--head);max-width:26ch}
+.skt{font-family:var(--indic);font-size:clamp(20px,2.6vw,26px);line-height:1.5;color:var(--fg)}
+
+/* seasons */
+.year{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--surface)}
+.year>div{padding:16px 14px;border-left:1px solid var(--rule-2);display:flex;flex-direction:column;gap:4px;min-width:0}
+.year>div:first-child{border-left:0}
+.year .d{font-family:var(--indic);font-size:22px;color:var(--head);line-height:1.3}
+@media (max-width:820px){.year{grid-template-columns:repeat(3,minmax(0,1fr))}.year>div:nth-child(4){border-left:0}.year>div:nth-child(n+4){border-top:1px solid var(--rule-2)}}
+@media (max-width:440px){.year{grid-template-columns:repeat(2,minmax(0,1fr))}.year>div{border-left:0;border-top:1px solid var(--rule-2)}}
+
+/* colour */
+.sw{display:flex;flex-direction:column;gap:8px;min-width:0}
+.chip{height:96px;border-radius:10px;border:1px solid var(--rule);display:flex;overflow:hidden}
+.chip span{flex:1}
+.sw code,.hex{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:var(--muted)}
+.bar{display:flex;height:56px;border-radius:10px;overflow:hidden;border:1px solid var(--rule)}
+.pairs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.pair{border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:6px;border:1px solid var(--rule)}
+.pair .s{font-size:17px;line-height:1.35}
+.pair .big{font-family:var(--display);font-weight:300;font-size:30px;line-height:1.1;font-variation-settings:"SOFT" 100,"opsz" 72}
+.pair .r{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;font-variant-numeric:tabular-nums;opacity:.85}
+
+/* type */
+.spec{display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--rule);padding-top:18px;min-width:0}
+.spec .show{color:var(--head);overflow-wrap:anywhere}
+.fr-1{font-family:var(--display);font-weight:300;font-variation-settings:"SOFT" 100,"opsz" 144;font-size:clamp(40px,6.4vw,72px);line-height:1.02}
+.an-1{font-size:clamp(26px,3.4vw,32px);line-height:1.3;font-weight:400}
+.ti-1{font-family:var(--indic);font-size:clamp(24px,3.2vw,32px);line-height:1.5}
+.scale{display:flex;flex-direction:column;gap:6px}
+.scale div{display:grid;grid-template-columns:72px minmax(0,1fr);align-items:baseline;gap:16px;border-top:1px solid var(--rule-2);padding-top:6px}
+.scale div span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--head)}
+.tri h4{font-family:var(--display);font-weight:400;font-variation-settings:"SOFT" 100,"opsz" 40;font-size:22px;line-height:1.3;margin:0;color:var(--head)}
+.tri .hi h4,.tri .te h4{font-family:var(--indic);font-weight:400}
+.tri p{font-size:16px}
+.data{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;font-variant-numeric:tabular-nums;color:var(--metal)}
+:root:not([data-theme="dark"]) .data{color:var(--monsoon)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .data{color:var(--metal)}}
+
+/* mark */
+.plate{border-radius:10px;padding:32px;display:flex;align-items:center;justify-content:center;gap:20px;min-height:200px;border:1px solid var(--rule)}
+.plate.dark{background:var(--basalt);color:var(--brass-d)}
+.plate.light{background:var(--chuna);color:var(--monsoon)}
+.plate.green{background:var(--monsoon);color:var(--chuna)}
+.plate svg{flex:none}
+.plate .wordmark{color:inherit;font-size:24px}
+.plate.dark .wordmark{color:var(--text-d)}
+.plate.stackd{flex-direction:column}
+.appicon{width:112px;height:112px;border-radius:26px;background:var(--monsoon);color:var(--brass-d);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.22)}
+.donts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media (max-width:520px){.donts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.dont{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.dont svg{width:72px;height:72px;color:var(--fg)}
+
+/* visual direction */
+.frame{border-radius:10px;overflow:hidden;border:1px solid var(--rule);display:block;width:100%;height:auto}
+.rings-box{position:relative;border-radius:10px;overflow:hidden;border:1px solid var(--rule);background:var(--surface);aspect-ratio:16/9}
+.rings-box canvas{position:absolute;inset:0;width:100%;height:100%;color:var(--head)}
+.breath{display:flex;flex-direction:column;align-items:center;gap:14px;padding:32px 16px}
+.breath svg{width:150px;height:150px;color:var(--metal);overflow:visible}
+.breath .out{transform-box:view-box;transform-origin:50% 50%;animation:breath 10s infinite}
+.breath .echo{transform-box:view-box;transform-origin:50% 50%;animation:echo 10s infinite;opacity:.25}
+@keyframes breath{0%{transform:scale(1);animation-timing-function:var(--ease-breath)}40%{transform:scale(1.24);animation-timing-function:var(--ease-breath)}100%{transform:scale(1)}}
+@keyframes echo{0%{transform:scale(1);opacity:.3;animation-timing-function:var(--ease-breath)}40%{transform:scale(1.6);opacity:.08;animation-timing-function:var(--ease-breath)}100%{transform:scale(1);opacity:.3}}
+@media (prefers-reduced-motion:reduce){.breath .out,.breath .echo{animation:none}}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{border:1px solid var(--rule);border-radius:999px;padding:5px 14px;font-size:14px}
+.icons{display:flex;flex-wrap:wrap;gap:20px}
+.icons figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:6px;width:72px}
+.icons svg{width:40px;height:40px;color:var(--head);fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+ul.plain{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+ul.plain li{padding-left:18px;position:relative;max-width:60ch}
+ul.plain li::before{content:"";position:absolute;left:0;top:.72em;width:8px;height:1px;background:var(--metal)}
+
+/* voice */
+.rewrite{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.rewrite>div{padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+.rewrite .b{background:transparent;color:var(--muted)}
+.rewrite .b p{text-decoration:line-through;text-decoration-color:var(--laterite);text-decoration-thickness:1px}
+.rewrite .a{background:var(--surface);border-left:1px solid var(--rule)}
+@media (max-width:620px){.rewrite{grid-template-columns:minmax(0,1fr)}.rewrite .a{border-left:0;border-top:1px solid var(--rule)}}
+
+/* mock-ups (fixed brand colours, not themed) */
+.mocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start}
+@media (max-width:720px){.mocks{grid-template-columns:minmax(0,1fr)}}
+.mock{display:flex;flex-direction:column;gap:10px;min-width:0}
+.itin{background:var(--chuna);color:var(--ink);border-radius:10px;border:1px solid rgba(27,36,32,.14);padding:26px;display:flex;flex-direction:column;gap:16px}
+.itin .top{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--monsoon)}
+.itin .top svg{width:28px;height:28px;flex:none}
+.itin h4{font-family:var(--display);font-weight:300;font-variation-settings:"SOFT" 100,"opsz" 144;font-size:36px;line-height:1.05;margin:0;color:var(--monsoon)}
+.itin .lab{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--ink-muted)}
+.itin dl{margin:0;display:grid;grid-template-columns:86px minmax(0,1fr);gap:8px 12px;font-size:15px;line-height:1.4;border-top:1px solid rgba(27,36,32,.14);border-bottom:1px solid rgba(27,36,32,.14);padding:14px 0}
+.itin dt{font-variant-numeric:tabular-nums;font-weight:600;color:var(--monsoon)}
+.itin dd{margin:0}
+.itin .price{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.itin .price b{font-family:var(--display);font-weight:400;font-size:26px;color:var(--ink);font-variation-settings:"SOFT" 100,"opsz" 40}
+.itin .bless{font-size:14px;color:var(--ink-muted)}
+.tile{position:relative;aspect-ratio:1/1;background:var(--basalt);border-radius:10px;overflow:hidden;color:var(--text-d);display:flex;flex-direction:column;justify-content:space-between;padding:26px}
+.tile canvas{position:absolute;inset:0;width:100%;height:100%;color:var(--brass-d);opacity:.55}
+.tile>*:not(canvas){position:relative}
+.tile .big{font-family:var(--display);font-weight:300;font-variation-settings:"SOFT" 100,"opsz" 144;font-size:clamp(34px,5.4vw,54px);line-height:1}
+.tile .wordmark{color:var(--text-d);font-size:15px}
+.tile .lab{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--brass-d)}
+.sign{background:var(--monsoon);border-radius:10px;padding:34px 26px 0;display:flex;flex-direction:column;align-items:center}
+.sign .board{background:var(--chuna);color:var(--monsoon);border-radius:4px;padding:22px 26px;display:flex;flex-direction:column;gap:6px;align-items:flex-start;width:min(100%,300px);box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.sign .board .d{font-family:var(--indic);font-size:44px;line-height:1.2}
+.sign .board .row{display:flex;align-items:center;gap:10px;justify-content:space-between;width:100%;border-top:1px solid rgba(23,64,54,.25);padding-top:10px;margin-top:6px;font-size:14px;font-variant-numeric:tabular-nums;color:var(--ink)}
+.sign .board svg{width:26px;height:26px;color:var(--brass);flex:none}
+.sign .post{width:16px;height:70px;background:var(--basalt)}
+.phone{width:min(100%,260px);margin:0 auto;background:var(--basalt);border-radius:34px;padding:12px;border:1px solid rgba(238,241,236,.18);box-shadow:0 14px 34px rgba(0,0,0,.28)}
+.phone .scr{background:var(--basalt-2);border-radius:24px;padding:20px 18px;color:var(--text-d);display:flex;flex-direction:column;gap:14px}
+.phone .lab{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted-d)}
+.phone h4{font-family:var(--display);font-weight:300;font-variation-settings:"SOFT" 100,"opsz" 144;font-size:28px;line-height:1.05;margin:0}
+.phone .row{display:flex;justify-content:space-between;gap:10px;align-items:baseline;border-top:1px solid rgba(238,241,236,.14);padding-top:10px;font-size:14px}
+.phone .row b{font-weight:500}
+.phone .row span{color:var(--brass-d);font-variant-numeric:tabular-nums;white-space:nowrap}
+.phone .cta{background:var(--brass-d);color:var(--basalt);border-radius:999px;text-align:center;padding:10px;font-weight:600;font-size:14px}
+.phone .ring{display:flex;align-items:center;gap:12px}
+.phone .ring svg{width:44px;height:44px;color:var(--brass-d);flex:none}
+.mock.wide{grid-column:1/-1}
+.menu{background:var(--chuna);color:var(--ink);border-radius:10px;border:1px solid rgba(27,36,32,.14);padding:26px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 44px}
+@media (max-width:720px){.menu{grid-template-columns:minmax(0,1fr)}}
+.menu .head{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.menu .head svg{width:28px;height:28px;flex:none;color:var(--brass)}
+.menu .lab{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--ink-muted)}
+.menu h4{font-family:var(--display);font-weight:300;font-variation-settings:"SOFT" 100,"opsz" 144;font-size:32px;line-height:1.05;margin:0 0 10px;color:var(--monsoon)}
+.menu .grp{display:flex;flex-direction:column;min-width:0}
+.menu .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;align-items:baseline;padding:11px 0;border-top:1px solid rgba(27,36,32,.14)}
+.menu .r b{font-family:var(--display);font-weight:400;font-size:20px;line-height:1.25;font-variation-settings:"SOFT" 100,"opsz" 40;color:var(--monsoon)}
+.menu .r .p{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap;text-align:right}
+.menu .r .d{grid-column:1/-1;font-size:14px;line-height:1.45;color:var(--ink-muted)}
+.menu .foot{grid-column:1/-1;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 24px;font-size:14px;color:var(--ink-muted);border-top:1px solid rgba(27,36,32,.14);padding-top:14px}
+.names{display:flex;flex-direction:column;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--surface)}
+.names>div{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) minmax(0,1.4fr);gap:6px 20px;align-items:baseline;padding:14px 18px;border-top:1px solid var(--rule-2)}
+.names>div:first-child{border-top:0}
+.names .d{font-family:var(--indic);font-size:22px;line-height:1.3;color:var(--head)}
+.names b{font-family:var(--display);font-weight:400;font-size:20px;font-variation-settings:"SOFT" 100,"opsz" 40;color:var(--head)}
+@media (max-width:620px){.names>div{grid-template-columns:minmax(0,1fr)}}
+
+/* tokens */
+.tok{position:relative}
+pre{margin:0;background:var(--basalt);color:var(--text-d);border-radius:10px;padding:22px;overflow-x:auto;font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;border:1px solid var(--rule)}
+button.copy{font:600 13px var(--body);letter-spacing:.06em;background:var(--monsoon);color:var(--chuna);border:1px solid var(--monsoon);border-radius:999px;padding:8px 18px;cursor:pointer}
+button.copy:hover{background:var(--ghat);border-color:var(--ghat)}
+footer{padding:48px 0 72px;display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center}
+footer .indic{font-size:24px;color:var(--head)}
+/* mark explorations */
+.mx-ex{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:20px 36px;align-items:start;border-top:1px solid var(--rule);padding-top:24px}
+@media (max-width:900px){.mx-ex{grid-template-columns:minmax(0,1fr)}}
+.mx-tx p{font-size:16px}
+.mx-file{font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);overflow-wrap:anywhere}
+.mx-pl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;min-width:0}
+.mx-pl .plate{min-height:180px;padding:24px;min-width:0}
+.mx-pl .plate.wide{grid-column:span 2}
+.mx-pl .plate svg.w{width:100%;height:auto;flex:1 1 auto}
+.mx-pl .plate svg{color:inherit}
+.mx-pl.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:620px){.mx-pl,.mx-pl.three{grid-template-columns:minmax(0,1fr)}.mx-pl .plate.wide{grid-column:auto}}
+.mx-sz{display:flex;gap:14px;align-items:center}
+.mx-cap{color:inherit;opacity:.8;text-align:center}
+.mx-rec{color:var(--fg);font-size:16px;line-height:1.5;padding:14px 18px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 48 48">
+    <path d="M4.68 29.18A20 20 0 1 1 18.82 43.32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M34.63 21.15A11 11 0 1 1 26.85 13.37" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    <circle cx="24" cy="24" r="2.2" fill="currentColor"/>
+  </symbol>
+</svg>
+
+<header class="cover">
+  <canvas class="rings" data-cx=".5" data-top="108" data-dot="0" data-step="26" aria-hidden="true"></canvas>
+  <div class="cover-in">
+    <svg class="mark" role="img" aria-label="The breath mark: two open arcs round a still point"><use href="#mark"/></svg>
+    <h1 class="wordmark">Anapana</h1>
+    <div class="deva" lang="sa">आनापान</div>
+    <div class="tag">Go out. Go in.</div>
+    <div class="meta">
+      <span class="label">Brand kit, version 1</span>
+      <span class="label">December 2026</span>
+    </div>
+    <div class="note">Anapana is a placeholder name. Trademark and domain checks are still to do.</div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section class="sec" id="name"><div class="sec-grid">
+  <div class="sec-no label">01 Name</div>
+  <div class="sec-head"><h2>A word for breathing in and out</h2>
+    <p class="lede">Anapana is the Pali and Sanskrit word for the breath as it leaves and returns. It reads the same in both directions, which is the whole idea of the company in seven letters.</p></div>
+  <div class="sec-body">
+    <div class="panel pal" role="img" aria-label="ANAPANA split as ANA, P, ANA, mirrored about the letter P">
+      <div class="pal-row"><span>A</span><span>N</span><span>A</span><span class="axis">P</span><span>A</span><span>N</span><span>A</span></div>
+      <div class="pal-legend"><span class="label">Out</span><span class="label">In</span></div>
+      <p class="small muted" style="text-align:center">A palindrome, mirrored about the P. Out and in are one movement.</p>
+    </div>
+    <div class="cols c2">
+      <div class="item"><span class="label">Meaning</span><p>ānāpāna = āna (in-breath) + apāna (out-breath). It is the first practice taught on a Vipassana course. The world centre of that tradition, Dhamma Giri at Igatpuri, is in these hills.</p></div>
+      <div class="item"><span class="label">Hindi echo</span><p><span class="indic" lang="hi" style="font-size:20px">आना–पाना</span> means "to come, to find".</p></div>
+      <div class="item"><span class="label">Root</span><p>√an, "to breathe", is the root of prāṇa. It is a cousin of the Latin anima (breath, soul) and the Greek anemos (wind).</p></div>
+      <div class="item"><span class="label">Sound</span><p>It sits close to Annapurna, the mountain and the goddess of nourishment. It is a word about breath, so it belongs to no one faith.</p></div>
+      <div class="item"><span class="label">Say it</span><p>AH-nah-PAH-nah</p></div>
+      <div class="item"><span class="label">Write it</span><p><span class="indic" lang="sa" style="font-size:20px">आनापान</span> &nbsp;·&nbsp; <span class="indic" lang="te" style="font-size:20px">ఆనాపాన</span> &nbsp;·&nbsp; "Anapana Journeys" where a legal name or descriptor is needed.</p></div>
+    </div>
+
+    <div class="stack">
+      <h3>The seven names we weighed</h3>
+      <p class="muted small">Each was judged on meaning, wordplay, sound abroad, distinctiveness and comfort for guests who are not Hindu.</p>
+      <div class="scroll"><table>
+        <thead><tr><th>Name</th><th>Meaning</th><th>For</th><th>Against</th><th>Verdict</th></tr></thead>
+        <tbody>
+        <tr class="pick"><td class="nm"><b>Anapana</b><span lang="sa">आनापान</span></td><td>In-and-out breath</td><td>The palindrome says "get out to get in". Breath is universal. The Igatpuri link. No travel brand turned up in a search.</td><td>Meditation purists may dislike commercial use. Near-sound of Annapurna. Meditation pages dominate search.</td><td><span class="pill pick">Pick, as placeholder</span></td></tr>
+        <tr><td class="nm"><b>Dahara</b><span lang="sa">दहर</span></td><td>"The small space" in the heart that is as vast as the space outside (Chandogya Upanishad 8.1)</td><td>The most exact Advaita fit. Soft sound. Rhymes with Sahara. "Aha" hidden inside.</td><td>One letter-shuffle from Dharana at Shillim, a wellness resort in the same hills.</td><td><span class="pill">Runner-up. Names the silent hall</span></td></tr>
+        <tr><td class="nm"><b>Antar</b><span lang="hi">अंतर</span></td><td>Both "distance" and "within". Sounds like "enter".</td><td>Every Hindi, Marathi and Telugu speaker gets it at once.</td><td>Antara Cruises (luxury Indian travel, named from "antar") and Antara senior living.</td><td><span class="pill">Third</span></td></tr>
+        <tr><td class="nm"><b>Vihara</b><span lang="sa">विहार</span></td><td>An outing in Hindi, Marathi and Telugu. Also a monastic retreat, like the rock-cut viharas of the Sahyadri. Brahmavihāra means goodwill to all.</td><td>Hits all three ideas.</td><td>Generic and crowded. Reads as a Buddhist temple abroad.</td><td><span class="pill">Names the basecamp</span></td></tr>
+        <tr><td class="nm"><b>Ko'ham</b><span lang="sa">कोऽहम्</span></td><td>"Who am I?", answered by So'ham</td><td>Pure self-inquiry. Ownable.</td><td>Needs explaining. The apostrophe. Nothing of nature in it.</td><td><span class="pill">Kept as a journal and retreat theme</span></td></tr>
+        <tr><td class="nm"><b>Svasti</b><span lang="sa">स्वस्ति</span></td><td>"May it be well". Root of the Thai greeting sawasdee.</td><td>Literally "let all be well".</td><td>Root of the word swastika. Unusable in the United States.</td><td><span class="pill no">Rejected</span></td></tr>
+        <tr><td class="nm"><b>Āroha</b><span lang="sa">आरोह</span></td><td>Ascent. Also the rising scale in music. In Māori, "aroha" is love.</td><td>A lovely sound.</td><td>Thin on the inward idea.</td><td><span class="pill no">Rejected</span></td></tr>
+        </tbody></table></div>
+    </div>
+    <div class="cols c2">
+      <div class="item"><span class="label">Kept as the trail motto</span><p><span class="indic" lang="sa" style="font-size:24px;color:var(--head)">चरैवेति</span><br>"Keep walking." Aitareya Brahmana 7.15.</p></div>
+      <div class="item"><span class="label">Kept for city ads</span><p><span class="indic" lang="hi" style="font-size:24px;color:var(--head)">बाहर आओ, बहार आएगी</span><br>"Come outside, spring will come."</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="idea"><div class="sec-grid">
+  <div class="sec-no label">02 Idea</div>
+  <div class="sec-head"><h2>Out and in are one breath</h2>
+    <p class="lede">A journey out into the hills is the same movement as a journey inward. Three pillars cover the whole person.</p></div>
+  <div class="sec-body">
+    <div class="cols c3">
+      <div class="item pillar"><b>OUT</b><span class="label">Body</span><p>Trails, ridges, water, bikes.</p><p class="small muted">In the catalogue: the trails of every Day, Weekend and Journey, and six Rock classes.</p></div>
+      <div class="item pillar"><b>IN</b><span class="label">Mind</span><p>Breath, yoga, silence, attention.</p><p class="small muted">In the catalogue: 4 to 30 hours of guided practice, from a Day to a Retreat.</p></div>
+      <div class="item pillar"><b>ONE</b><span class="label">Spirit</span><p>The land, the hosts, each other. Nothing left out.</p><p class="small muted">In the catalogue: the treatments, the hosts and the land in its six seasons.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="taglines"><div class="sec-grid">
+  <div class="sec-no label">03 Taglines</div>
+  <div class="sec-head"><div class="tag-primary">Go out. <i>Go in.</i></div>
+    <p class="muted">The primary line. It closes every film and sits on the home page and on kit.</p></div>
+  <div class="sec-body">
+    <div class="stack">
+      <div class="cols c3">
+        <div class="item lang"><span class="label">Hindi</span><span class="t indic" lang="hi">बाहर निकलो। भीतर उतरो।</span><span class="small muted">Bāhar niklo. Bhītar utro.</span></div>
+        <div class="item lang"><span class="label">Marathi</span><span class="t" lang="mr" style="font-family:'Tiro Devanagari Marathi',var(--indic)">बाहेर पडा. आत उतरा.</span><span class="small muted">Bāher paḍā. Āt utarā.</span></div>
+        <div class="item lang"><span class="label">Telugu</span><span class="t indic" lang="te">బయటికి వెళ్ళు. లోపలికి రా.</span><span class="small muted">Bayaṭiki veḷḷu. Lōpaliki rā.</span></div>
+      </div>
+      <p class="small muted">All three need a native speaker's polish before use. They run in city outdoor ads, WhatsApp and regional social posts.</p>
+    </div>
+    <div class="cols c3">
+      <div class="item"><span class="label">Secondary</span><p>The long way in.</p></div>
+      <div class="item"><span class="label">Secondary</span><p>Wander far. Arrive within.</p></div>
+      <div class="item"><span class="label">Mumbai and Pune ads</span><p>Two hours from the city. A long way from it.</p></div>
+    </div>
+    <div class="panel stack">
+      <span class="label">Philosophy line</span>
+      <div class="quote">As vast as the space outside, so vast is the space within.</div>
+      <div class="skt" lang="sa">यावान्वा अयमाकाशस्तावानेषोऽन्तर्हृदय आकाशः</div>
+      <p class="small muted">After Chandogya Upanishad 8.1.3. Used in retreat material and in the Dahara hall. Check the Sanskrit against a critical edition before print.</p>
+    </div>
+    <div class="cols c2">
+      <div class="item"><span class="label">Closing blessing</span><p><span class="indic" lang="sa" style="font-size:26px;color:var(--head)">सर्वे भवन्तु सुखिनः</span><br>"May all be well." It ends every itinerary, every email and the last evening of every journey.</p></div>
+      <div class="item"><span class="label">Proof point</span><p style="font-size:20px;color:var(--head)">The Sahyadris, done properly.</p><p>Used in sales conversations, where a promise needs backing: small groups, real safety, good food, quiet places.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="naming"><div class="sec-grid">
+  <div class="sec-no label">04 Naming</div>
+  <div class="sec-head"><h2>Plain names for products, old names for places</h2>
+    <p class="lede">Guests should never need a glossary to book. Product lines, options, classes and passes stay in English. Treatments, places and seasons carry the Indian words, each with a plain line beside it.</p></div>
+  <div class="sec-body">
+    <div class="stack"><h3>Seven product lines</h3>
+    <div class="cols c3">
+      <div class="item"><b>Anapana Days</b><span class="small muted">One day out, with four hours of guided practice</span></div>
+      <div class="item"><b>Anapana Weekends</b><span class="small muted">Friday to Sunday escapes</span></div>
+      <div class="item"><b>Anapana Journeys</b><span class="small muted">Seven-day signature journeys</span></div>
+      <div class="item"><b>Anapana Retreats</b><span class="small muted">Five nights of yoga, meditation and movement</span></div>
+      <div class="item"><b>Anapana Short Retreats</b><span class="small muted">Three midweek days. Focus named plainly: Practice, Yoga or Ayurveda reset</span></div>
+      <div class="item"><b>Anapana Teams</b><span class="small muted">Company offsites</span></div>
+      <div class="item"><b>Anapana Schools</b><span class="small muted">Outdoor learning programmes</span></div>
+    </div>
+    <p class="small muted">"Booster" stays an internal word for the short retreats. In guest copy it reads like medicine; say what the three days hold instead.</p></div>
+    <div class="stack"><h3>Foundations: free with every booking</h3>
+    <div class="cols c4">
+      <div class="item"><b>Circle-up</b><span class="small muted">Thirty minutes together at the start of every trip. The only one that is required</span></div>
+      <div class="item"><b>Route briefing</b><span class="small muted">Distance, climb, water, exits and timing, per route</span></div>
+      <div class="item"><b>Trail craft</b><span class="small muted">How to walk, pack and dress for these hills</span></div>
+      <div class="item"><b>Fort stories</b><span class="small muted">How each fort was built and what happened on it</span></div>
+    </div>
+    <p class="small muted">Call them Foundations, never "orientation" or "mandatory classes". They live in the app and are watched on the coach by anyone who has not seen them.</p></div>
+    <div class="stack"><h3>Five groups of options, added to any line</h3>
+    <div class="cols c3">
+      <div class="item"><b>Body</b><span class="small muted">Ayurveda and massage</span></div>
+      <div class="item"><b>Mind</b><span class="small muted">Private sits, yoga and breath</span></div>
+      <div class="item"><b>Rock</b><span class="small muted">Climbing and mountaineering classes</span></div>
+      <div class="item"><b>Comfort</b><span class="small muted">Rooms, cars, extra nights and gear rental</span></div>
+      <div class="item"><b>Culture</b><span class="small muted">Kitchens, talks, music, recitation, art and village days</span></div>
+    </div></div>
+    <div class="stack"><h3>Culture: the Indian word where it is the real name</h3>
+    <div class="names">
+      <div><span class="d" lang="sa">दर्शन</span><b>Darshana talks</b><span>Talks on India's history and philosophy. Darshana means a way of seeing</span></div>
+      <div><span class="d" lang="hi">बैठक</span><b>Baithak evening</b><span>A seated evening of music or dance, explained as it is played</span></div>
+      <div><span class="d" lang="sa">पाठ</span><b>Sanskrit recitation</b><span>Five well-known verses, with their meaning</span></div>
+      <div><span class="d" lang="mr">वारली</span><b>Warli painting</b><span>The tribal art of the northern Sahyadris, with a village artist</span></div>
+    </div>
+    <p class="small muted">The rest stay in English: Kitchens of India (one regional cuisine a session, cooked in front of you and eaten together) and the Village half day. Bhajan evenings are free and always optional; write "join in or listen".</p></div>
+    <div class="stack"><h3>Community</h3>
+    <div class="cols c3">
+      <div class="item"><span class="indic" lang="sa" style="font-size:26px;color:var(--head)">सेवा</span><b>Seva</b><span class="small muted">The giving projects, run with a partner NGO. Seva means service done without expecting return</span></div>
+      <div class="item"><span class="indic" lang="sa" style="font-size:26px;color:var(--head)">संघ</span><b>Sangha</b><span class="small muted">The guest community in the app: departure groups, trip posts and alumni circles</span></div>
+      <div class="item"><b>Anapana Sessions</b><span class="small muted">One recorded music evening a season at the Vihara, every artist credited</span></div>
+    </div></div>
+    <div class="stack"><h3>Treatments: the Sanskrit name first, then a plain description</h3>
+    <div class="names">
+      <div><span class="d" lang="sa">अभ्यंग</span><b>Abhyanga</b><span>Full-body warm-oil massage</span></div>
+      <div><span class="d" lang="sa">पादाभ्यंग</span><b>Pada abhyanga</b><span>Foot and lower-leg massage with a kansa bowl</span></div>
+      <div><span class="d" lang="sa">शिरोधारा</span><b>Shirodhara</b><span>Warm oil poured in a steady stream on the forehead</span></div>
+      <div><span class="d" lang="sa">पोटली</span><b>Potli</b><span>Warm herbal poultice massage</span></div>
+    </div>
+    <p class="small muted">Write it as "Abhyanga: full-body warm-oil massage", every time, with the minutes after it. A treatment with no Sanskrit name keeps its English one, such as Trekker's recovery. Do not invent one.</p></div>
+    <div class="stack"><h3>Rock classes say what you will do</h3>
+    <div class="cols c3">
+      <div class="item"><b>First Climb</b><span class="small muted">Beginners · half a day</span></div>
+      <div class="item"><b>Rock Skills</b><span class="small muted">Improvers · one day</span></div>
+      <div class="item"><b>Lead and Trad</b><span class="small muted">Advanced · two days</span></div>
+      <div class="item"><b>Pinnacle Day</b><span class="small muted">Strong climbers, by assessment · one day</span></div>
+      <div class="item"><b>Gorge Descent</b><span class="small muted">Anyone with a head for heights · one day</span></div>
+      <div class="item"><b>Mountain Foundations</b><span class="small muted">Fit beginners to improvers · three days</span></div>
+    </div></div>
+    <div class="stack"><h3>Passes and membership</h3>
+    <div class="cols c4">
+      <div class="item"><b>Ritu Pass</b><span class="small muted">Six Days, one in each season. Ritu means season.</span></div>
+      <div class="item"><b>Rock Card</b><span class="small muted">Three classes, from First Climb to Lead and Trad</span></div>
+      <div class="item"><b>Wellbeing Card</b><span class="small muted">Five 60-minute treatments</span></div>
+      <div class="item"><b>Anapana Circle</b><span class="small muted">The annual membership</span></div>
+    </div></div>
+    <div class="stack"><h3>Places</h3>
+    <div class="cols c2">
+      <div class="item"><span class="indic" lang="sa" style="font-size:26px;color:var(--head)">विहार</span><b>Anapana Vihara</b><span class="small muted">The basecamp. A vihara is both an outing and a retreat.</span></div>
+      <div class="item"><span class="indic" lang="sa" style="font-size:26px;color:var(--head)">दहर</span><b>Dahara</b><span class="small muted">The silent hall at the basecamp. "The small space" within.</span></div>
+    </div></div>
+    <div class="stack"><h3>Dated editions follow the six Indian seasons</h3>
+    <div class="year">
+      <div><span class="d" lang="sa">वसंत</span><b>Vasant</b><span class="label">Mar–Apr</span></div>
+      <div><span class="d" lang="sa">ग्रीष्म</span><b>Grishma</b><span class="label">May–Jun</span><span class="small muted">Fireflies</span></div>
+      <div><span class="d" lang="sa">वर्षा</span><b>Varsha</b><span class="label">Jul–Aug</span><span class="small muted">Monsoon, the Wari walk</span></div>
+      <div><span class="d" lang="sa">शरद</span><b>Sharad</b><span class="label">Sep–Oct</span></div>
+      <div><span class="d" lang="sa">हेमंत</span><b>Hemant</b><span class="label">Nov–Dec</span><span class="small muted">Diwali on the coast</span></div>
+      <div><span class="d" lang="sa">शिशिर</span><b>Shishir</b><span class="label">Jan–Feb</span><span class="small muted">Fort walks</span></div>
+    </div></div>
+  </div>
+</div></section>
+
+<section class="sec" id="colour"><div class="sec-grid">
+  <div class="sec-no label">05 Colour</div>
+  <div class="sec-head"><h2>Named from the Sahyadri</h2>
+    <p class="lede">Black rock, wet forest, cloud, lime-wash and one metal. Every colour is something a guest will see on the trail.</p></div>
+  <div class="sec-body">
+    <div class="cols c4">
+      <div class="sw"><div class="chip" style="background:#14181A"></div><b>Basalt</b><code>#14181A</code><span class="small muted">Deccan trap rock. The primary dark ground.</span></div>
+      <div class="sw"><div class="chip" style="background:#1C2226"></div><b>Basalt 2</b><code>#1C2226</code><span class="small muted">Raised surfaces on dark.</span></div>
+      <div class="sw"><div class="chip" style="background:#174036"></div><b>Monsoon</b><code>#174036</code><span class="small muted">The brand green. Headings and buttons on light.</span></div>
+      <div class="sw"><div class="chip" style="background:#4C7A63"></div><b>Ghat</b><code>#4C7A63</code><span class="small muted">Secondary green for charts and icons.</span></div>
+      <div class="sw"><div class="chip" style="background:#E9EEEA"></div><b>Mist</b><code>#E9EEEA</code><span class="small muted">Monsoon cloud. The primary light ground, kept cool.</span></div>
+      <div class="sw"><div class="chip" style="background:#F7F6F1"></div><b>Chuna</b><code>#F7F6F1</code><span class="small muted">Lime-wash white. Cards on light, text on dark.</span></div>
+      <div class="sw"><div class="chip"><span style="background:#B4873A"></span><span style="background:#D6AE63"></span></div><b>Brass</b><code>#B4873A light · #D6AE63 dark</code><span class="small muted">The one metal. Rules, numerals and key calls to action.</span></div>
+      <div class="sw"><div class="chip"><span style="background:#7460AE"></span><span style="background:#A99ADB"></span></div><b>Karvi</b><code>#7460AE light · #A99ADB dark</code><span class="small muted">Karvi flowers about once in eight years. Use it once a page at most.</span></div>
+      <div class="sw"><div class="chip" style="background:#9A4A30"></div><b>Laterite</b><code>#9A4A30</code><span class="small muted">Warm earth. Indian-market warmth and warnings, sparingly.</span></div>
+      <div class="sw"><div class="chip"><span style="background:#1B2420"></span><span style="background:#5B6862"></span></div><b>Ink</b><code>#1B2420 · muted #5B6862</code><span class="small muted">Text on light grounds.</span></div>
+      <div class="sw"><div class="chip"><span style="background:#EEF1EC"></span><span style="background:#A7B1AB"></span></div><b>Ink on dark</b><code>#EEF1EC · muted #A7B1AB</code><span class="small muted">Text on basalt.</span></div>
+    </div>
+
+    <div class="stack"><h3>Proportion</h3>
+      <div class="bar" role="img" aria-label="On dark: 60% basalt, 25% green, 10% chuna, 5% brass, under 1% karvi"><span style="flex:60;background:#14181A"></span><span style="flex:25;background:#174036"></span><span style="flex:10;background:#F7F6F1"></span><span style="flex:5;background:#D6AE63"></span><span style="flex:.8;background:#A99ADB"></span></div>
+      <div class="bar" role="img" aria-label="On light: 60% mist, 25% green, 10% chuna, 5% brass, under 1% karvi"><span style="flex:60;background:#E9EEEA"></span><span style="flex:25;background:#174036"></span><span style="flex:10;background:#F7F6F1"></span><span style="flex:5;background:#B4873A"></span><span style="flex:.8;background:#7460AE"></span></div>
+      <p class="small muted">About 60% ground (basalt or mist), 25% green, 10% chuna, 5% brass and under 1% karvi. No saffron as a brand colour. No purple-to-blue gradients.</p>
+    </div>
+
+    <div class="stack"><h3>Approved pairings</h3>
+      <p class="small muted">Contrast ratios are measured. Body text needs 4.5 to 1. Large text and lines need 3 to 1.</p>
+      <div class="pairs">
+        <div class="pair" style="background:#E9EEEA;color:#1B2420"><span class="s">Ink on mist</span><span class="r">13.5 : 1 · body</span></div>
+        <div class="pair" style="background:#E9EEEA;color:#174036"><span class="s">Monsoon on mist</span><span class="r">9.8 : 1 · body</span></div>
+        <div class="pair" style="background:#E9EEEA;color:#5B6862"><span class="s">Muted ink on mist</span><span class="r">5.0 : 1 · body</span></div>
+        <div class="pair" style="background:#F7F6F1;color:#1B2420"><span class="s">Ink on chuna</span><span class="r">14.7 : 1 · body</span></div>
+        <div class="pair" style="background:#F7F6F1;color:#9A4A30"><span class="s">Laterite on chuna</span><span class="r">5.7 : 1 · body</span></div>
+        <div class="pair" style="background:#F7F6F1;color:#7460AE"><span class="s">Karvi on chuna</span><span class="r">4.8 : 1 · body, once</span></div>
+        <div class="pair" style="background:#F7F6F1;color:#B4873A"><span class="big">Brass on chuna</span><span class="r">3.0 : 1 · large text and lines only</span></div>
+        <div class="pair" style="background:#F7F6F1;color:#4C7A63"><span class="big">Ghat on chuna</span><span class="r">4.5 : 1 · icons and large text</span></div>
+        <div class="pair" style="background:#14181A;color:#EEF1EC"><span class="s">Light ink on basalt</span><span class="r">15.7 : 1 · body</span></div>
+        <div class="pair" style="background:#14181A;color:#A7B1AB"><span class="s">Muted ink on basalt</span><span class="r">8.1 : 1 · body</span></div>
+        <div class="pair" style="background:#14181A;color:#D6AE63"><span class="s">Brass on basalt</span><span class="r">8.6 : 1 · body</span></div>
+        <div class="pair" style="background:#14181A;color:#A99ADB"><span class="s">Karvi on basalt</span><span class="r">7.1 : 1 · body, once</span></div>
+        <div class="pair" style="background:#174036;color:#F7F6F1"><span class="s">Chuna on monsoon</span><span class="r">10.6 : 1 · body</span></div>
+        <div class="pair" style="background:#174036;color:#D6AE63"><span class="s">Brass on monsoon</span><span class="r">5.5 : 1 · body</span></div>
+      </div>
+      <p class="small muted">Brass on mist measures 2.8 to 1. On light grounds keep brass to rules, numerals above 30px and ornament, and never use it for body text.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="type"><div class="sec-grid">
+  <div class="sec-no label">06 Type</div>
+  <div class="sec-head"><h2>Three families, three scripts</h2>
+    <p class="lede">A soft serif for the voice, one sans across English, Hindi, Marathi and Telugu for the interface, and a scholar's face for Sanskrit. All are open-licence Google Fonts.</p></div>
+  <div class="sec-body">
+    <div class="spec">
+      <span class="label">Fraunces · display, Latin</span>
+      <div class="show fr-1">Wander far. <i>Arrive within.</i></div>
+      <p class="small muted">Weight 300 to 400, the largest optical size, soft terminals ("SOFT" 100, "opsz" 144). Italic for the one emphasised word. The wordmark is Fraunces 300 capitals with 0.32em letter-spacing.</p>
+    </div>
+    <div class="spec">
+      <span class="label">Anek Latin · Anek Devanagari · Anek Telugu · interface and body</span>
+      <div class="show an-1">Go out. Go in. &nbsp; <span lang="hi">बाहर निकलो। भीतर उतरो।</span> &nbsp; <span lang="te">బయటికి వెళ్ళు. లోపలికి రా.</span></div>
+      <div class="data">9 km · 640 m climb · 05:45 start · ₹30,000</div>
+      <p class="small muted">Made by Ek Type in Mumbai as one design across Indian scripts. 400 for body, 500 to 600 for labels. Labels are capitals with 0.14em spacing. Numbers are tabular so kilometres, metres and rupees line up.</p>
+    </div>
+    <div class="spec">
+      <span class="label">Tiro Devanagari Sanskrit · Tiro Telugu · display and quotations</span>
+      <div class="show ti-1" lang="sa">यावान्वा अयमाकाशस्तावानेषोऽन्तर्हृदय आकाशः</div>
+      <div class="show ti-1" lang="te" style="font-family:'Tiro Telugu',serif">ఆనాపాన · బయటికి వెళ్ళు. లోపలికి రా.</div>
+      <div class="cols c2" style="gap:16px 40px">
+        <div class="item"><span class="label">Tiro Devanagari Hindi</span><span style="font-family:'Tiro Devanagari Hindi',serif;font-size:34px;color:var(--head)" lang="hi">ल श</span></div>
+        <div class="item"><span class="label">Tiro Devanagari Marathi</span><span style="font-family:'Tiro Devanagari Marathi',serif;font-size:34px;color:var(--head)" lang="mr">ल श</span></div>
+      </div>
+      <p class="small muted">Sets Sanskrit conjuncts correctly. Marathi copy uses Tiro Devanagari Marathi, which draws ल and श the way Marathi readers expect.</p>
+    </div>
+
+    <div class="stack"><h3>Scale</h3>
+      <div class="scale">
+        <div><span class="label">72</span><span style="font:300 72px/1.05 var(--display);font-variation-settings:'SOFT' 100,'opsz' 144">Go out.</span></div>
+        <div><span class="label">48</span><span style="font:300 48px/1.1 var(--display);font-variation-settings:'SOFT' 100,'opsz' 144">The long way in</span></div>
+        <div><span class="label">32</span><span style="font:300 32px/1.2 var(--display);font-variation-settings:'SOFT' 100,'opsz' 72">Forts and Ghats</span></div>
+        <div><span class="label">22</span><span style="font:400 22px/1.3 var(--display);font-variation-settings:'SOFT' 100,'opsz' 40">A dawn hike, then yoga and a farm lunch</span></div>
+        <div><span class="label">17 body</span><span style="font:400 17px/1.6 var(--body)">We leave at 05:45. By seven you are on the ridge.</span></div>
+        <div><span class="label">14</span><span style="font:400 14px/1.5 var(--body)">Prices exclude 5% GST.</span></div>
+        <div><span class="label">12 label</span><span class="label" style="color:var(--head)">Groups of up to 14</span></div>
+      </div>
+      <p class="small muted">Fallbacks: Fraunces to Georgia, Anek to the system sans, Tiro to Noto Serif Devanagari.</p>
+    </div>
+
+    <div class="stack"><h3>One block in three languages</h3>
+      <div class="cols c3 tri">
+        <div class="item"><h4>Kalsubai at sunrise</h4><p>We leave at 05:45. By seven you are on the ridge and the valley below is still full of cloud.</p><span class="data">9 km · 640 m climb · 05:45</span></div>
+        <div class="item hi" lang="hi"><h4>सूर्योदय के समय कळसूबाई</h4><p>हम सुबह 05:45 पर निकलते हैं। सात बजे तक आप पहाड़ की धार पर होते हैं और नीचे घाटी अब भी बादलों से भरी होती है।</p><span class="data">9 किमी · 640 मी चढ़ाई · 05:45</span></div>
+        <div class="item te" lang="te"><h4>సూర్యోదయ వేళ కళసుబాయి</h4><p>మేము ఉదయం 05:45కి బయలుదేరుతాము. ఏడు గంటలకల్లా మీరు కొండ అంచుపై ఉంటారు; కింద లోయ ఇంకా మేఘాలతో నిండి ఉంటుంది.</p><span class="data">9 కి.మీ · 640 మీ ఎక్కుడు · 05:45</span></div>
+      </div>
+      <p class="small muted">Sample copy to show the type. The distance and climb are illustrative, and the Hindi and Telugu need a native speaker's polish.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="mark"><div class="sec-grid">
+  <div class="sec-no label">07 Mark</div>
+  <div class="sec-head"><h2>The breath mark</h2>
+    <p class="lede">Two open arcs around a still point. The outer arc is the breath going out, the inner arc is its return, and the dot is the stillness between. It also reads as contour lines round a summit.</p></div>
+  <div class="sec-body">
+    <div class="cols c2">
+      <div class="panel" style="display:flex;justify-content:center">
+        <svg viewBox="0 0 320 240" style="width:100%;max-width:420px;color:var(--head)" role="img" aria-label="Construction of the mark with labels for the out-breath arc, the return arc and the still point">
+          <g fill="none" stroke="currentColor" stroke-width=".8" stroke-dasharray="2 4" opacity=".45"><circle cx="130" cy="120" r="80"/><circle cx="130" cy="120" r="44"/><rect x="10" y="0" width="240" height="240" rx="0"/></g>
+          <g transform="translate(34 24) scale(4)" style="color:var(--metal)"><use href="#mark" width="48" height="48"/></g>
+          <g font-family="Anek Latin, system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="currentColor">
+            <line x1="204" y1="72" x2="256" y2="46" stroke="currentColor" stroke-width=".8"/><text x="260" y="44">OUT</text>
+            <line x1="172" y1="134" x2="256" y2="134" stroke="currentColor" stroke-width=".8"/><text x="260" y="138">IN</text>
+            <line x1="132" y1="124" x2="256" y2="206" stroke="currentColor" stroke-width=".8"/><text x="260" y="210">STILL</text>
+          </g>
+        </svg>
+      </div>
+      <div class="stack">
+        <ul class="plain">
+          <li>Always a thin line: 1.5 to 2px at 48px. Never filled.</li>
+          <li>The gaps sit opposite each other, lower left on the outer arc and upper right on the inner.</li>
+          <li>Clear space on every side equals half the outer arc's diameter, shown by the dashed square.</li>
+          <li>One colour only: brass on dark, monsoon on light, chuna on green.</li>
+          <li>This drawing is a placeholder to brief a designer, not final artwork.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="cols c2">
+      <div class="plate dark"><svg width="44" height="44" aria-hidden="true"><use href="#mark"/></svg><span class="wordmark">Anapana</span></div>
+      <div class="plate light"><svg width="44" height="44" aria-hidden="true"><use href="#mark"/></svg><span class="wordmark">Anapana</span></div>
+    </div>
+    <div class="cols c2" style="align-items:center">
+      <div class="plate green stackd"><svg width="56" height="56" aria-hidden="true"><use href="#mark"/></svg><span class="wordmark" style="font-size:20px">Anapana</span></div>
+      <div class="stack-l">
+        <div style="display:flex;align-items:center;gap:24px;flex-wrap:wrap">
+          <div class="appicon"><svg width="68" height="68" role="img" aria-label="App icon"><use href="#mark"/></svg></div>
+          <div class="stack" style="gap:4px"><b>App icon</b><span class="small muted">Brass mark on monsoon green. No wordmark at this size.</span></div>
+        </div>
+        <div class="donts">
+          <div class="dont"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="currentColor"/><line x1="6" y1="42" x2="42" y2="6" stroke="#9A4A30" stroke-width="2"/></svg><span class="small muted">Never filled</span></div>
+          <div class="dont"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="11"/><circle cx="24" cy="24" r="2.2" fill="currentColor"/><line x1="6" y1="42" x2="42" y2="6" stroke="#9A4A30" stroke-width="2"/></svg><span class="small muted">Never closed</span></div>
+          <div class="dont"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"><path d="M4.68 29.18A20 20 0 1 1 18.82 43.32"/><path d="M34.63 21.15A11 11 0 1 1 26.85 13.37"/><line x1="6" y1="42" x2="42" y2="6" stroke="#9A4A30" stroke-width="2"/></svg><span class="small muted">Never heavy</span></div>
+          <div class="dont"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M4.68 29.18A20 20 0 1 1 18.82 43.32" stroke="#7460AE"/><path d="M34.63 21.15A11 11 0 1 1 26.85 13.37" stroke="#B4873A"/><circle cx="24" cy="24" r="2.2" fill="#9A4A30"/><line x1="6" y1="42" x2="42" y2="6" stroke="#9A4A30" stroke-width="2"/></svg><span class="small muted">Never multicoloured</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+</div></section>
+
+<section class="sec" id="explorations"><div class="sec-grid">
+  <div class="sec-no label">08 Explorations</div>
+  <div class="sec-head"><h2>Mark explorations (not adopted)</h2>
+    <p class="lede">The founder's idea is the name as one breath: in, the still point, out. ANAPANA climbs to the P and comes down again. These five directions explore it. The breath mark in section 07 stays the working mark until one of them has been tested.</p></div>
+  <div class="sec-body mx">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="mx-bm"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18.19 8.03A17 17 0 0 0 18.19 39.97"/><path d="M29.81 8.03A17 17 0 0 1 29.81 39.97"/></g><circle cx="24" cy="24" r="2.4" fill="currentColor"/></g><g id="mx-bms"><g fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"><path d="M17.82 8.7A16.5 16.5 0 0 0 17.82 39.3"/><path d="M30.18 8.7A16.5 16.5 0 0 1 30.18 39.3"/></g><circle cx="24" cy="24" r="3.4" fill="currentColor"/></g><g id="mx-mw"><path fill="currentColor" d="M0 100L24.94 42L49.88 100H43.57L24.94 56.68L6.31 100ZM15.39 78.9L17.88 73.1H32L34.49 78.9ZM76.88 100V28H82.68V100ZM118.6 100V28H124.4V100ZM76.88 28H83.83L124.4 100H117.45ZM151.4 100L188.38 14L225.36 100H219.05L188.38 28.68L157.71 100ZM166.79 78.9L169.28 73.1H207.48L209.97 78.9ZM252.36 0H258.16V100H252.36ZM252.36 0H281.36A27 27 0 0 1 281.36 54H252.36ZM258.16 5.8V48.2H281.36A21.2 21.2 0 0 0 281.36 5.8ZM335.36 100L372.34 14L409.32 100H403.01L372.34 28.68L341.67 100ZM350.75 78.9L353.24 73.1H391.44L393.93 78.9ZM436.32 100V28H442.12V100ZM478.04 100V28H483.84V100ZM436.32 28H443.27L483.84 100H476.89ZM510.84 100L535.78 42L560.72 100H554.41L535.78 56.68L517.15 100ZM526.23 78.9L528.72 73.1H542.84L545.33 78.9Z"/></g><g id="mx-mwo"><path fill="currentColor" d="M0 100L24.94 42L49.88 100H43.57L24.94 56.68L6.31 100ZM76.88 100V28H82.68V100ZM118.6 100V28H124.4V100ZM76.88 28H83.83L124.4 100H117.45ZM151.4 100L188.38 14L225.36 100H219.05L188.38 28.68L157.71 100ZM252.36 0H258.16V100H252.36ZM252.36 0H281.36A27 27 0 0 1 281.36 54H252.36ZM258.16 5.8V48.2H281.36A21.2 21.2 0 0 0 281.36 5.8ZM335.36 100L372.34 14L409.32 100H403.01L372.34 28.68L341.67 100ZM436.32 100V28H442.12V100ZM478.04 100V28H483.84V100ZM436.32 28H443.27L483.84 100H476.89ZM510.84 100L535.78 42L560.72 100H554.41L535.78 56.68L517.15 100Z"/></g><g id="mx-sg"><defs><mask id="mx-sg-sg" maskUnits="userSpaceOnUse" x="0" y="0" width="641.03" height="126.06"><rect width="641.03" height="126.06" fill="#fff"/><g fill="#000"><path d="M190.17 103.39H201.72L201.83 105.88H190.04ZM192.63 113.54Q192.63 114.09 192.3 114.41Q191.96 114.72 191.26 114.72H185.62Q184.93 114.72 184.59 114.41Q184.25 114.09 184.25 113.54Q184.25 113.13 184.47 112.86Q184.69 112.59 185.14 112.33L185.8 112.08Q186.26 111.89 186.47 111.53Q186.68 111.16 187 110.13L192.96 91.76Q193.2 91 193.1 90.69Q192.99 90.39 192.37 90.15Q191.82 89.95 191.53 89.66Q191.25 89.37 191.25 88.9Q191.25 88.34 191.6 88.03Q191.95 87.72 192.63 87.72H201.56Q202.26 87.72 202.6 88.04Q202.94 88.35 202.94 88.9Q202.94 89.38 202.66 89.67Q202.37 89.96 201.8 90.18Q201.33 90.36 201.23 90.66Q201.13 90.96 201.33 91.63L207.28 109.79Q207.64 110.92 208.01 111.43Q208.38 111.93 209.05 112.2Q209.67 112.48 209.91 112.77Q210.14 113.07 210.14 113.54Q210.14 114.08 209.8 114.4Q209.46 114.72 208.76 114.72H201.22Q200.52 114.72 200.18 114.41Q199.85 114.09 199.85 113.54Q199.85 113.08 200.09 112.79Q200.34 112.5 200.81 112.32L202.05 112.08Q202.47 111.95 202.48 111.56Q202.5 111.16 202.21 110.25L195.7 89.93L196.24 89.9L189.82 109.71Q189.59 110.45 189.52 110.9Q189.46 111.35 189.66 111.62Q189.86 111.89 190.4 112.09L191.67 112.35Q192.15 112.52 192.39 112.81Q192.63 113.09 192.63 113.54Z"/><path d="M231.68 113.54Q231.68 114.09 231.34 114.41Q231 114.72 230.31 114.72H224.45Q223.76 114.72 223.42 114.41Q223.07 114.09 223.07 113.54Q223.07 112.66 224.12 112.2L224.96 111.99Q225.52 111.8 225.8 111.44Q226.08 111.09 226.08 110.38V94.23Q226.08 93.36 225.9 92.89Q225.72 92.41 225.32 91.96L223.72 90.07Q223.37 89.67 223.19 89.38Q223 89.09 223 88.7Q223 88.25 223.31 87.98Q223.63 87.72 224.15 87.72H227.39Q228.04 87.72 228.46 87.89Q228.87 88.05 229.31 88.65L244.31 108.3L243.56 110.57V92.06Q243.56 91.35 243.28 91Q243.01 90.65 242.41 90.45L241.58 90.24Q240.52 89.77 240.52 88.9Q240.52 88.34 240.86 88.03Q241.2 87.72 241.9 87.72H247.75Q248.46 87.72 248.79 88.03Q249.13 88.34 249.13 88.9Q249.13 89.78 248.07 90.24L247.24 90.45Q246.66 90.65 246.39 90.99Q246.12 91.34 246.12 92.06V109.07Q246.12 109.73 246.25 110.23Q246.39 110.74 246.65 111.17L247.42 112.29Q247.73 112.77 247.85 113.05Q247.98 113.32 247.98 113.62Q247.98 114.11 247.66 114.41Q247.35 114.72 246.8 114.72H242.87Q241.85 114.72 241.85 113.8Q241.85 113.35 241.66 112.99Q241.48 112.63 240.89 111.83L227.35 94.07L228.64 92.64V110.38Q228.64 111.1 228.92 111.44Q229.2 111.78 229.79 111.99L230.62 112.2Q231.68 112.66 231.68 113.54Z"/><path d="M267.81 103.39H279.37L279.48 105.88H267.69ZM270.28 113.54Q270.28 114.09 269.94 114.41Q269.61 114.72 268.9 114.72H263.27Q262.58 114.72 262.24 114.41Q261.9 114.09 261.9 113.54Q261.9 113.13 262.12 112.86Q262.34 112.59 262.79 112.33L263.44 112.08Q263.9 111.89 264.12 111.53Q264.33 111.16 264.65 110.13L270.6 91.76Q270.85 91 270.74 90.69Q270.63 90.39 270.02 90.15Q269.46 89.95 269.18 89.66Q268.9 89.37 268.9 88.9Q268.9 88.34 269.24 88.03Q269.59 87.72 270.27 87.72H279.21Q279.9 87.72 280.24 88.04Q280.59 88.35 280.59 88.9Q280.59 89.38 280.3 89.67Q280.01 89.96 279.44 90.18Q278.97 90.36 278.87 90.66Q278.77 90.96 278.98 91.63L284.92 109.79Q285.29 110.92 285.66 111.43Q286.03 111.93 286.7 112.2Q287.32 112.48 287.55 112.77Q287.79 113.07 287.79 113.54Q287.79 114.08 287.45 114.4Q287.1 114.72 286.41 114.72H278.86Q278.16 114.72 277.83 114.41Q277.49 114.09 277.49 113.54Q277.49 113.08 277.74 112.79Q277.99 112.5 278.46 112.32L279.69 112.08Q280.11 111.95 280.13 111.56Q280.14 111.16 279.85 110.25L273.34 89.93L273.88 89.9L267.47 109.71Q267.24 110.45 267.17 110.9Q267.1 111.35 267.3 111.62Q267.5 111.89 268.05 112.09L269.31 112.35Q269.79 112.52 270.03 112.81Q270.28 113.09 270.28 113.54Z"/><path d="M323.14 97.41Q323.14 99.99 321.91 101.9Q320.68 103.81 318.43 104.85Q316.18 105.89 313.11 105.89Q311.3 105.89 309.52 105.48Q307.74 105.07 306.39 104.3L306.71 102.08Q307.54 102.59 308.42 102.9Q309.29 103.22 310.18 103.36Q311.06 103.49 311.87 103.49Q313.71 103.49 315.12 102.78Q316.53 102.06 317.33 100.67Q318.13 99.28 318.13 97.25Q318.13 95.19 317.2 93.6Q316.27 92 314.53 91.09Q312.79 90.17 310.38 90.17H308.67V110.45Q308.67 111.13 308.96 111.49Q309.25 111.85 309.81 111.99L311.28 112.31Q311.77 112.46 312.01 112.75Q312.25 113.04 312.25 113.54Q312.25 114.1 311.91 114.41Q311.57 114.72 310.87 114.72H302.04Q301.36 114.72 301.01 114.41Q300.67 114.1 300.67 113.54Q300.67 112.63 301.63 112.25L302.55 111.99Q303.1 111.8 303.39 111.46Q303.67 111.11 303.67 110.45V91.99Q303.67 91.32 303.39 90.98Q303.1 90.63 302.55 90.45L301.63 90.19Q300.67 89.81 300.67 88.9Q300.67 88.34 301.01 88.03Q301.36 87.72 302.04 87.72H310.56Q314.6 87.72 317.41 89Q320.21 90.28 321.68 92.48Q323.14 94.67 323.14 97.41Z"/><path d="M341.2 103.39H352.75L352.86 105.88H341.07ZM343.66 113.54Q343.66 114.09 343.32 114.41Q342.99 114.72 342.28 114.72H336.65Q335.96 114.72 335.62 114.41Q335.28 114.09 335.28 113.54Q335.28 113.13 335.5 112.86Q335.72 112.59 336.17 112.33L336.82 112.08Q337.28 111.89 337.5 111.53Q337.71 111.16 338.03 110.13L343.98 91.76Q344.23 91 344.12 90.69Q344.01 90.39 343.4 90.15Q342.84 89.95 342.56 89.66Q342.28 89.37 342.28 88.9Q342.28 88.34 342.63 88.03Q342.97 87.72 343.65 87.72H352.59Q353.28 87.72 353.63 88.04Q353.97 88.35 353.97 88.9Q353.97 89.38 353.68 89.67Q353.39 89.96 352.82 90.18Q352.35 90.36 352.25 90.66Q352.15 90.96 352.36 91.63L358.31 109.79Q358.67 110.92 359.04 111.43Q359.41 111.93 360.08 112.2Q360.7 112.48 360.93 112.77Q361.17 113.07 361.17 113.54Q361.17 114.08 360.83 114.4Q360.49 114.72 359.79 114.72H352.25Q351.54 114.72 351.21 114.41Q350.87 114.09 350.87 113.54Q350.87 113.08 351.12 112.79Q351.37 112.5 351.84 112.32L353.07 112.08Q353.5 111.95 353.51 111.56Q353.52 111.16 353.23 110.25L346.73 89.93L347.26 89.9L340.85 109.71Q340.62 110.45 340.55 110.9Q340.48 111.35 340.68 111.62Q340.89 111.89 341.43 112.09L342.7 112.35Q343.17 112.52 343.41 112.81Q343.66 113.09 343.66 113.54Z"/><path d="M382.71 113.54Q382.71 114.09 382.37 114.41Q382.03 114.72 381.33 114.72H375.47Q374.78 114.72 374.44 114.41Q374.1 114.09 374.1 113.54Q374.1 112.66 375.15 112.2L375.99 111.99Q376.55 111.8 376.83 111.44Q377.11 111.09 377.11 110.38V94.23Q377.11 93.36 376.93 92.89Q376.74 92.41 376.35 91.96L374.75 90.07Q374.4 89.67 374.21 89.38Q374.03 89.09 374.03 88.7Q374.03 88.25 374.34 87.98Q374.65 87.72 375.18 87.72H378.42Q379.07 87.72 379.48 87.89Q379.9 88.05 380.34 88.65L395.34 108.3L394.59 110.57V92.06Q394.59 91.35 394.31 91Q394.04 90.65 393.44 90.45L392.61 90.24Q391.55 89.77 391.55 88.9Q391.55 88.34 391.89 88.03Q392.23 87.72 392.92 87.72H398.78Q399.49 87.72 399.82 88.03Q400.15 88.34 400.15 88.9Q400.15 89.78 399.1 90.24L398.27 90.45Q397.68 90.65 397.42 90.99Q397.15 91.34 397.15 92.06V109.07Q397.15 109.73 397.28 110.23Q397.41 110.74 397.68 111.17L398.45 112.29Q398.75 112.77 398.88 113.05Q399 113.32 399 113.62Q399 114.11 398.69 114.41Q398.38 114.72 397.82 114.72H393.9Q392.87 114.72 392.87 113.8Q392.87 113.35 392.69 112.99Q392.51 112.63 391.91 111.83L378.38 94.07L379.67 92.64V110.38Q379.67 111.1 379.95 111.44Q380.22 111.78 380.82 111.99L381.65 112.2Q382.71 112.66 382.71 113.54Z"/><path d="M418.84 103.39H430.39L430.5 105.88H418.71ZM421.3 113.54Q421.3 114.09 420.97 114.41Q420.63 114.72 419.93 114.72H414.29Q413.6 114.72 413.26 114.41Q412.92 114.09 412.92 113.54Q412.92 113.13 413.14 112.86Q413.36 112.59 413.81 112.33L414.47 112.08Q414.93 111.89 415.14 111.53Q415.36 111.16 415.67 110.13L421.63 91.76Q421.87 91 421.77 90.69Q421.66 90.39 421.04 90.15Q420.49 89.95 420.2 89.66Q419.92 89.37 419.92 88.9Q419.92 88.34 420.27 88.03Q420.62 87.72 421.3 87.72H430.24Q430.93 87.72 431.27 88.04Q431.61 88.35 431.61 88.9Q431.61 89.38 431.33 89.67Q431.04 89.96 430.47 90.18Q430 90.36 429.9 90.66Q429.8 90.96 430 91.63L435.95 109.79Q436.31 110.92 436.68 111.43Q437.06 111.93 437.72 112.2Q438.34 112.48 438.58 112.77Q438.81 113.07 438.81 113.54Q438.81 114.08 438.47 114.4Q438.13 114.72 437.43 114.72H429.89Q429.19 114.72 428.85 114.41Q428.52 114.09 428.52 113.54Q428.52 113.08 428.77 112.79Q429.01 112.5 429.48 112.32L430.72 112.08Q431.14 111.95 431.15 111.56Q431.17 111.16 430.88 110.25L424.37 89.93L424.91 89.9L418.49 109.71Q418.26 110.45 418.19 110.9Q418.13 111.35 418.33 111.62Q418.53 111.89 419.07 112.09L420.34 112.35Q420.82 112.52 421.06 112.81Q421.3 113.09 421.3 113.54Z"/></g></mask></defs><path d="M0 126.06L0 56.15L6.41 52.79L17.95 48.26L20.51 47.79L23.08 48.05L25.64 48.95L35.9 54.03L41.03 54.87L46.15 54.59L61.54 51.41L65.38 52L74.36 54.97L85.9 56.36L98.72 55.62L106.41 55.82L114.1 54.44L125.64 53.59L130.77 52.1L137.18 48.69L141.03 46L155.13 34.38L160.26 31.18L164.1 29.72L171.79 28.31L178.21 28.13L188.46 30.41L197.44 34.05L200 34.36L202.56 34.08L211.54 31.46L219.23 30.38L223.08 29.49L242.31 21.74L247.44 19.1L256.41 11.36L260.26 9.33L264.1 8.85L274.36 10.23L285.9 10.51L292.31 11.03L296.15 10.82L300 9.67L306.41 6.74L316.67 0.92L319.23 0.1L321.79 0L325.64 0.97L334.62 5.64L338.46 6.79L346.15 7.69L357.69 7.46L360.26 8.13L362.82 9.38L367.95 13.36L371.79 17.51L375.64 22.9L383.33 35.15L385.9 38.38L388.46 40.9L402.56 52.67L410.26 58.21L417.95 62.74L432.05 69.62L435.9 71.18L448.72 74.72L456.41 77.38L467.95 78.62L480.77 81.85L485.9 82.36L501.28 82.26L506.41 82.92L521.79 88.33L537.18 92.21L564.1 95.18L584.62 98.15L589.74 99.67L606.41 106.9L611.54 108.26L619.23 109.26L630.77 109.21L641.03 110.67L641.03 126.06Z" fill="currentColor" mask="url(#mx-sg-sg)"/></g><g id="mx-oms"><defs><mask id="mx-oms-sgsubtle" maskUnits="userSpaceOnUse" x="0" y="0" width="641.03" height="126.06"><rect width="641.03" height="126.06" fill="#fff"/><g fill="#000"><path d="M190.17 103.39H201.72L201.83 105.88H190.04ZM192.63 113.54Q192.63 114.09 192.3 114.41Q191.96 114.72 191.26 114.72H185.62Q184.93 114.72 184.59 114.41Q184.25 114.09 184.25 113.54Q184.25 113.13 184.47 112.86Q184.69 112.59 185.14 112.33L185.8 112.08Q186.26 111.89 186.47 111.53Q186.68 111.16 187 110.13L192.96 91.76Q193.2 91 193.1 90.69Q192.99 90.39 192.37 90.15Q191.82 89.95 191.53 89.66Q191.25 89.37 191.25 88.9Q191.25 88.34 191.6 88.03Q191.95 87.72 192.63 87.72H201.56Q202.26 87.72 202.6 88.04Q202.94 88.35 202.94 88.9Q202.94 89.38 202.66 89.67Q202.37 89.96 201.8 90.18Q201.33 90.36 201.23 90.66Q201.13 90.96 201.33 91.63L207.28 109.79Q207.64 110.92 208.01 111.43Q208.38 111.93 209.05 112.2Q209.67 112.48 209.91 112.77Q210.14 113.07 210.14 113.54Q210.14 114.08 209.8 114.4Q209.46 114.72 208.76 114.72H201.22Q200.52 114.72 200.18 114.41Q199.85 114.09 199.85 113.54Q199.85 113.08 200.09 112.79Q200.34 112.5 200.81 112.32L202.05 112.08Q202.47 111.95 202.48 111.56Q202.5 111.16 202.21 110.25L195.7 89.93L196.24 89.9L189.82 109.71Q189.59 110.45 189.52 110.9Q189.46 111.35 189.66 111.62Q189.86 111.89 190.4 112.09L191.67 112.35Q192.15 112.52 192.39 112.81Q192.63 113.09 192.63 113.54Z"/><path d="M231.68 113.54Q231.68 114.09 231.34 114.41Q231 114.72 230.31 114.72H224.45Q223.76 114.72 223.42 114.41Q223.07 114.09 223.07 113.54Q223.07 112.66 224.12 112.2L224.96 111.99Q225.52 111.8 225.8 111.44Q226.08 111.09 226.08 110.38V94.23Q226.08 93.36 225.9 92.89Q225.72 92.41 225.32 91.96L223.72 90.07Q223.37 89.67 223.19 89.38Q223 89.09 223 88.7Q223 88.25 223.31 87.98Q223.63 87.72 224.15 87.72H227.39Q228.04 87.72 228.46 87.89Q228.87 88.05 229.31 88.65L244.31 108.3L243.56 110.57V92.06Q243.56 91.35 243.28 91Q243.01 90.65 242.41 90.45L241.58 90.24Q240.52 89.77 240.52 88.9Q240.52 88.34 240.86 88.03Q241.2 87.72 241.9 87.72H247.75Q248.46 87.72 248.79 88.03Q249.13 88.34 249.13 88.9Q249.13 89.78 248.07 90.24L247.24 90.45Q246.66 90.65 246.39 90.99Q246.12 91.34 246.12 92.06V109.07Q246.12 109.73 246.25 110.23Q246.39 110.74 246.65 111.17L247.42 112.29Q247.73 112.77 247.85 113.05Q247.98 113.32 247.98 113.62Q247.98 114.11 247.66 114.41Q247.35 114.72 246.8 114.72H242.87Q241.85 114.72 241.85 113.8Q241.85 113.35 241.66 112.99Q241.48 112.63 240.89 111.83L227.35 94.07L228.64 92.64V110.38Q228.64 111.1 228.92 111.44Q229.2 111.78 229.79 111.99L230.62 112.2Q231.68 112.66 231.68 113.54Z"/><path d="M267.81 103.39H279.37L279.48 105.88H267.69ZM270.28 113.54Q270.28 114.09 269.94 114.41Q269.61 114.72 268.9 114.72H263.27Q262.58 114.72 262.24 114.41Q261.9 114.09 261.9 113.54Q261.9 113.13 262.12 112.86Q262.34 112.59 262.79 112.33L263.44 112.08Q263.9 111.89 264.12 111.53Q264.33 111.16 264.65 110.13L270.6 91.76Q270.85 91 270.74 90.69Q270.63 90.39 270.02 90.15Q269.46 89.95 269.18 89.66Q268.9 89.37 268.9 88.9Q268.9 88.34 269.24 88.03Q269.59 87.72 270.27 87.72H279.21Q279.9 87.72 280.24 88.04Q280.59 88.35 280.59 88.9Q280.59 89.38 280.3 89.67Q280.01 89.96 279.44 90.18Q278.97 90.36 278.87 90.66Q278.77 90.96 278.98 91.63L284.92 109.79Q285.29 110.92 285.66 111.43Q286.03 111.93 286.7 112.2Q287.32 112.48 287.55 112.77Q287.79 113.07 287.79 113.54Q287.79 114.08 287.45 114.4Q287.1 114.72 286.41 114.72H278.86Q278.16 114.72 277.83 114.41Q277.49 114.09 277.49 113.54Q277.49 113.08 277.74 112.79Q277.99 112.5 278.46 112.32L279.69 112.08Q280.11 111.95 280.13 111.56Q280.14 111.16 279.85 110.25L273.34 89.93L273.88 89.9L267.47 109.71Q267.24 110.45 267.17 110.9Q267.1 111.35 267.3 111.62Q267.5 111.89 268.05 112.09L269.31 112.35Q269.79 112.52 270.03 112.81Q270.28 113.09 270.28 113.54Z"/><path d="M323.14 97.41Q323.14 99.99 321.91 101.9Q320.68 103.81 318.43 104.85Q316.18 105.89 313.11 105.89Q311.3 105.89 309.52 105.48Q307.74 105.07 306.39 104.3L306.71 102.08Q307.54 102.59 308.42 102.9Q309.29 103.22 310.18 103.36Q311.06 103.49 311.87 103.49Q313.71 103.49 315.12 102.78Q316.53 102.06 317.33 100.67Q318.13 99.28 318.13 97.25Q318.13 95.19 317.2 93.6Q316.27 92 314.53 91.09Q312.79 90.17 310.38 90.17H308.67V110.45Q308.67 111.13 308.96 111.49Q309.25 111.85 309.81 111.99L311.28 112.31Q311.77 112.46 312.01 112.75Q312.25 113.04 312.25 113.54Q312.25 114.1 311.91 114.41Q311.57 114.72 310.87 114.72H302.04Q301.36 114.72 301.01 114.41Q300.67 114.1 300.67 113.54Q300.67 112.63 301.63 112.25L302.55 111.99Q303.1 111.8 303.39 111.46Q303.67 111.11 303.67 110.45V91.99Q303.67 91.32 303.39 90.98Q303.1 90.63 302.55 90.45L301.63 90.19Q300.67 89.81 300.67 88.9Q300.67 88.34 301.01 88.03Q301.36 87.72 302.04 87.72H310.56Q314.6 87.72 317.41 89Q320.21 90.28 321.68 92.48Q323.14 94.67 323.14 97.41Z"/><path d="M341.2 103.39H352.75L352.86 105.88H341.07ZM343.66 113.54Q343.66 114.09 343.32 114.41Q342.99 114.72 342.28 114.72H336.65Q335.96 114.72 335.62 114.41Q335.28 114.09 335.28 113.54Q335.28 113.13 335.5 112.86Q335.72 112.59 336.17 112.33L336.82 112.08Q337.28 111.89 337.5 111.53Q337.71 111.16 338.03 110.13L343.98 91.76Q344.23 91 344.12 90.69Q344.01 90.39 343.4 90.15Q342.84 89.95 342.56 89.66Q342.28 89.37 342.28 88.9Q342.28 88.34 342.63 88.03Q342.97 87.72 343.65 87.72H352.59Q353.28 87.72 353.63 88.04Q353.97 88.35 353.97 88.9Q353.97 89.38 353.68 89.67Q353.39 89.96 352.82 90.18Q352.35 90.36 352.25 90.66Q352.15 90.96 352.36 91.63L358.31 109.79Q358.67 110.92 359.04 111.43Q359.41 111.93 360.08 112.2Q360.7 112.48 360.93 112.77Q361.17 113.07 361.17 113.54Q361.17 114.08 360.83 114.4Q360.49 114.72 359.79 114.72H352.25Q351.54 114.72 351.21 114.41Q350.87 114.09 350.87 113.54Q350.87 113.08 351.12 112.79Q351.37 112.5 351.84 112.32L353.07 112.08Q353.5 111.95 353.51 111.56Q353.52 111.16 353.23 110.25L346.73 89.93L347.26 89.9L340.85 109.71Q340.62 110.45 340.55 110.9Q340.48 111.35 340.68 111.62Q340.89 111.89 341.43 112.09L342.7 112.35Q343.17 112.52 343.41 112.81Q343.66 113.09 343.66 113.54Z"/><path d="M382.71 113.54Q382.71 114.09 382.37 114.41Q382.03 114.72 381.33 114.72H375.47Q374.78 114.72 374.44 114.41Q374.1 114.09 374.1 113.54Q374.1 112.66 375.15 112.2L375.99 111.99Q376.55 111.8 376.83 111.44Q377.11 111.09 377.11 110.38V94.23Q377.11 93.36 376.93 92.89Q376.74 92.41 376.35 91.96L374.75 90.07Q374.4 89.67 374.21 89.38Q374.03 89.09 374.03 88.7Q374.03 88.25 374.34 87.98Q374.65 87.72 375.18 87.72H378.42Q379.07 87.72 379.48 87.89Q379.9 88.05 380.34 88.65L395.34 108.3L394.59 110.57V92.06Q394.59 91.35 394.31 91Q394.04 90.65 393.44 90.45L392.61 90.24Q391.55 89.77 391.55 88.9Q391.55 88.34 391.89 88.03Q392.23 87.72 392.92 87.72H398.78Q399.49 87.72 399.82 88.03Q400.15 88.34 400.15 88.9Q400.15 89.78 399.1 90.24L398.27 90.45Q397.68 90.65 397.42 90.99Q397.15 91.34 397.15 92.06V109.07Q397.15 109.73 397.28 110.23Q397.41 110.74 397.68 111.17L398.45 112.29Q398.75 112.77 398.88 113.05Q399 113.32 399 113.62Q399 114.11 398.69 114.41Q398.38 114.72 397.82 114.72H393.9Q392.87 114.72 392.87 113.8Q392.87 113.35 392.69 112.99Q392.51 112.63 391.91 111.83L378.38 94.07L379.67 92.64V110.38Q379.67 111.1 379.95 111.44Q380.22 111.78 380.82 111.99L381.65 112.2Q382.71 112.66 382.71 113.54Z"/><path d="M418.84 103.39H430.39L430.5 105.88H418.71ZM421.3 113.54Q421.3 114.09 420.97 114.41Q420.63 114.72 419.93 114.72H414.29Q413.6 114.72 413.26 114.41Q412.92 114.09 412.92 113.54Q412.92 113.13 413.14 112.86Q413.36 112.59 413.81 112.33L414.47 112.08Q414.93 111.89 415.14 111.53Q415.36 111.16 415.67 110.13L421.63 91.76Q421.87 91 421.77 90.69Q421.66 90.39 421.04 90.15Q420.49 89.95 420.2 89.66Q419.92 89.37 419.92 88.9Q419.92 88.34 420.27 88.03Q420.62 87.72 421.3 87.72H430.24Q430.93 87.72 431.27 88.04Q431.61 88.35 431.61 88.9Q431.61 89.38 431.33 89.67Q431.04 89.96 430.47 90.18Q430 90.36 429.9 90.66Q429.8 90.96 430 91.63L435.95 109.79Q436.31 110.92 436.68 111.43Q437.06 111.93 437.72 112.2Q438.34 112.48 438.58 112.77Q438.81 113.07 438.81 113.54Q438.81 114.08 438.47 114.4Q438.13 114.72 437.43 114.72H429.89Q429.19 114.72 428.85 114.41Q428.52 114.09 428.52 113.54Q428.52 113.08 428.77 112.79Q429.01 112.5 429.48 112.32L430.72 112.08Q431.14 111.95 431.15 111.56Q431.17 111.16 430.88 110.25L424.37 89.93L424.91 89.9L418.49 109.71Q418.26 110.45 418.19 110.9Q418.13 111.35 418.33 111.62Q418.53 111.89 419.07 112.09L420.34 112.35Q420.82 112.52 421.06 112.81Q421.3 113.09 421.3 113.54Z"/></g><path d="M315.53 99.52Q315.38 99.52 315.2 99.46Q315.02 99.4 314.83 99.22Q314.64 99.05 314.44 98.71Q314.32 98.82 314.18 98.89Q314.04 98.95 313.85 98.95Q313.7 98.95 313.53 98.9Q313.36 98.84 313.24 98.76L313.21 98.78Q313.29 99 313.29 99.19Q313.29 99.51 313.14 99.76Q312.99 100.01 312.72 100.15Q312.45 100.29 312.11 100.29Q311.65 100.29 311.3 100.05Q310.94 99.8 310.66 99.39Q310.38 98.98 310.13 98.49L310.4 98.34Q310.53 98.57 310.67 98.82Q310.82 99.07 310.99 99.29Q311.17 99.51 311.39 99.64Q311.61 99.78 311.88 99.78Q312.12 99.78 312.33 99.66Q312.53 99.55 312.66 99.35Q312.8 99.15 312.8 98.9Q312.8 98.59 312.62 98.45Q312.45 98.31 312.21 98.31Q312.02 98.31 311.8 98.39Q311.59 98.47 311.43 98.55L311.12 98.03Q311.31 97.92 311.54 97.84Q311.77 97.75 312.02 97.75Q312.04 97.75 312.08 97.75Q312.27 97.62 312.37 97.44Q312.47 97.26 312.47 97.07Q312.47 96.87 312.35 96.74Q312.23 96.61 311.98 96.61Q311.77 96.61 311.46 96.71Q311.15 96.8 310.86 96.99L310.55 96.46Q310.86 96.27 311.17 96.19Q311.49 96.1 311.72 96.1Q312.06 96.1 312.29 96.25Q312.52 96.39 312.66 96.62Q312.8 96.85 312.87 97.08Q312.94 97.31 312.94 97.5Q312.94 97.61 312.9 97.74Q312.87 97.88 312.73 98.03Q312.89 98.22 313.08 98.35Q313.27 98.48 313.51 98.48Q313.76 98.48 313.94 98.35Q314.11 98.22 314.26 98.02Q314.41 97.83 314.57 97.64Q314.72 97.46 314.91 97.33Q315.11 97.19 315.39 97.19Q315.69 97.19 315.96 97.35Q316.22 97.51 316.39 97.79Q316.56 98.07 316.56 98.44Q316.56 98.77 316.42 99.01Q316.28 99.25 316.05 99.39Q315.82 99.52 315.53 99.52ZM312.57 95.31 312.81 95.18Q313.06 95.64 313.31 95.83Q313.57 96.02 313.8 96.02Q314.04 96.02 314.23 95.87Q314.41 95.73 314.54 95.51Q314.68 95.3 314.75 95.11L315.24 95.48Q315.04 96.02 314.69 96.25Q314.35 96.48 313.99 96.48Q313.51 96.48 313.16 96.15Q312.81 95.83 312.57 95.31ZM314.65 98.47Q314.77 98.75 314.98 98.88Q315.18 99 315.34 99Q315.5 99 315.68 98.9Q315.86 98.8 315.99 98.61Q316.12 98.41 316.12 98.15Q316.12 97.92 315.99 97.78Q315.87 97.63 315.63 97.63Q315.4 97.63 315.24 97.76Q315.07 97.89 314.93 98.08Q314.8 98.28 314.65 98.47ZM313.78 94.65 314.24 95.11 313.78 95.56 313.33 95.11Z" fill="#000" fill-opacity=".2"/></mask></defs><path d="M0 126.06L0 56.15L6.41 52.79L17.95 48.26L20.51 47.79L23.08 48.05L25.64 48.95L35.9 54.03L41.03 54.87L46.15 54.59L61.54 51.41L65.38 52L74.36 54.97L85.9 56.36L98.72 55.62L106.41 55.82L114.1 54.44L125.64 53.59L130.77 52.1L137.18 48.69L141.03 46L155.13 34.38L160.26 31.18L164.1 29.72L171.79 28.31L178.21 28.13L188.46 30.41L197.44 34.05L200 34.36L202.56 34.08L211.54 31.46L219.23 30.38L223.08 29.49L242.31 21.74L247.44 19.1L256.41 11.36L260.26 9.33L264.1 8.85L274.36 10.23L285.9 10.51L292.31 11.03L296.15 10.82L300 9.67L306.41 6.74L316.67 0.92L319.23 0.1L321.79 0L325.64 0.97L334.62 5.64L338.46 6.79L346.15 7.69L357.69 7.46L360.26 8.13L362.82 9.38L367.95 13.36L371.79 17.51L375.64 22.9L383.33 35.15L385.9 38.38L388.46 40.9L402.56 52.67L410.26 58.21L417.95 62.74L432.05 69.62L435.9 71.18L448.72 74.72L456.41 77.38L467.95 78.62L480.77 81.85L485.9 82.36L501.28 82.26L506.41 82.92L521.79 88.33L537.18 92.21L564.1 95.18L584.62 98.15L589.74 99.67L606.41 106.9L611.54 108.26L619.23 109.26L630.77 109.21L641.03 110.67L641.03 126.06Z" fill="currentColor" mask="url(#mx-oms-sgsubtle)"/></g><g id="mx-omv"><defs><mask id="mx-omv-sgvisible" maskUnits="userSpaceOnUse" x="0" y="0" width="641.03" height="126.06"><rect width="641.03" height="126.06" fill="#fff"/><g fill="#000"><path d="M190.17 103.39H201.72L201.83 105.88H190.04ZM192.63 113.54Q192.63 114.09 192.3 114.41Q191.96 114.72 191.26 114.72H185.62Q184.93 114.72 184.59 114.41Q184.25 114.09 184.25 113.54Q184.25 113.13 184.47 112.86Q184.69 112.59 185.14 112.33L185.8 112.08Q186.26 111.89 186.47 111.53Q186.68 111.16 187 110.13L192.96 91.76Q193.2 91 193.1 90.69Q192.99 90.39 192.37 90.15Q191.82 89.95 191.53 89.66Q191.25 89.37 191.25 88.9Q191.25 88.34 191.6 88.03Q191.95 87.72 192.63 87.72H201.56Q202.26 87.72 202.6 88.04Q202.94 88.35 202.94 88.9Q202.94 89.38 202.66 89.67Q202.37 89.96 201.8 90.18Q201.33 90.36 201.23 90.66Q201.13 90.96 201.33 91.63L207.28 109.79Q207.64 110.92 208.01 111.43Q208.38 111.93 209.05 112.2Q209.67 112.48 209.91 112.77Q210.14 113.07 210.14 113.54Q210.14 114.08 209.8 114.4Q209.46 114.72 208.76 114.72H201.22Q200.52 114.72 200.18 114.41Q199.85 114.09 199.85 113.54Q199.85 113.08 200.09 112.79Q200.34 112.5 200.81 112.32L202.05 112.08Q202.47 111.95 202.48 111.56Q202.5 111.16 202.21 110.25L195.7 89.93L196.24 89.9L189.82 109.71Q189.59 110.45 189.52 110.9Q189.46 111.35 189.66 111.62Q189.86 111.89 190.4 112.09L191.67 112.35Q192.15 112.52 192.39 112.81Q192.63 113.09 192.63 113.54Z"/><path d="M231.68 113.54Q231.68 114.09 231.34 114.41Q231 114.72 230.31 114.72H224.45Q223.76 114.72 223.42 114.41Q223.07 114.09 223.07 113.54Q223.07 112.66 224.12 112.2L224.96 111.99Q225.52 111.8 225.8 111.44Q226.08 111.09 226.08 110.38V94.23Q226.08 93.36 225.9 92.89Q225.72 92.41 225.32 91.96L223.72 90.07Q223.37 89.67 223.19 89.38Q223 89.09 223 88.7Q223 88.25 223.31 87.98Q223.63 87.72 224.15 87.72H227.39Q228.04 87.72 228.46 87.89Q228.87 88.05 229.31 88.65L244.31 108.3L243.56 110.57V92.06Q243.56 91.35 243.28 91Q243.01 90.65 242.41 90.45L241.58 90.24Q240.52 89.77 240.52 88.9Q240.52 88.34 240.86 88.03Q241.2 87.72 241.9 87.72H247.75Q248.46 87.72 248.79 88.03Q249.13 88.34 249.13 88.9Q249.13 89.78 248.07 90.24L247.24 90.45Q246.66 90.65 246.39 90.99Q246.12 91.34 246.12 92.06V109.07Q246.12 109.73 246.25 110.23Q246.39 110.74 246.65 111.17L247.42 112.29Q247.73 112.77 247.85 113.05Q247.98 113.32 247.98 113.62Q247.98 114.11 247.66 114.41Q247.35 114.72 246.8 114.72H242.87Q241.85 114.72 241.85 113.8Q241.85 113.35 241.66 112.99Q241.48 112.63 240.89 111.83L227.35 94.07L228.64 92.64V110.38Q228.64 111.1 228.92 111.44Q229.2 111.78 229.79 111.99L230.62 112.2Q231.68 112.66 231.68 113.54Z"/><path d="M267.81 103.39H279.37L279.48 105.88H267.69ZM270.28 113.54Q270.28 114.09 269.94 114.41Q269.61 114.72 268.9 114.72H263.27Q262.58 114.72 262.24 114.41Q261.9 114.09 261.9 113.54Q261.9 113.13 262.12 112.86Q262.34 112.59 262.79 112.33L263.44 112.08Q263.9 111.89 264.12 111.53Q264.33 111.16 264.65 110.13L270.6 91.76Q270.85 91 270.74 90.69Q270.63 90.39 270.02 90.15Q269.46 89.95 269.18 89.66Q268.9 89.37 268.9 88.9Q268.9 88.34 269.24 88.03Q269.59 87.72 270.27 87.72H279.21Q279.9 87.72 280.24 88.04Q280.59 88.35 280.59 88.9Q280.59 89.38 280.3 89.67Q280.01 89.96 279.44 90.18Q278.97 90.36 278.87 90.66Q278.77 90.96 278.98 91.63L284.92 109.79Q285.29 110.92 285.66 111.43Q286.03 111.93 286.7 112.2Q287.32 112.48 287.55 112.77Q287.79 113.07 287.79 113.54Q287.79 114.08 287.45 114.4Q287.1 114.72 286.41 114.72H278.86Q278.16 114.72 277.83 114.41Q277.49 114.09 277.49 113.54Q277.49 113.08 277.74 112.79Q277.99 112.5 278.46 112.32L279.69 112.08Q280.11 111.95 280.13 111.56Q280.14 111.16 279.85 110.25L273.34 89.93L273.88 89.9L267.47 109.71Q267.24 110.45 267.17 110.9Q267.1 111.35 267.3 111.62Q267.5 111.89 268.05 112.09L269.31 112.35Q269.79 112.52 270.03 112.81Q270.28 113.09 270.28 113.54Z"/><path d="M323.14 97.41Q323.14 99.99 321.91 101.9Q320.68 103.81 318.43 104.85Q316.18 105.89 313.11 105.89Q311.3 105.89 309.52 105.48Q307.74 105.07 306.39 104.3L306.71 102.08Q307.54 102.59 308.42 102.9Q309.29 103.22 310.18 103.36Q311.06 103.49 311.87 103.49Q313.71 103.49 315.12 102.78Q316.53 102.06 317.33 100.67Q318.13 99.28 318.13 97.25Q318.13 95.19 317.2 93.6Q316.27 92 314.53 91.09Q312.79 90.17 310.38 90.17H308.67V110.45Q308.67 111.13 308.96 111.49Q309.25 111.85 309.81 111.99L311.28 112.31Q311.77 112.46 312.01 112.75Q312.25 113.04 312.25 113.54Q312.25 114.1 311.91 114.41Q311.57 114.72 310.87 114.72H302.04Q301.36 114.72 301.01 114.41Q300.67 114.1 300.67 113.54Q300.67 112.63 301.63 112.25L302.55 111.99Q303.1 111.8 303.39 111.46Q303.67 111.11 303.67 110.45V91.99Q303.67 91.32 303.39 90.98Q303.1 90.63 302.55 90.45L301.63 90.19Q300.67 89.81 300.67 88.9Q300.67 88.34 301.01 88.03Q301.36 87.72 302.04 87.72H310.56Q314.6 87.72 317.41 89Q320.21 90.28 321.68 92.48Q323.14 94.67 323.14 97.41Z"/><path d="M341.2 103.39H352.75L352.86 105.88H341.07ZM343.66 113.54Q343.66 114.09 343.32 114.41Q342.99 114.72 342.28 114.72H336.65Q335.96 114.72 335.62 114.41Q335.28 114.09 335.28 113.54Q335.28 113.13 335.5 112.86Q335.72 112.59 336.17 112.33L336.82 112.08Q337.28 111.89 337.5 111.53Q337.71 111.16 338.03 110.13L343.98 91.76Q344.23 91 344.12 90.69Q344.01 90.39 343.4 90.15Q342.84 89.95 342.56 89.66Q342.28 89.37 342.28 88.9Q342.28 88.34 342.63 88.03Q342.97 87.72 343.65 87.72H352.59Q353.28 87.72 353.63 88.04Q353.97 88.35 353.97 88.9Q353.97 89.38 353.68 89.67Q353.39 89.96 352.82 90.18Q352.35 90.36 352.25 90.66Q352.15 90.96 352.36 91.63L358.31 109.79Q358.67 110.92 359.04 111.43Q359.41 111.93 360.08 112.2Q360.7 112.48 360.93 112.77Q361.17 113.07 361.17 113.54Q361.17 114.08 360.83 114.4Q360.49 114.72 359.79 114.72H352.25Q351.54 114.72 351.21 114.41Q350.87 114.09 350.87 113.54Q350.87 113.08 351.12 112.79Q351.37 112.5 351.84 112.32L353.07 112.08Q353.5 111.95 353.51 111.56Q353.52 111.16 353.23 110.25L346.73 89.93L347.26 89.9L340.85 109.71Q340.62 110.45 340.55 110.9Q340.48 111.35 340.68 111.62Q340.89 111.89 341.43 112.09L342.7 112.35Q343.17 112.52 343.41 112.81Q343.66 113.09 343.66 113.54Z"/><path d="M382.71 113.54Q382.71 114.09 382.37 114.41Q382.03 114.72 381.33 114.72H375.47Q374.78 114.72 374.44 114.41Q374.1 114.09 374.1 113.54Q374.1 112.66 375.15 112.2L375.99 111.99Q376.55 111.8 376.83 111.44Q377.11 111.09 377.11 110.38V94.23Q377.11 93.36 376.93 92.89Q376.74 92.41 376.35 91.96L374.75 90.07Q374.4 89.67 374.21 89.38Q374.03 89.09 374.03 88.7Q374.03 88.25 374.34 87.98Q374.65 87.72 375.18 87.72H378.42Q379.07 87.72 379.48 87.89Q379.9 88.05 380.34 88.65L395.34 108.3L394.59 110.57V92.06Q394.59 91.35 394.31 91Q394.04 90.65 393.44 90.45L392.61 90.24Q391.55 89.77 391.55 88.9Q391.55 88.34 391.89 88.03Q392.23 87.72 392.92 87.72H398.78Q399.49 87.72 399.82 88.03Q400.15 88.34 400.15 88.9Q400.15 89.78 399.1 90.24L398.27 90.45Q397.68 90.65 397.42 90.99Q397.15 91.34 397.15 92.06V109.07Q397.15 109.73 397.28 110.23Q397.41 110.74 397.68 111.17L398.45 112.29Q398.75 112.77 398.88 113.05Q399 113.32 399 113.62Q399 114.11 398.69 114.41Q398.38 114.72 397.82 114.72H393.9Q392.87 114.72 392.87 113.8Q392.87 113.35 392.69 112.99Q392.51 112.63 391.91 111.83L378.38 94.07L379.67 92.64V110.38Q379.67 111.1 379.95 111.44Q380.22 111.78 380.82 111.99L381.65 112.2Q382.71 112.66 382.71 113.54Z"/><path d="M418.84 103.39H430.39L430.5 105.88H418.71ZM421.3 113.54Q421.3 114.09 420.97 114.41Q420.63 114.72 419.93 114.72H414.29Q413.6 114.72 413.26 114.41Q412.92 114.09 412.92 113.54Q412.92 113.13 413.14 112.86Q413.36 112.59 413.81 112.33L414.47 112.08Q414.93 111.89 415.14 111.53Q415.36 111.16 415.67 110.13L421.63 91.76Q421.87 91 421.77 90.69Q421.66 90.39 421.04 90.15Q420.49 89.95 420.2 89.66Q419.92 89.37 419.92 88.9Q419.92 88.34 420.27 88.03Q420.62 87.72 421.3 87.72H430.24Q430.93 87.72 431.27 88.04Q431.61 88.35 431.61 88.9Q431.61 89.38 431.33 89.67Q431.04 89.96 430.47 90.18Q430 90.36 429.9 90.66Q429.8 90.96 430 91.63L435.95 109.79Q436.31 110.92 436.68 111.43Q437.06 111.93 437.72 112.2Q438.34 112.48 438.58 112.77Q438.81 113.07 438.81 113.54Q438.81 114.08 438.47 114.4Q438.13 114.72 437.43 114.72H429.89Q429.19 114.72 428.85 114.41Q428.52 114.09 428.52 113.54Q428.52 113.08 428.77 112.79Q429.01 112.5 429.48 112.32L430.72 112.08Q431.14 111.95 431.15 111.56Q431.17 111.16 430.88 110.25L424.37 89.93L424.91 89.9L418.49 109.71Q418.26 110.45 418.19 110.9Q418.13 111.35 418.33 111.62Q418.53 111.89 419.07 112.09L420.34 112.35Q420.82 112.52 421.06 112.81Q421.3 113.09 421.3 113.54Z"/></g><path d="M315.53 99.52Q315.38 99.52 315.2 99.46Q315.02 99.4 314.83 99.22Q314.64 99.05 314.44 98.71Q314.32 98.82 314.18 98.89Q314.04 98.95 313.85 98.95Q313.7 98.95 313.53 98.9Q313.36 98.84 313.24 98.76L313.21 98.78Q313.29 99 313.29 99.19Q313.29 99.51 313.14 99.76Q312.99 100.01 312.72 100.15Q312.45 100.29 312.11 100.29Q311.65 100.29 311.3 100.05Q310.94 99.8 310.66 99.39Q310.38 98.98 310.13 98.49L310.4 98.34Q310.53 98.57 310.67 98.82Q310.82 99.07 310.99 99.29Q311.17 99.51 311.39 99.64Q311.61 99.78 311.88 99.78Q312.12 99.78 312.33 99.66Q312.53 99.55 312.66 99.35Q312.8 99.15 312.8 98.9Q312.8 98.59 312.62 98.45Q312.45 98.31 312.21 98.31Q312.02 98.31 311.8 98.39Q311.59 98.47 311.43 98.55L311.12 98.03Q311.31 97.92 311.54 97.84Q311.77 97.75 312.02 97.75Q312.04 97.75 312.08 97.75Q312.27 97.62 312.37 97.44Q312.47 97.26 312.47 97.07Q312.47 96.87 312.35 96.74Q312.23 96.61 311.98 96.61Q311.77 96.61 311.46 96.71Q311.15 96.8 310.86 96.99L310.55 96.46Q310.86 96.27 311.17 96.19Q311.49 96.1 311.72 96.1Q312.06 96.1 312.29 96.25Q312.52 96.39 312.66 96.62Q312.8 96.85 312.87 97.08Q312.94 97.31 312.94 97.5Q312.94 97.61 312.9 97.74Q312.87 97.88 312.73 98.03Q312.89 98.22 313.08 98.35Q313.27 98.48 313.51 98.48Q313.76 98.48 313.94 98.35Q314.11 98.22 314.26 98.02Q314.41 97.83 314.57 97.64Q314.72 97.46 314.91 97.33Q315.11 97.19 315.39 97.19Q315.69 97.19 315.96 97.35Q316.22 97.51 316.39 97.79Q316.56 98.07 316.56 98.44Q316.56 98.77 316.42 99.01Q316.28 99.25 316.05 99.39Q315.82 99.52 315.53 99.52ZM312.57 95.31 312.81 95.18Q313.06 95.64 313.31 95.83Q313.57 96.02 313.8 96.02Q314.04 96.02 314.23 95.87Q314.41 95.73 314.54 95.51Q314.68 95.3 314.75 95.11L315.24 95.48Q315.04 96.02 314.69 96.25Q314.35 96.48 313.99 96.48Q313.51 96.48 313.16 96.15Q312.81 95.83 312.57 95.31ZM314.65 98.47Q314.77 98.75 314.98 98.88Q315.18 99 315.34 99Q315.5 99 315.68 98.9Q315.86 98.8 315.99 98.61Q316.12 98.41 316.12 98.15Q316.12 97.92 315.99 97.78Q315.87 97.63 315.63 97.63Q315.4 97.63 315.24 97.76Q315.07 97.89 314.93 98.08Q314.8 98.28 314.65 98.47ZM313.78 94.65 314.24 95.11 313.78 95.56 313.33 95.11Z" fill="#000"/></mask></defs><path d="M0 126.06L0 56.15L6.41 52.79L17.95 48.26L20.51 47.79L23.08 48.05L25.64 48.95L35.9 54.03L41.03 54.87L46.15 54.59L61.54 51.41L65.38 52L74.36 54.97L85.9 56.36L98.72 55.62L106.41 55.82L114.1 54.44L125.64 53.59L130.77 52.1L137.18 48.69L141.03 46L155.13 34.38L160.26 31.18L164.1 29.72L171.79 28.31L178.21 28.13L188.46 30.41L197.44 34.05L200 34.36L202.56 34.08L211.54 31.46L219.23 30.38L223.08 29.49L242.31 21.74L247.44 19.1L256.41 11.36L260.26 9.33L264.1 8.85L274.36 10.23L285.9 10.51L292.31 11.03L296.15 10.82L300 9.67L306.41 6.74L316.67 0.92L319.23 0.1L321.79 0L325.64 0.97L334.62 5.64L338.46 6.79L346.15 7.69L357.69 7.46L360.26 8.13L362.82 9.38L367.95 13.36L371.79 17.51L375.64 22.9L383.33 35.15L385.9 38.38L388.46 40.9L402.56 52.67L410.26 58.21L417.95 62.74L432.05 69.62L435.9 71.18L448.72 74.72L456.41 77.38L467.95 78.62L480.77 81.85L485.9 82.36L501.28 82.26L506.41 82.92L521.79 88.33L537.18 92.21L564.1 95.18L584.62 98.15L589.74 99.67L606.41 106.9L611.54 108.26L619.23 109.26L630.77 109.21L641.03 110.67L641.03 126.06Z" fill="currentColor" mask="url(#mx-omv-sgvisible)"/></g><g id="mx-ob"><path d="M1.95 31.18H4.95C12.5 31.18 13.7 16.82 20.04 16.82H21.91M29.91 16.82H31.77C34.02 16.82 35.38 31.18 43.05 31.18H46.05" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="25.91" cy="16.82" r="2" fill="currentColor"/></g><g id="mx-obs"><path d="M2.7 32.8H3.7C11.74 32.8 13.03 15.2 19.78 15.2H19.73M32.33 15.2H32.28C34.68 15.2 36.12 32.8 44.3 32.8H45.3" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="26.03" cy="15.2" r="3" fill="currentColor"/></g><g id="mx-obl"><path d="M-178.75 80H-109.43C-69.8 80 -63.45 40.4 -30.16 40.4H-6.18M7.42 40.4H31.41C43.26 40.4 50.37 80 90.67 80H178.71" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0.62" cy="40.4" r="2.72" fill="currentColor"/><g fill="currentColor"><path d="M-170.5 124.17H-154.13L-153.87 126.35H-170.68ZM-167.92 138.96Q-167.92 139.45 -168.23 139.73Q-168.53 140 -169.17 140H-177.52Q-178.13 140 -178.44 139.73Q-178.75 139.45 -178.75 138.96Q-178.75 138.54 -178.47 138.29Q-178.19 138.03 -177.66 137.84L-176.51 137.54Q-175.76 137.33 -175.48 136.81Q-175.2 136.3 -174.82 135.04L-164.86 103.93Q-164.56 103.03 -164.77 102.73Q-164.98 102.42 -165.8 102.19Q-166.58 101.98 -166.99 101.74Q-167.41 101.5 -167.41 101.04Q-167.41 100.52 -167.08 100.26Q-166.75 100 -166.15 100H-156.99Q-156.37 100 -156.04 100.28Q-155.71 100.57 -155.71 101.04Q-155.71 101.48 -156.11 101.73Q-156.51 101.98 -157.3 102.19Q-157.98 102.38 -158.19 102.65Q-158.4 102.91 -158.15 103.7L-147.89 135.48Q-147.54 136.55 -146.98 137.02Q-146.42 137.48 -145.42 137.78Q-144.69 138 -144.4 138.26Q-144.11 138.53 -144.11 138.96Q-144.11 139.43 -144.44 139.72Q-144.76 140 -145.39 140H-154.58Q-155.2 140 -155.52 139.73Q-155.83 139.45 -155.83 138.96Q-155.83 138.51 -155.53 138.23Q-155.22 137.95 -154.69 137.83L-152.33 137.53Q-151.71 137.43 -151.61 136.93Q-151.51 136.42 -151.87 135.25L-162.53 102.08L-161.81 101.94L-172.37 134.8Q-172.65 135.7 -172.66 136.26Q-172.67 136.82 -172.37 137.11Q-172.06 137.41 -171.46 137.53L-169.05 137.85Q-168.46 137.97 -168.19 138.25Q-167.92 138.53 -167.92 138.96Z"/><path d="M-112.67 138.96Q-112.67 139.45 -112.99 139.73Q-113.31 140 -113.92 140H-122.77Q-123.38 140 -123.7 139.73Q-124.02 139.45 -124.02 138.96Q-124.02 138.13 -122.86 137.78L-120.91 137.49Q-120.24 137.34 -119.89 136.89Q-119.54 136.43 -119.54 135.63V108.21Q-119.54 107.21 -119.65 106.67Q-119.77 106.14 -120.09 105.75L-122.88 102.17Q-123.19 101.79 -123.34 101.49Q-123.48 101.19 -123.48 100.86Q-123.48 100.45 -123.21 100.23Q-122.95 100 -122.53 100H-120.51Q-119.87 100 -119.47 100.21Q-119.07 100.41 -118.67 100.95L-94.46 133.65L-95.29 135.22V104.37Q-95.29 103.54 -95.63 103.11Q-95.97 102.68 -96.71 102.51L-98.65 102.22Q-99.83 101.86 -99.83 101.04Q-99.83 100.53 -99.51 100.26Q-99.19 100 -98.58 100H-89.74Q-89.1 100 -88.79 100.26Q-88.49 100.53 -88.49 101.04Q-88.49 101.87 -89.66 102.22L-91.59 102.51Q-92.27 102.67 -92.62 103.11Q-92.96 103.54 -92.96 104.37V134.3Q-92.96 134.9 -92.86 135.36Q-92.75 135.83 -92.49 136.25L-91.27 137.9Q-90.99 138.31 -90.84 138.61Q-90.69 138.9 -90.69 139.15Q-90.69 139.49 -90.93 139.75Q-91.17 140 -91.71 140H-95Q-95.9 140 -95.9 139.14Q-95.9 138.46 -96.03 138.03Q-96.17 137.59 -96.76 136.77L-118.47 107.41L-117.22 106.42V135.63Q-117.22 136.44 -116.86 136.88Q-116.5 137.33 -115.79 137.49L-113.85 137.78Q-112.67 138.13 -112.67 138.96Z"/><path d="M-60.18 124.17H-43.81L-43.56 126.35H-60.37ZM-57.61 138.96Q-57.61 139.45 -57.91 139.73Q-58.22 140 -58.86 140H-67.21Q-67.82 140 -68.13 139.73Q-68.43 139.45 -68.43 138.96Q-68.43 138.54 -68.15 138.29Q-67.87 138.03 -67.35 137.84L-66.2 137.54Q-65.45 137.33 -65.17 136.81Q-64.89 136.3 -64.5 135.04L-54.54 103.93Q-54.25 103.03 -54.45 102.73Q-54.66 102.42 -55.49 102.19Q-56.27 101.98 -56.68 101.74Q-57.09 101.5 -57.09 101.04Q-57.09 100.52 -56.76 100.26Q-56.43 100 -55.84 100H-46.67Q-46.05 100 -45.73 100.28Q-45.4 100.57 -45.4 101.04Q-45.4 101.48 -45.8 101.73Q-46.2 101.98 -46.98 102.19Q-47.67 102.38 -47.88 102.65Q-48.09 102.91 -47.83 103.7L-37.57 135.48Q-37.22 136.55 -36.67 137.02Q-36.11 137.48 -35.11 137.78Q-34.37 138 -34.09 138.26Q-33.8 138.53 -33.8 138.96Q-33.8 139.43 -34.12 139.72Q-34.45 140 -35.07 140H-44.27Q-44.89 140 -45.2 139.73Q-45.52 139.45 -45.52 138.96Q-45.52 138.51 -45.21 138.23Q-44.91 137.95 -44.37 137.83L-42.02 137.53Q-41.39 137.43 -41.3 136.93Q-41.2 136.42 -41.56 135.25L-52.21 102.08L-51.49 101.94L-62.06 134.8Q-62.33 135.7 -62.34 136.26Q-62.35 136.82 -62.05 137.11Q-61.75 137.41 -61.14 137.53L-58.73 137.85Q-58.15 137.97 -57.88 138.25Q-57.61 138.53 -57.61 138.96Z"/><path d="M14.93 113.94Q14.93 117.71 13.23 120.48Q11.54 123.26 8.54 124.76Q5.55 126.26 1.63 126.26Q-0.67 126.26 -3.15 125.73Q-5.64 125.21 -7.47 124.11L-7.07 121.91Q-5.78 122.78 -4.3 123.23Q-2.82 123.68 -1.43 123.83Q-0.03 123.98 0.94 123.98Q3.95 123.98 6.23 122.81Q8.5 121.63 9.77 119.38Q11.05 117.13 11.05 113.85Q11.05 110.45 9.54 107.81Q8.02 105.18 5.16 103.66Q2.29 102.14 -1.75 102.14H-5.51V135.67Q-5.51 136.45 -5.16 136.91Q-4.82 137.38 -4.16 137.49L-1.37 137.82Q-0.8 137.91 -0.51 138.19Q-0.22 138.46 -0.22 138.96Q-0.22 139.46 -0.53 139.73Q-0.85 140 -1.47 140H-12.43Q-13.03 140 -13.36 139.73Q-13.69 139.46 -13.69 138.96Q-13.69 138.05 -12.58 137.79L-10.6 137.49Q-9.89 137.33 -9.56 136.88Q-9.23 136.43 -9.23 135.67V104.33Q-9.23 103.55 -9.56 103.11Q-9.89 102.67 -10.6 102.51L-12.58 102.21Q-13.69 101.95 -13.69 101.04Q-13.69 100.52 -13.36 100.26Q-13.03 100 -12.43 100H-1.67Q3.58 100 7.28 101.87Q10.98 103.73 12.96 106.89Q14.93 110.04 14.93 113.94Z"/><path d="M42.02 124.17H58.39L58.64 126.35H41.83ZM44.59 138.96Q44.59 139.45 44.29 139.73Q43.98 140 43.34 140H34.99Q34.38 140 34.07 139.73Q33.77 139.45 33.77 138.96Q33.77 138.54 34.05 138.29Q34.33 138.03 34.85 137.84L36 137.54Q36.75 137.33 37.03 136.81Q37.31 136.3 37.7 135.04L47.66 103.93Q47.95 103.03 47.75 102.73Q47.54 102.42 46.71 102.19Q45.93 101.98 45.52 101.74Q45.11 101.5 45.11 101.04Q45.11 100.52 45.44 100.26Q45.77 100 46.36 100H55.53Q56.15 100 56.47 100.28Q56.8 100.57 56.8 101.04Q56.8 101.48 56.4 101.73Q56 101.98 55.22 102.19Q54.53 102.38 54.32 102.65Q54.11 102.91 54.37 103.7L64.63 135.48Q64.98 136.55 65.53 137.02Q66.09 137.48 67.09 137.78Q67.83 138 68.11 138.26Q68.4 138.53 68.4 138.96Q68.4 139.43 68.08 139.72Q67.75 140 67.13 140H57.93Q57.31 140 57 139.73Q56.68 139.45 56.68 138.96Q56.68 138.51 56.99 138.23Q57.29 137.95 57.83 137.83L60.18 137.53Q60.81 137.43 60.9 136.93Q61 136.42 60.64 135.25L49.99 102.08L50.71 101.94L40.14 134.8Q39.87 135.7 39.86 136.26Q39.85 136.82 40.15 137.11Q40.45 137.41 41.06 137.53L43.47 137.85Q44.05 137.97 44.32 138.25Q44.59 138.53 44.59 138.96Z"/><path d="M99.85 138.96Q99.85 139.45 99.53 139.73Q99.21 140 98.59 140H89.75Q89.14 140 88.82 139.73Q88.5 139.45 88.5 138.96Q88.5 138.13 89.65 137.78L91.6 137.49Q92.27 137.34 92.62 136.89Q92.97 136.43 92.97 135.63V108.21Q92.97 107.21 92.86 106.67Q92.75 106.14 92.42 105.75L89.63 102.17Q89.32 101.79 89.18 101.49Q89.03 101.19 89.03 100.86Q89.03 100.45 89.3 100.23Q89.57 100 89.99 100H92.01Q92.65 100 93.05 100.21Q93.45 100.41 93.84 100.95L118.05 133.65L117.23 135.22V104.37Q117.23 103.54 116.89 103.11Q116.54 102.68 115.81 102.51L113.86 102.22Q112.68 101.86 112.68 101.04Q112.68 100.53 113 100.26Q113.32 100 113.93 100H122.78Q123.42 100 123.72 100.26Q124.03 100.53 124.03 101.04Q124.03 101.87 122.85 102.22L120.93 102.51Q120.24 102.67 119.9 103.11Q119.55 103.54 119.55 104.37V134.3Q119.55 134.9 119.66 135.36Q119.76 135.83 120.03 136.25L121.25 137.9Q121.53 138.31 121.68 138.61Q121.83 138.9 121.83 139.15Q121.83 139.49 121.59 139.75Q121.34 140 120.81 140H117.51Q116.62 140 116.62 139.14Q116.62 138.46 116.48 138.03Q116.34 137.59 115.75 136.77L94.04 107.41L95.3 106.42V135.63Q95.3 136.44 95.65 136.88Q96.01 137.33 96.72 137.49L98.66 137.78Q99.85 138.13 99.85 138.96Z"/><path d="M152.33 124.17H168.7L168.95 126.35H152.15ZM154.91 138.96Q154.91 139.45 154.6 139.73Q154.3 140 153.66 140H145.31Q144.7 140 144.39 139.73Q144.08 139.45 144.08 138.96Q144.08 138.54 144.36 138.29Q144.64 138.03 145.17 137.84L146.31 137.54Q147.07 137.33 147.35 136.81Q147.63 136.3 148.01 135.04L157.97 103.93Q158.27 103.03 158.06 102.73Q157.85 102.42 157.03 102.19Q156.25 101.98 155.83 101.74Q155.42 101.5 155.42 101.04Q155.42 100.52 155.75 100.26Q156.08 100 156.67 100H165.84Q166.46 100 166.79 100.28Q167.11 100.57 167.11 101.04Q167.11 101.48 166.71 101.73Q166.31 101.98 165.53 102.19Q164.85 102.38 164.64 102.65Q164.43 102.91 164.68 103.7L174.94 135.48Q175.29 136.55 175.85 137.02Q176.41 137.48 177.41 137.78Q178.14 138 178.43 138.26Q178.71 138.53 178.71 138.96Q178.71 139.43 178.39 139.72Q178.07 140 177.44 140H168.25Q167.63 140 167.31 139.73Q166.99 139.45 166.99 138.96Q166.99 138.51 167.3 138.23Q167.61 137.95 168.14 137.83L170.5 137.53Q171.12 137.43 171.22 136.93Q171.31 136.42 170.95 135.25L160.3 102.08L161.02 101.94L150.46 134.8Q150.18 135.7 150.17 136.26Q150.16 136.82 150.46 137.11Q150.77 137.41 151.37 137.53L153.78 137.85Q154.37 137.97 154.64 138.25Q154.91 138.53 154.91 138.96Z"/></g></g></defs></svg>
+    <div class="mx-ex"><div class="stack mx-tx"><span class="label">Exploration 1</span><h3>Breath mark: the still point</h3><p>One breath drawn as a circle: the left arc rises, the right arc falls, the two gaps are the pauses, and the dot in the middle never moves.</p><p class="small muted">The small sizes use a heavier cut. The motion stops when a guest has asked for reduced motion.</p><p class="mx-file">01-breath-mark.svg<br>01-breath-mark-small.svg<br>01-breath-mark-animated.svg</p></div><div class="mx-pl three"><div class="plate dark stackd"><svg viewBox="-4 -4 56 56" style="width:132px;height:132px" role="img" aria-label="The breath mark breathing: the arcs open for four seconds, rest for one and close for six; the dot stays still"><style>
+  .bm-in, .bm-out { transform-box: view-box; transform-origin: 24px 24px; animation: bm-breathe 11s infinite; }
+  .bm-in { --dx: -1.6px; } .bm-out { --dx: 1.6px; }
+  /* 4 s in (expand), 1 s still, 6 s out (collapse); the still point never moves */
+  @keyframes bm-breathe {
+    0%    { transform: translateX(0) scale(.86); animation-timing-function: cubic-bezier(.4,0,.2,1); }
+    36.4% { transform: translateX(var(--dx)) scale(1.06); }
+    45.5% { transform: translateX(var(--dx)) scale(1.06); animation-timing-function: cubic-bezier(.4,0,.2,1); }
+    100%  { transform: translateX(0) scale(.86); }
+  }
+  @media (prefers-reduced-motion: reduce) { .bm-in, .bm-out { animation: none; transform: none; } }
+</style><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="bm-in" d="M18.19 8.03A17 17 0 0 0 18.19 39.97"/><path class="bm-out" d="M29.81 8.03A17 17 0 0 1 29.81 39.97"/></g><circle cx="24" cy="24" r="2.4" fill="currentColor"/></svg><span class="small mx-cap">On the web: 4 s open · 1 s still · 6 s close</span></div><div class="plate light stackd"><svg viewBox="0 0 48 48" style="width:112px;height:112px" role="img" aria-label="The still-point breath mark"><use href="#mx-bm"/></svg><span class="mx-sz"><svg viewBox="0 0 48 48" style="width:32px;height:32px" aria-hidden="true"><use href="#mx-bms"/></svg><svg viewBox="0 0 48 48" style="width:24px;height:24px" aria-hidden="true"><use href="#mx-bms"/></svg><svg viewBox="0 0 48 48" style="width:16px;height:16px" aria-hidden="true"><use href="#mx-bms"/></svg></span></div><div class="plate green stackd"><svg viewBox="0 0 48 48" style="width:112px;height:112px" aria-hidden="true"><use href="#mx-bm"/></svg><span class="mx-sz"><svg viewBox="0 0 48 48" style="width:32px;height:32px" aria-hidden="true"><use href="#mx-bms"/></svg><svg viewBox="0 0 48 48" style="width:24px;height:24px" aria-hidden="true"><use href="#mx-bms"/></svg><svg viewBox="0 0 48 48" style="width:16px;height:16px" aria-hidden="true"><use href="#mx-bms"/></svg></span></div></div></div><div class="mx-ex"><div class="stack mx-tx"><span class="label">Exploration 2</span><h3>Mountain wordmark</h3><p>The palindrome drawn as a hill: A, N, A climb to a flat-topped P and fall away again, and one crossbar height runs through every A like a contour line.</p><p class="small muted">Custom thin capitals, so it would sit beside Fraunces rather than replace it. The open A (last plate) reads more as a peak and less as a letter.</p><p class="mx-file">02-mountain-wordmark.svg<br>02-mountain-wordmark-open.svg</p></div><div class="mx-pl"><div class="plate dark wide"><svg viewBox="-6 -6 572.72 112" class="w" role="img" aria-label="ANAPANA in thin capitals rising to a flat-topped P and falling again"><use href="#mx-mw"/></svg></div><div class="plate light wide"><svg viewBox="-6 -6 572.72 112" class="w" aria-hidden="true"><use href="#mx-mw"/></svg></div><div class="plate light wide"><svg viewBox="-6 -6 572.72 112" class="w" role="img" aria-label="The same wordmark with open A forms that read as peaks"><use href="#mx-mwo"/></svg></div></div></div><div class="mx-ex"><div class="stack mx-tx"><span class="label">Exploration 3</span><h3>Sinhagad skyline, name carved in</h3><p>Sinhagad as seen from Pune, cut from open elevation data with the heights doubled, the name carved out of the hill and the P under the flat summit.</p><p class="small muted">Terrain tiles at about 9 m a pixel: the highest ground within 1 km of the line of sight through the summit, sampled every 10 m. The baked map on the website is too coarse (about 150 m a pixel) for an 800 m plateau.</p><p class="mx-file">03-sinhagad-skyline.svg<br>sinhagad-profile.json<br>source/extract-profile.py</p></div><div class="mx-pl"><div class="plate dark wide"><svg viewBox="0 0 641.03 126.06" class="w" role="img" aria-label="The Sinhagad skyline with ANAPANA carved out of the hill"><use href="#mx-sg"/></svg></div><div class="plate light wide"><svg viewBox="0 0 641.03 126.06" class="w" aria-hidden="true"><use href="#mx-sg"/></svg></div></div></div><div class="mx-ex"><div class="stack mx-tx"><span class="label">Exploration 4</span><h3>The hidden Om in the P</h3><p>A small Om (ॐ) cut into the counter of the P. Left: cut a fifth deep, a change of tone you notice only up close. Right: cut right through.</p><p class="small muted">On a 60 cm sign the Om is about 5 mm tall; on a 3 m wall, about 26 mm. On a 200 px web header it is under 2 px and disappears, which keeps it an easter egg.</p><p class="mx-file">04-om-subtle.svg<br>04-om-visible.svg</p></div><div class="mx-pl"><div class="plate light wide"><svg viewBox="0 0 641.03 126.06" class="w" role="img" aria-label="Skyline lockup with a barely visible Om in the P"><use href="#mx-oms"/></svg></div><div class="plate light wide"><svg viewBox="0 0 641.03 126.06" class="w" role="img" aria-label="Skyline lockup with a visible Om in the P"><use href="#mx-omv"/></svg></div><div class="plate dark"><svg viewBox="292.6 79.6 38.7 43.2" style="width:150px;height:auto" role="img" aria-label="Close-up of the P with the barely visible Om"><use href="#mx-oms"/></svg><span class="small mx-cap">Barely visible, close up</span></div><div class="plate dark"><svg viewBox="292.6 79.6 38.7 43.2" style="width:150px;height:auto" role="img" aria-label="Close-up of the P with the visible Om"><use href="#mx-omv"/></svg><span class="small mx-cap">Visible, close up</span></div></div></div><div class="mx-ex"><div class="stack mx-tx"><span class="label">Exploration 5</span><h3>One breath</h3><p>The breath and the hill are one line: rest, the climb, a pause on the plateau, the fall, rest. The pause is a gap with one dot in it, the still point, set over the P.</p><p class="small muted">Drawn from the measured profile: an 800 m plateau, a long climb, and a fall that is quick at first and then eases into a long tail, much like a relaxed out-breath.</p><p class="mx-file">05-one-breath.svg<br>05-one-breath-small.svg<br>05-one-breath-lockup.svg</p></div><div class="mx-pl"><div class="plate dark stackd"><svg viewBox="0 0 48 48" style="width:112px;height:112px" role="img" aria-label="The one-breath mark: a flat-topped hill line with a dot in a gap on the summit"><use href="#mx-ob"/></svg><span class="mx-sz"><svg viewBox="0 0 48 48" style="width:32px;height:32px" aria-hidden="true"><use href="#mx-obs"/></svg><svg viewBox="0 0 48 48" style="width:24px;height:24px" aria-hidden="true"><use href="#mx-obs"/></svg><svg viewBox="0 0 48 48" style="width:16px;height:16px" aria-hidden="true"><use href="#mx-obs"/></svg></span></div><div class="plate light stackd"><svg viewBox="0 0 48 48" style="width:112px;height:112px" aria-hidden="true"><use href="#mx-ob"/></svg><span class="mx-sz"><svg viewBox="0 0 48 48" style="width:32px;height:32px" aria-hidden="true"><use href="#mx-obs"/></svg><svg viewBox="0 0 48 48" style="width:24px;height:24px" aria-hidden="true"><use href="#mx-obs"/></svg><svg viewBox="0 0 48 48" style="width:16px;height:16px" aria-hidden="true"><use href="#mx-obs"/></svg></span></div><div class="plate dark wide"><svg viewBox="-186.35 30.68 372.66 116.32" class="w" role="img" aria-label="The one-breath line over the ANAPANA wordmark, the pause over the P"><use href="#mx-obl"/></svg></div><div class="plate light wide"><svg viewBox="-186.35 30.68 372.66 116.32" class="w" aria-hidden="true"><use href="#mx-obl"/></svg></div></div></div>
+    <div class="panel stack">
+      <h3>What to test before choosing</h3>
+      <div class="cols c2">
+        <div class="item"><span class="label">Small sizes</span><p class="small">Favicon at 16 px, app icon at 24 to 32 px, on a phone outdoors. Use the small-size cuts. Ask five people what they see: the one-breath mark must not read as a figure or a chart.</p></div>
+        <div class="item"><span class="label">Embroidery</span><p class="small">Thread needs lines of about 1 mm and gaps of about 1 mm. Stitch 1 and 5 at 30 mm wide on a cap and on khadi. The skyline only as a back patch of 120 mm or more; the Om will drop out below about 250 mm, which is fine.</p></div>
+        <div class="item"><span class="label">Carving and etching</span><p class="small">Laser on teak and CNC on basalt for 3 and 4: check that the carved letters and the serifs hold. The barely visible Om becomes a shallow cut, about a fifth of the depth. Brass etching for 5.</p></div>
+        <div class="item"><span class="label">Meaning</span><p class="small">Show 3 and 4 to five international and five Indian guests without explaining. If anyone sees the Om unprompted at normal size, it is too strong. Run a trademark search on the chosen form, and have a designer redraw it before use.</p></div>
+      </div>
+      <p class="small muted">Every exploration works in one colour on basalt, chuna, mist and monsoon. Files and the script that draws them are in planning/sources/marks/.</p>
+    </div>
+    <div class="note mx-rec"><b>To test first:</b> 5, One breath, as the main lockup with its symbol. It holds the whole idea (breath, hill, still point, the P as the axis) in one line and a dot, and it stitches, carves and animates simply. Keep the motion of 1 for the app's breath timer. Use 3 with the barely visible Om as a place graphic for signs and the Sinhagad edition, not as the main mark: guests walk many forts.</div>
+  </div>
+</div></section>
+
+<section class="sec" id="visual"><div class="sec-grid">
+  <div class="sec-no label">09 Visual</div>
+  <div class="sec-head"><h2>Wide land, small figure, real light</h2>
+    <p class="lede">The hills are the subject. People appear in them at their true size.</p></div>
+  <div class="sec-body">
+    <div class="stack">
+      <h3>Photography</h3>
+      <svg class="frame" viewBox="0 0 800 340" role="img" aria-label="A sketch of the framing: layered ridges in mist with one small walker on the skyline">
+        <rect width="800" height="340" fill="#E9EEEA"/>
+        <path d="M0 150 L90 120 L170 140 L260 92 L330 128 L420 100 L520 136 L600 108 L700 132 L800 110 L800 340 L0 340Z" fill="#4C7A63" opacity=".28"/>
+        <rect y="150" width="800" height="50" fill="#E9EEEA" opacity=".55"/>
+        <path d="M0 214 L120 176 L210 198 L330 150 L400 186 L470 170 L560 204 L660 168 L800 200 L800 340 L0 340Z" fill="#4C7A63" opacity=".6"/>
+        <rect y="214" width="800" height="36" fill="#E9EEEA" opacity=".4"/>
+        <path d="M0 290 L140 246 L260 270 L420 226 L540 262 L640 244 L800 282 L800 340 L0 340Z" fill="#174036"/>
+        <g stroke="#14181A" stroke-width="2" stroke-linecap="round" fill="none"><line x1="420" y1="226" x2="420" y2="214"/><line x1="420" y1="218" x2="424" y2="223"/></g><circle cx="420" cy="211.5" r="2.2" fill="#14181A"/>
+        <path d="M0 316 Q200 296 400 312 T800 304 L800 340 L0 340Z" fill="#14181A"/>
+      </svg>
+      <div class="cols c2">
+        <div class="item"><span class="label">Do</span><ul class="plain"><li>Real light and wide land, with a small human figure.</li><li>Monsoon mist, black basalt, wet green, brass lamps, hands and food.</li><li>Hosts and guides shown by name, as the experts they are.</li></ul></div>
+        <div class="item"><span class="label">Never</span><ul class="plain"><li>Over-saturated drone shots.</li><li>A yoga pose on a cliff edge.</li><li>Poverty as a backdrop.</li><li>"Mystical India".</li></ul></div>
+      </div>
+    </div>
+    <div class="cols c2">
+      <div class="stack">
+        <h3>Graphic language</h3>
+        <div class="rings-box"><canvas class="rings" data-cx=".34" data-cy=".56" data-step="15" aria-label="Contour lines that double as breath rings"></canvas></div>
+        <ul class="plain"><li>Contour lines that double as breath rings.</li><li>Mirror symmetry, from the palindrome.</li><li>One horizon line.</li><li>A lot of empty space.</li></ul>
+      </div>
+      <div class="stack">
+        <h3>Motion</h3>
+        <div class="panel breath">
+          <svg viewBox="0 0 48 48" role="img" aria-label="The mark breathing: four seconds out, six seconds back">
+            <path class="echo" d="M4.68 29.18A20 20 0 1 1 18.82 43.32" fill="none" stroke="currentColor" stroke-width=".8" stroke-linecap="round"/>
+            <path class="out" d="M4.68 29.18A20 20 0 1 1 18.82 43.32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M34.63 21.15A11 11 0 1 1 26.85 13.37" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <circle cx="24" cy="24" r="2.2" fill="currentColor"/>
+          </svg>
+          <span class="label">4s out · 6s back · one cycle 10s</span>
+        </div>
+        <ul class="plain"><li>Everything moves at the pace of a breath, on a slow ease.</li><li>Nothing bounces or flashes.</li><li>Where a guest has asked for reduced motion, nothing moves.</li></ul>
+      </div>
+    </div>
+    <div class="cols c2">
+      <div class="stack">
+        <h3>Materials</h3>
+        <div class="tags"><span>Basalt</span><span>Brass</span><span>Khadi cotton</span><span>Teak</span><span>Terracotta</span><span>Indigo</span></div>
+        <p class="small muted">For the basecamp, kit and print. Warli art appears only as paid, credited commissions from Warli artists.</p>
+      </div>
+      <div class="stack">
+        <h3>Icons</h3>
+        <div class="icons">
+          <figure><svg viewBox="0 0 40 40"><path d="M4 31 14 14l6 9 5-7 11 15Z"/></svg><span class="small muted">Ridge</span></figure>
+          <figure><svg viewBox="0 0 40 40"><path d="M5 17c4-4 6 4 10 0s6 4 10 0 6 4 10 0M5 26c4-4 6 4 10 0s6 4 10 0 6 4 10 0"/></svg><span class="small muted">Water</span></figure>
+          <figure><svg viewBox="0 0 40 40"><circle cx="11" cy="26" r="7"/><circle cx="29" cy="26" r="7"/><path d="M11 26 17 13h8l4 13M17 13l6 13"/></svg><span class="small muted">Bike</span></figure>
+          <figure><svg viewBox="0 0 40 40"><path d="M5 32 20 8l15 24ZM20 8v24M14 32l6-9 6 9"/></svg><span class="small muted">Camp</span></figure>
+          <figure><svg viewBox="0 0 40 40"><ellipse cx="20" cy="31" rx="9" ry="3.5"/><ellipse cx="20" cy="22.5" rx="6.5" ry="3"/><ellipse cx="20" cy="15" rx="4" ry="2.5"/></svg><span class="small muted">Trail marker</span></figure>
+          <figure><svg viewBox="0 0 40 40"><path d="M9 25h22c0 5-5 8-11 8s-11-3-11-8Z"/><path d="M20 21c-3-3-2-7 0-11 2 4 3 8 0 11Z"/></svg><span class="small muted">Lamp</span></figure>
+        </div>
+        <p class="small muted">A 1.5px rounded line, drawn from trail markers.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="voice"><div class="sec-grid">
+  <div class="sec-no label">10 Voice</div>
+  <div class="sec-head"><h2>A well-read guide, talking</h2>
+    <p class="lede">Calm, exact, warm and unhurried. It sounds like a person who knows the hills, and never like a brochure.</p></div>
+  <div class="sec-body">
+    <div class="cols c2">
+      <div class="item"><span class="label">Do</span><ul class="plain"><li>Use plain words.</li><li>Give real numbers: 9 km, 640 m of climb, a 05:45 start.</li><li>Name the rock, the bird and the cook.</li><li>Write to "you", in the present tense.</li><li>Use Sanskrit rarely, and always translate it.</li></ul></div>
+      <div class="item"><span class="label">Never</span><ul class="plain"><li>Epic, ultimate, bucket-list, hidden gem.</li><li>Transformational, healing, life-changing.</li><li>Guru talk.</li><li>Exclamation marks.</li><li>Promises about enlightenment.</li></ul></div>
+    </div>
+    <div class="stack"><h3>Three rewrites</h3>
+      <div class="rewrite"><div class="b"><span class="label">Before</span><p>Embark on an epic, life-changing sunrise trek!</p></div><div class="a"><span class="label">After</span><p>We leave at 05:45. By seven you are on the ridge and the valley below is still full of cloud.</p></div></div>
+      <div class="rewrite"><div class="b"><span class="label">Before</span><p>A transformational, healing yoga retreat that will change your life.</p></div><div class="a"><span class="label">After</span><p>Five nights at the Vihara. Yoga at first light, a silent walk before lunch, and nothing booked after four.</p></div></div>
+      <div class="rewrite"><div class="b"><span class="label">Before</span><p>Unleash your team's potential on our ultimate monsoon adventure!</p></div><div class="a"><span class="label">After</span><p>In July every slope runs with water. Your team walks the routes we have checked that week, with one guide for every six people.</p></div></div>
+    </div>
+    <div class="stack" id="claims"><h3>Wellbeing and safety claims</h3>
+      <p>A treatment is described, never prescribed. A climb is taught, never conquered. Say what happens, for how long, and who is in charge.</p>
+      <div class="cols c2">
+        <div class="item"><span class="label">Do</span><ul class="plain"><li>Say what the treatment is and how long it takes.</li><li>Say the ratio and the grade: four guests to one instructor, top-rope climbs for beginners.</li><li>Name the qualification: an Ayurvedic doctor (BAMS), a certified instructor.</li><li>Say when it is closed: no Rock classes from June to September.</li><li>Say the sits are our own, and not a Vipassana course.</li></ul></div>
+        <div class="item"><span class="label">Never</span><ul class="plain"><li>Cures, treats, heals, detoxes, boosts immunity.</li><li>An illness named beside a treatment.</li><li>Conquer, bag or beat a peak.</li><li>Safe, risk-free, guaranteed.</li><li>What practice will do for you.</li></ul></div>
+      </div>
+      <div class="rewrite"><div class="b"><span class="label">Before</span><p>Our healing Ayurvedic detox massage cures stress and fatigue.</p></div><div class="a"><span class="label">After</span><p>Abhyanga: a full-body warm-oil massage. Sixty minutes, after the walk.</p></div></div>
+      <div class="rewrite"><div class="b"><span class="label">Before</span><p>Conquer the Sahyadri's most extreme pinnacle. Totally safe!</p></div><div class="a"><span class="label">After</span><p>Pinnacle Day: one day on a Sahyadri pinnacle, two climbers to one instructor, by assessment. October to May.</p></div></div>
+    </div>
+    <div class="stack" id="heritage"><h3>Heritage: respectful, accurate, never political</h3>
+      <p>The forts, caves and traditions belong to people who care about them deeply. Tell what the stones show and what historians agree on, and let guests draw their own conclusions.</p>
+      <div class="cols c2">
+        <div class="item"><span class="label">Do</span><ul class="plain"><li>Give dates, names and what can be seen: the gate, the cistern, the bastion.</li><li>Use full titles: Chhatrapati Shivaji Maharaj.</li><li>Say a story is legend when it is legend, and contested when it is contested.</li><li>Have every script checked by a historian, and say so.</li><li>Keep chanting and recitation optional, with the meaning given.</li></ul></div>
+        <div class="item"><span class="label">Never</span><ul class="plain"><li>Us-against-them framing of any community or faith.</li><li>Slogans, pride appeals or present-day politics.</li><li>Myth told as fact.</li><li>Jokes about any tradition, deity or ritual.</li><li>Astrology or claims that a ritual will change your fortune.</li></ul></div>
+      </div>
+      <div class="rewrite"><div class="b"><span class="label">Before</span><p>Feel the pride of the mighty warriors who crushed their enemies on these walls!</p></div><div class="a"><span class="label">After</span><p>Rajgad was the Maratha capital for about 25 years. Look at the gate: it turns twice, so it could not be rammed. The cisterns above it held a year of water.</p></div></div>
+    </div>
+    <div class="stack" id="giving"><h3>Giving: partners, not saviours</h3>
+      <p>Seva is work done with villages, through an NGO that knows them. The village is a partner and the NGO does the work; Anapana and its guests help fund and support it.</p>
+      <div class="cols c2">
+        <div class="item"><span class="label">Do</span><ul class="plain"><li>Name the partner NGO and say what the money buys.</li><li>Use the numbers the NGO publishes.</li><li>Show adults at work, with their consent and their names.</li><li>Write "with the village", not "for the poor".</li><li>Say donations go to the NGO, never through Anapana.</li></ul></div>
+        <div class="item"><span class="label">Never</span><ul class="plain"><li>Photographs of children, anywhere, for any reason.</li><li>Poverty imagery: dirt, tears, empty bowls.</li><li>"Helping the poor", "the less fortunate", "giving back to the needy".</li><li>Guests as rescuers, or a school visit sold as a feel-good moment.</li><li>Credit taken for the NGO's work.</li></ul></div>
+      </div>
+      <div class="rewrite"><div class="b"><span class="label">Before</span><p>Change a poor child's life! Teach underprivileged kids on your trip.</p></div><div class="a"><span class="label">After</span><p>The village school's new library opened with 1,200 books. Guests funded it through our partner NGO, which publishes the accounts.</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="in-use"><div class="sec-grid">
+  <div class="sec-no label">11 In use</div>
+  <div class="sec-head"><h2>How it looks on real things</h2>
+    <p class="lede">Five sketches built from the tokens on this page. The copy is sample copy; the menu card carries the catalogue's planning prices.</p></div>
+  <div class="sec-body">
+    <div class="mocks">
+      <div class="mock"><span class="label">Itinerary card</span>
+        <div class="itin">
+          <div class="top"><span class="lab">Anapana Weekends · Hemant edition</span><svg aria-hidden="true"><use href="#mark"/></svg></div>
+          <h4>Forts and Ghats</h4>
+          <dl>
+            <dt>Fri 16:00</dt><dd>Collected in Mumbai or Pune</dd>
+            <dt>Sat 05:45</dt><dd>Dawn hike up Rajgad, a UNESCO fort</dd>
+            <dt>Sat 11:00</dt><dd>Yoga, then a Maharashtrian farm lunch</dd>
+            <dt>Sat 17:30</dt><dd>Sunset paddle on the lake</dd>
+            <dt>Sun 07:00</dt><dd>A silent walk, breakfast, and home by evening</dd>
+          </dl>
+          <div class="price"><b>₹30,000 per guest</b><span class="lab">Up to 14 guests · all included</span></div>
+          <div class="bless"><span class="indic" lang="sa" style="font-size:17px;color:#174036">सर्वे भवन्तु सुखिनः</span> &nbsp;May all be well.</div>
+        </div>
+      </div>
+      <div class="mock"><span class="label">Instagram tile</span>
+        <div class="tile">
+          <canvas class="rings" data-cx=".72" data-cy=".4" data-step="17" aria-hidden="true"></canvas>
+          <span class="lab">Varsha edition · Jul–Aug</span>
+          <div class="big">Go out.<br><i>Go in.</i></div>
+          <span class="wordmark">Anapana</span>
+        </div>
+      </div>
+      <div class="mock"><span class="label">Trail sign</span>
+        <div class="sign">
+          <div class="board">
+            <span class="d" lang="sa">चरैवेति</span>
+            <span class="lab" style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600">Keep walking</span>
+            <div class="row"><span>Kalsubai summit · 1,646 m</span><svg aria-hidden="true"><use href="#mark"/></svg></div>
+          </div>
+          <div class="post"></div>
+        </div>
+      </div>
+      <div class="mock"><span class="label">App screen</span>
+        <div class="phone"><div class="scr">
+          <span class="lab">Today · Saturday</span>
+          <h4>Rajgad at dawn</h4>
+          <div class="row"><b>Leave camp</b><span>05:45</span></div>
+          <div class="row"><b>Trail</b><span>9 km · 640 m</span></div>
+          <div class="row"><b>Sky</b><span>Clear · 18°C</span></div>
+          <div class="ring"><svg aria-hidden="true"><use href="#mark"/></svg><span style="font-size:14px">Breath. A 10-minute sit at the upper gate.</span></div>
+          <div class="cta">Open the trail map</div>
+        </div></div>
+      </div>
+      <div class="mock wide"><span class="label">Menu card</span>
+        <div class="menu">
+          <div class="head"><span class="lab">À la carte · added to any Day or Weekend</span><svg aria-hidden="true"><use href="#mark"/></svg></div>
+          <div class="grp"><h4>Body</h4>
+            <div class="r"><b>Pada abhyanga</b><span class="p">₹2,000</span><span class="d">Foot and lower-leg massage with a kansa bowl · 30 minutes</span></div>
+            <div class="r"><b>Shiro abhyanga</b><span class="p">₹2,000</span><span class="d">Head, neck and shoulder oil massage · 30 minutes</span></div>
+            <div class="r"><b>Abhyanga</b><span class="p">₹4,500</span><span class="d">Full-body warm-oil massage · 60 minutes</span></div>
+            <div class="r"><b>Trekker's recovery</b><span class="p">₹4,500</span><span class="d">Deep-tissue work for legs and back · 60 minutes</span></div>
+          </div>
+          <div class="grp"><h4>Rock</h4>
+            <div class="r"><b>First Climb</b><span class="p">₹5,000</span><span class="d">Beginners · half a day · four guests to one instructor</span></div>
+            <div class="r"><b>Rock Skills</b><span class="p">₹9,000</span><span class="d">Improvers · one day · four guests to one instructor</span></div>
+            <div class="r"><b>Gorge Descent</b><span class="p">₹8,000</span><span class="d">Guided rappels through a basalt gorge · one day · November to May</span></div>
+          </div>
+          <div class="r" style="grid-column:1/-1"><b>Ritu Pass</b><span class="p">₹39,000</span><span class="d">Six Days, one in each of the six seasons · valid 12 months for one household · list value ₹45,000</span></div>
+          <div class="foot"><span>Per guest, before GST. Rock classes run October to May, with all kit included.</span><span><span class="indic" lang="sa" style="font-size:17px;color:#174036">सर्वे भवन्तु सुखिनः</span> &nbsp;May all be well.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="tokens" style="border-bottom:0"><div class="sec-grid">
+  <div class="sec-no label">12 Tokens</div>
+  <div class="sec-head"><h2>Copy these into any build</h2>
+    <p class="lede">Colour, type, spacing and motion as CSS variables. The website, the app and every deck start from this block.</p></div>
+  <div class="sec-body">
+    <div class="stack tok">
+      <div><button class="copy" id="copy-tokens" type="button">Copy tokens</button> <span class="small muted" id="copy-state" role="status"></span></div>
+<pre id="token-block">:root {
+  /* colour */
+  --basalt: #14181A;      /* primary dark ground */
+  --basalt-2: #1C2226;    /* raised surface on dark */
+  --monsoon: #174036;     /* brand green */
+  --ghat: #4C7A63;        /* secondary green */
+  --mist: #E9EEEA;        /* primary light ground */
+  --chuna: #F7F6F1;       /* cards on light, text on dark */
+  --brass: #B4873A;       /* on light: large text and lines only */
+  --brass-on-dark: #D6AE63;
+  --karvi: #7460AE;       /* once per page at most */
+  --karvi-on-dark: #A99ADB;
+  --laterite: #9A4A30;
+  --ink: #1B2420;
+  --ink-muted: #5B6862;
+  --ink-on-dark: #EEF1EC;
+  --ink-muted-on-dark: #A7B1AB;
+
+  /* type */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Anek Latin", "Anek Devanagari", "Anek Telugu", system-ui, sans-serif;
+  --font-indic: "Tiro Devanagari Sanskrit", "Tiro Telugu", "Noto Serif Devanagari", serif;
+  --font-marathi: "Tiro Devanagari Marathi", "Noto Serif Devanagari", serif;
+  --display-settings: "SOFT" 100, "opsz" 144;
+  --text-display: 72px;
+  --text-h1: 48px;
+  --text-h2: 32px;
+  --text-h3: 22px;
+  --text-body: 17px;      /* line-height 1.6 */
+  --text-small: 14px;
+  --text-label: 12px;     /* capitals, 0.14em spacing */
+  --tracking-wordmark: 0.32em;
+  --tracking-label: 0.14em;
+
+  /* spacing and shape */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 40px;
+  --space-6: 64px;
+  --radius-sm: 2px;
+  --radius-md: 10px;
+  --line-mark: 1.5px;
+
+  /* motion: one breath */
+  --breath-out: 4s;
+  --breath-back: 6s;
+  --ease-breath: cubic-bezier(.4, 0, .2, 1);
+}</pre>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer class="wrap">
+  <svg width="36" height="36" style="color:var(--metal)" aria-hidden="true"><use href="#mark"/></svg>
+  <div class="indic" lang="sa">सर्वे भवन्तु सुखिनः</div>
+  <div class="small muted">May all be well.</div>
+</footer>
+
+<script>
+(function(){
+  function draw(c){
+    var r=c.getBoundingClientRect(); if(!r.width||!r.height) return;
+    var d=Math.min(window.devicePixelRatio||1,2);
+    c.width=Math.round(r.width*d); c.height=Math.round(r.height*d);
+    var g=c.getContext('2d'); g.setTransform(d,0,0,d,0,0); g.clearRect(0,0,r.width,r.height);
+    var cx=r.width*parseFloat(c.dataset.cx||.5), cy=c.dataset.top?parseFloat(c.dataset.top):r.height*parseFloat(c.dataset.cy||.5);
+    var step=parseFloat(c.dataset.step||16), max=Math.hypot(r.width,r.height);
+    g.strokeStyle=getComputedStyle(c).color; g.lineWidth=1; g.lineCap='round';
+    var i=0;
+    for(var rad=(c.dataset.dot==='0'?step*2.4:step);rad<max;rad+=step,i++){
+      var gap=0.5+0.25*Math.sin(i*1.7), start=(i%2?Math.PI*1.75:Math.PI*0.75)+i*0.21;
+      g.globalAlpha=Math.max(0.1,0.55-rad/max*0.5);
+      g.beginPath();
+      var n=160;
+      for(var k=0;k<=n;k++){
+        var t=start+gap/2+(Math.PI*2-gap)*k/n;
+        var w=1+0.07*Math.sin(3*t+i*0.35)+0.045*Math.sin(5*t+1.3+i*0.2)+0.03*Math.sin(2*t+rad*0.013);
+        var x=cx+Math.cos(t)*rad*w, y=cy+Math.sin(t)*rad*w*0.86;
+        if(k) g.lineTo(x,y); else g.moveTo(x,y);
+      }
+      g.stroke();
+    }
+    if(c.dataset.dot!=='0'){g.globalAlpha=1; g.fillStyle=g.strokeStyle; g.beginPath(); g.arc(cx,cy,2.2,0,Math.PI*2); g.fill();}
+  }
+  var cs=[].slice.call(document.querySelectorAll('canvas.rings'));
+  function all(){cs.forEach(draw)}
+  all();
+  var t; window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(all,120)});
+  if(window.matchMedia){var m=matchMedia('(prefers-color-scheme: dark)'); if(m.addEventListener) m.addEventListener('change',all)}
+  new MutationObserver(all).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+
+  var b=document.getElementById('copy-tokens'), s=document.getElementById('copy-state'), pre=document.getElementById('token-block');
+  b.addEventListener('click',function(){
+    function fallback(){var rg=document.createRange(); rg.selectNodeContents(pre); var sel=getSelection(); sel.removeAllRanges(); sel.addRange(rg); s.textContent='Selected. Press Ctrl or Cmd + C to copy.'}
+    try{navigator.clipboard.writeText(pre.textContent).then(function(){s.textContent='Copied.'},fallback)}catch(e){fallback()}
+  });
+})();
+</script>
+</body>
+</html>

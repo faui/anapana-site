@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 56 56" color="#174036" role="img" aria-labelledby="t d">
+<title id="t">Anapana breath mark, breathing</title>
+<desc id="d">The two arcs open over four seconds, rest for one, and close over six. The still point does not move. Motion stops when the viewer has asked for reduced motion.</desc>
+<style>
+  .bm-in, .bm-out { transform-box: view-box; transform-origin: 24px 24px; animation: bm-breathe 11s infinite; }
+  .bm-in { --dx: -1.6px; } .bm-out { --dx: 1.6px; }
+  /* 4 s in (expand), 1 s still, 6 s out (collapse); the still point never moves */
+  @keyframes bm-breathe {
+    0%    { transform: translateX(0) scale(.86); animation-timing-function: cubic-bezier(.4,0,.2,1); }
+    36.4% { transform: translateX(var(--dx)) scale(1.06); }
+    45.5% { transform: translateX(var(--dx)) scale(1.06); animation-timing-function: cubic-bezier(.4,0,.2,1); }
+    100%  { transform: translateX(0) scale(.86); }
+  }
+  @media (prefers-reduced-motion: reduce) { .bm-in, .bm-out { animation: none; transform: none; } }
+</style><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="bm-in" d="M18.19 8.03A17 17 0 0 0 18.19 39.97"/><path class="bm-out" d="M29.81 8.03A17 17 0 0 1 29.81 39.97"/></g><circle cx="24" cy="24" r="2.4" fill="currentColor"/>
+</svg>

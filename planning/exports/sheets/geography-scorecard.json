@@ -1,0 +1,92 @@
+{
+  "title": "India adventure outfitter: geography scorecard",
+  "slug": "3b76495f-0f21-48ff-af3e-cd47046a41e6",
+  "url": "https://claude.ai/artifact/8LsbtrSKbyZT9DAmNRr99o",
+  "revision": 6,
+  "readAt": "2026-12-13",
+  "sheets": [
+    {
+      "name": "Scorecard",
+      "lastFrozenRow": 3,
+      "lastFrozenColumn": "B",
+      "columnWidths": [{"columns": "A", "widthInPixels": 200}, {"columns": "B", "widthInPixels": 100}, {"columns": "C", "widthInPixels": 64}, {"columns": "D:N", "widthInPixels": 96}, {"columns": "O", "widthInPixels": 340}],
+      "formats": [
+        {"ranges": ["A1", "C1"], "format": {"font": {"bold": true}}},
+        {"ranges": ["A3:O3"], "format": {"fillColor": {"kind": "rgb", "hex": "#f3f3f3"}}},
+        {"ranges": ["B1", "B4:B17"], "format": {"font": {"bold": true}}},
+        {"ranges": ["B4:B17"], "format": {"numberFormat": {"pattern": "0.0"}}},
+        {"ranges": ["O4:O17"], "format": {"alignment": {"wrap": "wrap"}}}
+      ],
+      "rows": {
+        "1": ["Weights % (edit these)", {"formula": "=SUM(D1:N1)", "value": 100}, "total", 15, 12, 10, 10, 10, 10, 8, 8, 7, 5, 5, null],
+        "2": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
+        "3": ["Region", "Score (0–10)", "Rank", "Product", "Whitespace", "Season", "Access", "Safety", "Brand pull", "Culture & spirit", "Founder fit", "Land & permits", "Lodging", "Talent", "Bottom line"],
+        "4": ["Kerala hills & backwaters", {"formula": "=SUMPRODUCT(D4:N4,D$1:N$1)/SUM(D$1:N$1)", "value": 7.3}, {"formula": "=RANK(B4,B$4:B$17)", "value": 1}, 7, 5, 7, 8, 9, 8, 9, 6, 5, 9, 9, "Easiest to operate, but the least room for a new entrant."],
+        "5": ["Goa hinterland", {"formula": "=SUMPRODUCT(D5:N5,D$1:N$1)/SUM(D$1:N$1)", "value": 7.29}, {"formula": "=RANK(B5,B$4:B$17)", "value": 2}, 6, 7, 7, 9, 8, 7, 7, 8, 5, 9, 9, "Closest to the Ox setup: travellers already there, staff available, and a place you could live."],
+        "6": ["Udaipur & Aravallis", {"formula": "=SUMPRODUCT(D6:N6,D$1:N$1)/SUM(D$1:N$1)", "value": 7.21}, {"formula": "=RANK(B6,B$4:B$17)", "value": 3}, 5, 6, 5, 8, 9, 9, 9, 6, 7, 10, 9, "Easy to run and to sell; the adventure itself is mild."],
+        "7": ["Rishikesh & Garhwal", {"formula": "=SUMPRODUCT(D7:N7,D$1:N$1)/SUM(D$1:N$1)", "value": 7.18}, {"formula": "=RANK(B7,B$4:B$17)", "value": 4}, 9, 6, 7, 8, 5, 9, 9, 6, 3, 8, 8, "Deep dive: best adventure and yoga brand, but outsiders cannot buy land, July–August is dead, and disaster risk is high."],
+        "8": ["Coorg–Wayanad–Nilgiris", {"formula": "=SUMPRODUCT(D8:N8,D$1:N$1)/SUM(D$1:N$1)", "value": 6.46}, {"formula": "=RANK(B8,B$4:B$17)", "value": 7}, 7, 7, 6, 6, 6, 6, 7, 7, 5, 8, 6, "Deep dive: proven premium prices, but monsoon closures, trek caps, elephant risk and uncertain land law."],
+        "9": ["Sahyadris & Konkan", {"formula": "=SUMPRODUCT(D9:N9,D$1:N$1)/SUM(D$1:N$1)", "value": 7.09}, {"formula": "=RANK(B9,B$4:B$17)", "value": 5}, 6, 8, 6, 10, 7, 5, 8, 9, 6, 6, 7, "Deep dive: effectively tied with Rishikesh; chosen on safety, basecamp feasibility, empty premium end and founder network."],
+        "10": ["Kangra (Dharamshala–Bir)", {"formula": "=SUMPRODUCT(D10:N10,D$1:N$1)/SUM(D$1:N$1)", "value": 6.71}, {"formula": "=RANK(B10,B$4:B$17)", "value": 6}, 8, 6, 7, 6, 6, 8, 9, 7, 3, 6, 6, "Strong spiritual draw for Americans; land rules and monsoon are the problems."],
+        "11": ["Sikkim & Darjeeling", {"formula": "=SUMPRODUCT(D11:N11,D$1:N$1)/SUM(D$1:N$1)", "value": 6.27}, {"formula": "=RANK(B11,B$4:B$17)", "value": 8}, 8, 6, 6, 5, 6, 7, 8, 5, 3, 7, 7, "Beautiful, but short seasons and slow access."],
+        "12": ["Kumaon", {"formula": "=SUMPRODUCT(D12:N12,D$1:N$1)/SUM(D$1:N$1)", "value": 6.22}, {"formula": "=RANK(B12,B$4:B$17)", "value": 9}, 7, 7, 7, 4, 7, 5, 8, 7, 4, 6, 5, "Your Sierra Norte idea fits best here; access holds it back."],
+        "13": ["Ladakh", {"formula": "=SUMPRODUCT(D13:N13,D$1:N$1)/SUM(D$1:N$1)", "value": 6.2}, {"formula": "=RANK(B13,B$4:B$17)", "value": 10}, 10, 4, 4, 6, 5, 9, 8, 4, 3, 7, 6, "Best terrain in India, poorest fit for a lifestyle business."],
+        "14": ["Satpura & tiger country", {"formula": "=SUMPRODUCT(D14:N14,D$1:N$1)/SUM(D$1:N$1)", "value": 5.94}, {"formula": "=RANK(B14,B$4:B$17)", "value": 11}, 6, 6, 6, 4, 7, 7, 6, 6, 3, 8, 7, "A good add-on; park rules leave little room for adventure."],
+        "15": ["Meghalaya", {"formula": "=SUMPRODUCT(D15:N15,D$1:N$1)/SUM(D$1:N$1)", "value": 5.86}, {"formula": "=RANK(B15,B$4:B$17)", "value": 12}, 7, 9, 6, 5, 7, 4, 7, 3, 4, 4, 5, "Most untapped, but a pioneer's project far from your base."],
+        "16": ["Hampi", {"formula": "=SUMPRODUCT(D16:N16,D$1:N$1)/SUM(D$1:N$1)", "value": 5.68}, {"formula": "=RANK(B16,B$4:B$17)", "value": 13}, 6, 6, 5, 4, 6, 7, 9, 6, 3, 5, 4, "A component of a Deccan trip, not a base."],
+        "17": ["Araku & Eastern Ghats", {"formula": "=SUMPRODUCT(D17:N17,D$1:N$1)/SUM(D$1:N$1)", "value": 5.66}, {"formula": "=RANK(B17,B$4:B$17)", "value": 14}, 5, 9, 6, 6, 6, 2, 6, 9, 4, 3, 4, "Highest personal fit, weakest market pull."]
+      }
+    },
+    {
+      "name": "Criteria",
+      "lastFrozenRow": null,
+      "lastFrozenColumn": null,
+      "columnWidths": [{"columns": "A", "widthInPixels": 250}, {"columns": "B", "widthInPixels": 80}, {"columns": "C:D", "widthInPixels": 340}],
+      "formats": [
+        {"ranges": ["A1:D1"], "format": {"fillColor": {"kind": "rgb", "hex": "#f3f3f3"}}},
+        {"ranges": ["C2:D12"], "format": {"alignment": {"wrap": "wrap"}}}
+      ],
+      "rows": {
+        "1": ["Criterion", "Weight %", "What it measures", "Why it gets this weight"],
+        "2": ["Product: adventure quality and variety", {"formula": "=Scorecard!D1", "value": 15}, "How good the hiking, biking and paddling are, and whether one area supports a strong 5–8 day multi-activity trip.", "Nothing else rescues a mediocre trip. Guests pay premium prices for the terrain first."],
+        "3": ["Whitespace", {"formula": "=Scorecard!E1", "value": 12}, "Room for a premium, well-run operator: untapped potential minus existing competition at your price point.", "You are entering late and without hospitality experience, so you need a gap, not a head-on fight."],
+        "4": ["Season", {"formula": "=Scorecard!F1", "value": 10}, "Months per year you can run trips in good conditions.", "Sets yearly revenue and whether you can keep good staff employed."],
+        "5": ["Access", {"formula": "=Scorecard!G1", "value": 10}, "Flight connections to a major gateway, plus drive time to the trailhead.", "Guests on 8–12 day holidays will not spend two of them in transit."],
+        "6": ["Safety", {"formula": "=Scorecard!H1", "value": 10}, "Law and order, how safe guests feel, medical and rescue access, landslide and flood exposure.", "One serious incident can end a small brand. Also a pass/fail test: a region scoring 3 or less is out whatever its total."],
+        "7": ["Brand pull", {"formula": "=Scorecard!I1", "value": 10}, "How much the place already means to American, diaspora and affluent Indian travellers.", "Known places sell themselves. For unknown ones, you pay to educate the market."],
+        "8": ["Culture & spirit", {"formula": "=Scorecard!J1", "value": 8}, "Depth of temples, monasteries, yoga and meditation, village life and food to build into the trip.", "This is what makes the trip India and not just another mountain holiday, and it is your personal strength."],
+        "9": ["Founder fit", {"formula": "=Scorecard!K1", "value": 8}, "Your languages, distance to family, climate, healthcare, and whether you would enjoy living there for months.", "It is your retirement. A profitable business in a place you do not want to be is a failed plan."],
+        "10": ["Land & permits", {"formula": "=Scorecard!L1", "value": 7}, "Ease of leasing or owning a base, forest and trekking permissions, rules for outsiders and OCI holders.", "Matters most in the second phase, when you want a camp or lodge of your own."],
+        "11": ["Lodging", {"formula": "=Scorecard!M1", "value": 5}, "Quality lodges, estates and homestays you can use before owning anything.", "Lets you start without building. Matters less later."],
+        "12": ["Talent", {"formula": "=Scorecard!N1", "value": 5}, "Guides and hospitality staff available locally.", "Important, but staff can be trained or relocated, so it gets a lower weight."]
+      }
+    },
+    {
+      "name": "Region notes",
+      "lastFrozenRow": null,
+      "lastFrozenColumn": null,
+      "columnWidths": [{"columns": "A", "widthInPixels": 190}, {"columns": "B:D", "widthInPixels": 320}, {"columns": "E:F", "widthInPixels": 170}],
+      "formats": [
+        {"ranges": ["A1:F1"], "format": {"fillColor": {"kind": "rgb", "hex": "#f3f3f3"}}},
+        {"ranges": ["B2:F15"], "format": {"alignment": {"wrap": "wrap"}}}
+      ],
+      "rows": {
+        "1": ["Region", "Trip idea", "Why it scores well", "Main risks", "Best months", "Gateway airport"],
+        "2": ["Kerala hills & backwaters", "Backwater kayaking, cycling through spice and tea country, hill walks around Munnar and Periyar, Ayurveda and food.", "Strong international name, the best hospitality workforce in India, safe, good hospitals, and Kochi airport.", "Active-travel operators already package it, so the gap is small. The forest department controls most trekking. Malayalam is a barrier for you.", "Oct–Mar", "Kochi (COK)"],
+        "3": ["Goa hinterland", "Base in Goa. Kayak the river backwaters, cycle village and spice-farm roads, hike the edge of the Western Ghats (Chorla, Mollem, Dudhsagar), with yoga and Goan food.", "Travellers already arrive in volume. Two airports, deep hospitality talent, an established yoga scene, and an easy place to live.", "Known for beaches and parties, not adventure. The hills are modest and it is hot and humid. Local taxi unions and land prices complicate operations.", "Nov–Mar; rafting in the Jun–Sep monsoon", "Goa (GOI, GOX)"],
+        "4": ["Udaipur & Aravallis", "Village-to-village cycling and walking, the Kumbhalgarh fort wall and wildlife sanctuary, lake paddling, heritage stays.", "Top international draw, luxury guests already there, excellent lodging and staff, safe, short transfers.", "Soft adventure only, with no big-mountain product. Five-month season. Cultural touring here is crowded with operators.", "Oct–Mar", "Udaipur (UDR)"],
+        "5": ["Rishikesh & Garhwal", "Ganga rafting, yoga and meditation, foothill hikes and cycling, with optional high treks such as Valley of Flowers or Chopta.", "World-famous for yoga, the best mix of adventure and spiritual content in India, Dehradun airport under an hour away, many guides and teachers.", "The most crowded market on the list. Uttarakhand tightened land rules for outsiders in 2025. Riverside camps are heavily regulated. Monsoon landslides.", "Sep–Nov, Feb–Jun (rafting shuts in the monsoon)", "Dehradun (DED)"],
+        "6": ["Coorg–Wayanad–Nilgiris", "Coffee and tea estate trails, grassland ridge hikes, road and gravel cycling in the Nilgiris, wildlife at Kabini and Nagarhole, with Mysore yoga and the Tibetan settlement at Bylakuppe.", "A real gap for guided multi-activity trips. Private estates allow walking and cycling without forest permits. Pleasant climate, Bengaluru as gateway, and your South India fit.", "Little name recognition abroad. Forest trekking is capped and permit-based in Karnataka and Tamil Nadu. Heavy monsoon; Wayanad had a major landslide in 2024. Three states to deal with.", "Oct–May", "Bengaluru (BLR); also Mysuru, Kannur, Coimbatore"],
+        "7": ["Sahyadris & Konkan", "Fort-to-fort hikes, monsoon ridge walks, Konkan coast kayaking and cycling, cave temples, and the Vipassana centre at Igatpuri.", "Mumbai and Pune are on the doorstep: a large affluent weekend market and easy flights. You know the hills and speak the language. The premium end is thin.", "Almost unknown abroad, so this is a domestic business. Cheap weekend trek groups set price expectations. Hot from March to May.", "Jun–Feb", "Mumbai (BOM), Pune (PNQ)"],
+        "8": ["Kangra (Dharamshala–Bir)", "Dhauladhar hikes, paragliding and mountain biking at Bir, tea gardens, Tibetan Buddhist monasteries and meditation retreats.", "The Dalai Lama gives it strong recognition in the US. A deep meditation culture that matches your practice. Good mix of activities.", "Himachal law largely bars non-residents from buying land, so lease only. Severe monsoon damage in 2023 and 2025. Flights to Kangra are few and weather-prone.", "Mar–Jun, Sep–Nov", "Kangra (DHM)"],
+        "9": ["Sikkim & Darjeeling", "Singalila ridge and Kanchenjunga-view treks, tea estate stays, monastery trails, village homestays, cycling.", "Great mountain scenery, the Darjeeling tea name, and a warm hospitality culture with a guiding tradition.", "Two short seasons. Long winding transfers from Bagdogra, on a highway often cut by landslides. Outsiders cannot own land in Sikkim, and foreigners and OCI holders need permits.", "Mar–May, Oct–Nov", "Bagdogra (IXB)"],
+        "10": ["Kumaon", "Village-to-village walking with Himalayan views (the closest match to Sierra Norte), the Jageshwar temples, Kainchi Dham, Corbett tiger reserve.", "Quiet and under-developed at the premium end. Kainchi Dham (Neem Karoli Baba) has a real following among American seekers. Village homestay walking is already proven here.", "Hard to reach: limited flights to Pantnagar, or 7–9 hours by road from Delhi. The same Uttarakhand land limits. Weak healthcare. Two small operators already run village walks well.", "Oct–Jun", "Pantnagar (PGH) or Delhi (DEL)"],
+        "11": ["Ladakh", "High-altitude trekking with homestays (Markha valley), monastery circuits, cycling over high passes, Zanskar rafting; snow leopard tracking in winter.", "The best raw adventure terrain in India and a strong international name.", "Four-month main season. Altitude is a real medical risk for older guests and costs two days of acclimatising. Crowded with operators. Land is closed to outsiders. Civil unrest in Leh in 2025.", "Jun–Sep (Jan–Mar for snow leopards)", "Leh (IXL)"],
+        "12": ["Satpura & tiger country", "Walking safaris, canoeing and cycling in Satpura's buffer zones, combined with tiger drives in Bandhavgarh or Kanha and tribal village visits.", "Tigers are a strong draw abroad. Satpura is the rare reserve that allows walking and canoeing. Good lodges and trained naturalists to partner with.", "In most parks visitors must stay in vehicles on fixed routes, which leaves little room to build an adventure product. Long drives from airports. Parks close in the monsoon, and April to June is very hot.", "Oct–Mar (parks open to June)", "Bhopal (BHO), Jabalpur (JLR)"],
+        "13": ["Meghalaya", "Living root bridge treks, caving, clear-water kayaking on the Umngot, village stays in the Khasi hills.", "The most distinctive untapped product on the list. Little premium competition. English is widely spoken.", "Three hours from Guwahati airport. Few quality places to stay. Tribal land can only be leased through village councils. Extremely wet in the monsoon. Far from your family and languages. Thin yoga and spiritual content.", "Oct–Apr", "Guwahati (GAU)"],
+        "14": ["Hampi", "Cycling and walking among the Vijayanagara ruins, bouldering, coracle rides on the Tungabhadra, Anegundi village.", "A UNESCO site with a following among climbers and backpackers. Very rich history, including Telugu heritage.", "A 3–4 day product, too small to carry a business alone. The heritage authority has demolished tourist lodgings before. Short season because of heat. A violent attack on tourists in 2025 hurt its safety image. Awkward to reach.", "Nov–Feb", "Hubballi (HBX), or overnight train"],
+        "15": ["Araku & Eastern Ghats", "Coffee-country hikes and cycling around Araku and Lambasingi, tribal village stays, caves, with Gandikota gorge or the Godavari as add-ons.", "Your home state and language, family nearby, almost no competition, and a state government that is courting tourism investment.", "Unknown outside Andhra and Telangana. Lower hills, so gentler adventure. Land in tribal Scheduled Areas cannot be transferred to non-tribals. Thin lodging and rural healthcare.", "Oct–Feb", "Visakhapatnam (VTZ)"]
+      }
+    }
+  ]
+}
