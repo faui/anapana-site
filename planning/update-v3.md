@@ -38,7 +38,7 @@ The founder asked for ideas that do not make business or operating sense to be r
 | Start in May 2027 | Keep | Monsoon pilots test demand four months early |
 | Website on anapana.gozaika.in | Keep for now | Fine for preview and launch; a luxury brand should own its own domain before international marketing (trademark and domain search are on the verification list) |
 
-## 1. Timeline: project starts May 2027
+## 1. Timeline: project starts May 2027 (SUPERSEDED by section 14: launch moves to 6 October 2028)
 
 - **Before May 2027 (founder, remotely from the US, with family in India):** incorporate the private limited company with a resident director (brother or another family member), bank account, GST and Shops & Establishments registration, trademark filing for "Anapana" (classes 39, 41, 43, 44), accountant and lawyer appointed, app MVP and website built with contractors, video library scripted and shot in the dry season (Feb–Apr 2027), partner lodges and climbing school contacted, 2–3 scouting visits.
 - **May 2027:** founder on the ground. Sign partner lodges and transport, hire the operations lead and first guides, Adventure Tourism registration, insurance.
@@ -335,3 +335,59 @@ Add to the verification list: casual-crew contracts and minimum wage; insurance 
 8. **Telugu:** concierge chat only; no Telugu interface. The programme is in Maharashtra, so Marathi and Hindi come before Telugu (Hindi and Marathi interface from Release 2; English at launch).
 9. **Watch companions:** yes, Apple Watch and Wear OS in Release 3 (check-ins, practice timer, SOS shortcut), written natively (SwiftUI, Kotlin) inside the Expo project.
 10. **Operations console:** built in-house with Claude Code from the start, on the same backend.
+
+
+## 14. v3.2: launch date chosen for the business, timeline worked backward (NEW BASE TIMELINE, replaces section 1)
+
+Founder instruction (13 Dec 2026): do not force an artificial start date; pick the ideal launch date in 2028 and work every milestone backward from it.
+
+### The launch date: Friday 6 October 2028
+
+Why October 2028:
+1. **Season.** October to February is the best walking, climbing and cool-weather window in the Sahyadris. Launching in October starts the business at the beginning of an eight-month dry season, not at its end. The monsoon withdraws from Pune around early October.
+2. **Demand in the first six months.** Diwali (around 17 October 2028), the corporate offsite season (October–February), Christmas and New Year, and the foreign winter travel season (November–March) all fall in the first two quarters.
+3. **A real test first.** Monsoon pilots (June–September 2028) run with a few paying guests just before launch, in the hardest conditions, and produce the year's best photographs and video.
+4. **Time for what cannot be rushed.** 2027 holds the slow work: company, FEMA filing of the founder's investment, trademark, the lawyer's answers on the OCI questions, adventure-tourism registration, insurance, hiring and the app. The old plan squeezed all of it into January–May 2027 from the US.
+5. **Two scouting seasons.** The founder walks the routes in the monsoon of 2027 and again in the dry season of 2027–28 before committing money.
+
+Why not another date: a January or April 2028 launch skips the monsoon test and opens into the hot, low season; a 2029 launch adds a year of cost and delay for no business gain. 6 October 2028 is the Friday after the Gandhi Jayanti long weekend (Mon 2 Oct), so launch weekend avoids the most crowded weekend of the month and Diwali follows eleven days later.
+
+### Milestones, worked backward (T = 6 Oct 2028)
+
+| When | Milestone | What must be true |
+|---|---|---|
+| Dec 2026–Apr 2027 | **Groundwork from the US** | Lawyer and accountant answer the verification list (section 9); trademark and domain search for "Anapana"; app design; website waitlist; long-list of partner lodges, climbing school, therapists. Zero cost. |
+| May–Aug 2027 | **First India stay: company and monsoon scouting** | Private limited company incorporated with a resident director; bank, PAN, TAN, GST; FEMA filing of the founder's investment; trademark filed (classes 39, 41, 43, 44); routes walked in the monsoon; first meetings with lodges. |
+| Sep 2027–Jan 2028 | **Build from the US** | App MVP (booking, waivers, payments, SOS, offline maps); Foundations video scripts; operations-head search; partner contract templates. |
+| Nov 2027–Feb 2028 | **Second India stay: dry-season scouting** | Every launch route walked and timed; Foundations videos shot; lodge MOUs; operations head chosen. |
+| **End Jan 2028** | **Gate 0: commit to launch** | Company and GST live; acceptable legal answers on the OCI questions (camp registration, "mountaineering" permission); three partner lodges under MOU; operations head chosen; ₹1.5 crore set aside for 2028. If missed, launch moves to October 2029 and spending stays near zero. |
+| Feb–Mar 2028 | **Team** | Operations head starts (Feb); guides recruited; first-aid and responder courses; climbing-instructor partner; Maharashtra adventure-tourism registration filed; insurance quotes. |
+| Apr–May 2028 | **Ready to run** | Founder on the ground full time from April 2028. Registration and insurance in hand; free dry runs with friends and family on every route; app beta; booking opens for the monsoon pilots (May). |
+| Jun–Sep 2028 | **Monsoon pilots** | Paid Monsoon Days and Monsoon Weekends from Mumbai and Pune at partner lodges; sea-facing and climbing products stay closed. |
+| **End Sep 2028** | **Gate A** | 40 paying pilot guests, no serious incident, operations head in post, insurance and registration in place. |
+| **Fri 6 Oct 2028** | **Launch** | Days, Weekends, Teams and Short retreats from partner lodges, with the first treatments, culture and climbing classes. Journeys sold from June 2028; first departures December 2028. |
+| **Jun 2029** | **Gate B: basecamp** | 300 guests booked in nine months, a quarter repeat or referred, and a lease site with clear title. |
+| Nov 2029–May 2030 | **Build** | The basecamp goes up in the dry season, for about ₹4.2 crore. |
+| Oct 2030 | **Anapana Vihara opens** | Retreats and the full treatment menu begin; school programmes follow. |
+| **Dec 2031** | **Gate C** | Basecamp 40% full and a 10% operating margin before any expansion. |
+| 2032 | **Scale** | Four more suites; a partner-run Himalayan season for past guests. |
+
+### Model v3.2 (planning/model-v32.js, base = {ai:1})
+
+v3.1 operating assumptions shifted one year later (first trading year 2028), in launch-year (2028) prices, plus **₹17 lakh of pre-launch spend in 2027**: incorporation, lawyer and accountant 7; trademark and domains 1; two scouting stays 6; first-aid and safety courses 2; app and web tools 1. Pre-launch costs join the tax loss carried forward.
+
+| ₹ lakh | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 |
+|---|---|---|---|---|---|---|
+| Revenue | 0 | 148 | 636 | 1,499 | 2,605 | 3,483 |
+| EBITDA | −17 | −76 | −64 | 39 | 393 | 654 (19%) |
+| Tax | 0 | 0 | 0 | 0 | 9 | 141 |
+| Capex | 0 | 78 | 107 | 367 | 72 | 97 |
+| Cumulative cash | −17 | −171 | −342 | −670 | −397 | −61 |
+
+- **Investment ₹745 lakh (₹7.45 crore, about $850,000)**, up ₹17 lakh; low point 2030; payback 2033.
+- Asset-light (no basecamp) ₹3.4 crore, payback 2033. Bookings 35% lower ₹9.4 crore. Asset-light and 35% lower ₹7.2 crore. Severe ₹14.9 crore.
+- Every other v3.1 figure keeps its value and moves one year later: 2031 → 2032 for the revenue, margin and exit range (₹20–39 crore on 2032 operating profit); founder income from 2033.
+- Catalogue prices are now "planning prices for the 2028 launch" (same rupee amounts).
+
+### What changes in each artifact
+All dated text moves to this timeline: business plan (roadmap, gates, model tables, payback, founder income, timeline in risks and verification list), product catalogue (pilot and launch dates, "from launch" vs basecamp October 2030), app specification (release dates: MVP beta April 2028, launch release October 2028; later releases one year later), website specification and website (status line, enquire, app, place, about, journeys), financial model sheet and walkthrough (year columns 2027 pre-launch + 2028–2032), investor deck (roadmap slide, numbers slides, ask), business idea page, brand kit (dates only).

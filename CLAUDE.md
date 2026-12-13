@@ -1,10 +1,10 @@
 # Anapana: project context for Claude sessions
 
-Anapana is a planned luxury adventure-and-practice outfitter in the Sahyadri hills between Mumbai and Pune (India): guided Anapana meditation in every trip, hiking, climbing classes, Ayurvedic treatments, culture, and a later owned tented basecamp. Project on the ground from May 2027; monsoon pilots June–September 2027; full launch October 2027. The founder is CTO and builds the app and website with Claude Code. Budget: zero for now (free tiers only).
+Anapana is a planned luxury adventure-and-practice outfitter in the Sahyadri hills between Mumbai and Pune (India): guided Anapana meditation in every trip, hiking, climbing classes, Ayurvedic treatments, culture, and a later owned tented basecamp. Launch Friday 6 October 2028, worked backward (see `planning/update-v3.md` section 14): groundwork and company in 2027, Gate 0 end January 2028, founder on the ground full time from April 2028, monsoon pilots June–September 2028, basecamp opens October 2030. The founder is CTO and builds the app and website with Claude Code. Budget: zero for now (free tiers only).
 
 ## This repository
 - The marketing website: Astro static site (GSAP, Lenis, three.js), deployed on Vercel at https://anapana.gozaika.in (Vercel team `team_NAkhZyT8h7dhd1PVj6teXKVd`, project `anapana`).
-- `planning/`: source of truth for the business decisions and the model (private repository; contains business and personal details, never publish it). Read `planning/update-v3.md` first (section 0 = verdicts on ideas; 11 = current base case; 12 = Trail Fellows; 13 = app decisions). Model: `node planning/model-v31.js` (base case = `{ai:1}`). `planning/brand.md` = brand rules. `planning/sources/` and `planning/deck/` = editable sources of the published pages and deck. The deploy script skips `planning/`, so it never reaches Vercel.
+- `planning/`: source of truth for the business decisions and the model (private repository; contains business and personal details, never publish it). Read `planning/update-v3.md` first (section 0 = verdicts on ideas; 11 = v3.1 assumptions; 12 = Trail Fellows; 13 = app decisions; 14 = current timeline and v3.2 base case). Model: `node planning/model-v32.js` (base case = `{ai:1}`; v3.1 kept for reference). `planning/brand.md` = brand rules. `planning/sources/` and `planning/deck/` = editable sources of the published pages and deck. The deploy script skips `planning/`, so it never reaches Vercel.
 - `/x` route: private list of links to all published documents (noindex).
 
 ## Published documents (claude.ai artifacts; links always open the latest version)
@@ -24,8 +24,8 @@ Anapana is a planned luxury adventure-and-practice outfitter in the Sahyadri hil
 
 When a decision changes, update `planning/update-v3.md` (or add a new section) first, then every affected document, so they never drift apart. Before republishing an artifact, read its live version: the founder may have edited it.
 
-## Base-case figures (v3.1, ₹ lakh)
-Investment 728 (₹7.3 crore, ≈ $830,000); revenue 148 / 636 / 1,499 / 2,605 / 3,483 (2027–31); EBITDA −76 / −64 / 39 / 393 / 654 (19% in 2031); asset-light (no basecamp) ₹3.2 crore; bookings 35% lower ₹9.3 crore; payback 2032.
+## Base-case figures (v3.2, ₹ lakh)
+Pre-launch 2027: −17. Investment 745 (₹7.45 crore, ≈ $850,000); revenue 148 / 636 / 1,499 / 2,605 / 3,483 (2028–32); EBITDA −76 / −64 / 39 / 393 / 654 (19% in 2032); asset-light (no basecamp) ₹3.4 crore; bookings 35% lower ₹9.4 crore; payback 2033.
 
 ## Environment and media (cloud sessions)
 - Vercel: token saved as a network secret for `api.vercel.com`. Deploy: `NODE_USE_ENV_PROXY=1 node scripts/deploy-vercel.mjs . team_NAkhZyT8h7dhd1PVj6teXKVd anapana --prod` (the Vercel CLI cannot be used: it needs vercel.com, which the network blocks).
@@ -42,6 +42,5 @@ Investment 728 (₹7.3 crore, ≈ $830,000); revenue 148 / 636 / 1,499 / 2,605 /
 - Plain, short sentences in the brand voice. Prices exclude GST.
 
 ## Open items
-- Pixabay photos and video loops (key loads only after a session restart).
 - Enquiry form logs but does not email yet (needs a free email service).
 - Map marker positions approximate; Devanagari and Telugu text need a native reader.
