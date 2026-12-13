@@ -81,8 +81,17 @@ html.js .split.in .split-line:nth-child(2) > span { transition-delay: .14s; }
 html.js .split.in .split-line:nth-child(3) > span { transition-delay: .28s; }
 
 /* breath ring (CSS, used in UI accents) */
-@keyframes breathe { 0% { transform: scale(.74); opacity: .55; } 40% { transform: scale(1); opacity: 1; } 100% { transform: scale(.74); opacity: .55; } }
-.breath-dot { width: 10px; height: 10px; border-radius: 50%; border: 1px solid var(--brass); animation: breathe 10s var(--ease) infinite; }
+/* One breath = in 4 s, still 2 s, out 6 s (12 s, 5 breaths a minute). See planning/update-v3.md section 16. */
+@keyframes breathe { 0% { transform: scale(.74); opacity: .55; animation-timing-function: cubic-bezier(.42,0,.58,1); } 33.333% { transform: scale(1); opacity: 1; animation-timing-function: linear; } 50% { transform: scale(1); opacity: 1; animation-timing-function: cubic-bezier(.42,0,.58,1); } 100% { transform: scale(.74); opacity: .55; } }
+/* Symbol: one breath on load and on hover, 4.8 s at the same proportions */
+.mk-o, .mk-i, .mk-d { transform-box: view-box; transform-origin: 24px 24px; }
+.mark-breath .mk-o { animation: mk-o 4.8s 1; }
+.mark-breath .mk-i { animation: mk-i 4.8s 1; }
+.mark-breath .mk-d { animation: mk-d 4.8s 1; }
+@keyframes mk-o { 0% { transform: scale(1); animation-timing-function: cubic-bezier(.42,0,.58,1); } 33.333%, 50% { transform: scale(1.08); animation-timing-function: cubic-bezier(.42,0,.58,1); } 100% { transform: scale(1); } }
+@keyframes mk-i { 0% { transform: scale(1) rotate(0); animation-timing-function: cubic-bezier(.42,0,.58,1); } 33.333%, 50% { transform: scale(1.16) rotate(-24deg); animation-timing-function: cubic-bezier(.42,0,.58,1); } 100% { transform: scale(1) rotate(0); } }
+@keyframes mk-d { 0%, 33.333% { transform: scale(1); } 41.666% { transform: scale(1.9); } 50%, 100% { transform: scale(1); } }
+.breath-dot { width: 10px; height: 10px; border-radius: 50%; border: 1px solid var(--brass); animation: breathe 12s var(--ease) infinite; }
 
 /* atmospheric image slots */
 .atmos { margin: 0; position: relative; overflow: hidden; border-radius: 4px; background: var(--basalt-2); isolation: isolate; }
@@ -104,7 +113,7 @@ html.js .split.in .split-line:nth-child(3) > span { transition-delay: .28s; }
 @keyframes rain { from { transform: translate3d(0, -40px, 0); } to { transform: translate3d(-10px, 60px, 0); } }
 .atmos .fly { animation: fly 6s ease-in-out infinite; }
 @keyframes fly { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
-.atmos .slowbreath { transform-origin: center; animation: breathe 10s var(--ease) infinite; transform-box: fill-box; }
+.atmos .slowbreath { transform-origin: center; animation: breathe 12s var(--ease) infinite; transform-box: fill-box; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }

@@ -14,14 +14,23 @@ const arts = ['mist', 'ridge', 'cave', 'dawn', 'night', 'water', 'rock'];
     <div class="hero-shade"></div>
     <div class="hero-in wrap">
       <p class="label brass hero-l">The Sahyadri hills · between Mumbai and Pune</p>
-      <h1 class="hero-h"><span class="hl">Go out.</span><span class="hl">Go <em>in.</em></span></h1>
+      <h1 class="hero-h"><span class="hl">Go out</span><span class="hl">to go <em>in.</em></span></h1>
       <div class="hero-foot">
         <p class="lede hero-l2">Walking, climbing and water by day. Guided breath and silence morning and evening. Two hours from the city.</p>
         <div class="hero-cta rv d3"><a class="btn solid" href="/journeys/">Find your trip</a><a class="btn" href="/build/">Build your trip</a></div>
       </div>
       <p class="status small rv d3"><span class="breath-dot"></span>Monsoon pilots from June 2028 · Full season from October 2028</p>
     </div>
-    <div class="breath" aria-hidden="true"><span class="ring"></span><span class="word" id="bw">out</span></div>
+    <button class="breath" id="breath" type="button" aria-pressed="false" aria-label="Pause the breathing guide" title="Breathe with it, or just watch: in 4 seconds, still 2, out 6. Tap to pause.">
+      <svg viewBox="-64 -64 128 128" aria-hidden="true" focusable="false">
+        <defs><path id="br-arc" d="M-50 0A50 50 0 0 1 50 0"/></defs>
+        <circle class="br-ring" r="40"/>
+        <text class="br-w br-in" y="6.5" text-anchor="middle">in</text>
+        <text class="br-w br-still"><textPath href="#br-arc" startOffset="50%" text-anchor="middle">stillness</textPath></text>
+        <circle class="br-dot" r="2.8"/>
+        <text class="br-w br-out" y="6.5" text-anchor="middle">out</text>
+      </svg>
+    </button>
     <div class="cue" aria-hidden="true"><i></i></div>
   </section>
 
@@ -257,16 +266,34 @@ const arts = ['mist', 'ridge', 'cave', 'dawn', 'night', 'water', 'rock'];
   .hero-foot { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 28px; }
   .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; }
   .status { margin: 28px 0 0; display: flex; align-items: center; gap: 12px; color: #CBD2CD; letter-spacing: .04em; }
-  .breath { position: absolute; right: clamp(24px, 7vw, 110px); top: 24vh; width: 120px; height: 120px; display: grid; place-items: center; }
-  .breath .ring { position: absolute; inset: 0; border-radius: 50%; border: 1px solid rgba(214,174,99,.7); box-shadow: 0 0 40px rgba(214,174,99,.18), inset 0 0 30px rgba(214,174,99,.08); animation: breathe 10s var(--ease) infinite; }
-  .breath .word { font: italic 300 22px/1 var(--display); color: var(--chuna); letter-spacing: .04em; }
+  /* Breathing guide: in 4 s (ring opens), still 2 s ("stillness" on the arc, the dot), out 6 s (ring closes). 12 s = 5 breaths a minute. */
+  .breath { position: absolute; right: clamp(24px, 7vw, 110px); top: 24vh; width: 140px; height: 140px; padding: 0; border: 0; border-radius: 50%; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .breath svg { display: block; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 0 14px rgba(214,174,99,.2)); }
+  .breath:focus-visible { outline: 1px solid var(--brass); outline-offset: 8px; }
+  .br-ring { fill: rgba(214,174,99,.05); stroke: rgba(214,174,99,.78); stroke-width: 1; vector-effect: non-scaling-stroke; transform-box: view-box; transform-origin: 0 0; animation: br-ring 12s infinite; }
+  .br-w { font: italic 300 20px/1 var(--display); fill: var(--chuna); letter-spacing: .04em; opacity: 0; }
+  .br-still { font-size: 12.5px; letter-spacing: .2em; fill: var(--brass); }
+  .br-in { animation: br-in 12s infinite; } .br-still { animation: br-still 12s infinite; } .br-out { animation: br-out 12s infinite; }
+  .br-dot { fill: var(--brass); opacity: 0; transform-box: view-box; transform-origin: 0 0; animation: br-dot 12s infinite; }
+  @keyframes br-ring { 0% { transform: scale(.6); animation-timing-function: cubic-bezier(.42,0,.58,1); } 33.333% { transform: scale(1); animation-timing-function: linear; } 50% { transform: scale(1); animation-timing-function: cubic-bezier(.42,0,.58,1); } 100% { transform: scale(.6); } }
+  @keyframes br-in { 0% { opacity: 0; } 4%, 28% { opacity: 1; } 33.333%, 100% { opacity: 0; } }
+  @keyframes br-still { 0%, 31% { opacity: 0; } 36%, 47% { opacity: 1; } 52%, 100% { opacity: 0; } }
+  @keyframes br-dot { 0%, 32% { opacity: 0; transform: scale(.3); } 37%, 47% { opacity: 1; transform: scale(1); } 52%, 100% { opacity: 0; transform: scale(.3); } }
+  @keyframes br-out { 0%, 50% { opacity: 0; } 55%, 94% { opacity: 1; } 100% { opacity: 0; } }
+  .breath.paused .br-ring, .breath.paused .br-w, .breath.paused .br-dot, .breath.off .br-ring, .breath.off .br-w, .breath.off .br-dot { animation-play-state: paused; }
+  .breath.paused svg { opacity: .55; }
+  @media (prefers-reduced-motion: reduce) {
+    .br-ring, .br-w, .br-dot { animation: none; }
+    .br-still, .br-dot { opacity: 1; }
+    .breath { pointer-events: none; }
+  }
   .cue { position: absolute; left: 50%; bottom: 18px; width: 1px; height: 54px; background: rgba(233,238,234,.16); overflow: hidden; }
   .cue i { position: absolute; left: 0; top: -40%; width: 1px; height: 40%; background: var(--brass); animation: cue 3s var(--ease) infinite; }
   @keyframes cue { to { top: 100%; } }
   @media (max-width: 700px) {
     .hero { padding-top: 176px; }
     .hero h1 { font-size: clamp(64px, 19vw, 86px); margin: 14px 0 22px; }
-    .breath { width: 72px; height: 72px; top: 84px; }
+    .breath { width: 84px; height: 84px; top: 78px; }
     .cue { display: none; }
   }
   @media (max-width: 700px) and (max-height: 700px) { .hero { padding-top: 164px; } .hero h1 { font-size: clamp(56px, 16vw, 72px); } .hero-foot { gap: 18px; } .status { margin-top: 18px; } }
@@ -318,7 +345,7 @@ const arts = ['mist', 'ridge', 'cave', 'dawn', 'night', 'water', 'rock'];
   .ld-head h2 { margin-top: 14px; }
   .rings { list-style: none; margin: clamp(48px, 7vw, 96px) 0 40px; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; align-items: end; }
   .rings li { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; }
-  .ring-o { width: calc(220px * var(--s)); max-width: 100%; aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(214,174,99,.6); display: grid; place-items: center; margin-bottom: 18px; animation: breathe 10s var(--ease) infinite; }
+  .ring-o { width: calc(220px * var(--s)); max-width: 100%; aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(214,174,99,.6); display: grid; place-items: center; margin-bottom: 18px; animation: breathe 12s var(--ease) infinite; }
   .ring-i { width: 58%; aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(233,238,234,.3); }
   .rings .h { font: 300 clamp(44px, 4.4vw, 68px)/1 var(--display); color: var(--chuna); }
   .rings .h small { font-size: .4em; color: var(--muted); margin-left: 4px; }
@@ -391,7 +418,7 @@ const arts = ['mist', 'ridge', 'cave', 'dawn', 'night', 'water', 'rock'];
   .ps-rows { list-style: none; margin: 0; padding: 0; }
   .ps-rows li { padding: 12px 0; border-top: 1px solid var(--line-2); font-size: 14px; color: #CBD2CD; }
   .ps-rows b { color: var(--brass); font-weight: 500; margin-right: 10px; font-variant-numeric: tabular-nums; }
-  .ps-ring { margin-top: 70px; width: 150px; height: 150px; border-radius: 50%; border: 1px solid rgba(214,174,99,.6); display: grid; place-items: center; animation: breathe 10s var(--ease) infinite; }
+  .ps-ring { margin-top: 70px; width: 150px; height: 150px; border-radius: 50%; border: 1px solid rgba(214,174,99,.6); display: grid; place-items: center; animation: breathe 12s var(--ease) infinite; }
   .ps-s { font-size: 13px; color: var(--muted); margin-top: auto; }
   @media (max-width: 900px) { .ab-grid { grid-template-columns: 1fr; } .phone-stage { height: 560px; max-width: 460px; margin: 0 auto; width: 100%; } .p1 { left: 0; } .p2 { left: auto; right: 0; } .phone { width: 220px; height: 470px; } }
   @media (max-width: 420px) { .phone { width: 190px; height: 410px; } .phone-stage { height: 480px; } }
@@ -408,9 +435,16 @@ const arts = ['mist', 'ridge', 'cave', 'dawn', 'night', 'water', 'rock'];
   import { ScrollTrigger } from 'gsap/ScrollTrigger';
   gsap.registerPlugin(ScrollTrigger);
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // hero breath word: 4 s out, 6 s in
-  const bw = document.getElementById('bw');
-  if (bw && !reduce) { const t0 = performance.now(); setInterval(() => { const c = ((performance.now() - t0) / 1000) % 10; bw.textContent = c < 4 ? 'out' : 'in'; }, 250); }
+  // Breathing guide: tap to pause or resume (WCAG 2.2.2); it also rests while off screen or in a background tab.
+  const br = document.getElementById('breath');
+  if (br) {
+    if (reduce) { br.setAttribute('tabindex', '-1'); br.setAttribute('aria-hidden', 'true'); }
+    else {
+      br.addEventListener('click', () => { const p = br.classList.toggle('paused'); br.setAttribute('aria-pressed', String(p)); });
+      new IntersectionObserver(([en]) => br.classList.toggle('off', !en.isIntersecting)).observe(br);
+      document.addEventListener('visibilitychange', () => br.classList.toggle('off', document.hidden));
+    }
+  }
   // hero scroll drives the terrain camera and light
   const host = document.getElementById('hero-terrain');
   const hero = document.getElementById('hero');

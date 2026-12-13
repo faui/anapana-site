@@ -5,7 +5,7 @@ import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
 interface Props { title: string; description: string; bodyClass?: string; noindex?: boolean; bare?: boolean }
 const { title, description, bodyClass = '', noindex = false, bare = false } = Astro.props;
-const full = title === 'Anapana' ? 'Anapana · Go out. Go in.' : `${title} · Anapana`;
+const full = title === 'Anapana' ? 'Anapana · Go out to go in.' : `${title} · Anapana`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 ---
 <!doctype html>

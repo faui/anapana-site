@@ -1,5 +1,6 @@
 ---
 import Mark from './Mark.astro';
+import Wordmark from './Wordmark.astro';
 const path = Astro.url.pathname;
 const links = [
   ['/journeys/', 'Journeys'], ['/practice/', 'Practice'], ['/place/', 'Place'], ['/build/', 'Build your trip'], ['/seva/', 'Seva'], ['/app/', 'The app']
@@ -7,7 +8,7 @@ const links = [
 ---
 <header class="nav" id="nav">
   <div class="nav-in">
-    <a class="wordmark" href="/" aria-label="Anapana, home"><Mark size={26} /><span>ANAPANA</span></a>
+    <a class="wordmark" href="/" aria-label="Anapana, home"><Mark size={26} class="nav-mark" /><Wordmark width={112} weight="nav" /></a>
     <nav aria-label="Main">
       <ul class="nav-links">
         {links.map(([href, label]) => <li><a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a></li>)}
@@ -30,7 +31,8 @@ const links = [
   .nav.scrolled { background: rgba(15, 19, 21, .72); backdrop-filter: blur(14px) saturate(1.2); -webkit-backdrop-filter: blur(14px) saturate(1.2); border-bottom: 1px solid var(--line-2); }
   .nav.hide { transform: translateY(-100%); }
   .nav-in { max-width: 1600px; margin: 0 auto; padding: 0 var(--pad); height: 76px; display: flex; align-items: center; gap: 32px; }
-  .wordmark { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font: 300 17px/1 var(--display); letter-spacing: .32em; color: var(--chuna); margin-right: auto; }
+  .wordmark { display: inline-flex; align-items: center; gap: 14px; min-height: 44px; color: var(--chuna); margin-right: auto; }
+  .wordmark :global(.wm) { display: block; margin-top: -3px; }
   .nav-links { display: flex; gap: clamp(16px, 2.2vw, 34px); list-style: none; margin: 0; padding: 0; }
   .nav-links a { font: 500 12px/1 var(--ui); letter-spacing: .16em; text-transform: uppercase; color: #CBD2CD; padding: 8px 0; position: relative; transition: color .4s; }
   .nav-links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--brass); transform: scaleX(0); transform-origin: left; transition: transform .6s var(--ease); }
@@ -57,4 +59,11 @@ const links = [
   addEventListener('scroll', () => { const y = scrollY; nav.classList.toggle('scrolled', y > 40); nav.classList.toggle('hide', y > 400 && y > last && menu.hidden); last = y; }, { passive: true });
   btn.addEventListener('click', () => { const open = menu.hidden; menu.hidden = !open; btn.setAttribute('aria-expanded', String(open)); document.documentElement.style.overflow = open ? 'hidden' : ''; });
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) btn.click(); });
+  // The symbol takes one breath (in 1.6 s, still 0.8 s, out 2.4 s: under 5 s) on load and on hover or focus. Never loops.
+  const mk = nav.querySelector<SVGSVGElement>('.nav-mark'); const home = nav.querySelector<HTMLAnchorElement>('.wordmark');
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const breathe = () => { if (mk && !still.matches && !mk.classList.contains('mark-breath')) mk.classList.add('mark-breath'); };
+  mk?.addEventListener('animationend', (e) => { if ((e as AnimationEvent).animationName === 'mk-o') mk.classList.remove('mark-breath'); });
+  home?.addEventListener('mouseenter', breathe); home?.addEventListener('focus', breathe);
+  setTimeout(breathe, 900);
 </script>
