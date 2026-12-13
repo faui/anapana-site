@@ -42,5 +42,5 @@ Pre-launch 2027: −17. Investment 745 (₹7.45 crore, ≈ $850,000); revenue 14
 - Plain, short sentences in the brand voice. Prices exclude GST.
 
 ## Open items
-- Enquiry form logs but does not email yet (needs a free email service).
+- Enquiry form emails via Resend once RESEND_API_KEY and ENQUIRY_TO are set in the Vercel project (see api/enquire.js); until then it only logs.
 - Map marker positions approximate; Devanagari and Telugu text need a native reader.
