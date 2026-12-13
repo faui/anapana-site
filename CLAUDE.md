@@ -11,6 +11,7 @@ Anapana is a planned luxury adventure-and-practice outfitter in the Sahyadri hil
 | Document | URL | Slug |
 |---|---|---|
 | Business plan | https://claude.ai/artifact/Me9VJ2CBPU2HgsGCPAfzkH | a7268603-ad95-446f-a4b8-085ecd754c52 |
+| Launch roadmap and checklist | https://claude.ai/artifact/EngsM6kP24UFEhoe5XPSNm | – (Claude Docs doc) |
 | Product catalogue | https://claude.ai/artifact/U8kZsYHagAKGWpKJYvrDWe | dbbbcc96-88b3-4a58-a44d-832933375cff |
 | App specification | https://claude.ai/artifact/P2WhHGgopfdNXWNCyY7fai | b25f181b-8fa1-4674-8cd1-78104d6f861b |
 | Website specification | https://claude.ai/artifact/DSqvt2qnvAnDZCHhgYTdpj | 64c96966-22f1-42da-97dc-96fb555de140 |
