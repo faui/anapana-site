@@ -139,6 +139,7 @@ export const options: Option[] = [
   { id: 'baithak', group: 'culture', name: 'Baithak evening', dev: 'बैठक', detail: 'A music or dance recital, with the artist explaining what you are hearing.', price: 2500, per: 'guest', gst: 'class', avail: 'From launch; one included in each Journey and Retreat' },
   { id: 'sanskrit', group: 'culture', name: 'Five verses', detail: 'Learn to recite five Sanskrit verses, with their meaning. 90 minutes.', price: 2500, per: 'guest', gst: 'class', avail: 'From launch' },
   { id: 'sanskritcourse', group: 'culture', name: 'Sanskrit recitation course', detail: 'Four sessions.', price: 8000, per: 'guest', gst: 'class', avail: 'On Journeys and Retreats' },
+  { id: 'sitar', group: 'culture', name: 'First sitar', dev: 'सितार', detail: 'A first lesson with a Pune musician, who brings the instruments. 90 minutes, up to six guests. Private lesson ₹9,000.', price: 4500, per: 'guest', gst: 'class', avail: 'From launch' },
   { id: 'warli', group: 'culture', name: 'Warli painting studio', detail: 'The tribal art of the northern Sahyadris, with a Warli artist. 3 hours. Take your piece home.', price: 4000, per: 'guest', gst: 'class', avail: 'From launch' },
   { id: 'village', group: 'culture', name: 'Village half day', detail: 'Farm work by season, an hour at a village cowshed, lunch in a farm home. ₹500 goes to the village fund.', price: 4500, per: 'guest', gst: 'package', avail: 'From June 2028' },
 
@@ -147,8 +148,9 @@ export const options: Option[] = [
   { id: 'night', group: 'comfort', name: 'Extra night', detail: 'Full board, twin-share.', price: 12000, per: 'guest', gst: 'stay', avail: 'With the trip' },
   { id: 'ebike', group: 'comfort', name: 'E-bike upgrade', detail: 'Per day.', price: 2500, per: 'day', gst: 'goods', avail: 'With the trip' },
   { id: 'kit', group: 'comfort', name: 'Trail kit rental', detail: 'Poles, rain shell, daypack, headlamp. Per Weekend; ₹6,000 per Journey.', price: 2500, per: 'guest', gst: 'goods', avail: 'From June 2028' },
-  { id: 'monsoonkit', group: 'comfort', name: 'Monsoon kit', detail: 'Poncho, gaiters, leech socks. Per trip.', price: 800, per: 'guest', gst: 'goods', avail: 'June to September' },
-  { id: 'film', group: 'comfort', name: 'Trip film and photo set', detail: 'Per group.', price: 15000, per: 'group', gst: 'goods', avail: 'With the trip' }
+  { id: 'monsoonkit', group: 'comfort', name: 'Monsoon kit', detail: 'Leech socks, gaiters, dry bags, poncho. Per trip.', price: 1000, per: 'guest', gst: 'goods', avail: 'June to September, from June 2028' },
+  { id: 'poles', group: 'comfort', name: 'Trekking poles', detail: 'Rented on their own. Per trip. We do not rent boots: we check yours before the trip, and a partner store delivers trail shoes at cost.', price: 500, per: 'guest', gst: 'goods', avail: 'From June 2028' },
+  { id: 'portrait', group: 'comfort', name: 'Portrait hour', detail: 'A Trail Fellow photographer, about 30 edited photos. Per group or family.', price: 7500, per: 'group', gst: 'class', avail: 'From launch' }
 ];
 
 export const terms = [

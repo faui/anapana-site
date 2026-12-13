@@ -10,7 +10,7 @@ const heroPhoto: any = p.photo ? (photosData as any)[p.photo] : null;
 const next = products[(i + 1) % products.length];
 const arts: Record<string, string> = { days: 'mist', weekends: 'ridge', journeys: 'cave', 'short-retreats': 'dawn', retreats: 'night', teams: 'water', schools: 'rock' };
 const picks: Record<string, string[]> = {
-  days: ['recovery', 'first', 'kitchen', 'kit'], weekends: ['abhyanga', 'first', 'warli', 'single'], journeys: ['shirodhara', 'series', 'single', 'film'],
+  days: ['recovery', 'first', 'kitchen', 'kit'], weekends: ['abhyanga', 'first', 'warli', 'single'], journeys: ['shirodhara', 'series', 'single', 'portrait'],
   'short-retreats': ['doctor', 'sit', 'breath', 'night'], retreats: ['reset', 'sit', 'sanskritcourse', 'single'], teams: ['first', 'kitchenhands', 'baithak', 'gorge'], schools: ['first', 'talk', 'warli', 'village']
 };
 const sugg = (picks[p.slug] || []).map((id) => options.find((o) => o.id === id)!).filter(Boolean);
