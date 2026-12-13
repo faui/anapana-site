@@ -1,0 +1,38 @@
+---
+import Mark from './Mark.astro';
+---
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="blessing">
+        <Mark size={54} sw={1.4} />
+        <p class="dev bl">सर्वे भवन्तु सुखिनः</p>
+        <p class="display bl-en">May all be well.</p>
+      </div>
+      <div class="cols">
+        <div><p class="label">Go out</p><ul><li><a href="/journeys/days/">Days</a></li><li><a href="/journeys/weekends/">Weekends</a></li><li><a href="/journeys/journeys/">Journeys</a></li><li><a href="/journeys/short-retreats/">Short retreats</a></li><li><a href="/journeys/retreats/">Retreats</a></li><li><a href="/journeys/teams/">Teams</a></li><li><a href="/journeys/schools/">Schools</a></li></ul></div>
+        <div><p class="label">Go in</p><ul><li><a href="/practice/">Practice</a></li><li><a href="/build/">Build your trip</a></li><li><a href="/place/">Place</a></li><li><a href="/seva/">Seva</a></li><li><a href="/app/">The app</a></li><li><a href="/about/">About</a></li></ul></div>
+        <div><p class="label">Begin</p><p class="small">Monsoon pilots from June 2027.<br/>Full season from October 2027.</p><a class="link" href="/enquire/">Enquire</a></div>
+      </div>
+    </div>
+    <hr class="rule" />
+    <div class="foot-bot small muted">
+      <span>Anapana Journeys · The Sahyadri hills between Mumbai and Pune</span>
+      <span>Prices are per guest, exclude GST and are planning prices for the 2027 pilots.</span>
+      <span>Terrain: open elevation data (AWS Terrain Tiles, SRTM). Photographs from Wikimedia Commons, <a class="link" href="/credits/">image credits</a>. Illustrations are drawn in code; any AI-generated imagery is labelled as such.</span>
+    </div>
+  </div>
+</footer>
+<style>
+  .foot { padding: clamp(96px, 12vw, 160px) 0 48px; background: linear-gradient(180deg, var(--basalt), #0c0f11); }
+  .foot-top { display: grid; grid-template-columns: 1.1fr 1.4fr; gap: 64px; margin-bottom: 64px; }
+  .bl { font-size: clamp(30px, 3.4vw, 46px); color: var(--brass); margin: 28px 0 4px; }
+  .bl-en { font-size: clamp(30px, 3.4vw, 46px); color: var(--chuna); font-weight: 300; }
+  .cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+  .cols ul { list-style: none; padding: 0; margin: 16px 0 0; }
+  .cols li { margin: 0 0 10px; }
+  .cols a:not(.link) { color: #CBD2CD; transition: color .3s; } .cols a:not(.link):hover { color: var(--chuna); }
+  .cols .small { margin-top: 16px; }
+  .foot-bot { display: flex; flex-wrap: wrap; gap: 12px 40px; padding-top: 28px; }
+  @media (max-width: 900px) { .foot-top { grid-template-columns: 1fr; } .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>

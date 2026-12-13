@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Atmos from '../components/Atmos.astro';
+---
+<Base title="About" description="Anapana: why a company built on the breath going out and coming back, in the Sahyadri hills between Mumbai and Pune.">
+  <PageHead label="About" lines={['Out and in', 'are one <em>breath.</em>']} art="dawn" seed={31} />
+  <section class="sec">
+    <div class="wrap ab">
+      <div class="rv">
+        <p class="ab-big">A journey out into the hills is the same movement as a journey inward. We built a company on that idea.</p>
+      </div>
+      <div class="rv d1">
+        <p class="muted">The name is a word about breath. In Pali and Sanskrit, ānāpāna is breathing in and out, the first thing taught on a meditation course. The world centre of that tradition, Dhamma Giri, is in these hills, near Igatpuri. The word also reads the same backwards. So, we think, does a good trip: you go out, and you come back changed by having gone.</p>
+        <p class="muted">Anapana was started by a founder who grew up in Mumbai walking in the Sahyadri, spent twenty-five years building technology companies in the United States, and has kept a yoga and meditation practice for fifteen years. Long walks in other ranges made one thing plain: India's hills had everything except a company that put the walking, the practice, the food and the care together properly.</p>
+        <p class="muted">We start small and on foot. Monsoon pilots from June 2027 test everything at real prices. The full season opens in October 2027 with partner lodges. Our own basecamp, Anapana Vihara, follows in October 2029 if the first two years earn it.</p>
+      </div>
+    </div>
+  </section>
+  <section class="sec-s"><div class="wrap vals">
+    {[['Calm', 'Unhurried days, early starts, quiet evenings.'], ['Exact', 'Real distances, ratios and qualifications. No promises about enlightenment.'], ['Warm', 'Hosts, cooks and guides named as the experts they are.'], ['Local', 'Seven in ten field staff from within 30 km by 2031.']].map(([t, d], i) => <div class={`v rv d${i}`}><h3>{t}</h3><p class="small muted">{d}</p></div>)}
+  </div></section>
+  <section class="sec-s"><div class="wrap cr">
+    <Atmos k="about-ridge" variant="ridge" seed={33} class="cr-art" />
+    <div><p class="label">About the images</p><p class="small muted">Until our own photography exists, the landscapes on this site are drawn in code from the brand palette, and the 3D terrain comes from open elevation data. Any image made with generative AI is labelled as such. No guest or place is shown as something it is not.</p></div>
+  </div></section>
+</Base>
+<style>
+  .ab { display: grid; grid-template-columns: 1fr 1.3fr; gap: clamp(32px, 6vw, 96px); }
+  .ab-big { font: 300 clamp(30px, 3.2vw, 48px)/1.2 var(--display); color: var(--chuna); }
+  .vals { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+  .v { border-top: 1px solid rgba(214,174,99,.45); padding-top: 18px; } .v h3 { margin-bottom: 10px; }
+  .cr { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+  .cr :global(.cr-art) { aspect-ratio: 16 / 9; }
+  @media (max-width: 900px) { .ab, .cr { grid-template-columns: 1fr; } .vals { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>

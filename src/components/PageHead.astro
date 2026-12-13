@@ -1,0 +1,23 @@
+---
+import Atmos from './Atmos.astro';
+interface Props { label: string; lines: string[]; lede?: string; art?: string; k?: string; seed?: number }
+const { label, lines, lede, art, k, seed = 3 } = Astro.props;
+---
+<section class={`phd ${art ? 'has-art' : ''}`}>
+  {art && <Atmos k={k || `head-${label}`} variant={art} seed={seed} class="phd-art" eager />}
+  {art && <div class="phd-shade"></div>}
+  <div class="wrap phd-in">
+    <p class="label brass rv">{label}</p>
+    <h1 class="split">{lines.map((l) => <span class="split-line"><span set:html={l}></span></span>)}</h1>
+    {lede && <p class="lede rv d1">{lede}</p>}
+    <slot />
+  </div>
+</section>
+<style>
+  .phd { position: relative; padding: 200px 0 90px; overflow: hidden; }
+  .phd.has-art { min-height: 92svh; display: flex; align-items: flex-end; }
+  .phd :global(.phd-art) { position: absolute; inset: 0; border-radius: 0; }
+  .phd-shade { position: absolute; inset: 0; z-index: 2; background: linear-gradient(180deg, rgba(15,19,21,.55), rgba(15,19,21,.05) 35%, rgba(15,19,21,.92)); }
+  .phd-in { position: relative; z-index: 3; }
+  .phd h1 { margin: 18px 0 26px; }
+</style>

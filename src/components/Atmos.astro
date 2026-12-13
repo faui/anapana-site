@@ -1,0 +1,40 @@
+---
+// An image slot. Order of preference: a real photograph (photo prop, from src/data/photos.json),
+// (inside a link, pass credit="text" so the credit is not a nested link),
+// generated or commissioned media (src/data/media.json), then a painted atmospheric fallback.
+import media from '../data/media.json';
+import photos from '../data/photos.json';
+import { art } from './art';
+import { credit } from '../data/photo';
+interface Props { k: string; variant?: string; seed?: number; caption?: string; class?: string; alt?: string; eager?: boolean; style?: string; photo?: string; sizes?: string; credit?: boolean | 'text' }
+const { k, variant = 'dawn', seed = 1, caption, class: cls = '', alt = '', eager = false, style, photo, sizes = '(max-width: 900px) 100vw, 60vw', credit: showCredit = true } = Astro.props;
+// A Pixabay pick keyed by the slot name (scripts/fetch-pixabay.mjs) fills the slot without a photo prop.
+const ph: any = photo ? (photos as any)[photo] : ((photos as any)[k]?.provider === 'Pixabay' ? (photos as any)[k] : null);
+const m: any = ph ? null : (media as any)[k];
+const pic = (base: string, ext: string) => `${base}-960.${ext} 960w, ${base}-1920.${ext} 1920w`;
+---
+<figure class={`atmos ${cls}${ph ? ' is-photo' : ''}${m && m.ai && !m.video ? ' is-ai' : ''}`} style={style} data-media={k}>
+  {ph ? (
+    <picture>
+      <source srcset={pic(ph.src, 'avif')} sizes={sizes} type="image/avif" />
+      <source srcset={pic(ph.src, 'webp')} sizes={sizes} type="image/webp" />
+      <img src={`${ph.src}-960.webp`} alt={alt || ph.alt || ''} loading={eager ? 'eager' : 'lazy'} decoding="async" width={ph.width} height={ph.height} style={`object-position: ${ph.focus || 'center'}; background-image: url(${ph.lqip}); background-size: cover;`} />
+    </picture>
+  ) : m && m.video ? (
+    <video autoplay muted loop playsinline preload="none" poster={m.poster} aria-hidden="true">{m.webm && <source src={m.webm} type="video/webm" />}<source src={m.video} type="video/mp4" /></video>
+  ) : m ? (
+    <picture>
+      {m.avif && <source srcset={m.avif} type="image/avif" />}
+      {m.webp && <source srcset={m.webp} type="image/webp" />}
+      <img src={m.jpg || m.webp} alt={alt || m.alt || ''} loading={eager ? 'eager' : 'lazy'} decoding="async" width={m.w || 1600} height={m.h || 1000} />
+    </picture>
+  ) : (
+    <Fragment set:html={art(variant, seed)} />
+  )}
+  <div class="veil"></div>
+  {caption && <figcaption>{caption}</figcaption>}
+  {m && m.ai && <span class="ai-tag">AI-generated</span>}
+  {ph && showCredit && ph.attributionRequired !== false && (showCredit === 'text'
+    ? <span class="credit">{credit(ph)}</span>
+    : <a class="credit" href={ph.source} target="_blank" rel="noopener">{credit(ph)}</a>)}
+</figure>

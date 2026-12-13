@@ -1,0 +1,166 @@
+---
+import Base from '../../layouts/Base.astro';
+import Atmos from '../../components/Atmos.astro';
+import { products, options, foundations, terms, inr } from '../../data/catalogue';
+export function getStaticPaths() { return products.map((p) => ({ params: { slug: p.slug } })); }
+const { slug } = Astro.params;
+const i = products.findIndex((p) => p.slug === slug);
+const p = products[i];
+const heroPhoto: any = p.photo ? (photosData as any)[p.photo] : null;
+const next = products[(i + 1) % products.length];
+const arts: Record<string, string> = { days: 'mist', weekends: 'ridge', journeys: 'cave', 'short-retreats': 'dawn', retreats: 'night', teams: 'water', schools: 'rock' };
+const picks: Record<string, string[]> = {
+  days: ['recovery', 'first', 'kitchen', 'kit'], weekends: ['abhyanga', 'first', 'warli', 'single'], journeys: ['shirodhara', 'series', 'single', 'film'],
+  'short-retreats': ['doctor', 'sit', 'breath', 'night'], retreats: ['reset', 'sit', 'sanskritcourse', 'single'], teams: ['first', 'kitchenhands', 'baithak', 'gorge'], schools: ['first', 'talk', 'warli', 'village']
+};
+const sugg = (picks[p.slug] || []).map((id) => options.find((o) => o.id === id)!).filter(Boolean);
+import photosData from '../../data/photos.json';
+import { credit } from '../../data/photo';
+---
+<Base title={p.name} description={`${p.name}: ${p.line} ${inr(p.price)} ${p.unit}, excluding GST. ${p.practice}. ${p.from}.`}>
+  <section class="ph">
+    <Atmos k={`hero-${p.slug}`} photo={p.photo} credit={false} sizes="100vw" variant={arts[p.slug]} seed={i + 21} class="ph-art" eager />
+    <div class="ph-shade"></div>
+    {heroPhoto && heroPhoto.attributionRequired !== false && <a class="ph-credit" href={heroPhoto.source} target="_blank" rel="noopener">{credit(heroPhoto)}</a>}
+    <div class="wrap ph-in">
+      <p class="label brass rv"><a href="/journeys/">Journeys</a> · {p.kicker}</p>
+      <h1 class="split"><span class="split-line"><span>{p.name}</span></span></h1>
+      <p class="lede rv d1">{p.line}</p>
+      <div class="ph-meta rv d2">
+        <div><span class="price num">{inr(p.price)}</span><span class="small muted"> {p.unit}{p.usd ? ` · ${p.usd}` : ''} · excl. GST</span></div>
+        <div class="ph-cta"><a class="btn solid" href={`/enquire/?trip=${p.slug}`}>Enquire</a><a class="btn" href={`/build/?base=${p.slug}`}>Build this trip</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts">
+    <div class="wrap f-grid">
+      <div class="rv"><p class="label">Format</p><p>{p.format}</p></div>
+      <div class="rv d1"><p class="label">Season</p><p>{p.season}</p></div>
+      <div class="rv d2"><p class="label">Opens</p><p>{p.from}</p></div>
+      <div class="rv d3"><p class="label">Practice</p><p>{p.practice}</p></div>
+    </div>
+  </section>
+
+  <section class="sec-s inc">
+    <div class="wrap i-grid">
+      <h2 class="split"><span class="split-line"><span>In the</span></span><span class="split-line"><span><em>price.</em></span></span></h2>
+      <ul class="i-list">
+        {p.includes.map((x, k) => <li class={`rv d${Math.min(k, 3)}`}><span class="i-n num">{String(k + 1).padStart(2, '0')}</span>{x}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  {p.days && (
+    <section class="sec-s itin">
+      <div class="wrap">
+        <p class="label">Day by day</p>
+        <ol class="d-list">
+          {p.days.map((d, k) => <li class={`rv${d.photo ? ' has-ph' : ''}`}><span class="d-d">{d.d}</span><span class="d-t">{d.t}</span>{d.photo && <Atmos k={`day-${k}`} photo={d.photo} sizes="(max-width: 900px) 100vw, 360px" class="d-ph" />}</li>)}
+        </ol>
+      </div>
+    </section>
+  )}
+
+  {p.formats && (
+    <section class="sec-s formats">
+      <div class="wrap">
+        <p class="label">{p.slug === 'short-retreats' ? 'Choose one focus' : 'Formats'}</p>
+        <div class="fm-grid">
+          {p.formats.map((f, k) => (
+            <article class={`fm rv d${k % 4}${f.photo ? ' has-ph' : ''}`}>
+              {f.photo && <Atmos k={`fm-${k}`} photo={f.photo} sizes="(max-width: 900px) 100vw, 33vw" class="fm-ph" />}
+              <h3>{f.name}</h3>
+              <p class="small muted">{f.text}</p>
+              {f.price && <p class="fm-p num">{f.price}</p>}
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {p.note && <section class="note"><div class="wrap"><p class="display note-t rv">{p.note}</p></div></section>}
+
+  <section class="sec-s add">
+    <div class="wrap">
+      <div class="a-head"><p class="label">Often added</p><a class="link" href={`/build/?base=${p.slug}`}>All options</a></div>
+      <div class="a-grid">
+        {sugg.map((o, k) => (
+          <div class={`opt rv d${k}`}>
+            <p class="label brass">{o.group}</p>
+            <p class="o-n">{o.name}</p>
+            <p class="small muted">{o.detail}</p>
+            <p class="o-p num">{inr(o.price)} <span class="small muted">{o.per === 'group' ? 'a group' : o.per === 'day' ? 'a day' : 'a guest'}</span></p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-s fnd">
+    <div class="wrap fnd-grid">
+      <div><p class="label">Free with every booking</p><h3>Foundations</h3><p class="small muted">Watch in the app before you come, or on the coach with the trip lead.</p></div>
+      <ul class="fnd-list">{foundations.map((f) => <li><span class="fnd-n">{f.name}</span><span class="small muted">{f.where}</span></li>)}</ul>
+    </div>
+    <div class="wrap"><ul class="terms small muted">{terms.map((t) => <li>{t}</li>)}</ul></div>
+  </section>
+
+  <a class="next" href={`/journeys/${next.slug}/`}>
+    <Atmos k={`line-${next.slug}`} photo={next.photo} credit="text" variant={arts[next.slug]} seed={products.indexOf(next) + 11} class="next-art" />
+    <div class="wrap next-in"><p class="label">Next</p><p class="display next-t">{next.name} <em>→</em></p></div>
+  </a>
+</Base>
+<style>
+  .ph { position: relative; min-height: 100svh; display: flex; align-items: flex-end; overflow: hidden; }
+  .ph :global(.ph-art) { position: absolute; inset: 0; border-radius: 0; }
+  @media (max-width: 700px) { .ph-shade { background: linear-gradient(180deg, rgba(15,19,21,.5), rgba(15,19,21,.1) 25%, rgba(15,19,21,.7) 48%, rgba(15,19,21,.94)); } }
+  .ph-credit { position: absolute; right: 12px; bottom: 10px; z-index: 4; font: 400 10px/1.3 var(--ui); color: rgba(238,241,236,.8); background: rgba(15,19,21,.5); padding: 3px 6px; border-radius: 2px; text-decoration: none; max-width: calc(100% - 24px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ph-credit:hover, .ph-credit:focus-visible { color: var(--chuna); }
+  .ph-shade { position: absolute; inset: 0; z-index: 2; background: linear-gradient(180deg, rgba(15,19,21,.5), rgba(15,19,21,0) 30%, rgba(15,19,21,.15) 55%, rgba(15,19,21,.92)); }
+  .ph-in { position: relative; z-index: 3; padding-bottom: clamp(40px, 8vh, 90px); padding-top: 140px; }
+  .ph h1 { margin: 18px 0 22px; }
+  .ph-meta { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: flex-end; margin-top: 32px; }
+  .ph-cta { display: flex; gap: 12px; flex-wrap: wrap; }
+  .facts { border-bottom: 1px solid var(--line-2); }
+  .f-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; padding-top: 48px; padding-bottom: 48px; }
+  .f-grid p:last-child { color: #D5DBD6; margin: 10px 0 0; }
+  .i-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: clamp(32px, 6vw, 96px); }
+  .i-list { list-style: none; margin: 0; padding: 0; }
+  .i-list li { display: grid; grid-template-columns: 56px 1fr; padding: 20px 0; border-top: 1px solid var(--line); font-size: clamp(18px, 1.6vw, 22px); color: var(--chuna); }
+  .i-n { color: var(--brass); font-size: 14px; padding-top: 6px; }
+  .d-list { list-style: none; margin: 24px 0 0; padding: 0; counter-reset: d; }
+  .d-list li { display: grid; grid-template-columns: 140px 1fr; gap: 20px; padding: 26px 0; border-top: 1px solid var(--line); align-items: baseline; }
+  .d-list li.has-ph { grid-template-columns: 140px 1fr 300px; align-items: center; }
+  .d-list :global(.d-ph) { aspect-ratio: 3 / 2; width: 100%; }
+  .fm.has-ph { padding-top: 0; overflow: hidden; }
+  .fm :global(.fm-ph) { aspect-ratio: 16 / 10; margin: 0 -24px 8px; border-radius: 0; }
+  .d-d { font: 500 12px/1 var(--ui); letter-spacing: .18em; text-transform: uppercase; color: var(--brass); }
+  .d-t { font: 300 clamp(22px, 2.4vw, 34px)/1.2 var(--display); color: var(--chuna); }
+  .fm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; margin-top: 24px; }
+  .fm { border: 1px solid var(--line); border-radius: 4px; padding: 26px 24px; min-height: 180px; display: flex; flex-direction: column; gap: 10px; transition: border-color .6s var(--ease); }
+  .fm:hover { border-color: rgba(214,174,99,.5); }
+  .fm h3 { font-size: 28px; }
+  .fm-p { margin-top: auto; color: var(--brass); }
+  .note { padding: 40px 0 80px; }
+  .note-t { font-size: clamp(26px, 3vw, 44px); max-width: 30ch; color: #D5DBD6; }
+  .a-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+  .a-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .opt { background: var(--basalt-2); border-radius: 4px; padding: 24px; display: flex; flex-direction: column; gap: 8px; }
+  .o-n { font: 400 22px/1.2 var(--display); color: var(--chuna); margin: 4px 0 0; }
+  .o-p { margin-top: auto; color: var(--brass); font-size: 18px; }
+  .fnd-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 48px; border-top: 1px solid var(--line); padding-top: 40px; }
+  .fnd-grid h3 { margin: 10px 0; }
+  .fnd-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
+  .fnd-list li { display: flex; flex-direction: column; padding: 14px 0; border-bottom: 1px solid var(--line-2); }
+  .fnd-n { color: var(--chuna); font-size: 18px; }
+  .terms { list-style: none; padding: 0; margin: 48px 0 0; display: flex; flex-wrap: wrap; gap: 8px 32px; }
+  .next { display: block; position: relative; height: 56vh; min-height: 360px; overflow: hidden; margin-top: 80px; }
+  .next :global(.next-art) { position: absolute; inset: 0; border-radius: 0; }
+  .next :global(.next-art .art) { transition: transform 2.4s var(--ease); }
+  .next:hover :global(.next-art .art) { transform: scale(1.05); }
+  .next-in { position: absolute; left: 0; right: 0; bottom: 48px; z-index: 3; }
+  .next-t { font-size: clamp(54px, 8vw, 128px); }
+  @media (max-width: 900px) { .f-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .i-grid, .fnd-grid { grid-template-columns: 1fr; } .a-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .d-list li, .d-list li.has-ph { grid-template-columns: 1fr; gap: 8px; } .d-list :global(.d-ph) { margin-top: 10px; } }
+  @media (max-width: 520px) { .a-grid, .fnd-list { grid-template-columns: 1fr; } }
+</style>

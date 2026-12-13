@@ -1,0 +1,51 @@
+---
+import Base from '../../layouts/Base.astro';
+import Atmos from '../../components/Atmos.astro';
+import { products, inr } from '../../data/catalogue';
+const arts = ['mist', 'ridge', 'cave', 'dawn', 'night', 'water', 'rock'];
+---
+<Base title="Journeys" description="Seven ways into the Sahyadri: Days, Weekends, seven-day Journeys, Short retreats, Retreats, Teams and Schools. Prices per guest, excluding GST.">
+  <section class="jh">
+    <div class="wrap">
+      <p class="label brass rv">The catalogue</p>
+      <h1 class="split"><span class="split-line"><span>Seven ways</span></span><span class="split-line"><span><em>in.</em></span></span></h1>
+      <p class="lede rv d1">From one day out of the city to five nights of practice. Every price covers transport, guides, food, kit, the stay and the guided practice.</p>
+    </div>
+  </section>
+  <section class="rows">
+    {products.map((p, i) => (
+      <a class={`row ${i % 2 ? 'flip' : ''}`} href={`/journeys/${p.slug}/`}>
+        <div class="wrap r-grid">
+          <Atmos k={`line-${p.slug}`} photo={p.photo} credit="text" sizes="(max-width: 900px) 100vw, 45vw" variant={arts[i]} seed={i + 11} class="r-art" style="--r: 4px" />
+          <div class="r-txt">
+            <p class="label">{String(i + 1).padStart(2, '0')} · {p.kicker}</p>
+            <h2>{p.name}</h2>
+            <p class="r-line">{p.line}</p>
+            <div class="r-meta"><span class="price num">{inr(p.price)}</span><span class="small muted">{p.unit}</span></div>
+            <p class="small r-pr">{p.practice} · {p.season}</p>
+            <span class="link">Read more</span>
+          </div>
+        </div>
+      </a>
+    ))}
+  </section>
+  <section class="sec-s"><div class="wrap jn"><p class="small muted">Private departures, your group and your dates: list price from six guests. Children 8 to 15 sharing with parents: 30% off. Monsoon pilots from June 2027; full season from October 2027.</p><a class="btn" href="/build/">Build your trip</a></div></section>
+</Base>
+<style>
+  .jh { padding: 200px 0 80px; }
+  .jh h1 { margin: 18px 0 28px; }
+  .row { display: block; padding: clamp(40px, 6vw, 80px) 0; border-top: 1px solid var(--line-2); }
+  .r-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(28px, 5vw, 80px); align-items: center; }
+  .flip .r-grid { grid-template-columns: 1fr 1.25fr; }
+  .flip :global(.r-art) { order: 2; }
+  .row :global(.r-art) { aspect-ratio: 16 / 11; }
+  .row :global(.r-art .art) { transition: transform 2.4s var(--ease); }
+  .row:hover :global(.r-art .art) { transform: scale(1.05); }
+  .r-txt h2 { margin: 14px 0 18px; }
+  .r-line { color: #D5DBD6; font-size: 19px; max-width: 34ch; }
+  .r-meta { display: flex; gap: 10px; align-items: baseline; margin: 20px 0 8px; }
+  .r-pr { color: var(--ghat-l); margin-bottom: 24px; }
+  .jn { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center; }
+  .jn p { max-width: 70ch; margin: 0; }
+  @media (max-width: 900px) { .r-grid, .flip .r-grid { grid-template-columns: 1fr; } .flip :global(.r-art) { order: 0; } }
+</style>

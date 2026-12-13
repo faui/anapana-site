@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+.terrain-cache/
+.vercel/
+.env*
+media/commons/preview/
+media/generated/
+planning/

@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Atmos from '../components/Atmos.astro';
+const projects = ['A school library or science lab', 'A maker space at a partner school', 'Water tanks and toilets', 'Scholarships for girls', 'The guide apprenticeship fund', 'Fort-trail cleanup, with permission', 'Support for a village clinic'];
+---
+<Base title="Seva" description="Seva: Anapana gives 1% of revenue to village projects, hires locally, and lets guests join NGO-run projects that continue after the trip. Donations go directly to the NGO.">
+  <PageHead label="Seva · community" lines={['The hills give.', 'So do <em>we.</em>']} lede="Seva means service. One percent of everything we earn goes to projects in the villages we walk through, run by an established NGO." art="seva" seed={21} />
+
+  <section class="sec">
+    <div class="wrap pillars3">
+      {[
+        { n: '01', t: 'Local first', d: 'Seven in ten field staff from within 30 km by 2031. Paid apprenticeships for eight young guides a year from 2028. Therapists trained locally, with a preference for local women.' },
+        { n: '02', t: 'A steady school partnership', d: 'Our staff and the partner NGO run a programme with a nearby government school all year. Guests on Journeys and Retreats can join a planned hour. We do not do one-off teaching by visitors.' },
+        { n: '03', t: 'Projects you keep', d: 'Join a project on your trip and follow it from home in the app: updates, tasks and fundraising, with money and progress reported by the NGO.' }
+      ].map((p, i) => <article class={`p3 rv d${i}`}><p class="p3-n num">{p.n}</p><h3>{p.t}</h3><p class="muted">{p.d}</p></article>)}
+    </div>
+  </section>
+
+  <section class="sec-s">
+    <div class="wrap pj">
+      <div>
+        <p class="label">The portfolio</p>
+        <h2>Vetted by the NGO.<br/><em>Chosen by you.</em></h2>
+        <p class="muted">Guests can propose new projects; the NGO decides. We never hold donations. Indian donors can claim the 80G deduction through the partner; donors abroad give through its registered channel.</p>
+      </div>
+      <ul class="pj-list">{projects.map((x, i) => <li class={`rv d${i % 4}`}>{x}</li>)}</ul>
+    </div>
+  </section>
+
+  <section class="sec-s csr">
+    <div class="wrap csr-grid">
+      <Atmos k="seva-village" variant="village" seed={8} class="csr-art" />
+      <div>
+        <p class="label">For companies</p>
+        <h2>Your offsite, your <em>CSR.</em></h2>
+        <p class="muted">Companies above the Companies Act thresholds spend 2% of profit on CSR. A Teams client can direct that money to the project their team visited, through the partner NGO.</p>
+        <a class="link" href="/journeys/teams/">Teams</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-s rules">
+    <div class="wrap">
+      <p class="label">What we will not do</p>
+      <ul class="no">
+        <li class="rv">Photograph children for social media.</li>
+        <li class="rv d1">Use poverty as a backdrop.</li>
+        <li class="rv d2">Run projects with vulnerable children for visitors.</li>
+        <li class="rv d3">Handle donation money.</li>
+      </ul>
+    </div>
+  </section>
+</Base>
+<style>
+  .pillars3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3vw, 48px); }
+  .p3 { border-top: 1px solid rgba(214,174,99,.45); padding-top: 22px; }
+  .p3-n { color: var(--brass); font-size: 14px; } .p3 h3 { margin: 18px 0 14px; }
+  .pj { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 96px); }
+  .pj h2 { margin: 12px 0 22px; }
+  .pj-list { list-style: none; padding: 0; margin: 0; }
+  .pj-list li { font: 300 clamp(22px, 2.2vw, 30px)/1.25 var(--display); color: var(--chuna); padding: 16px 0; border-top: 1px solid var(--line-2); }
+  .csr-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(32px, 6vw, 96px); align-items: center; }
+  .csr-grid :global(.csr-art) { aspect-ratio: 16 / 11; } .csr-grid h2 { margin: 12px 0 20px; }
+  .no { list-style: none; padding: 0; margin: 20px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+  .no li { font: 300 24px/1.25 var(--display); color: #D5DBD6; border-top: 1px solid var(--line); padding-top: 16px; }
+  @media (max-width: 900px) { .pillars3, .pj, .csr-grid { grid-template-columns: 1fr; } .no { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>

@@ -1,0 +1,66 @@
+---
+// Private index of the project documents. Not linked anywhere, not indexed.
+// The links open the latest version of each document and only work for the
+// owner when signed in to claude.ai.
+import Base from '../layouts/Base.astro';
+import Mark from '../components/Mark.astro';
+
+const groups = [
+  { name: 'Strategy', items: [
+    ['Business plan', 'The full case: market, segments, operations, risks and the roadmap.', 'https://claude.ai/artifact/Me9VJ2CBPU2HgsGCPAfzkH'],
+    ['Geography scorecard', 'How fifteen regions were weighed, and why the Sahyadris won.', 'https://claude.ai/artifact/8LsbtrSKbyZT9DAmNRr99o'],
+    ['Business idea page', 'The idea in one visual page, to share with family.', 'https://claude.ai/artifact/SPXbSrq4urZFnrX44UucNW'],
+  ]},
+  { name: 'Product', items: [
+    ['Product catalogue', 'Seven base lines, à la carte menus, passes and prices.', 'https://claude.ai/artifact/U8kZsYHagAKGWpKJYvrDWe'],
+    ['App specification', 'Accounts, trips, sharing, giving circles and the build plan.', 'https://claude.ai/artifact/P2WhHGgopfdNXWNCyY7fai'],
+  ]},
+  { name: 'Money', items: [
+    ['Financial model', 'The live sheet: volumes, prices, costs, tax and cash flow.', 'https://claude.ai/artifact/81SCyndpY4GnY76TDiTABV'],
+    ['Financial model walkthrough', 'How the model fits together, in plain words.', 'https://claude.ai/artifact/4hFW2xDKeL3zNvNoMJcLmo'],
+    ['Investor deck', 'The pitch, with the elevator version up front.', 'https://claude.ai/artifact/EtFG1LmYUQC916DtZW8NRr'],
+  ]},
+  { name: 'Brand and web', items: [
+    ['Brand kit', 'Name, type, colour, voice and the rules for using them.', 'https://claude.ai/artifact/DWbSFXuDfo2SecA4ujHA8X'],
+    ['Website specification', 'What the site must do, page by page.', 'https://claude.ai/artifact/DSqvt2qnvAnDZCHhgYTdpj'],
+    ['Website preview', 'The latest build of this site, hosted privately.', 'https://claude.ai/artifact/CWtrgL273bWwTiZ62Ans6L'],
+  ]},
+];
+---
+<Base title="Documents" description="Project documents." noindex bare bodyClass="x">
+  <div class="xw">
+    <header class="xh">
+      <a href="/" class="xm" aria-label="Anapana home"><Mark size={30} /></a>
+      <h1>Documents</h1>
+      <p>Each link opens the latest version. Sign in to claude.ai first.</p>
+    </header>
+    {groups.map((g) => (
+      <section class="xg">
+        <h2>{g.name}</h2>
+        <ul>
+          {g.items.map(([t, d, u]) => (
+            <li><a href={u} target="_blank" rel="noopener noreferrer"><span class="t">{t}</span><span class="d">{d}</span><span class="ar" aria-hidden="true">→</span></a></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <p class="xf">सर्वे भवन्तु सुखिनः</p>
+  </div>
+</Base>
+<style>
+  .xw { max-width: 640px; margin: 0 auto; padding: max(36px, env(safe-area-inset-top)) 20px 56px; }
+  .xh { margin-bottom: 36px; }
+  .xm { display: inline-flex; color: var(--brass); margin-bottom: 28px; }
+  .xh h1 { font-size: clamp(44px, 12vw, 72px); }
+  .xh p { color: var(--muted); margin: 14px 0 0; font-size: 16px; }
+  .xg { margin-top: 34px; }
+  .xg h2 { font-family: var(--ui); font-size: 13px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--brass); margin-bottom: 8px; }
+  ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  li a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; padding: 16px 2px; min-height: 64px; border-bottom: 1px solid var(--line); color: var(--text); text-decoration: none; transition: background .4s var(--ease); }
+  li a:hover, li a:focus-visible { background: rgba(214, 174, 99, .06); }
+  .t { font-family: var(--display); font-size: 22px; font-weight: 300; line-height: 1.2; }
+  .d { grid-column: 1; color: var(--muted); font-size: 15px; line-height: 1.45; }
+  .ar { grid-column: 2; grid-row: 1 / span 2; align-self: center; color: var(--brass); font-size: 20px; transition: transform .4s var(--ease); }
+  li a:hover .ar { transform: translateX(4px); }
+  .xf { margin-top: 48px; font-family: var(--dev); color: var(--muted); font-size: 18px; text-align: center; }
+</style>

@@ -1,0 +1,7 @@
+/* Self-hosted, subset fonts. Regenerate with: python3 scripts/subset-fonts.py */
+@font-face { font-family: 'Fraunces Variable'; font-style: normal; font-weight: 300 400; font-display: swap; src: url(/fonts/fraunces-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Fraunces Variable'; font-style: italic; font-weight: 300 400; font-display: swap; src: url(/fonts/fraunces-italic.woff2) format('woff2'); }
+@font-face { font-family: 'Anek Latin'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/anek-400.woff2) format('woff2'); }
+@font-face { font-family: 'Anek Latin'; font-style: normal; font-weight: 500 600; font-display: swap; src: url(/fonts/anek-500.woff2) format('woff2'); }
+@font-face { font-family: 'Tiro Devanagari Sanskrit'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/tiro-deva.woff2) format('woff2'); unicode-range: U+0900-097F, U+1CD0-1CF6, U+200C-200D, U+25CC, U+A8E0-A8FF; }
+@font-face { font-family: 'Anek Telugu'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/anek-telugu.woff2) format('woff2'); unicode-range: U+0C00-0C7F, U+200C-200D, U+25CC; }

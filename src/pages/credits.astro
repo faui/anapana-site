@@ -1,0 +1,71 @@
+---
+import Base from '../layouts/Base.astro';
+import photos from '../data/photos.json';
+import media from '../data/media.json';
+import { type Photo } from '../data/photo';
+const list = Object.entries(photos as Record<string, Photo>);
+const ai = Object.entries(media as Record<string, any>).filter(([, m]) => m.ai);
+const clips = Object.entries(media as Record<string, any>).filter(([, m]) => !m.ai && m.licence);
+const providers = [...new Set(list.map(([, p]) => (p as any).provider || 'Wikimedia Commons'))].join(' and ');
+const name = (t: string) => t.replace(/^File:/, '').replace(/\.[a-z]+$/i, '');
+---
+<Base title="Image credits" description="Credits and licences for the photographs on this site.">
+  <section class="cr-h">
+    <div class="wrap">
+      <p class="label brass">Image credits</p>
+      <h1>Photographs</h1>
+      <p class="lede">Photographs come from {providers}, used under the licences named below. Paintings and the terrain are drawn in code; the terrain is built from open elevation data (AWS Terrain Tiles, SRTM). Any AI-generated image is labelled where it appears.</p>
+    </div>
+  </section>
+  <section class="sec-s">
+    <div class="wrap">
+      <ul class="cr">
+        {list.map(([k, p]) => (
+          <li>
+            <img src={`${p.src}-960.webp`} alt="" loading="lazy" decoding="async" width="240" height="160" />
+            <div>
+              <p class="cr-t">{p.alt || name(p.title)}</p>
+              <p class="small muted">{name(p.title)} · {(p as any).provider || 'Wikimedia Commons'}</p>
+              <p class="small">By {p.author || 'unknown'} · <a href={p.licenceUrl || p.source} target="_blank" rel="noopener">{p.licence}</a> · <a href={p.source} target="_blank" rel="noopener">Source</a></p>
+            </div>
+          </li>
+        ))}
+      </ul>
+      {clips.length > 0 && (
+        <>
+          <h2 class="ai-h">Video</h2>
+          <ul class="cr">
+            {clips.map(([k, m]) => (
+              <li><img src={m.poster} alt="" loading="lazy" decoding="async" width="240" height="160" /><div><p class="cr-t">{m.alt || k}</p><p class="small">By {m.author} · <a href={m.licenceUrl} target="_blank" rel="noopener">{m.licence}</a> · <a href={m.source} target="_blank" rel="noopener">Source</a></p></div></li>
+            ))}
+          </ul>
+        </>
+      )}
+      {ai.length > 0 && (
+        <>
+          <h2 class="ai-h">AI-generated images</h2>
+          <p class="small muted">These images are generated, not photographs, and show no real place or person. Each is labelled where it appears.</p>
+          <ul class="cr">
+            {ai.map(([k, m]) => (
+              <li><img src={m.webp || m.jpg || m.poster} alt="" loading="lazy" decoding="async" width="240" height="160" /><div><p class="cr-t">{m.alt || k}</p><p class="small muted">AI-generated with {m.model || "an image model"} (Cloudflare Workers AI)</p></div></li>
+            ))}
+          </ul>
+        </>
+      )}
+      <p class="small muted note">Images may have been cropped and resized. No endorsement by the photographers is implied.</p>
+    </div>
+  </section>
+</Base>
+<style>
+  .cr-h { padding: 190px 0 40px; }
+  .cr-h h1 { margin: 18px 0 24px; font-size: clamp(54px, 8vw, 120px); }
+  .cr { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .cr li { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 24px; padding: 22px 0; border-bottom: 1px solid var(--line); align-items: center; }
+  .cr img { width: 160px; height: 106px; object-fit: cover; border-radius: 3px; background: var(--basalt-2); }
+  .cr-t { font: 300 24px/1.2 var(--display); color: var(--chuna); margin: 0 0 6px; }
+  .cr p { margin: 0 0 4px; overflow-wrap: anywhere; }
+  .cr a { color: var(--brass); text-underline-offset: 3px; }
+  .note { margin-top: 28px; }
+  .ai-h { font-size: clamp(32px, 4vw, 48px); margin: 64px 0 12px; }
+  @media (max-width: 600px) { .cr li { grid-template-columns: 96px minmax(0, 1fr); gap: 16px; } .cr img { width: 96px; height: 72px; } .cr-t { font-size: 20px; } }
+</style>

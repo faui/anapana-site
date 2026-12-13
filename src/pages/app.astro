@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+const feats = [
+  { k: 'Plan', t: 'Book, add options, use passes', d: 'Departures, options and passes in one place. UPI and international cards.' },
+  { k: 'Ready', t: 'Foundations before you come', d: 'Route briefing, trail craft and fort stories. A kit list and a health form.' },
+  { k: 'Trail', t: 'Offline maps on the day', d: 'Topographic maps, your position, the climb ahead, stories triggered at places on the route.' },
+  { k: 'Breath', t: 'Practice, then and after', d: 'Guided sits tied to places on the trip, and twelve months of home practice.' },
+  { k: 'Safe', t: 'The group, located', d: 'Live tracking to operations, weather and district alerts, satellite fallback, SOS.' },
+  { k: 'Sangha', t: 'Your people', d: 'A private profile, departure groups and alumni circles. Post a trip and friends can join your departure.' },
+  { k: 'Highlights', t: 'A short film of your trip', d: 'Thirty to forty-five seconds from guide and guest photos, with the route drawn in. Private until you share it.' },
+  { k: 'Seva', t: 'Projects you keep', d: 'Updates, tasks and fundraising for the project you joined, reported by the NGO.' }
+];
+---
+<Base title="The app" description="The Anapana app: book and build trips, Foundations films, offline trail maps, guided practice, group safety, Sangha community, trip highlights and Seva projects.">
+  <PageHead label="The app" lines={['Before. During.', '<em>After.</em>']} lede="The trip is a few days. The app is the year around it: preparation, safety on the trail, practice at home and the people you met." />
+  <section class="sec-s">
+    <div class="wrap fe">
+      {feats.map((f, i) => (
+        <article class={`fe-c rv d${i % 4}`}>
+          <p class="label brass">{f.k}</p>
+          <h3>{f.t}</h3>
+          <p class="small muted">{f.d}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+  <section class="sec gift">
+    <div class="wrap g-grid">
+      <h2 class="split"><span class="split-line"><span>Bring</span></span><span class="split-line"><span><em>someone.</em></span></span></h2>
+      <div class="rv">
+        <p class="g-big">When someone you invite finishes their first trip, you both receive a 60-minute abhyanga on your next stay.</p>
+        <p class="muted small">A gift from the house, up to four a year. Circle members can also bring a guest to one Day a year.</p>
+      </div>
+    </div>
+  </section>
+  <section class="sec-s"><div class="wrap priv"><p class="label">Privacy</p><p class="muted">Profiles are private by default. Nothing is shared unless you choose to share it. Consent is asked for each use, parents consent for anyone under 18, and you can delete your account and data at any time, as India's Digital Personal Data Protection Act requires.</p></div></section>
+  <section class="sec-s"><div class="wrap"><p class="small muted">The app is in development for the 2027 season.</p></div></section>
+</Base>
+<style>
+  .fe { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .fe-c { background: var(--basalt-2); border-radius: 4px; padding: 28px 24px; min-height: 240px; display: flex; flex-direction: column; gap: 12px; transition: transform .8s var(--ease); }
+  .fe-c:hover { transform: translateY(-4px); }
+  .fe-c h3 { font-size: 26px; }
+  .g-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: clamp(32px, 6vw, 96px); align-items: end; }
+  .g-big { font: 300 clamp(26px, 2.6vw, 38px)/1.3 var(--display); color: var(--chuna); }
+  .priv { max-width: 760px; }
+  @media (max-width: 1000px) { .fe { grid-template-columns: repeat(2, minmax(0, 1fr)); } .g-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 520px) { .fe { grid-template-columns: 1fr; } }
+</style>

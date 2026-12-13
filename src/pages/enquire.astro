@@ -1,0 +1,77 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { products } from '../data/catalogue';
+---
+<Base title="Enquire" description="Enquire about an Anapana Day, Weekend, Journey, Short retreat, Retreat, Teams offsite or Schools programme. Monsoon pilots from June 2027.">
+  <PageHead label="Enquire" lines={['Begin with', 'a <em>conversation.</em>']} lede="Tell us a little. A person replies within two working days, not a bot." />
+  <section class="sec-s">
+    <div class="wrap eq">
+      <form id="eq" class="form" novalidate>
+        <div class="f-row two">
+          <label><span class="label">Name</span><input name="name" autocomplete="name" required maxlength="120" /></label>
+          <label><span class="label">Email</span><input name="email" type="email" autocomplete="email" required maxlength="160" /></label>
+        </div>
+        <div class="f-row two">
+          <label><span class="label">Phone or WhatsApp (optional)</span><input name="phone" autocomplete="tel" maxlength="40" /></label>
+          <label><span class="label">Coming from</span><select name="from"><option>Mumbai</option><option>Pune</option><option>Elsewhere in India</option><option>Abroad</option></select></label>
+        </div>
+        <div class="f-row two">
+          <label><span class="label">Interested in</span><select name="trip" id="trip">{products.map((p) => <option value={p.slug}>{p.name}</option>)}<option value="private">A private departure</option><option value="unsure">Not sure yet</option></select></label>
+          <label><span class="label">Guests</span><input name="guests" type="number" min="1" max="200" value="2" /></label>
+        </div>
+        <label class="f-row"><span class="label">When, roughly</span><input name="when" placeholder="For example: a monsoon weekend in July 2027" maxlength="160" /></label>
+        <label class="f-row"><span class="label">Anything else</span><textarea name="message" rows="5" maxlength="4000"></textarea></label>
+        <input type="hidden" name="plan" id="plan" />
+        <p class="plan-note small muted" id="plan-note" hidden></p>
+        <label class="hp" aria-hidden="true">Leave empty<input name="company" tabindex="-1" autocomplete="off" /></label>
+        <label class="consent small muted"><input type="checkbox" name="consent" required /> I agree that Anapana may use these details to reply to this enquiry. Nothing else.</label>
+        <button class="btn solid" type="submit">Send</button>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </form>
+      <aside class="eq-side">
+        <p class="label">Dates</p>
+        <p>Monsoon pilots: Days and Weekends from June 2027.</p>
+        <p>Full season from October 2027. Journeys from November 2027.</p>
+        <p>The basecamp, Anapana Vihara, from October 2029.</p>
+        <p class="dev side-bl">सर्वे भवन्तु सुखिनः</p>
+      </aside>
+    </div>
+  </section>
+</Base>
+<style>
+  .eq { display: grid; grid-template-columns: 1.6fr 1fr; gap: clamp(32px, 6vw, 96px); padding-bottom: 80px; }
+  .form { display: flex; flex-direction: column; gap: 24px; }
+  .f-row { display: flex; flex-direction: column; gap: 10px; }
+  .f-row.two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .f-row.two label { display: flex; flex-direction: column; gap: 10px; }
+  input, select, textarea { font: 400 17px/1.4 var(--ui); color: var(--chuna); background: transparent; border: 0; border-bottom: 1px solid rgba(233,238,234,.3); padding: 10px 0; border-radius: 0; transition: border-color .4s; width: 100%; }
+  select option { background: var(--basalt-2); }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: var(--brass); }
+  input[aria-invalid="true"] { border-color: var(--laterite-l); }
+  textarea { resize: vertical; }
+  .consent { display: flex; gap: 12px; align-items: flex-start; } .consent input { width: auto; margin-top: 4px; accent-color: var(--brass); }
+  .hp { position: absolute; left: -9999px; }
+  .status { min-height: 1.6em; color: var(--brass); }
+  .form .btn { align-self: flex-start; }
+  .eq-side { border-top: 1px solid var(--line); padding-top: 20px; color: #D5DBD6; }
+  .side-bl { font-size: 26px; color: var(--brass); margin-top: 40px; }
+  @media (max-width: 900px) { .eq { grid-template-columns: 1fr; } .f-row.two { grid-template-columns: 1fr; } }
+</style>
+<script>
+  const f = document.getElementById('eq') as HTMLFormElement; const st = document.getElementById('status')!;
+  const q = new URLSearchParams(location.search);
+  const trip = q.get('trip') || q.get('base'); if (trip) (document.getElementById('trip') as HTMLSelectElement).value = trip;
+  if (q.get('base')) { const plan = q.toString(); (document.getElementById('plan') as HTMLInputElement).value = plan; const n = document.getElementById('plan-note')!; n.hidden = false; n.textContent = 'Your plan from Build your trip is attached.'; if (q.get('g')) (f.elements.namedItem('guests') as HTMLInputElement).value = q.get('g')!; }
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault(); let ok = true;
+    ['name', 'email', 'consent'].forEach((n) => { const el = f.elements.namedItem(n) as HTMLInputElement; const v = el.type === 'checkbox' ? el.checked : el.value.trim() && (n !== 'email' || /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value)); el.setAttribute('aria-invalid', v ? 'false' : 'true'); if (!v) ok = false; });
+    if (!ok) { st.textContent = 'Please add your name, a valid email and your consent.'; return; }
+    st.textContent = 'Sending…';
+    try {
+      const r = await fetch('/api/enquire', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(Object.fromEntries(new FormData(f) as any)) });
+      if (!r.ok) throw new Error(String(r.status));
+      f.reset(); st.textContent = 'Thank you. A person will reply within two working days.';
+    } catch { st.textContent = 'This form could not be sent just now. Please try again shortly.'; }
+  });
+</script>

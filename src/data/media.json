@@ -1,0 +1,152 @@
+{
+  "hero-short-retreats": {
+    "avif": "/media/hero-short-retreats.avif",
+    "webp": "/media/hero-short-retreats.webp",
+    "w": 1536,
+    "h": 864,
+    "alt": "A woman seated on a teak deck at dawn above a misty reservoir",
+    "ai": true,
+    "model": "black-forest-labs/flux-2-klein-4b",
+    "take": 1
+  },
+  "hero-retreats": {
+    "avif": "/media/hero-retreats.avif",
+    "webp": "/media/hero-retreats.webp",
+    "w": 1536,
+    "h": 864,
+    "alt": "Canvas tents glowing at dusk on a grassy hillside",
+    "ai": true,
+    "model": "black-forest-labs/flux-2-klein-4b",
+    "take": 1
+  },
+  "hero-teams": {
+    "avif": "/media/hero-teams.avif",
+    "webp": "/media/hero-teams.webp",
+    "w": 1536,
+    "h": 864,
+    "alt": "A group walking single file along a plateau edge in winter light",
+    "ai": true,
+    "model": "black-forest-labs/flux-2-klein-4b",
+    "take": 2
+  },
+  "hero-schools": {
+    "avif": "/media/hero-schools.avif",
+    "webp": "/media/hero-schools.webp",
+    "w": 1536,
+    "h": 864,
+    "alt": "Students in helmets watching an instructor at the foot of a basalt crag",
+    "ai": true,
+    "model": "black-forest-labs/flux-2-klein-4b",
+    "take": 1
+  },
+  "pillar-out": {
+    "avif": "/media/pillar-out.avif",
+    "webp": "/media/pillar-out.webp",
+    "w": 1024,
+    "h": 1280,
+    "alt": "A climber on a basalt pinnacle above the clouds",
+    "ai": true,
+    "model": "black-forest-labs/flux-2-klein-4b",
+    "take": 1
+  },
+  "pillar-in": {
+    "avif": "/media/pillar-in.avif",
+    "webp": "/media/pillar-in.webp",
+    "w": 1024,
+    "h": 1280,
+    "alt": "A man meditating on a basalt ledge at dusk, seen from behind",
+    "ai": true,
+    "model": "black-forest-labs/flux-2-klein-4b",
+    "take": 1
+  },
+  "pillar-one": {
+    "avif": "/media/pillar-one.avif",
+    "webp": "/media/pillar-one.webp",
+    "w": 1024,
+    "h": 1280,
+    "alt": "Hands patting out a jowar bhakri in a village kitchen",
+    "ai": true,
+    "model": "black-forest-labs/flux-2-klein-4b",
+    "take": 1
+  },
+  "line-short-retreats": {
+    "avif": "/media/line-short-retreats.avif",
+    "webp": "/media/line-short-retreats.webp",
+    "w": 1280,
+    "h": 960,
+    "alt": "An empty Ayurvedic treatment room with oil in a brass bowl",
+    "ai": true,
+    "model": "black-forest-labs/flux-2-klein-4b",
+    "take": 1
+  },
+  "line-retreats": {
+    "avif": "/media/line-retreats.avif",
+    "webp": "/media/line-retreats.webp",
+    "w": 1280,
+    "h": 960,
+    "alt": "An empty meditation hall with windows onto a misty valley",
+    "ai": true,
+    "model": "black-forest-labs/flux-2-klein-4b",
+    "take": 3
+  },
+  "line-teams": {
+    "avif": "/media/line-teams.avif",
+    "webp": "/media/line-teams.webp",
+    "w": 1280,
+    "h": 960,
+    "alt": "A group sitting in a circle on a grassy plateau",
+    "ai": true,
+    "model": "black-forest-labs/flux-2-klein-4b",
+    "take": 1
+  },
+  "line-schools": {
+    "avif": "/media/line-schools.avif",
+    "webp": "/media/line-schools.webp",
+    "w": 1280,
+    "h": 960,
+    "alt": "Students reading a map with an instructor on a hill path",
+    "ai": true,
+    "model": "black-forest-labs/flux-2-klein-4b",
+    "take": 1
+  },
+  "seva-village": {
+    "avif": "/media/seva-village.avif",
+    "webp": "/media/seva-village.webp",
+    "w": 1408,
+    "h": 976,
+    "alt": "Villagers planting rice in flooded terraces under monsoon cloud",
+    "ai": true,
+    "model": "black-forest-labs/flux-2-klein-4b",
+    "take": 2
+  },
+  "practice-mist": {
+    "avif": "/media/practice-mist.avif",
+    "webp": "/media/practice-mist.webp",
+    "w": 1024,
+    "h": 1280,
+    "alt": "Morning mist rising below basalt cliffs",
+    "ai": true,
+    "model": "black-forest-labs/flux-2-klein-4b",
+    "take": 1
+  },
+  "seva-band": {
+    "avif": "/media/seva-band.avif",
+    "webp": "/media/seva-band.webp",
+    "w": 1792,
+    "h": 768,
+    "alt": "A whitewashed village school under a neem tree",
+    "ai": true,
+    "model": "black-forest-labs/flux-2-klein-4b",
+    "take": 1
+  },
+  "about-ridge": {
+    "avif": "/media/about-ridge.avif",
+    "webp": "/media/about-ridge.webp",
+    "w": 1536,
+    "h": 1024,
+    "alt": "A lone walker on a ridge at dawn",
+    "ai": true,
+    "model": "black-forest-labs/flux-2-klein-4b",
+    "take": 2
+  }
+}
