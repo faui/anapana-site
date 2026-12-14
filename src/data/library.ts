@@ -33,5 +33,6 @@ export const library: Item[] = [
   { key: 'friction-permissions', group: 'research', title: 'Friction dossier 1: permission to operate, monsoon rules, safety and insurance', desc: 'What could stop or slow the launch: OCI rules, registration, monsoon closures, forts, insurance, rescue.' },
   { key: 'friction-market', group: 'research', title: 'Friction dossier 2: demand, competition, partner supply and the name', desc: 'Prices against real competitors, the two luxury incumbents, partner-lodge gaps, demand signals and the name.' },
   { key: 'name-memo', group: 'research', title: 'Decision memo on the name', desc: 'An independent view on keeping or changing the name, with the cheap tests and fallback names.' },
+  { key: 'sahyadri-revaluation', group: 'research', title: 'Sahyadri re-evaluation after research round 1', desc: 'Round 1 findings applied: the region re-scored and held, the catalogue re-cut, a season plan, climbing as one add-on.' },
   { key: 'geography-scorecard', group: 'research', title: 'Geography scorecard', desc: 'How fourteen regions were weighed, and why the Sahyadris won.' },
 ];

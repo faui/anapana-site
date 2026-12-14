@@ -44,6 +44,7 @@ const DOCS = {
   'friction-permissions': { kind: 'doc', claude: 'EoRkzXd6faWAvygk6A9BQo', ids: ['6fc24621-f2b2-4c58-ba30-1fea681db7fc'], file: 'anapana-friction-dossier-1-permissions' },
   'friction-market': { kind: 'doc', claude: 'SD1eVgaHXEdTK8SmikCL8k', ids: ['cc21ca46-2b1f-4a79-aa16-22239ebaeff5'], file: 'anapana-friction-dossier-2-market-and-name' },
   'name-memo': { kind: 'doc', claude: 'GjuEqn2es6PkVhAvbr53M3', ids: ['7f7682ed-fe74-4506-826b-af169301fc82'], file: 'anapana-decision-memo-on-the-name' },
+  'sahyadri-revaluation': { kind: 'doc', claude: '9r3wiUvqEq3z9JcNVTqRK4', ids: ['47a25e30-3956-45ca-8f1c-d55a35cbffd7'], file: 'anapana-sahyadri-re-evaluation' },
   'business-idea': { kind: 'page', claude: 'SPXbSrq4urZFnrX44UucNW', ids: ['cd99af00-3253-4101-ba8a-b71fd2a17b3b'], src: 'planning/sources/business-idea.html' },
   'model-walkthrough': { kind: 'page', claude: '4hFW2xDKeL3zNvNoMJcLmo', ids: ['1dea1a63-743a-4d36-92dc-8d0b15eabcda'], src: 'planning/sources/model-walkthrough.html' },
   'brand-kit': { kind: 'page', claude: 'DWbSFXuDfo2SecA4ujHA8X', ids: ['654f746d-3111-4cfa-9763-e5498ce945d8'], src: 'planning/sources/brand-kit.html' },
