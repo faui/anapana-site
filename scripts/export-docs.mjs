@@ -39,6 +39,7 @@ const DOCS = {
   'catalogue': { kind: 'doc', claude: 'U8kZsYHagAKGWpKJYvrDWe', ids: ['dbbbcc96-88b3-4a58-a44d-832933375cff'], file: 'anapana-product-catalogue' },
   'app-spec': { kind: 'doc', claude: 'P2WhHGgopfdNXWNCyY7fai', ids: ['b25f181b-8fa1-4674-8cd1-78104d6f861b'], file: 'anapana-app-specification' },
   'website-spec': { kind: 'doc', claude: 'DSqvt2qnvAnDZCHhgYTdpj', ids: ['64c96966-22f1-42da-97dc-96fb555de140'], file: 'anapana-website-specification' },
+  'counsel-questions': { kind: 'doc', claude: 'X9Hf8fFagtdon6hUW1rerT', ids: ['f41a601f-4c18-44f0-ae11-4b6ec80611f0'], file: 'anapana-questions-for-lawyer-and-accountant' },
   'business-idea': { kind: 'page', claude: 'SPXbSrq4urZFnrX44UucNW', ids: ['cd99af00-3253-4101-ba8a-b71fd2a17b3b'], src: 'planning/sources/business-idea.html' },
   'model-walkthrough': { kind: 'page', claude: '4hFW2xDKeL3zNvNoMJcLmo', ids: ['1dea1a63-743a-4d36-92dc-8d0b15eabcda'], src: 'planning/sources/model-walkthrough.html' },
   'brand-kit': { kind: 'page', claude: 'DWbSFXuDfo2SecA4ujHA8X', ids: ['654f746d-3111-4cfa-9763-e5498ce945d8'], src: 'planning/sources/brand-kit.html' },

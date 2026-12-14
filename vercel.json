@@ -243,6 +243,18 @@
     {
       "source": "/d/fhn7u7/:path+",
       "destination": "/x/dvy24z37ezfd/website-spec/:path+"
+    },
+    {
+      "source": "/d/nqllt7",
+      "destination": "/x/dvy24z37ezfd/counsel-questions/"
+    },
+    {
+      "source": "/d/nqllt7/",
+      "destination": "/x/dvy24z37ezfd/counsel-questions/"
+    },
+    {
+      "source": "/d/nqllt7/:path+",
+      "destination": "/x/dvy24z37ezfd/counsel-questions/:path+"
     }
   ]
 }

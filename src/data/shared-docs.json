@@ -142,6 +142,21 @@
           "bytes": 14534
         }
       ]
+    },
+    "counsel-questions": {
+      "href": "/x/dvy24z37ezfd/counsel-questions/",
+      "claude": "https://claude.ai/artifact/X9Hf8fFagtdon6hUW1rerT",
+      "bytes": 13375,
+      "exportedAt": "2026-12-14",
+      "source": "rev 10",
+      "figures": "0/0",
+      "files": [
+        {
+          "label": "PDF",
+          "href": "/x/dvy24z37ezfd/counsel-questions/anapana-questions-for-lawyer-and-accountant.pdf",
+          "bytes": 48606
+        }
+      ]
     }
   },
   "updatedAt": "2026-12-14"

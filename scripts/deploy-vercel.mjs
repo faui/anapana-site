@@ -8,7 +8,7 @@ const [dir, teamId, name] = process.argv.slice(2);
 const prod = process.argv.includes('--prod');
 const API = 'https://api.vercel.com';
 const H = { Authorization: 'Bearer proxy-injected' };
-const skip = new Set(['node_modules', 'dist', '.git', '.vercel', '.astro', '.DS_Store', 'planning', '.terrain-cache']);
+const skip = new Set(['node_modules', 'dist', '.git', '.vercel', '.astro', '.DS_Store', 'planning', '.claude', '.terrain-cache']);
 
 function walk(d, out = []) {
   for (const e of fs.readdirSync(d, { withFileTypes: true })) {
