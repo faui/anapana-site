@@ -12,6 +12,11 @@ Anapana is a planned luxury adventure-and-practice outfitter in the Sahyadri hil
 - End every work block by updating `planning/status.md`, then commit and push. That file is the handoff between threads.
 - This thread orchestrates; helpers do bounded jobs: Sonnet for mechanical work, Opus for analysis and writing, Fable only for hard judgement calls. Check a helper's result before reporting it.
 - The founder wants autonomous, high-quality work: do not stop to ask when a sensible default exists; batch questions that truly need the founder.
+- The founder's notes are ideas, not directives. Act as CMO and COO: reject or change what does not make business or operational sense, and say why.
+- Quality bar: uncompromised luxury, for the business and everything that represents it.
+- Refer to the founder as "the founder" or they/them (pronouns not stated). Keep the founder's personal details out of anything sent to outside services.
+- Git: commit with `git -c user.name="Anapana" -c user.email="noreply@anthropic.com" commit`, then `git pull --rebase origin main` and `GIT_TERMINAL_PROMPT=0 git -c push.negotiate=true push origin main`. Never force-push.
+- A scheduled check-in fires into the session that created it. A new session schedules its own and deletes stale ones it finds with list_triggers.
 
 ## Published documents (claude.ai artifacts; links always open the latest version)
 | Document | URL | Slug |
