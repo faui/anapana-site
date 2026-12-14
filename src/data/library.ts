@@ -34,5 +34,8 @@ export const library: Item[] = [
   { key: 'friction-market', group: 'research', title: 'Friction dossier 2: demand, competition, partner supply and the name', desc: 'Prices against real competitors, the two luxury incumbents, partner-lodge gaps, demand signals and the name.' },
   { key: 'name-memo', group: 'research', title: 'Decision memo on the name', desc: 'An independent view on keeping or changing the name, with the cheap tests and fallback names.' },
   { key: 'sahyadri-revaluation', group: 'research', title: 'Sahyadri re-evaluation after research round 1', desc: 'Round 1 findings applied: the region re-scored and held, the catalogue re-cut, a season plan, climbing as one add-on.' },
+  { key: 'positioning-review', group: 'research', title: 'Positioning review: practice at the centre', desc: 'Practice at the centre, quiet comfort, the halo of the free centres, and ten verdicts on the founder note of 14 December.' },
+  { key: 'catalogue-scoring', group: 'research', title: 'Catalogue scoring and the expansion ladder', desc: 'All 81 catalogue elements scored, a staged ladder with unlock thresholds, and the v3.5 model it produces.' },
+  { key: 'name-shortlist', group: 'research', title: 'Name shortlist: Sanskrit candidates', desc: 'Thirty-five Sanskrit candidates cut to eight, checked, with the top three and the next steps.' },
   { key: 'geography-scorecard', group: 'research', title: 'Geography scorecard', desc: 'How fourteen regions were weighed, and why the Sahyadris won.' },
 ];
