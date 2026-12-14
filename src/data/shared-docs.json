@@ -249,6 +249,57 @@
       ],
       "updated": "2026-12-14",
       "inputs": "9b5fa964a4e6a370"
+    },
+    "positioning-review": {
+      "href": "/x/dvy24z37ezfd/positioning-review/",
+      "claude": "https://claude.ai/artifact/V8GrXGUQvtwMZu14zVuUuq",
+      "bytes": 84769,
+      "exportedAt": "2026-12-14",
+      "source": "rev 2",
+      "figures": "0/0",
+      "files": [
+        {
+          "label": "PDF",
+          "href": "/x/dvy24z37ezfd/positioning-review/anapana-positioning-review.pdf",
+          "bytes": 226678
+        }
+      ],
+      "updated": "2026-12-14",
+      "inputs": "0388689986403e6e"
+    },
+    "catalogue-scoring": {
+      "href": "/x/dvy24z37ezfd/catalogue-scoring/",
+      "claude": "https://claude.ai/artifact/JfUMZm5FzAFzKGWgQ7tUci",
+      "bytes": 99203,
+      "exportedAt": "2026-12-14",
+      "source": "rev 1",
+      "figures": "0/0",
+      "files": [
+        {
+          "label": "PDF",
+          "href": "/x/dvy24z37ezfd/catalogue-scoring/anapana-catalogue-scoring.pdf",
+          "bytes": 284095
+        }
+      ],
+      "updated": "2026-12-14",
+      "inputs": "1f037d86acaab9eb"
+    },
+    "name-shortlist": {
+      "href": "/x/dvy24z37ezfd/name-shortlist/",
+      "claude": "https://claude.ai/artifact/E19qAJAjLXffCoARwju94u",
+      "bytes": 41223,
+      "exportedAt": "2026-12-14",
+      "source": "rev 1",
+      "figures": "0/0",
+      "files": [
+        {
+          "label": "PDF",
+          "href": "/x/dvy24z37ezfd/name-shortlist/anapana-name-shortlist.pdf",
+          "bytes": 135080
+        }
+      ],
+      "updated": "2026-12-14",
+      "inputs": "192f9e7908409167"
     }
   },
   "updatedAt": "2026-12-14"
