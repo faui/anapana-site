@@ -90,12 +90,12 @@
     "business-idea": {
       "href": "/x/dvy24z37ezfd/business-idea/",
       "claude": "https://claude.ai/artifact/SPXbSrq4urZFnrX44UucNW",
-      "bytes": 82386,
+      "bytes": 84884,
       "exportedAt": "2026-12-14",
       "source": "planning/sources/business-idea.html",
       "files": [],
       "updated": "2026-12-14",
-      "inputs": "6eb31f1ad0ec0ea3"
+      "inputs": "f570ce787fcb1d64"
     },
     "model-walkthrough": {
       "href": "/x/dvy24z37ezfd/model-walkthrough/",
@@ -108,10 +108,12 @@
     "brand-kit": {
       "href": "/x/dvy24z37ezfd/brand-kit/",
       "claude": "https://claude.ai/artifact/DWbSFXuDfo2SecA4ujHA8X",
-      "bytes": 145908,
+      "bytes": 148177,
       "exportedAt": "2026-12-14",
       "source": "planning/sources/brand-kit.html",
-      "files": []
+      "files": [],
+      "updated": "2026-12-14",
+      "inputs": "d262362ff10f3c86"
     },
     "investor-deck": {
       "href": "/x/dvy24z37ezfd/investor-deck/",

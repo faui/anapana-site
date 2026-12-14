@@ -6,10 +6,10 @@
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anapana brand kit</title>
-<meta name="claude:search" content="Brand kit for Anapana, a placeholder name for a premium adventure and wellbeing outfitter in the Sahyadri hills of India. It sets out the name and the names it beat, taglines in four languages, naming for products, culture and community programmes, the colour palette, typefaces in Latin, Devanagari and Telugu, the breath mark, the adopted One breath wordmark and its breathing motion, four mark explorations, visual direction, voice, sample layouts and copyable design tokens. A long editorial page in deep green, basalt and brass, also called a brand book or style guide.">
+<meta name="claude:search" content="Brand kit for Anapana, a placeholder name for a premium adventure and wellbeing outfitter in the Sahyadri hills of India. It sets out the name and the names it beat, the pillars Out, In and Whole, the messages (movement and depth), taglines in English, Hindi and Marathi with the language rule, naming for products, culture and community programmes, the colour palette, typefaces in Latin and Devanagari, the breath mark, the adopted One breath wordmark and its breathing motion with the endless stillness ring, four mark explorations, visual direction, voice, sample layouts and copyable design tokens. A long editorial page in deep green, basalt and brass, also called a brand book or style guide.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..500,0..100;1,9..144,300..500,0..100&family=Anek+Latin:wght@300..700&family=Anek+Devanagari:wght@300..700&family=Anek+Telugu:wght@300..700&family=Tiro+Devanagari+Sanskrit:ital@0;1&family=Tiro+Devanagari+Marathi&family=Tiro+Devanagari+Hindi&family=Tiro+Telugu&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..500,0..100;1,9..144,300..500,0..100&family=Anek+Latin:wght@300..700&family=Anek+Devanagari:wght@300..700&family=Tiro+Devanagari+Sanskrit:ital@0;1&family=Tiro+Devanagari+Marathi&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
 <style>
 /* Layout idea: the cover is centred on the palindrome's axis; every section after it hangs from one hairline horizon, with a narrow label column and a wide reading column. */
 :root{
@@ -21,8 +21,8 @@
   --bg:var(--mist); --surface:var(--chuna); --fg:var(--ink); --muted:var(--ink-muted); --head:var(--monsoon);
   --link:var(--monsoon); --metal:var(--brass); --rare:var(--karvi); --rule:rgba(27,36,32,.18); --rule-2:rgba(27,36,32,.09);
   --display:"Fraunces",Georgia,serif;
-  --body:"Anek Latin","Anek Devanagari","Anek Telugu",system-ui,sans-serif;
-  --indic:"Tiro Devanagari Sanskrit","Tiro Telugu","Noto Serif Devanagari",serif;
+  --body:"Anek Latin","Anek Devanagari",system-ui,sans-serif;
+  --indic:"Tiro Devanagari Sanskrit","Noto Serif Devanagari",serif;
   --ease-breath:cubic-bezier(.4,0,.2,1);
   color-scheme:light;
 }
@@ -156,7 +156,7 @@ tr.pick td{background:color-mix(in srgb,var(--ghat) 10%,transparent)}
 .scale div{display:grid;grid-template-columns:72px minmax(0,1fr);align-items:baseline;gap:16px;border-top:1px solid var(--rule-2);padding-top:6px}
 .scale div span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--head)}
 .tri h4{font-family:var(--display);font-weight:400;font-variation-settings:"SOFT" 100,"opsz" 40;font-size:22px;line-height:1.3;margin:0;color:var(--head)}
-.tri .hi h4,.tri .te h4{font-family:var(--indic);font-weight:400}
+.tri .hi h4{font-family:var(--indic);font-weight:400}
 .tri p{font-size:16px}
 .data{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;font-variant-numeric:tabular-nums;color:var(--metal)}
 :root:not([data-theme="dark"]) .data{color:var(--monsoon)}
@@ -200,7 +200,7 @@ tr.pick td{background:color-mix(in srgb,var(--ghat) 10%,transparent)}
 .bk-guide svg,.bk-sym svg{display:block;width:100%;height:100%;overflow:visible}
 .bk-ring{fill:rgba(214,174,99,.05);stroke:currentColor;stroke-width:1;vector-effect:non-scaling-stroke;transform-box:view-box;transform-origin:0 0;animation:bk-ring 12s infinite}
 .bk-w{font-family:var(--display);font-style:italic;font-weight:300;font-size:20px;fill:var(--text-d);letter-spacing:.04em;opacity:0}
-.bk-still{font-size:12.5px;letter-spacing:.2em;fill:currentColor}
+.bk-still text{font-family:var(--display);font-style:normal;font-weight:400;font-size:11.5px;letter-spacing:0;fill:currentColor}
 .bk-in{animation:bk-in 12s infinite}.bk-still{animation:bk-still 12s infinite}.bk-out{animation:bk-out 12s infinite}
 .bk-dot{fill:currentColor;opacity:0;transform-box:view-box;transform-origin:0 0;animation:bk-dot 12s infinite}
 @keyframes bk-ring{0%{transform:scale(.6);animation-timing-function:cubic-bezier(.42,0,.58,1)}33.333%{transform:scale(1);animation-timing-function:linear}50%{transform:scale(1);animation-timing-function:cubic-bezier(.42,0,.58,1)}100%{transform:scale(.6)}}
@@ -362,7 +362,7 @@ footer .indic{font-size:24px;color:var(--head)}
       <div class="item"><span class="label">Root</span><p>√an, "to breathe", is the root of prāṇa. It is a cousin of the Latin anima (breath, soul) and the Greek anemos (wind).</p></div>
       <div class="item"><span class="label">Sound</span><p>It sits close to Annapurna, the mountain and the goddess of nourishment. It is a word about breath, so it belongs to no one faith.</p></div>
       <div class="item"><span class="label">Say it</span><p>AH-nah-PAH-nah</p></div>
-      <div class="item"><span class="label">Write it</span><p><span class="indic" lang="sa" style="font-size:20px">आनापान</span> &nbsp;·&nbsp; <span class="indic" lang="te" style="font-size:20px">ఆనాపాన</span> &nbsp;·&nbsp; "Anapana Journeys" where a legal name or descriptor is needed.</p></div>
+      <div class="item"><span class="label">Write it</span><p><span class="indic" lang="sa" style="font-size:20px">आनापान</span> &nbsp;·&nbsp; "Anapana Journeys" where a legal name or descriptor is needed.</p></div>
     </div>
 
     <div class="stack">
@@ -373,8 +373,8 @@ footer .indic{font-size:24px;color:var(--head)}
         <tbody>
         <tr class="pick"><td class="nm"><b>Anapana</b><span lang="sa">आनापान</span></td><td>In-and-out breath</td><td>The palindrome says "go out to go in". Breath is universal. The Igatpuri link. No travel brand turned up in a search.</td><td>Meditation purists may dislike commercial use. Near-sound of Annapurna. Meditation pages dominate search.</td><td><span class="pill pick">Pick, as placeholder</span></td></tr>
         <tr><td class="nm"><b>Dahara</b><span lang="sa">दहर</span></td><td>"The small space" in the heart that is as vast as the space outside (Chandogya Upanishad 8.1)</td><td>The most exact Advaita fit. Soft sound. Rhymes with Sahara. "Aha" hidden inside.</td><td>One letter-shuffle from Dharana at Shillim, a wellness resort in the same hills.</td><td><span class="pill">Runner-up. Names the silent hall</span></td></tr>
-        <tr><td class="nm"><b>Antar</b><span lang="hi">अंतर</span></td><td>Both "distance" and "within". Sounds like "enter".</td><td>Every Hindi, Marathi and Telugu speaker gets it at once.</td><td>Antara Cruises (luxury Indian travel, named from "antar") and Antara senior living.</td><td><span class="pill">Third</span></td></tr>
-        <tr><td class="nm"><b>Vihara</b><span lang="sa">विहार</span></td><td>An outing in Hindi, Marathi and Telugu. Also a monastic retreat, like the rock-cut viharas of the Sahyadri. Brahmavihāra means goodwill to all.</td><td>Hits all three ideas.</td><td>Generic and crowded. Reads as a Buddhist temple abroad.</td><td><span class="pill">Names the basecamp</span></td></tr>
+        <tr><td class="nm"><b>Antar</b><span lang="hi">अंतर</span></td><td>Both "distance" and "within". Sounds like "enter".</td><td>Every Hindi and Marathi speaker gets it at once.</td><td>Antara Cruises (luxury Indian travel, named from "antar") and Antara senior living.</td><td><span class="pill">Third</span></td></tr>
+        <tr><td class="nm"><b>Vihara</b><span lang="sa">विहार</span></td><td>An outing in Hindi and Marathi. Also a monastic retreat, like the rock-cut viharas of the Sahyadri. Brahmavihāra means goodwill to all.</td><td>Hits all three ideas.</td><td>Generic and crowded. Reads as a Buddhist temple abroad.</td><td><span class="pill">Names the basecamp</span></td></tr>
         <tr><td class="nm"><b>Ko'ham</b><span lang="sa">कोऽहम्</span></td><td>"Who am I?", answered by So'ham</td><td>Pure self-inquiry. Ownable.</td><td>Needs explaining. The apostrophe. Nothing of nature in it.</td><td><span class="pill">Kept as a journal and retreat theme</span></td></tr>
         <tr><td class="nm"><b>Svasti</b><span lang="sa">स्वस्ति</span></td><td>"May it be well". Root of the Thai greeting sawasdee.</td><td>Literally "let all be well".</td><td>Root of the word swastika. Unusable in the United States.</td><td><span class="pill no">Rejected</span></td></tr>
         <tr><td class="nm"><b>Āroha</b><span lang="sa">आरोह</span></td><td>Ascent. Also the rising scale in music. In Māori, "aroha" is love.</td><td>A lovely sound.</td><td>Thin on the inward idea.</td><td><span class="pill no">Rejected</span></td></tr>
@@ -393,9 +393,22 @@ footer .indic{font-size:24px;color:var(--head)}
     <p class="lede">A journey out into the hills is the same movement as a journey inward. Three pillars cover the whole person.</p></div>
   <div class="sec-body">
     <div class="cols c3">
-      <div class="item pillar"><b>OUT</b><span class="label">Body</span><p>Trails, ridges, water, bikes.</p><p class="small muted">In the catalogue: the trails of every Day, Weekend and Journey, and six Rock classes.</p></div>
-      <div class="item pillar"><b>IN</b><span class="label">Mind</span><p>Breath, yoga, silence, attention.</p><p class="small muted">In the catalogue: 4 to 30 hours of guided practice, from a Day to a Retreat.</p></div>
-      <div class="item pillar"><b>ONE</b><span class="label">Spirit</span><p>The land, the hosts, each other. Nothing left out.</p><p class="small muted">In the catalogue: the treatments, the hosts and the land in its six seasons.</p></div>
+      <div class="item pillar"><b>OUT</b><span class="label">Body · <span class="indic" lang="hi" style="font-size:15px;letter-spacing:0">बाहर</span></span><p>Long walks on ridges, forts, caves and water.</p><p class="small muted">In the catalogue: the walks of every Day, Weekend and Journey, and the Trail menu: First Rope, the e-bike day, a dawn paddle where licensed.</p></div>
+      <div class="item pillar"><b>IN</b><span class="label">Mind · <span class="indic" lang="hi" style="font-size:15px;letter-spacing:0">भीतर</span></span><p>Breath, yoga, silence, attention.</p><p class="small muted">In the catalogue: 4 to 30 hours of guided practice, from a Day to a Retreat.</p></div>
+      <div class="item pillar"><b>WHOLE</b><span class="label">Both as one · <span class="indic" lang="sa" style="font-size:15px;letter-spacing:0">पूर्ण</span></span><p>The land, the hosts, the care, each other.</p><p class="small muted">In the catalogue: the treatments, the hosts and the land in its six seasons.</p></div>
+    </div>
+    <div class="cols c2">
+      <div class="item"><span class="label">Why Whole</span><p class="small">Whole replaced One on 14 December 2026. Health and whole share a root (Old English hāl), and <span class="indic" lang="sa" style="font-size:17px">पूर्ण</span> echoes the Isha Upanishad: "That is whole, this is whole".</p></div>
+      <div class="item"><span class="label">The picture of Whole</span><p class="small">A single form completed by its reflection in still water: a lone tree or a hill, mirrored at dawn or dusk. Never a religious symbol.</p></div>
+    </div>
+    <div class="panel stack">
+      <span class="label">What we say: movement and depth</span>
+      <p>Lead with movement across the range: fort to fort, valley to valley, plateau to sea. Then the depth: practice in every product, and culture taught by named people on the ground it belongs to. Walking is the body pillar; climbing is one add-on, First Rope.</p>
+      <div class="cols c2">
+        <div class="item"><span class="label">Say</span><ul class="plain"><li>Estates sell depth and trek groups sell movement; we bring the two together.</li><li>Where we sleep, the route ends.</li><li>The Line: one long route through the range, walked stage by stage.</li></ul></div>
+        <div class="item"><span class="label">Never</span><ul class="plain"><li>That the premium end is empty, or that nobody else combines guiding with comfort.</li><li>That we are better at rooms, spas, clinical wellness, 100-person offsites or a cheap day trek.</li><li>"Mountaineering", "expedition", "summit" or "peak" for anything we sell.</li></ul></div>
+      </div>
+      <p class="small muted">Lines to try, for the founder's ear: "Fort to fort. Plateau to sea." · "Walk the old roads." · "The long way, with time to sit."</p>
     </div>
   </div>
 </div></section>
@@ -406,12 +419,12 @@ footer .indic{font-size:24px;color:var(--head)}
     <p class="muted">The primary line. It closes every film and sits on the home page and on kit. Going out is how you go in, so the "to" stays. As a headline it sits on two lines, with only "in." in italic. Not "Get out to go in": in Indian English "get out" sends a pupil out of class.</p></div>
   <div class="sec-body">
     <div class="stack">
-      <div class="cols c3">
+      <div class="cols c2">
         <div class="item lang"><span class="label">Hindi</span><span class="t indic" lang="hi">बाहर निकलो। भीतर उतरो।</span><span class="small muted">Bāhar niklo. Bhītar utro.</span></div>
         <div class="item lang"><span class="label">Marathi</span><span class="t" lang="mr" style="font-family:'Tiro Devanagari Marathi',var(--indic)">बाहेर पडा. आत उतरा.</span><span class="small muted">Bāher paḍā. Āt utarā.</span></div>
-        <div class="item lang"><span class="label">Telugu</span><span class="t indic" lang="te">బయటికి వెళ్ళు. లోపలికి రా.</span><span class="small muted">Bayaṭiki veḷḷu. Lōpaliki rā.</span></div>
       </div>
       <p class="small muted">These render the earlier two-part line. A native speaker should polish them, and say whether to recast them with "to", before use. They run in city outdoor ads, WhatsApp and regional social posts.</p>
+      <p class="small"><b>Languages.</b> The website and brand materials use four languages only: English, Hindi, Marathi and Sanskrit (14 December 2026). No Telugu, anywhere.</p>
     </div>
     <div class="cols c3">
       <div class="item"><span class="label">Secondary</span><p>The long way in.</p></div>
@@ -442,7 +455,7 @@ footer .indic{font-size:24px;color:var(--head)}
       <div class="item"><b>Anapana Weekends</b><span class="small muted">Friday to Sunday escapes</span></div>
       <div class="item"><b>Anapana Journeys</b><span class="small muted">Seven-day signature journeys</span></div>
       <div class="item"><b>Anapana Retreats</b><span class="small muted">Five nights of yoga, meditation and movement</span></div>
-      <div class="item"><b>Anapana Short Retreats</b><span class="small muted">Three midweek days. Focus named plainly: Practice, Yoga or Ayurveda reset</span></div>
+      <div class="item"><b>Anapana Short Retreats</b><span class="small muted">Three midweek days. Focus named plainly: Practice or Yoga from 2029; Ayurveda reset waits for the basecamp</span></div>
       <div class="item"><b>Anapana Teams</b><span class="small muted">Company offsites</span></div>
       <div class="item"><b>Anapana Schools</b><span class="small muted">Outdoor learning programmes</span></div>
     </div>
@@ -459,9 +472,9 @@ footer .indic{font-size:24px;color:var(--head)}
     <div class="cols c3">
       <div class="item"><b>Body</b><span class="small muted">Ayurveda and massage</span></div>
       <div class="item"><b>Mind</b><span class="small muted">Private sits, yoga and breath</span></div>
-      <div class="item"><b>Rock</b><span class="small muted">Climbing and mountaineering classes</span></div>
-      <div class="item"><b>Comfort</b><span class="small muted">Rooms, cars, extra nights and gear rental</span></div>
+      <div class="item"><b>Trail</b><span class="small muted">First Rope, the e-bike day, a dawn paddle where licensed, a private guide for a longer route</span></div>
       <div class="item"><b>Culture</b><span class="small muted">Kitchens, talks, music, recitation, art and village days</span></div>
+      <div class="item"><b>Comfort</b><span class="small muted">Rooms, cars, extra nights and gear rental</span></div>
     </div></div>
     <div class="stack"><h3>Culture: the Indian word where it is the real name</h3>
     <div class="names">
@@ -485,19 +498,16 @@ footer .indic{font-size:24px;color:var(--head)}
       <div><span class="d" lang="sa">पोटली</span><b>Potli</b><span>Warm herbal poultice massage</span></div>
     </div>
     <p class="small muted">Write it as "Abhyanga: full-body warm-oil massage", every time, with the minutes after it. A treatment with no Sanskrit name keeps its English one, such as Trekker's recovery. Do not invent one.</p></div>
-    <div class="stack"><h3>Rock classes say what you will do</h3>
+    <div class="stack"><h3>Trail: say what you will do</h3>
     <div class="cols c3">
-      <div class="item"><b>First Climb</b><span class="small muted">Beginners · half a day</span></div>
-      <div class="item"><b>Rock Skills</b><span class="small muted">Improvers · one day</span></div>
-      <div class="item"><b>Lead and Trad</b><span class="small muted">Advanced · two days</span></div>
-      <div class="item"><b>Pinnacle Day</b><span class="small muted">Strong climbers, by assessment · one day</span></div>
-      <div class="item"><b>Gorge Descent</b><span class="small muted">Anyone with a head for heights · one day</span></div>
-      <div class="item"><b>Mountain Foundations</b><span class="small muted">Fit beginners to improvers · three days</span></div>
-    </div></div>
+      <div class="item"><b>First Rope</b><span class="small muted">Half a day on a single-pitch crag · four guests to one instructor · run by a registered partner school</span></div>
+      <div class="item"><b>E-bike day</b><span class="small muted">A ghat road by e-bike · one day</span></div>
+      <div class="item"><b>The Line</b><span class="small muted">One long route through the range in about twelve stages. Every Day, Weekend and Crossing walks one or more</span></div>
+    </div>
+    <p class="small muted">Climbing is one add-on, First Rope, and nothing more. Walking is the body pillar, and the Line replaces the old climbing levels.</p></div>
     <div class="stack"><h3>Passes and membership</h3>
-    <div class="cols c4">
+    <div class="cols c3">
       <div class="item"><b>Ritu Pass</b><span class="small muted">Six Days, one in each season. Ritu means season.</span></div>
-      <div class="item"><b>Rock Card</b><span class="small muted">Three classes, from First Climb to Lead and Trad</span></div>
       <div class="item"><b>Wellbeing Card</b><span class="small muted">Five 60-minute treatments</span></div>
       <div class="item"><b>Anapana Circle</b><span class="small muted">The annual membership</span></div>
     </div></div>
@@ -568,8 +578,8 @@ footer .indic{font-size:24px;color:var(--head)}
 
 <section class="sec" id="type"><div class="sec-grid">
   <div class="sec-no label">06 Type</div>
-  <div class="sec-head"><h2>Three families, three scripts</h2>
-    <p class="lede">A soft serif for the voice, one sans across English, Hindi, Marathi and Telugu for the interface, and a scholar's face for Sanskrit. All are open-licence Google Fonts.</p></div>
+  <div class="sec-head"><h2>Three families, two scripts</h2>
+    <p class="lede">A soft serif for the voice, one sans across English, Hindi and Marathi for the interface, and a scholar's face for Sanskrit. All are open-licence Google Fonts. Four languages only: English, Hindi, Marathi and Sanskrit.</p></div>
   <div class="sec-body">
     <div class="spec">
       <span class="label">Fraunces · display, Latin</span>
@@ -577,15 +587,14 @@ footer .indic{font-size:24px;color:var(--head)}
       <p class="small muted">Weight 300 to 400, the largest optical size, soft terminals ("SOFT" 100, "opsz" 144). Italic for the one emphasised word. The wordmark letters are Fraunces 300 capitals with 0.32em letter-spacing, drawn as paths in the One breath wordmark (section 08).</p>
     </div>
     <div class="spec">
-      <span class="label">Anek Latin · Anek Devanagari · Anek Telugu · interface and body</span>
-      <div class="show an-1">Go out to go in. &nbsp; <span lang="hi">बाहर निकलो। भीतर उतरो।</span> &nbsp; <span lang="te">బయటికి వెళ్ళు. లోపలికి రా.</span></div>
-      <div class="data">9 km · 640 m climb · 05:45 start · ₹30,000</div>
+      <span class="label">Anek Latin · Anek Devanagari · interface and body</span>
+      <div class="show an-1">Go out to go in. &nbsp; <span lang="hi">बाहर निकलो। भीतर उतरो।</span></div>
+      <div class="data">9 km · 640 m climb · 05:45 start · ₹36,000</div>
       <p class="small muted">Made by Ek Type in Mumbai as one design across Indian scripts. 400 for body, 500 to 600 for labels. Labels are capitals with 0.14em spacing. Numbers are tabular so kilometres, metres and rupees line up.</p>
     </div>
     <div class="spec">
-      <span class="label">Tiro Devanagari Sanskrit · Tiro Telugu · display and quotations</span>
+      <span class="label">Tiro Devanagari Sanskrit · display and quotations</span>
       <div class="show ti-1" lang="sa">यावान्वा अयमाकाशस्तावानेषोऽन्तर्हृदय आकाशः</div>
-      <div class="show ti-1" lang="te" style="font-family:'Tiro Telugu',serif">ఆనాపాన · బయటికి వెళ్ళు. లోపలికి రా.</div>
       <div class="cols c2" style="gap:16px 40px">
         <div class="item"><span class="label">Tiro Devanagari Hindi</span><span style="font-family:'Tiro Devanagari Hindi',serif;font-size:34px;color:var(--head)" lang="hi">ल श</span></div>
         <div class="item"><span class="label">Tiro Devanagari Marathi</span><span style="font-family:'Tiro Devanagari Marathi',serif;font-size:34px;color:var(--head)" lang="mr">ल श</span></div>
@@ -606,13 +615,12 @@ footer .indic{font-size:24px;color:var(--head)}
       <p class="small muted">Fallbacks: Fraunces to Georgia, Anek to the system sans, Tiro to Noto Serif Devanagari.</p>
     </div>
 
-    <div class="stack"><h3>One block in three languages</h3>
-      <div class="cols c3 tri">
+    <div class="stack"><h3>One block in two languages</h3>
+      <div class="cols c2 tri">
         <div class="item"><h4>Kalsubai at sunrise</h4><p>We leave at 05:45. By seven you are on the ridge and the valley below is still full of cloud.</p><span class="data">9 km · 640 m climb · 05:45</span></div>
         <div class="item hi" lang="hi"><h4>सूर्योदय के समय कळसूबाई</h4><p>हम सुबह 05:45 पर निकलते हैं। सात बजे तक आप पहाड़ की धार पर होते हैं और नीचे घाटी अब भी बादलों से भरी होती है।</p><span class="data">9 किमी · 640 मी चढ़ाई · 05:45</span></div>
-        <div class="item te" lang="te"><h4>సూర్యోదయ వేళ కళసుబాయి</h4><p>మేము ఉదయం 05:45కి బయలుదేరుతాము. ఏడు గంటలకల్లా మీరు కొండ అంచుపై ఉంటారు; కింద లోయ ఇంకా మేఘాలతో నిండి ఉంటుంది.</p><span class="data">9 కి.మీ · 640 మీ ఎక్కుడు · 05:45</span></div>
       </div>
-      <p class="small muted">Sample copy to show the type. The distance and climb are illustrative, and the Hindi and Telugu need a native speaker's polish.</p>
+      <p class="small muted">Sample copy to show the type. The distance and climb are illustrative, and the Hindi needs a native speaker's polish. A Marathi block follows once a native writer has drafted it.</p>
     </div>
   </div>
 </div></section>
@@ -620,7 +628,7 @@ footer .indic{font-size:24px;color:var(--head)}
 <section class="sec" id="mark"><div class="sec-grid">
   <div class="sec-no label">07 Mark</div>
   <div class="sec-head"><h2>The breath mark</h2>
-    <p class="lede">Two open arcs around a still point. The outer arc is the breath going out, the inner arc is its return, and the dot is the stillness between. It also reads as contour lines round a summit. It is the icon: favicon, app icon, footer, stamp.</p></div>
+    <p class="lede">Two open arcs around a still point. The outer arc is the breath going out, the inner arc is its return, and the dot is the stillness between. It also reads as contour lines round a hill. It is the icon: favicon, app icon, footer, stamp.</p></div>
   <div class="sec-body">
     <div class="cols c2">
       <div class="panel" style="display:flex;justify-content:center">
@@ -679,12 +687,13 @@ footer .indic{font-size:24px;color:var(--head)}
     <div class="panel stack mo">
       <h3>Motion: one breath</h3>
       <div class="mo-demo">
-        <div class="plate dark stackd"><button class="bk-guide" id="bk-guide" type="button" aria-pressed="false" aria-label="Pause the breathing guide" title="Breathe with it, or just watch: in 4 seconds, still 2, out 6. Tap to pause."><svg viewBox="-64 -64 128 128" aria-hidden="true" focusable="false"><defs><path id="bk-arc" d="M-50 0A50 50 0 0 1 50 0"/></defs><circle class="bk-ring" r="40"/><text class="bk-w bk-in" y="6.5" text-anchor="middle">in</text><text class="bk-w bk-still"><textPath href="#bk-arc" startOffset="50%" text-anchor="middle">stillness</textPath></text><circle class="bk-dot" r="2.8"/><text class="bk-w bk-out" y="6.5" text-anchor="middle">out</text></svg></button><span class="small mx-cap">The breathing guide. Tap to pause.</span></div>
+        <div class="plate dark stackd"><button class="bk-guide" id="bk-guide" type="button" aria-pressed="false" aria-label="Pause the breathing guide" title="Breathe with it, or just watch: in 4 seconds, still 2, out 6. Tap to pause."><svg viewBox="-64 -64 128 128" aria-hidden="true" focusable="false"><circle class="bk-ring" r="40"/><text class="bk-w bk-in" y="6.5" text-anchor="middle">in</text><g class="bk-w bk-still"><text transform="rotate(22.5)" y="-28.5" text-anchor="middle">S</text><text transform="rotate(67.5)" y="-28.5" text-anchor="middle">T</text><text transform="rotate(112.5)" y="-28.5" text-anchor="middle">I</text><text transform="rotate(157.5)" y="-28.5" text-anchor="middle">L</text><text transform="rotate(202.5)" y="-28.5" text-anchor="middle">L</text><text transform="rotate(247.5)" y="-28.5" text-anchor="middle">N</text><text transform="rotate(292.5)" y="-28.5" text-anchor="middle">E</text><text transform="rotate(337.5)" y="-28.5" text-anchor="middle">S</text></g><circle class="bk-dot" r="2.8"/><text class="bk-w bk-out" y="6.5" text-anchor="middle">out</text></svg></button><span class="small mx-cap">The breathing guide. Tap to pause.</span></div>
         <div class="plate dark stackd"><button class="bk-sym" id="bk-sym" type="button" aria-label="The symbol takes one breath"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path class="so" d="M4.68 29.18A20 20 0 1 1 18.82 43.32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path class="si" d="M34.63 21.15A11 11 0 1 1 26.85 13.37" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle class="sd" cx="24" cy="24" r="2.2" fill="currentColor"/></svg></button><span class="small mx-cap">The symbol: one breath of 4.8 s. Hover or tap.</span></div>
       </div>
       <div class="cols c2">
         <div class="item"><span class="label">Timing</span><p class="small">In 4 s, still 2 s, out 6 s. One breath is 12 s: five a minute. Every breathing animation on the site and in the app uses it.</p></div>
-        <div class="item"><span class="label">The guide</span><p class="small">Three phases. "in": the ring opens. "stillness": the word curves over the ring, with a dot inside. "out": the ring closes. Anapana observes the natural breath, so the copy says "Breathe with it, or just watch".</p></div>
+        <div class="item"><span class="label">The guide</span><p class="small">Three phases. "in": the ring opens. "stillness": the word is set inside the ring, evenly spaced all the way round, with a dot at the centre. "out": the ring closes. Anapana observes the natural breath, so the copy says "Breathe with it, or just watch".</p></div>
+        <div class="item"><span class="label">Endless stillness</span><p class="small">Only eight letters are drawn, S T I L L N E S: the last S is also the first, so the ring reads stillnesstillness with no end. It echoes the palindrome: the end of the word is its beginning, as the out-breath is the start of the next in-breath. "Stillness" stays the word: "pause" is mechanical, "silence" is about sound, and "hold" suggests holding the breath, which Anapana does not do.</p></div>
         <div class="item"><span class="label">The symbol</span><p class="small">One breath, never a loop. On page load and on hover or focus it takes 4.8 s at the same 4 : 2 : 6 proportions: the arcs open, the inner arc turns, the dot swells in the pause.</p></div>
         <div class="item"><span class="label">Pause and reduced motion</span><p class="small">The guide is a button: tap to pause. Motion that runs over 5 s beside other content needs one (<a href="https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide">WCAG 2.2.2</a>). It rests off screen and in background tabs. With reduced motion it shows still: the ring, "stillness" and the dot. The symbol does not move.</p></div>
       </div>
@@ -743,7 +752,7 @@ footer .indic{font-size:24px;color:var(--head)}
       <div class="stack">
         <h3>Graphic language</h3>
         <div class="rings-box"><canvas class="rings" data-cx=".34" data-cy=".56" data-step="15" aria-label="Contour lines that double as breath rings"></canvas></div>
-        <ul class="plain"><li>Contour lines that double as breath rings.</li><li>Mirror symmetry, from the palindrome.</li><li>One horizon line.</li><li>A lot of empty space.</li></ul>
+        <ul class="plain"><li>Contour lines that double as breath rings.</li><li>Mirror symmetry, from the palindrome.</li><li>For Whole: a single form completed by its reflection in still water. Never a religious symbol.</li><li>One horizon line.</li><li>A lot of empty space.</li></ul>
       </div>
       <div class="stack">
         <h3>Motion</h3>
@@ -794,11 +803,11 @@ footer .indic{font-size:24px;color:var(--head)}
     <div class="stack" id="claims"><h3>Wellbeing and safety claims</h3>
       <p>A treatment is described, never prescribed. A climb is taught, never conquered. Say what happens, for how long, and who is in charge.</p>
       <div class="cols c2">
-        <div class="item"><span class="label">Do</span><ul class="plain"><li>Say what the treatment is and how long it takes.</li><li>Say the ratio and the grade: four guests to one instructor, top-rope climbs for beginners.</li><li>Name the qualification: an Ayurvedic doctor (BAMS), a certified instructor.</li><li>Say when it is closed: no Rock classes from June to September.</li><li>Say the sits are our own, and not a Vipassana course.</li></ul></div>
-        <div class="item"><span class="label">Never</span><ul class="plain"><li>Cures, treats, heals, detoxes, boosts immunity.</li><li>An illness named beside a treatment.</li><li>Conquer, bag or beat a peak.</li><li>Safe, risk-free, guaranteed.</li><li>What practice will do for you.</li></ul></div>
+        <div class="item"><span class="label">Do</span><ul class="plain"><li>Say what the treatment is and how long it takes.</li><li>Say the ratio and the grade: four guests to one instructor, top-rope climbs for beginners.</li><li>Name the qualification: an Ayurvedic doctor (BAMS), a certified instructor.</li><li>Say when it is closed: no First Rope from June to September.</li><li>Say the sits are our own, and not a Vipassana course.</li></ul></div>
+        <div class="item"><span class="label">Never</span><ul class="plain"><li>Cures, treats, heals, detoxes, boosts immunity.</li><li>An illness named beside a treatment.</li><li>Conquer, bag or beat a peak; "mountaineering", "expedition", "summit" or "peak" for anything we sell.</li><li>Safe, risk-free, guaranteed.</li><li>What practice will do for you.</li></ul></div>
       </div>
       <div class="rewrite"><div class="b"><span class="label">Before</span><p>Our healing Ayurvedic detox massage cures stress and fatigue.</p></div><div class="a"><span class="label">After</span><p>Abhyanga: a full-body warm-oil massage. Sixty minutes, after the walk.</p></div></div>
-      <div class="rewrite"><div class="b"><span class="label">Before</span><p>Conquer the Sahyadri's most extreme pinnacle. Totally safe!</p></div><div class="a"><span class="label">After</span><p>Pinnacle Day: one day on a Sahyadri pinnacle, two climbers to one instructor, by assessment. October to May.</p></div></div>
+      <div class="rewrite"><div class="b"><span class="label">Before</span><p>Conquer the Sahyadri's most extreme pinnacle. Totally safe!</p></div><div class="a"><span class="label">After</span><p>First Rope: half a day on a single-pitch crag, four guests to one instructor from a registered climbing school. October to May.</p></div></div>
     </div>
     <div class="stack" id="heritage"><h3>Heritage: respectful, accurate, never political</h3>
       <p>The forts, caves and traditions belong to people who care about them deeply. Tell what the stones show and what historians agree on, and let guests draw their own conclusions.</p>
@@ -831,12 +840,12 @@ footer .indic{font-size:24px;color:var(--head)}
           <h4>Forts and Ghats</h4>
           <dl>
             <dt>Fri 16:00</dt><dd>Collected in Mumbai or Pune</dd>
-            <dt>Sat 05:45</dt><dd>Dawn hike up Rajgad, a UNESCO fort</dd>
+            <dt>Sat 05:45</dt><dd>Dawn walk up Rajgad, a UNESCO fort</dd>
             <dt>Sat 11:00</dt><dd>Yoga, then a Maharashtrian farm lunch</dd>
-            <dt>Sat 17:30</dt><dd>Sunset paddle on the lake</dd>
+            <dt>Sat 17:30</dt><dd>Along the ridge to the next fort at sunset</dd>
             <dt>Sun 07:00</dt><dd>A silent walk, breakfast, and home by evening</dd>
           </dl>
-          <div class="price"><b>₹30,000 per guest</b><span class="lab">Up to 14 guests · all included</span></div>
+          <div class="price"><b>₹36,000 per guest</b><span class="lab">Up to 14 guests · all included</span></div>
           <div class="bless"><span class="indic" lang="sa" style="font-size:17px;color:#174036">सर्वे भवन्तु सुखिनः</span> &nbsp;May all be well.</div>
         </div>
       </div>
@@ -853,7 +862,7 @@ footer .indic{font-size:24px;color:var(--head)}
           <div class="board">
             <span class="d" lang="sa">चरैवेति</span>
             <span class="lab" style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600">Keep walking</span>
-            <div class="row"><span>Kalsubai summit · 1,646 m</span><svg aria-hidden="true"><use href="#mark"/></svg></div>
+            <div class="row"><span>Kalsubai · 1,646 m</span><svg aria-hidden="true"><use href="#mark"/></svg></div>
           </div>
           <div class="post"></div>
         </div>
@@ -878,13 +887,12 @@ footer .indic{font-size:24px;color:var(--head)}
             <div class="r"><b>Abhyanga</b><span class="p">₹4,500</span><span class="d">Full-body warm-oil massage · 60 minutes</span></div>
             <div class="r"><b>Trekker's recovery</b><span class="p">₹4,500</span><span class="d">Deep-tissue work for legs and back · 60 minutes</span></div>
           </div>
-          <div class="grp"><h4>Rock</h4>
-            <div class="r"><b>First Climb</b><span class="p">₹5,000</span><span class="d">Beginners · half a day · four guests to one instructor</span></div>
-            <div class="r"><b>Rock Skills</b><span class="p">₹9,000</span><span class="d">Improvers · one day · four guests to one instructor</span></div>
-            <div class="r"><b>Gorge Descent</b><span class="p">₹8,000</span><span class="d">Guided rappels through a basalt gorge · one day · November to May</span></div>
+          <div class="grp"><h4>Trail</h4>
+            <div class="r"><b>First Rope</b><span class="p">₹5,000</span><span class="d">Half a day on a single-pitch crag · four guests to one instructor · a registered partner school</span></div>
+            <div class="r"><b>E-bike day</b><span class="p">₹2,500</span><span class="d">A ghat road by e-bike · per day</span></div>
           </div>
           <div class="r" style="grid-column:1/-1"><b>Ritu Pass</b><span class="p">₹39,000</span><span class="d">Six Days, one in each of the six seasons · valid 12 months for one household · list value ₹45,000</span></div>
-          <div class="foot"><span>Per guest, before GST. Rock classes run October to May, with all kit included.</span><span><span class="indic" lang="sa" style="font-size:17px;color:#174036">सर्वे भवन्तु सुखिनः</span> &nbsp;May all be well.</span></div>
+          <div class="foot"><span>Per guest, before GST. First Rope runs October to May, with the school's kit included.</span><span><span class="indic" lang="sa" style="font-size:17px;color:#174036">सर्वे भवन्तु सुखिनः</span> &nbsp;May all be well.</span></div>
         </div>
       </div>
     </div>
@@ -918,8 +926,8 @@ footer .indic{font-size:24px;color:var(--head)}
 
   /* type */
   --font-display: "Fraunces", Georgia, serif;
-  --font-body: "Anek Latin", "Anek Devanagari", "Anek Telugu", system-ui, sans-serif;
-  --font-indic: "Tiro Devanagari Sanskrit", "Tiro Telugu", "Noto Serif Devanagari", serif;
+  --font-body: "Anek Latin", "Anek Devanagari", system-ui, sans-serif;
+  --font-indic: "Tiro Devanagari Sanskrit", "Noto Serif Devanagari", serif;
   --font-marathi: "Tiro Devanagari Marathi", "Noto Serif Devanagari", serif;
   --display-settings: "SOFT" 100, "opsz" 144;
   --text-display: 72px;
