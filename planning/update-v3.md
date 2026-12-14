@@ -624,3 +624,17 @@ Inputs: `planning/research/friction-1-permissions.md`, `friction-2-market-name.m
 - **30 Jun 2029 (Gate B):** camp purchase decision (go if two of three test weekends sell at full price); Retreat price (₹75,000 or ₹1,00,000); basecamp go or defer.
 - **31 Aug 2029:** camp site agreements, gram panchayat consent and temporary-camping registration. **October 2029:** camp opens.
 - **2029:** consider BIS certification to ISO 21101 and Ministry of Tourism adventure-operator recognition.
+
+### 17.7 Source checks (14 Dec 2026, after the network was opened)
+The three research files were checked against source pages; each claim now carries "verified", "corrected" or "summary". What changes for decisions:
+- Peak rule confirmed: paragraph 11 of the Immigration and Foreigners Order 2025 (1 Sep 2025) needs prior central permission (through the Indian Mountaineering Foundation) for foreigners, OCI included, to climb any peak not on the open list; no Maharashtra peaks are listed. Climbing for foreign guests stays on hold until counsel answers L19.
+- OCI special permission is granted by the FRRO or a mission, free, online; no published processing time.
+- Monsoon 2025–26: Lohagad, Visapur and Tikona stayed open with activity bans; Rajgad, Torna, Harishchandragad, Devkund and Andharban closed. The "five or more people" clause appeared in Pune 2022 and 2024 and Palghar 2024 orders, not in the 2025–26 Lonavala orders. Operators were booked at Devkund in July 2026.
+- Adventure GR (24 Aug 2021): applying for temporary registration gives conditional permission to operate; one land certificate covers trekking, rappelling, camping and rock climbing; kayaking needs a separate water certificate; penalties ₹2,000–25,000 plus sealing, blacklisting and criminal action; a current WFR-level certificate is mandatory for the lead rock-climbing instructor.
+- Visapur, Rajmachi and the Harishchandragad caves and temple are ASI-protected; ASI guide licences go to individuals only.
+- WFR courses cost about ₹26,100 (Hanifl Centre), not ₹7,500: raise the training line in the next model run.
+- The one Indian per-traveller adventure policy read (ASC360) covers Indian nationals and NRIs only: foreign guests need their own cover or a different product (broker question).
+- Dharana at Shillim now sells Tikona and Lohagad fort treks and Bhaja caves meditation: our edge is the multi-day journey across valleys.
+- Name: VRI states an Anapana session carries "no charge whatsoever, in any manner". The 43-lakh reach figure was not found on VRI pages and is dropped. anapana.in, mauna.in and dahara.in are free; anapana.com is held (since 2003, no site); Umbara and Karvi are weak (domains taken). Mauna and Dahara stay the leading fallbacks.
+- Prices: Della day pass ₹2,000 (not ₹5,500); Shakti about $860 a night; Mountain Lodges of Peru about $530 a day (the international Journey looks slightly more under-priced); The Machan has 29 treehouses.
+Still unverified: Indian, WIPO and EU trademark registers (captcha or blocked; counsel to search), most lodge prices, the gazette text of the Aug 2025 OCI cancellation rule.
