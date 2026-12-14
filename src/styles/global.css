@@ -11,7 +11,6 @@
   --display: 'Fraunces Variable', Fraunces, Georgia, serif;
   --ui: 'Anek Latin', system-ui, sans-serif;
   --dev: 'Tiro Devanagari Sanskrit', 'Noto Serif Devanagari', serif;
-  --tel: 'Anek Telugu', system-ui, sans-serif;
   --pad: clamp(20px, 5vw, 72px);
   --maxw: 1320px;
   --ease: cubic-bezier(.33, 0, .2, 1);
@@ -73,9 +72,10 @@ em, .em { font-style: italic; color: var(--brass); font-variation-settings: "SOF
 html.js .rv { opacity: 0; transform: translate3d(0, 28px, 0); transition: opacity 1.4s var(--ease), transform 1.6s var(--ease); }
 html.js .rv.in { opacity: 1; transform: none; }
 html.js .rv.d1 { transition-delay: .12s; } html.js .rv.d2 { transition-delay: .24s; } html.js .rv.d3 { transition-delay: .36s; }
-.split-line { display: block; overflow: hidden; padding-bottom: .06em; }
+/* Room below the line for descenders (g, y, p), taken back with the negative margin so line spacing is unchanged. */
+.split-line { display: block; overflow: hidden; padding-bottom: .22em; margin-bottom: -.16em; }
 .split-line > span { display: block; }
-html.js .split .split-line > span { transform: translate3d(0, 105%, 0); transition: transform 1.6s var(--ease); }
+html.js .split .split-line > span { transform: translate3d(0, 125%, 0); transition: transform 1.6s var(--ease); }
 html.js .split.in .split-line > span { transform: none; }
 html.js .split.in .split-line:nth-child(2) > span { transition-delay: .14s; }
 html.js .split.in .split-line:nth-child(3) > span { transition-delay: .28s; }

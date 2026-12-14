@@ -3,7 +3,7 @@
 
 Needs fonttools and brotli:  pip install fonttools brotli
 Run from the project root:    python3 scripts/subset-fonts.py
-Re-run after adding new Devanagari or Telugu text.
+Re-run after adding new Devanagari text. The site uses English, Hindi, Marathi and Sanskrit only (no Telugu).
 Writes public/fonts/*.woff2 (referenced by src/styles/fonts.css).
 """
 import pathlib, subprocess, sys
@@ -16,7 +16,6 @@ out.mkdir(parents=True, exist_ok=True)
 text = ''.join(p.read_text('utf-8') for ext in ('astro', 'ts', 'md', 'json')
                for p in (root / 'src').rglob(f'*.{ext}'))
 deva = sorted({c for c in text if 0x0900 <= ord(c) <= 0x097F or ord(c) in (0x1CD0, 0x1CD1, 0xA8E0)})
-telu = sorted({c for c in text if 0x0C00 <= ord(c) <= 0x0C7F})
 
 LATIN = ('U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0100-017F,'
          'U+2000-206F,U+20B9,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+00D7')
@@ -46,5 +45,3 @@ for w in ('400', '500'):
 
 tiro = nm / '@fontsource/tiro-devanagari-sanskrit/files/tiro-devanagari-sanskrit-devanagari-400-normal.woff2'
 run(tiro, 'tiro-deva.woff2', chars=''.join(deva) + '‌‍◌', unicodes='U+0964-0965,U+0020')
-tel = nm / '@fontsource/anek-telugu/files/anek-telugu-telugu-400-normal.woff2'
-run(tel, 'anek-telugu.woff2', chars=''.join(telu) + '‌‍◌', unicodes='U+0020')

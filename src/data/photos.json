@@ -238,19 +238,19 @@
   "lqip": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAUABgDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAAQD/8QAIRAAAgIBBAIDAAAAAAAAAAAAAQIAAwQREiJBBTETITL/xAAWAQEBAQAAAAAAAAAAAAAAAAACAwH/xAAbEQACAgMBAAAAAAAAAAAAAAAAAQIhAxExcf/aAAwDAQACEQMRAD8AhXgAvsmUpjjbuYaiS2ErYGEor8gjV/DpygdvRaSaWyeyhxq1Y79RAstx2NjfnXuJj8FF1Zk53J9zfDxqyhcg7hESi6SyEObfY9hQniOoiJjFHh//2Q=="
  },
  "pillar-out": {
-  "title": "Pixabay 1867087",
+  "title": "Pixabay 4290226",
   "src": "/photos/pillar-out",
   "width": 1280,
   "height": 853,
-  "alt": "A climber's chalked hands beside the rope, against dark rock",
-  "focus": "38% 50%",
-  "author": "Pexels",
+  "alt": "A lone walker on a grassy ridge above a sea of cloud at sunrise",
+  "focus": "53% 50%",
+  "author": "Mrexentric",
   "licence": "Pixabay Content License",
   "licenceUrl": "https://pixabay.com/service/license-summary/",
-  "source": "https://pixabay.com/photos/dirty-hands-man-rock-1867087/",
+  "source": "https://pixabay.com/photos/switzerland-sunrise-mountain-clouds-4290226/",
   "attributionRequired": false,
   "provider": "Pixabay",
-  "lqip": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAQABgDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFA//EAB4QAAICAgIDAAAAAAAAAAAAAAECAAMEESExEhNB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQAC/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/AIWLQHcFuBKD4dTc+fI6EQqbXTTR2dXBDdSFIZm/edjWoRt8ii4lbl0w+iEK1H//2Q=="
+  "lqip": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAQABgDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAUBBAb/xAAdEAACAgIDAQAAAAAAAAAAAAABAgADBBEFEiFB/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EABcRAQEBAQAAAAAAAAAAAAAAAAEAEQL/2gAMAwEAAhEDEQA/AJxcvGdgFHscNYorB7ATC03NUQR5GK8rYwUN6BE9MAEx5DP67G9wlZnxsmvf2E0Nyhzb/9k="
  },
  "line-short-retreats": {
   "title": "Pixabay 3949746",
@@ -266,5 +266,20 @@
   "attributionRequired": false,
   "provider": "Pixabay",
   "lqip": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAQABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAQb/xAAfEAACAgICAwEAAAAAAAAAAAABAgADBAUSIRETImH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAAH/xAAXEQEBAQEAAAAAAAAAAAAAAAAAIQER/9oADAMBAAIRAxEAPwDNVTWgDI/KVwSTOc19eZRR8J5P7Hly9kOvQIG50lWhQbE6hEasvPCryrAhMir/2Q=="
+ },
+ "pillar-whole": {
+  "title": "Pixabay 1373171",
+  "src": "/photos/pillar-whole",
+  "width": 1280,
+  "height": 720,
+  "alt": "A lone tree standing in still water at dusk, its reflection completing it",
+  "focus": "70% 50%",
+  "author": "Cleverpix",
+  "licence": "Pixabay Content License",
+  "licenceUrl": "https://pixabay.com/service/license-summary/",
+  "source": "https://pixabay.com/photos/sunset-tree-water-silhouette-1373171/",
+  "attributionRequired": false,
+  "provider": "Pixabay",
+  "lqip": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABgDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQCAwX/xAAcEAABBQEBAQAAAAAAAAAAAAABAAIDBBEFMRP/xAAWAQEBAQAAAAAAAAAAAAAAAAADAQL/xAAZEQACAwEAAAAAAAAAAAAAAAAAEQECE1H/2gAMAwEAAhEDEQA/AHJaMDzg1Jz8qMDQVGz15ATjcWfL1pnK106M6lMlcfVzM8QlnWnmQuJ9QkcmHB//2Q=="
  }
 }

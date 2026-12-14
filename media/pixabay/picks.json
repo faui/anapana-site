@@ -4,6 +4,7 @@
   "hero-short-retreats": {"id": 177223, "type": "video", "start": 1, "dur": 9, "alt": "Mist lifting off a still lake at sunrise", "maxWidth": 1920, "crf": 24, "grade": "eq=gamma=0.82:saturation=1.05"},
   "head-about": {"id": 369302, "type": "video", "start": 2, "dur": 10, "alt": "Monsoon mist drifting over a forested hill", "grade": "eq=contrast=1.08:gamma=0.9"},
   "head-seva": {"id": 152265, "type": "video", "start": 2, "dur": 9, "alt": "Monsoon rain falling through bamboo leaves", "crf": 30},
-  "pillar-out": {"id": 1867087, "type": "photo", "focus": "38% 50%", "alt": "A climber's chalked hands beside the rope, against dark rock"},
-  "line-short-retreats": {"id": 3949746, "type": "photo", "focus": "45% 50%", "alt": "Warm oil poured in a thin stream during an oil treatment"}
+  "pillar-out": {"id": 4290226, "type": "photo", "focus": "53% 50%", "alt": "A lone walker on a grassy ridge above a sea of cloud at sunrise"},
+  "line-short-retreats": {"id": 3949746, "type": "photo", "focus": "45% 50%", "alt": "Warm oil poured in a thin stream during an oil treatment"},
+  "pillar-whole": {"id": 1373171, "type": "photo", "focus": "70% 50%", "alt": "A lone tree standing in still water at dusk, its reflection completing it"}
 }

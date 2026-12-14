@@ -65,16 +65,6 @@
     "model": "black-forest-labs/flux-2-klein-4b",
     "take": 1
   },
-  "pillar-one": {
-    "avif": "/media/pillar-one.avif",
-    "webp": "/media/pillar-one.webp",
-    "w": 1024,
-    "h": 1280,
-    "alt": "Hands patting out a jowar bhakri in a village kitchen",
-    "ai": true,
-    "model": "black-forest-labs/flux-2-klein-4b",
-    "take": 1
-  },
   "line-retreats": {
     "avif": "/media/line-retreats.avif",
     "webp": "/media/line-retreats.webp",
