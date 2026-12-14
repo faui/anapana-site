@@ -35,7 +35,28 @@
       "mcp__Claude_Docs__export",
       "mcp__Claude_Docs__guide",
       "mcp__Claude_Docs__query",
+      "mcp__claude-artifacts",
+      "mcp__Claude_Docs",
       "Agent"
+    ],
+    "ask": [
+      "mcp__claude-artifacts__delete_artifact",
+      "mcp__claude-artifacts__delete_asset",
+      "mcp__Claude_Docs__delete"
+    ]
+  },
+  "hooks": {
+    "PermissionRequest": [
+      {
+        "matcher": "mcp__claude-artifacts__.*|mcp__Claude_Docs__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/approve-own-artifacts.py\"",
+            "timeout": 10
+          }
+        ]
+      }
     ]
   }
 }
