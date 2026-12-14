@@ -759,6 +759,7 @@ Trigger: the founder's second note of 14 Dec 2026 (a sattvic immersion; practice
 | FINA-13 | Founding-guest credits as a demand test if counsel clears | founder (pending) |
 | LEGL-08 | Counsel L28–L32 and an L21 addition | claude |
 | OPER-06 | Holds name a date within 365 days | claude |
+| STRA-20 | Gate 0 tests re-cut for the 365-day rule (supersedes STRA-14): 40 holds for departures within 365 days; for camp products and the Crossing, 15 named sign-ups with no money, converted to holds within 365 days of departure | claude |
 | OPER-07 | Private Journeys and Teams from 8 guests | claude |
 | MKTG-06 | Free entry, paid depth; three survey cards | claude |
 | TEAM-04 | Head teacher from launch (about ₹20 lakh a year), kitchen lead from mid-2029 (about ₹12 lakh) | claude |
