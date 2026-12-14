@@ -44,7 +44,7 @@ Prepared 14 December 2026 for Anapana. Launch: Friday 6 October 2028. Monsoon pi
 
 **What the rule is.** An MHA gazette notification dated 11–12 August 2025 makes OCI registration liable to cancellation if the holder is sentenced to two years or more, or is **charge-sheeted for an offence punishable with seven years or more**. Reports say this now applies for life, not only in the first five years. [S16]
 
-**Implication.** A serious guest injury or death can lead to a police case against the operator's directors. If the founder is charged with a serious offence, his right to live in India could be at risk. I did not verify which offences a fatal adventure accident usually brings; the lawyer should confirm (for example, death by negligence under section 106 of the Bharatiya Nyaya Sanhita). Police booked tour operators for promoting trips to a prohibited waterfall (Devkund, Raigad, 2025), so charges against operators do happen. [S49]
+**Implication.** A serious guest injury or death can lead to a police case against the operator's directors. If the founder is charged with a serious offence, their right to live in India could be at risk. I did not verify which offences a fatal adventure accident usually brings; the lawyer should confirm (for example, death by negligence under section 106 of the Bharatiya Nyaya Sanhita). Police booked tour operators for promoting trips to a prohibited waterfall (Devkund, Raigad, 2025), so charges against operators do happen. [S49]
 
 **Action.** Lawyer to advise on directors' criminal exposure and the OCI cancellation rule (new L22). Consider whether a resident Indian co-director should be the named "responsible person" on the adventure registration. Decide by Gate 0, end January 2028. Owner: lawyer, founder.
 
