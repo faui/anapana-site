@@ -9,7 +9,7 @@ const arts = ['mist', 'ridge', 'cave', 'dawn', 'night', 'water', 'rock'];
 // "stillness" with no end: eight letters round the ring, the last S is also the first, so it reads stillnesstillness... for ever.
 const still = [...'STILLNES'];
 ---
-<Base title="Anapana" description="Days, weekends and journeys in the Sahyadri hills between Mumbai and Pune: long walks by day, fort to fort, and guided practice morning and evening, never charged for. Practice at the centre. The land as the teacher. Monsoon pilots from June 2028.">
+<Base title="Bhuma" description="Practice at the centre. The land as the teacher. Small hosted groups in the Sahyadri hills between Mumbai and Pune: guided practice, never charged for; long walks fort to fort; a vegetarian house table.">
 
   <section class="hero" id="hero">
     <Terrain mode="hero" id="hero-terrain" labels={false} />
@@ -18,7 +18,7 @@ const still = [...'STILLNES'];
       <p class="label brass hero-l">The Sahyadri hills · between Mumbai and Pune</p>
       <h1 class="hero-h"><span class="hl">Go out</span><span class="hl">to go <em>in.</em></span></h1>
       <div class="hero-foot">
-        <p class="lede hero-l2">Long walks by day, fort to fort. Guided breath and silence morning and evening. Two hours from the city.</p>
+        <p class="lede hero-l2">Steady attention, through the breath, morning and evening. Long walks between, fort to fort. One table at night.</p>
         <div class="hero-cta rv d3"><a class="btn solid" href="/journeys/">Find your trip</a><a class="btn" href="/build/">Build your trip</a></div>
       </div>
       <p class="status small rv d3"><span class="breath-dot"></span>Monsoon pilots from June 2028 · Full season from October 2028</p>
@@ -42,7 +42,7 @@ const still = [...'STILLNES'];
         <p class="dev st-dev">यावान्वा अयमाकाशस्तावानेषोऽन्तर्हृदय आकाशः</p>
         <p class="muted">As vast as the space outside, so vast is the space within.<br/><span class="small">After the Chandogya Upanishad, 8.1.3</span></p>
         <p class="st-pos">Practice at the centre. <em>The land as the teacher.</em></p>
-        <p>Anapana is the breath going out and coming back. It reads the same both ways. So does a good journey.</p>
+        <p>Bhuma is the Upanishad’s word for the vast. ‘There is no joy in the small.’ We take you to the wide places, so you find the wide place within.</p>
       </div>
     </div>
   </section>
@@ -51,9 +51,9 @@ const still = [...'STILLNES'];
     <div class="wrap">
       <div class="p-grid">
         {[
-          { k: 'Out', dev: 'बाहर', v: 'ridge', s: 3, t: 'The body', d: 'Long walks on basalt ridges, to forts, caves and lakes, with the valley open below you.' },
-          { k: 'In', dev: 'भीतर', v: 'night', s: 5, t: 'The mind', d: 'From 4 to 30 hours of guided practice, never charged for. Silence from nine at night until breakfast.' },
-          { k: 'Whole', dev: 'पूर्ण', v: 'water', s: 2, t: 'Both, as one', d: 'The house table, the hosts, the land and its stories, the six seasons. That is whole; this is whole.' }
+          { k: 'Out', dev: 'बाहर', v: 'ridge', s: 3, t: 'The walk', d: 'Long walks on basalt ridges, fort to fort, to caves and lakes. The first hour on the trail is walked in silence.' },
+          { k: 'In', dev: 'भीतर', v: 'night', s: 5, t: 'The practice, at the centre', d: 'Steady attention, through the breath. Guided on every trip, in stated hours, and never charged for.' },
+          { k: 'Whole', dev: 'पूर्ण', v: 'water', s: 2, t: 'The table and the land', d: 'A vegetarian house table, one named host, the land and its stories in six seasons. That is whole; this is whole.' }
         ].map((p, i) => (
           <article class={`pillar rv d${i}`}>
             <Atmos k={`pillar-${p.k.toLowerCase()}`} variant={p.v} seed={p.s} class="p-art" />
@@ -66,30 +66,6 @@ const still = [...'STILLNES'];
         ))}
       </div>
     </div>
-  </section>
-
-  <section class="lines" data-hscroll>
-    <div class="lines-head wrap">
-      <div><p class="label">The catalogue</p>
-      <h2>Six ways <em>in.</em></h2></div>
-      <p class="muted lines-sub">Every price covers transport from the city, guides, the house table, kit and the stay. The guided practice comes with every trip, and we never charge for it.</p>
-    </div>
-    <div class="htrack">
-      {products.map((p, i) => (
-        <a class="card" href={`/journeys/${p.slug}/`}>
-          <Atmos k={`line-${p.slug}`} photo={p.photo} credit="text" sizes="(max-width: 900px) 82vw, 30vw" variant={arts[i]} seed={i + 11} class="card-art" />
-          <div class="card-body">
-            <p class="label">{p.kicker}</p>
-            <h3>{p.name}</h3>
-            <p class="card-line">{p.line}</p>
-            <div class="card-meta"><span class="price num">{inr(p.price)}</span><span class="small muted">{p.unit}</span></div>
-            <p class="small card-pr">{p.practice}</p>
-          </div>
-        </a>
-      ))}
-      <div class="card card-end"><p class="display">Then make it <em>yours.</em></p><a class="link" href="/build/">Build your trip</a></div>
-    </div>
-    <div class="hbar wrap" aria-hidden="true"><i></i></div>
   </section>
 
   <section class="sec ladder">
@@ -112,6 +88,30 @@ const still = [...'STILLNES'];
     </div>
   </section>
 
+  <section class="lines" data-hscroll>
+    <div class="lines-head wrap">
+      <div><p class="label">The catalogue</p>
+      <h2>Six ways <em>in.</em></h2></div>
+      <p class="muted lines-sub">Every price covers transport from the city, guides, the house table and, on overnight trips, the stay. The guided practice comes with every trip, and we never charge for it.</p>
+    </div>
+    <div class="htrack">
+      {products.map((p, i) => (
+        <a class="card" href={`/journeys/${p.slug}/`}>
+          <Atmos k={`line-${p.slug}`} photo={p.photo} credit="text" sizes="(max-width: 900px) 82vw, 30vw" variant={arts[i]} seed={i + 11} class="card-art" />
+          <div class="card-body">
+            <p class="label">{p.kicker}</p>
+            <h3>{p.name}</h3>
+            <p class="card-line">{p.line}</p>
+            <div class="card-meta"><span class="price num">{inr(p.price)}</span><span class="small muted">{p.unit}</span></div>
+            <p class="small card-pr">{p.practice}</p>
+          </div>
+        </a>
+      ))}
+      <div class="card card-end"><p class="display">Then make it <em>yours.</em></p><a class="link" href="/build/">Build your trip</a></div>
+    </div>
+    <div class="hbar wrap" aria-hidden="true"><i></i></div>
+  </section>
+
   <section class="day" data-daysky>
     <div class="wrap day-grid">
       <div class="day-sticky">
@@ -121,8 +121,8 @@ const still = [...'STILLNES'];
         {[
           ['05:30', 'Guided sitting', 'Ninety minutes in the dark, then tea.'],
           ['07:30', 'Rajgad on foot', 'A steady three-hour climb, the first hour in silence. The valley below is still full of cloud.'],
-          ['11:30', 'Yoga in the shade', 'Long, slow, on a teak deck.'],
-          ['13:00', 'Lunch at the house table', 'Jowar bhakri, pithla, whatever the garden gave this week. Vegetarian, as every meal is.'],
+          ['11:30', 'Yoga in the shade', 'Long and slow, for legs that walked all morning.'],
+          ['13:00', 'Lunch at the house table', 'Jowar bhakri, pithla, greens of the season. Vegetarian, as every meal is.'],
           ['14:15', 'Rest, or a treatment', 'An abhyanga after the walk, if you added one.'],
           ['15:30', 'Afternoon practice', 'Walking practice by the water, then a sit.'],
           ['17:45', 'Sunset sit', 'Twenty minutes up to the viewpoint. Sit until the last ridge goes dark.'],
@@ -131,6 +131,23 @@ const still = [...'STILLNES'];
           <li class="tl-row"><span class="tl-t num">{t}</span><div><p class="tl-h">{h}</p><p class="small muted">{d}</p></div></li>
         ))}
       </ol>
+    </div>
+  </section>
+
+  <section class="sec table">
+    <div class="wrap tb-grid">
+      <Atmos k="house-table" variant="village" seed={19} class="tb-art" sizes="(max-width: 900px) 100vw, 50vw" />
+      <div class="tb-txt">
+        <p class="label">The house table</p>
+        <h2 class="split"><span class="split-line"><span>One table,</span></span><span class="split-line"><span><em>everyone at it.</em></span></span></h2>
+        <p class="muted">Vegetarian, fresh and seasonal, cooked the way the hills and the coast cook: jowar bhakri, pithla, varan bhaat, the greens of the week. Guests, host and guides eat together.</p>
+        <ul class="tb-list">
+          <li class="rv"><b>No alcohol</b> at our table, on any trip.</li>
+          <li class="rv d1"><b>One silent meal</b> on every trip.</li>
+          <li class="rv d2"><b>Phones away</b> at the table and on the trail.</li>
+          <li class="rv d3"><b>Tell us what you cannot eat</b> when you book, and we plan it with the cook.</li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -213,8 +230,8 @@ const still = [...'STILLNES'];
         <p class="label">The app</p>
         <h2>Your trip, before,<br/>during and <em>after.</em></h2>
         <ul class="ab-list">
-          <li><b>Foundations.</b> Route briefing, trail craft and fort stories before you arrive.</li>
           <li><b>Practice.</b> Twenty minutes a day for twelve months after every trip. Never charged.</li>
+          <li><b>Foundations.</b> Route briefing, trail craft and fort stories before you arrive.</li>
           <li><b>The guest community.</b> Post a trip and let friends join your departure.</li>
           <li><b>Highlights.</b> A short film of your trip, yours to keep or share.</li>
         </ul>
@@ -258,6 +275,14 @@ const still = [...'STILLNES'];
 </Base>
 
 <style>
+  .tb-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(32px, 6vw, 96px); align-items: center; }
+  .tb-grid :global(.tb-art) { aspect-ratio: 4 / 3; }
+  .tb-txt h2 { margin: 12px 0 22px; }
+  .tb-list { list-style: none; padding: 0; margin: 26px 0 0; }
+  .tb-list li { padding: 14px 0; border-top: 1px solid var(--line-2); color: #D5DBD6; }
+  .tb-list b { color: var(--chuna); font-weight: 400; }
+  @media (max-width: 900px) { .tb-grid { grid-template-columns: 1fr; } }
+
   .hero { position: relative; min-height: 100svh; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; padding: 112px 0 clamp(36px, 7vh, 80px); }
   .hero-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15,19,21,.55) 0%, rgba(15,19,21,0) 30%, rgba(15,19,21,0) 50%, rgba(15,19,21,.86) 100%); pointer-events: none; }
   .hero-in { position: relative; z-index: 1; width: 100%; }

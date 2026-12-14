@@ -5,6 +5,7 @@
   "head-about": {"id": 369302, "type": "video", "start": 2, "dur": 10, "alt": "Monsoon mist drifting over a forested hill", "grade": "eq=contrast=1.08:gamma=0.9"},
   "head-seva": {"id": 152265, "type": "video", "start": 2, "dur": 9, "alt": "Monsoon rain falling through bamboo leaves", "crf": 30},
   "pillar-out": {"id": 4290226, "type": "photo", "focus": "53% 50%", "alt": "A lone walker on a grassy ridge above a sea of cloud at sunrise"},
-  "line-short-retreats": {"id": 3949746, "type": "photo", "focus": "45% 50%", "alt": "Warm oil poured in a thin stream during an oil treatment"},
-  "pillar-whole": {"id": 1373171, "type": "photo", "focus": "70% 50%", "alt": "A lone tree standing in still water at dusk, its reflection completing it"}
+  "pillar-whole": {"id": 1373171, "type": "photo", "focus": "70% 50%", "alt": "A lone tree standing in still water at dusk, its reflection completing it"},
+  "pillar-in": {"id": 2934103, "type": "photo", "focus": "53% 50%", "alt": "A single oil-lamp flame burning steady in the dark"},
+  "house-table": {"id": 51996, "type": "photo", "focus": "50% 50%", "alt": "A vegetarian meal in steel bowls on a banana leaf: dal, rasam and two vegetables"}
 }

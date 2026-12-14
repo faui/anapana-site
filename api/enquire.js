@@ -6,7 +6,7 @@
 //   ENQUIRY_TO      the address that receives enquiries
 //   ENQUIRY_FROM    optional; defaults to Resend's test sender, which can only send to the Resend
 //                   account's own address. After verifying gozaika.in in Resend, use for example
-//                   "Anapana <enquiries@gozaika.in>".
+//                   "Bhuma <enquiries@gozaika.in>".
 // Without RESEND_API_KEY and ENQUIRY_TO the enquiry is only logged (Vercel function logs).
 export default async function handler(req, res) {
   if (req.method !== 'POST') { res.setHeader('Allow', 'POST'); return res.status(405).json({ ok: false }); }
@@ -31,7 +31,7 @@ export default async function handler(req, res) {
       const r = await fetch('https://api.resend.com/emails', {
         method: 'POST',
         headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ from: process.env.ENQUIRY_FROM || 'Anapana enquiries <onboarding@resend.dev>', to: to.split(',').map((s) => s.trim()), reply_to: e.email, subject: `Enquiry: ${e.trip || 'general'} · ${e.name}`, html, text }),
+        body: JSON.stringify({ from: process.env.ENQUIRY_FROM || 'Bhuma enquiries <onboarding@resend.dev>', to: to.split(',').map((s) => s.trim()), reply_to: e.email, subject: `Enquiry: ${e.trip || 'general'} · ${e.name}`, html, text }),
       });
       mailed = r.ok; mailStatus = r.status;
       if (!r.ok) { const t = (await r.text()).slice(0, 300); console.error('ENQUIRY EMAIL FAILED', r.status, t); }

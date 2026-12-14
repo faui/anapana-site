@@ -45,16 +45,6 @@
     "model": "black-forest-labs/flux-2-klein-4b",
     "take": 2
   },
-  "pillar-in": {
-    "avif": "/media/pillar-in.avif",
-    "webp": "/media/pillar-in.webp",
-    "w": 1024,
-    "h": 1280,
-    "alt": "A man meditating on a basalt ledge at dusk, seen from behind",
-    "ai": true,
-    "model": "black-forest-labs/flux-2-klein-4b",
-    "take": 1
-  },
   "line-retreats": {
     "avif": "/media/line-retreats.avif",
     "webp": "/media/line-retreats.webp",
@@ -74,16 +64,6 @@
     "ai": true,
     "model": "black-forest-labs/flux-2-klein-4b",
     "take": 1
-  },
-  "seva-village": {
-    "avif": "/media/seva-village.avif",
-    "webp": "/media/seva-village.webp",
-    "w": 1408,
-    "h": 976,
-    "alt": "Villagers planting rice in flooded terraces under monsoon cloud",
-    "ai": true,
-    "model": "black-forest-labs/flux-2-klein-4b",
-    "take": 2
   },
   "practice-mist": {
     "avif": "/media/practice-mist.avif",
@@ -168,5 +148,15 @@
     "attributionRequired": false,
     "provider": "Pixabay",
     "lqip": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABgDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAAAAQC/8QAGxAAAgMBAQEAAAAAAAAAAAAAAAECAxEhIoH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAgP/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAQIh/9oADAMBAAIRAxEAPwCGMeCW/DNVuzSwouScOLDLXEIbHvEBZ4Alo//Z"
+  },
+  "line-short-retreats": {
+    "avif": "/media/line-short-retreats.avif",
+    "webp": "/media/line-short-retreats.webp",
+    "w": 1280,
+    "h": 960,
+    "alt": "A cotton yoga mat on a teak veranda above a misty valley and a lake",
+    "ai": true,
+    "model": "black-forest-labs/flux-2-klein-4b",
+    "take": 1
   }
 }

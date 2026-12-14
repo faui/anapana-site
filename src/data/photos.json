@@ -195,20 +195,6 @@
   "attributionRequired": true,
   "lqip": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAANABgDASIAAhEBAxEB/8QAFgABAQEAAAAAAAAAAAAAAAAABQAD/8QAHxAAAgEEAgMAAAAAAAAAAAAAAAIBAwURIQQTMUJx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgAE/8QAGREBAQADAQAAAAAAAAAAAAAAAQADEUET/9oADAMBAAIRAxEAPwBibhRWDB7jx49tg0bjZnUVcZwZzMvIyyXug1Xr39IGRF8wsZIXonK03//Z"
  },
- "place-monsoon-2": {
-  "title": "File:Freshway.jpg",
-  "src": "/photos/place-monsoon-2",
-  "width": 1920,
-  "height": 1440,
-  "alt": "A ghat road winding into monsoon mist between trees",
-  "focus": "center",
-  "author": "Skullncrow",
-  "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Freshway.jpg",
-  "attributionRequired": true,
-  "lqip": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAGQABAQADAQAAAAAAAAAAAAAAAAYBAgME/8QAHRAAAgICAwEAAAAAAAAAAAAAAAECAwQRBSExUf/EABcBAQEBAQAAAAAAAAAAAAAAAAEAAgP/xAAYEQEBAAMAAAAAAAAAAAAAAAAAAQIRMf/aAAwDAQACEQMRAD8Ao4WL6bvIhFdyRI08paq9S22cMnOvn5JpBaVdbyFMFtyQIezKnKGpTYDYZEvADln1V5rF2ADUT//Z"
- },
  "culture-warli": {
   "title": "File:Warli painting.jpg",
   "src": "/photos/culture-warli",
@@ -238,21 +224,6 @@
   "provider": "Pixabay",
   "lqip": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAQABgDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAUBBAb/xAAdEAACAgIDAQAAAAAAAAAAAAABAgADBBEFEiFB/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EABcRAQEBAQAAAAAAAAAAAAAAAAEAEQL/2gAMAwEAAhEDEQA/AJxcvGdgFHscNYorB7ATC03NUQR5GK8rYwUN6BE9MAEx5DP67G9wlZnxsmvf2E0Nyhzb/9k="
  },
- "line-short-retreats": {
-  "title": "Pixabay 3949746",
-  "src": "/photos/line-short-retreats",
-  "width": 1280,
-  "height": 853,
-  "alt": "Warm oil poured in a thin stream during an oil treatment",
-  "focus": "45% 50%",
-  "author": "nellyryamalieva",
-  "licence": "Pixabay Content License",
-  "licenceUrl": "https://pixabay.com/service/license-summary/",
-  "source": "https://pixabay.com/photos/cosmetology-massage-spa-relaxation-3949746/",
-  "attributionRequired": false,
-  "provider": "Pixabay",
-  "lqip": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAQABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAQb/xAAfEAACAgICAwEAAAAAAAAAAAABAgADBAUSIRETImH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAAH/xAAXEQEBAQEAAAAAAAAAAAAAAAAAIQER/9oADAMBAAIRAxEAPwDNVTWgDI/KVwSTOc19eZRR8J5P7Hly9kOvQIG50lWhQbE6hEasvPCryrAhMir/2Q=="
- },
  "pillar-whole": {
   "title": "Pixabay 1373171",
   "src": "/photos/pillar-whole",
@@ -267,5 +238,35 @@
   "attributionRequired": false,
   "provider": "Pixabay",
   "lqip": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAOABgDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQCAwX/xAAcEAABBQEBAQAAAAAAAAAAAAABAAIDBBEFMRP/xAAWAQEBAQAAAAAAAAAAAAAAAAADAQL/xAAZEQACAwEAAAAAAAAAAAAAAAAAEQECE1H/2gAMAwEAAhEDEQA/AHJaMDzg1Jz8qMDQVGz15ATjcWfL1pnK106M6lMlcfVzM8QlnWnmQuJ9QkcmHB//2Q=="
+ },
+ "pillar-in": {
+  "title": "Pixabay 2934103",
+  "src": "/photos/pillar-in",
+  "width": 1280,
+  "height": 853,
+  "alt": "A single oil-lamp flame burning steady in the dark",
+  "focus": "53% 50%",
+  "author": "ChannelRexcreation",
+  "licence": "Pixabay Content License",
+  "licenceUrl": "https://pixabay.com/service/license-summary/",
+  "source": "https://pixabay.com/photos/diwali-deepawali-india-deepavali-2934103/",
+  "attributionRequired": false,
+  "provider": "Pixabay",
+  "lqip": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAAQABgDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQCAwb/xAAdEAABBAIDAAAAAAAAAAAAAAAAAQIDEQQSEzJB/8QAFAEBAAAAAAAAAAAAAAAAAAAAAf/EABYRAQEBAAAAAAAAAAAAAAAAAAABEf/aAAwDAQACEQMRAD8AyKDcWLvivlvr4J3Qw3OcyLjRqUoXTFd0BBX7LYCH/9k="
+ },
+ "house-table": {
+  "title": "Pixabay 51996",
+  "src": "/photos/house-table",
+  "width": 1280,
+  "height": 960,
+  "alt": "A vegetarian meal in steel bowls on a banana leaf: dal, rasam and two vegetables",
+  "focus": "50% 50%",
+  "author": "LoggaWiggler",
+  "licence": "Pixabay Content License",
+  "licenceUrl": "https://pixabay.com/service/license-summary/",
+  "source": "https://pixabay.com/photos/thali-indian-food-meal-51996/",
+  "attributionRequired": false,
+  "provider": "Pixabay",
+  "lqip": "data:image/jpeg;base64,/9j/2wBDABQODxIPDRQSEBIXFRQYHjIhHhwcHj0sLiQySUBMS0dARkVQWnNiUFVtVkVGZIhlbXd7gYKBTmCNl4x9lnN+gXz/2wBDARUXFx4aHjshITt8U0ZTfHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHz/wAARCAASABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAQFA//EACMQAAICAQMDBQAAAAAAAAAAAAECAAMSBREhBCIxEzJBUZH/xAAWAQEBAQAAAAAAAAAAAAAAAAADBAL/xAAaEQEBAAMBAQAAAAAAAAAAAAABAAIhMRFx/9oADAMBAAIRAxEAPwCvUeqNFXb7j4mcHsNYbc5GdNRPqsCzDYSV+pxTEc7SfNfagC2NMta9Clg7liRaU9i5WMwG/wBxEDW7B9sixm55P7OXzETb2kx5VITh5MREYgv/2Q=="
  }
 }

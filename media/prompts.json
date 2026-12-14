@@ -47,7 +47,8 @@
       "key": "pillar-in",
       "ratio": "4:5",
       "prompt": "A man in his sixties seated in meditation on a flat basalt ledge at dusk, seen from behind, a handwoven cotton shawl around his shoulders, layered ridges and a violet sky beyond.",
-      "alt": "A man meditating on a basalt ledge at dusk, seen from behind"
+      "alt": "A man meditating on a basalt ledge at dusk, seen from behind",
+      "skip": "replaced by a Pixabay photograph of a single lamp flame (14 Dec 2026): the cliff-ledge sitter was close to the pose-on-a-cliff cliche"
     },
     {
       "key": "pillar-one",
@@ -76,8 +77,8 @@
     {
       "key": "line-short-retreats",
       "ratio": "4:3",
-      "prompt": "An Ayurvedic treatment room with lime-washed terracotta walls, a plain carved wooden massage table, warm sesame oil in a brass bowl, folded cotton towels, soft daylight from a window looking onto green hills, nobody present.",
-      "alt": "An empty Ayurvedic treatment room with oil in a brass bowl"
+      "prompt": "Early morning on the plain teak veranda of a small stone lodge in the Sahyadri hills, two rolled cotton yoga mats and a brass cup of water on the floorboards, a low wall, beyond it green hills and a reservoir under soft mist. No people. Quiet, simple, unstyled.",
+      "alt": "Two cotton yoga mats on a teak veranda above a misty valley"
     },
     {
       "key": "line-retreats",
@@ -95,7 +96,8 @@
       "key": "seva-village",
       "ratio": "16:11",
       "prompt": "Villagers transplanting rice seedlings in small flooded paddy fields with low earth bunds on a gentle valley floor in July, in the hills of Maharashtra, figures bent over at middle distance, a few mango trees, low monsoon cloud on flat-topped hills behind, documentary and dignified, no steep terraces.",
-      "alt": "Villagers planting rice in flooded terraces under monsoon cloud"
+      "alt": "Villagers planting rice in flooded terraces under monsoon cloud",
+      "skip": "replaced by a Wikimedia Commons photograph of a real village (14 Dec 2026): no AI-made people in giving content"
     },
     {
       "key": "place-sea",

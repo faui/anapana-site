@@ -1,4 +1,4 @@
-// Anapana catalogue: planning prices per guest, excluding GST, to be tested in the 2028 pilots.
+// Bhuma catalogue: planning prices per guest, excluding GST, to be tested in the 2028 pilots.
 // GST rates follow the plan's working assumptions and are confirmed on the invoice.
 
 export type Gst = 'package' | 'wellness' | 'exempt' | 'class' | 'stay' | 'goods' | 'transport';
@@ -16,7 +16,7 @@ export interface Product {
 
 export const products: Product[] = [
   {
-    slug: 'days', photo: 'place-monsoon-2', name: 'Days', kicker: 'One day out of the city', price: 7500, unit: 'a guest', usd: 'about $85', practice: '4 hours of guided practice, never charged for', practiceHours: 4,
+    slug: 'days', photo: 'place-sinhagad', name: 'Days', kicker: 'One day out of the city', price: 7500, unit: 'a guest', usd: 'about $85', practice: '4 hours of guided practice, never charged for', practiceHours: 4,
     format: 'One day, up to 16 guests. About 07:00 to 19:00 from Pune. From Mumbai, near routes only: Karjat, Matheran, Lonavala.', season: 'All year', from: 'Monsoon Days from June 2028',
     line: 'Leave before light. Walk a ridge, the first hour in silence, sit four times, eat well, be home for dinner.',
     includes: ['Return transport from Mumbai or Pune', 'A 2 to 3 hour guided walk, the first hour in silence', 'Four 45-minute guided sits with walking practice between', 'Breakfast and a vegetarian lunch at the house table', 'Route briefing and Fort stories in the app'],

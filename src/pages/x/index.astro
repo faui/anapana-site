@@ -35,11 +35,11 @@ const count = library.filter((it) => docs[it.key]).length;
   <div class="xw">
     <header class="xh">
       <div class="xt">
-        <a href="/" class="xm" aria-label="Anapana home"><Mark size={30} /></a>
+        <a href="/" class="xm" aria-label="Bhuma home"><Mark size={30} /></a>
         <a href="/y/" class="xd">Decisions <span aria-hidden="true">→</span></a>
       </div>
       <h1>Documents</h1>
-      <p>{count} Anapana documents. Each opens in a new tab. “Share link” gives a short address for one document; it never shows this page.</p>
+      <p>{count} Bhuma documents. Each opens in a new tab. “Share link” gives a short address for one document; it never shows this page.</p>
     </header>
 
     <search class="xq" aria-label="Documents">
@@ -167,7 +167,7 @@ const count = library.filter((it) => docs[it.key]).length;
   document.querySelectorAll<HTMLButtonElement>('.sh').forEach((b) => b.addEventListener('click', async () => {
     const url = b.dataset.url!, title = b.dataset.title!;
     try {
-      if (navigator.share && matchMedia('(pointer: coarse)').matches) { await navigator.share({ title: `Anapana · ${title}`, url }); return; }
+      if (navigator.share && matchMedia('(pointer: coarse)').matches) { await navigator.share({ title: `Bhuma · ${title}`, url }); return; }
       await navigator.clipboard.writeText(url); b.textContent = 'Copied ✓'; b.classList.add('done');
       setTimeout(() => { b.textContent = 'Share link'; b.classList.remove('done'); }, 2200);
     } catch { /* share sheet dismissed */ }

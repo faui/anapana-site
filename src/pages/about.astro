@@ -11,9 +11,22 @@ import Atmos from '../components/Atmos.astro';
         <p class="ab-big">A journey out into the hills is the same movement as a journey inward. We built a company on that idea.</p>
       </div>
       <div class="rv d1">
-        <p class="muted">The name is a word about breath. In Pali and Sanskrit, ānāpāna is breathing in and out. The word also reads the same backwards. So, we think, does a good trip: you go out, and you come back.</p>
-        <p class="muted">Anapana was started by a founder who builds technology companies and has walked these hills for years. Long walks in other ranges made one thing plain: India's hills had everything except a company that put one practice at the centre, and the walk, the table and the care around it.</p>
+        <p class="muted">We take small groups out into the Sahyadri hills to practise one thing: steady attention, through the breath. The walk, the table, the room and the stories of the land are there to hold that practice, and each is done to the standard of the best small outfitters in the world.</p>
+        <p class="muted">Bhuma was started by a founder who builds technology companies and has walked these hills for years. Long walks in other ranges made one thing plain: India's hills had everything except a company that put one practice at the centre, and the walk, the table and the care around it.</p>
         <p class="muted">We start small and on foot. Monsoon pilots from June 2028 test everything at real prices. The full season opens in October 2028 with partner lodges. Our own camp follows in October 2029, and the Basecamp, in garden cottages, in October 2030, each only if the years before have earned it.</p>
+      </div>
+    </div>
+  </section>
+  <section class="sec-s name">
+    <div class="wrap nm-grid">
+      <div class="rv">
+        <p class="label">The name</p>
+        <p class="dev nm-dev">भूमा</p>
+        <p class="small muted">Bhuma · say “BHOO-mah” · Sanskrit bhūmā, the vast</p>
+      </div>
+      <div class="rv d1">
+        <p class="nm-t">Bhuma is the Upanishad’s word for the vast. ‘There is no joy in the small.’ We take you to the wide places, so you find the wide place within.</p>
+        <p class="muted">In the Chandogya Upanishad (7.23–25) the vast is found first in every direction: below, above, behind, before, to the right and to the left. Then the same is said of the self. That is the view from a Sahyadri ridge at first light, and it is why we walk before we sit.</p>
       </div>
     </div>
   </section>
@@ -34,7 +47,7 @@ import Atmos from '../components/Atmos.astro';
   </div></section>
   <section class="sec-s"><div class="wrap cr">
     <Atmos k="about-ridge" variant="ridge" seed={33} class="cr-art" />
-    <div><p class="label">About the images</p><p class="small muted">Until our own photography exists, the landscapes on this site are drawn in code from the brand palette, and the 3D terrain comes from open elevation data. Any image made with generative AI is labelled as such. No guest or place is shown as something it is not.</p></div>
+    <div><p class="label">About the images</p><p class="small muted">Until our own photography exists, every named fort, cave and place on this site is a real photograph, credited by name. A few quiet scenes, such as this one, are made with generative AI and labelled as such where they appear. The 3D terrain comes from open elevation data. No guest or place is shown as something it is not.</p><a class="link" href="/credits/">Image credits</a></div>
   </div></section>
 </Base>
 <style>
@@ -49,5 +62,8 @@ import Atmos from '../components/Atmos.astro';
   .v { border-top: 1px solid rgba(214,174,99,.45); padding-top: 18px; } .v h3 { margin-bottom: 10px; }
   .cr { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
   .cr :global(.cr-art) { aspect-ratio: 16 / 9; }
-  @media (max-width: 900px) { .ab, .cr { grid-template-columns: 1fr; } .vals { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .nm-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
+  .nm-dev { font-size: clamp(72px, 10vw, 150px); color: var(--brass); line-height: 1.15; margin: 8px 0 10px; }
+  .nm-t { font: 300 clamp(26px, 2.6vw, 38px)/1.3 var(--display); color: var(--chuna); margin-bottom: 24px; }
+  @media (max-width: 900px) { .nm-grid, .ab, .cr { grid-template-columns: 1fr; } .vals { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 </style>
