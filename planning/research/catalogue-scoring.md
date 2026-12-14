@@ -438,7 +438,7 @@ Cost: 2028 capex ₹72 lakh; 2028 EBITDA −₹97 lakh; cumulative cash −₹18
 
 **Unlock, in two steps:**
 1. **Gate B (30 June 2029), as decided:** commits the lease, design, planting and services (the ₹80 lakh of 2029 in the model).
-2. **Gate B2 (new, 30 November 2029), before the build contract (₹340 lakh of 2030):** trailing 12-month revenue ≥ ₹4.8 crore (80% of plan ₹6.0 crore); camp guest-nights in October–November 2029 ≥ 65 (about 70% of plan); at least 30 refundable holds for Retreat dates in October–November 2030 (inside 365 days); counsel's answer on buildings on leased farmland (L30) clear; two written contractor quotes inside ₹350–550 lakh. If B2 fails: defer the build one year (903 / 478 / 2034, M35), keep the camp.
+2. **Gate B2 (new, 30 November 2029), before the build contract (₹340 lakh of 2030):** trailing 12-month revenue ≥ ₹4.8 crore (80% of plan ₹6.0 crore); camp guest-nights in October–November 2029 ≥ 65 (about 70% of plan); at least 30 refundable holds for Retreat dates in October–November 2030 (inside 365 days); counsel's answer on buildings on leased farmland (L30) clear; two written contractor quotes inside ₹350–550 lakh. If B2 fails: defer the build one year (899 / 482 / 2034, M35), keep the camp.
 
 Why B2: the build starts in November 2029, one month after the camp opens. Gate B in June 2029 has no camp evidence at all (POS hypothesis 7).
 
@@ -530,7 +530,7 @@ Payback 2033. Investment 913 = low point 838 + ₹75 lakh buffer.
 | No camp (basecamp October 2030) | 845 / 551 / 2033 | 787 / 602 / 2033 |
 | Retreat ₹60,000 | 918 / 529 / 2034 | 862 / 577 / 2033 |
 | Retreat ₹1,00,000 | 906 / 647 / 2033 | 850 / 695 / 2033 |
-| Basecamp deferred a year (Gate B2 fails) | 903 / 478 / 2034 | 806 / 528 / 2033 |
+| Basecamp deferred a year (Gate B2 fails) | 899 / 482 / 2034 | 806 / 528 / 2033 |
 | Schools kept | 907 / 597 / 2033 | – |
 | Bookings 20% lower | 1,020 / 356 / 2036 | 970 / 394 / 2035 |
 

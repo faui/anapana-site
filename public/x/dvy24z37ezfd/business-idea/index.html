@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anapana business idea</title>
-<meta name="claude:search" content="A one-page presentation of Anapana, a planned luxury adventure and wellbeing outfitter in the Sahyadri hills between Mumbai and Pune. The reader scrolls through the idea, the place, a sample day, the journeys and prices, the options menus, the free Foundations, the Seva community programme, the planned app, the numbers and the roadmap. Dark, cinematic design with an animated mountain landscape, a breathing ring and phone mock-ups. Also a concept deck or vision page for an India adventure travel startup.">
+<meta name="claude:search" content="A one-page presentation of Anapana (working name), a planned small-group practice and walking outfitter in the Sahyadri hills between Mumbai and Pune. The reader scrolls through the mission, how it differs from the wellness estates nearby, the place, a sample day, the catalogue, competition, constraints, the numbers and the staged roadmap. Dark, cinematic design with an animated mountain landscape, a breathing ring and phone mock-ups. Also a concept page or business summary for an India travel startup.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..500,0..100;1,9..144,300..500,0..100&family=Anek+Latin:wght@300..700&family=Anek+Devanagari:wght@300..600&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
@@ -255,6 +255,29 @@ td:first-child{color:var(--text)}
 .road time{display:block;font-family:var(--display);font-size:23px;font-weight:300;color:var(--chuna);margin-bottom:4px}
 .road b{color:var(--text);font-weight:500}
 
+
+/* estates, competition, constraints */
+.proofs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:clamp(36px,5vw,60px)}
+.proofs article{background:linear-gradient(180deg,rgba(214,174,99,.11),#171c20);padding:26px 24px 26px;display:grid;gap:10px;align-content:start}
+.proofs .n{font-family:var(--display);font-size:40px;font-weight:300;line-height:1;color:var(--brass)}
+.proofs p{color:var(--muted);font-size:15.5px}
+@media(max-width:860px){.proofs{grid-template-columns:minmax(0,1fr)}}
+.never{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:14px 0 0;padding:0}
+.never li{border:1px solid rgba(201,122,91,.55);color:var(--text);border-radius:99px;padding:5px 12px;font-size:14px;line-height:1.35}
+.comp h3{margin:clamp(30px,4vw,46px) 0 4px}
+.comp .tablewrap{margin-top:10px}
+.comp table{min-width:680px;font-size:14.5px}
+.comp td:first-child{width:22%}
+.sev{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;border:1px solid;border-radius:99px;padding:1px 9px;margin-right:8px;vertical-align:2px;font-weight:500}
+.sev.h{color:var(--laterite);border-color:rgba(201,122,91,.6)}
+.sev.m{color:var(--brass);border-color:rgba(214,174,99,.5)}
+.cons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,72px)}
+@media(max-width:860px){.cons{grid-template-columns:minmax(0,1fr)}}
+.cons .list li:last-child{border-bottom:1px solid var(--line)}
+.lines article.free{background:linear-gradient(160deg,rgba(214,174,99,.16),#171c20)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,72px);margin-top:clamp(36px,5vw,60px)}
+@media(max-width:860px){.facts{grid-template-columns:minmax(0,1fr)}.facts>*+*{margin-top:34px}}
+.cons>*,.facts>*{min-width:0}
 .nums>*,.place>*,.year>*,.appgrid>*,.sig>*,.idea-grid>*,.two>*{min-width:0}
 /* honest + close */
 .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px)}
@@ -278,45 +301,63 @@ td:first-child{color:var(--text)}
   <canvas id="land" aria-hidden="true"></canvas>
   <nav class="nav" aria-label="Sections"><div class="wrap">
     <a class="wordmark" href="#top" aria-label="Anapana, top of the page"><svg width="26" height="26" viewBox="0 0 48 48" fill="none" stroke="#D6AE63" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M37.4 37.4A19 19 0 1 1 43 24"/><path d="M15.5 15.5A12 12 0 1 1 12 24"/><circle cx="24" cy="24" r="1.6" fill="#D6AE63" stroke="none"/></svg><svg class="wm" width="112" height="35" viewBox="-186.35 30.68 372.66 116.32" aria-hidden="true" focusable="false"><path d="M-178.75 80H-109.43C-69.8 80 -63.45 40.4 -30.16 40.4H-13.5M14.74 40.4H31.41C43.26 40.4 50.37 80 90.67 80H178.71" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0.62" cy="40.4" r="5.4" fill="currentColor"/><g fill="currentColor"><path d="M-170.5 124.17H-154.13L-153.87 126.35H-170.68ZM-167.92 138.96Q-167.92 139.45 -168.23 139.73Q-168.53 140 -169.17 140H-177.52Q-178.13 140 -178.44 139.73Q-178.75 139.45 -178.75 138.96Q-178.75 138.54 -178.47 138.29Q-178.19 138.03 -177.66 137.84L-176.51 137.54Q-175.76 137.33 -175.48 136.81Q-175.2 136.3 -174.82 135.04L-164.86 103.93Q-164.56 103.03 -164.77 102.73Q-164.98 102.42 -165.8 102.19Q-166.58 101.98 -166.99 101.74Q-167.41 101.5 -167.41 101.04Q-167.41 100.52 -167.08 100.26Q-166.75 100 -166.15 100H-156.99Q-156.37 100 -156.04 100.28Q-155.71 100.57 -155.71 101.04Q-155.71 101.48 -156.11 101.73Q-156.51 101.98 -157.3 102.19Q-157.98 102.38 -158.19 102.65Q-158.4 102.91 -158.15 103.7L-147.89 135.48Q-147.54 136.55 -146.98 137.02Q-146.42 137.48 -145.42 137.78Q-144.69 138 -144.4 138.26Q-144.11 138.53 -144.11 138.96Q-144.11 139.43 -144.44 139.72Q-144.76 140 -145.39 140H-154.58Q-155.2 140 -155.52 139.73Q-155.83 139.45 -155.83 138.96Q-155.83 138.51 -155.53 138.23Q-155.22 137.95 -154.69 137.83L-152.33 137.53Q-151.71 137.43 -151.61 136.93Q-151.51 136.42 -151.87 135.25L-162.53 102.08L-161.81 101.94L-172.37 134.8Q-172.65 135.7 -172.66 136.26Q-172.67 136.82 -172.37 137.11Q-172.06 137.41 -171.46 137.53L-169.05 137.85Q-168.46 137.97 -168.19 138.25Q-167.92 138.53 -167.92 138.96Z"/><path d="M-112.67 138.96Q-112.67 139.45 -112.99 139.73Q-113.31 140 -113.92 140H-122.77Q-123.38 140 -123.7 139.73Q-124.02 139.45 -124.02 138.96Q-124.02 138.13 -122.86 137.78L-120.91 137.49Q-120.24 137.34 -119.89 136.89Q-119.54 136.43 -119.54 135.63V108.21Q-119.54 107.21 -119.65 106.67Q-119.77 106.14 -120.09 105.75L-122.88 102.17Q-123.19 101.79 -123.34 101.49Q-123.48 101.19 -123.48 100.86Q-123.48 100.45 -123.21 100.23Q-122.95 100 -122.53 100H-120.51Q-119.87 100 -119.47 100.21Q-119.07 100.41 -118.67 100.95L-94.46 133.65L-95.29 135.22V104.37Q-95.29 103.54 -95.63 103.11Q-95.97 102.68 -96.71 102.51L-98.65 102.22Q-99.83 101.86 -99.83 101.04Q-99.83 100.53 -99.51 100.26Q-99.19 100 -98.58 100H-89.74Q-89.1 100 -88.79 100.26Q-88.49 100.53 -88.49 101.04Q-88.49 101.87 -89.66 102.22L-91.59 102.51Q-92.27 102.67 -92.62 103.11Q-92.96 103.54 -92.96 104.37V134.3Q-92.96 134.9 -92.86 135.36Q-92.75 135.83 -92.49 136.25L-91.27 137.9Q-90.99 138.31 -90.84 138.61Q-90.69 138.9 -90.69 139.15Q-90.69 139.49 -90.93 139.75Q-91.17 140 -91.71 140H-95Q-95.9 140 -95.9 139.14Q-95.9 138.46 -96.03 138.03Q-96.17 137.59 -96.76 136.77L-118.47 107.41L-117.22 106.42V135.63Q-117.22 136.44 -116.86 136.88Q-116.5 137.33 -115.79 137.49L-113.85 137.78Q-112.67 138.13 -112.67 138.96Z"/><path d="M-60.18 124.17H-43.81L-43.56 126.35H-60.37ZM-57.61 138.96Q-57.61 139.45 -57.91 139.73Q-58.22 140 -58.86 140H-67.21Q-67.82 140 -68.13 139.73Q-68.43 139.45 -68.43 138.96Q-68.43 138.54 -68.15 138.29Q-67.87 138.03 -67.35 137.84L-66.2 137.54Q-65.45 137.33 -65.17 136.81Q-64.89 136.3 -64.5 135.04L-54.54 103.93Q-54.25 103.03 -54.45 102.73Q-54.66 102.42 -55.49 102.19Q-56.27 101.98 -56.68 101.74Q-57.09 101.5 -57.09 101.04Q-57.09 100.52 -56.76 100.26Q-56.43 100 -55.84 100H-46.67Q-46.05 100 -45.73 100.28Q-45.4 100.57 -45.4 101.04Q-45.4 101.48 -45.8 101.73Q-46.2 101.98 -46.98 102.19Q-47.67 102.38 -47.88 102.65Q-48.09 102.91 -47.83 103.7L-37.57 135.48Q-37.22 136.55 -36.67 137.02Q-36.11 137.48 -35.11 137.78Q-34.37 138 -34.09 138.26Q-33.8 138.53 -33.8 138.96Q-33.8 139.43 -34.12 139.72Q-34.45 140 -35.07 140H-44.27Q-44.89 140 -45.2 139.73Q-45.52 139.45 -45.52 138.96Q-45.52 138.51 -45.21 138.23Q-44.91 137.95 -44.37 137.83L-42.02 137.53Q-41.39 137.43 -41.3 136.93Q-41.2 136.42 -41.56 135.25L-52.21 102.08L-51.49 101.94L-62.06 134.8Q-62.33 135.7 -62.34 136.26Q-62.35 136.82 -62.05 137.11Q-61.75 137.41 -61.14 137.53L-58.73 137.85Q-58.15 137.97 -57.88 138.25Q-57.61 138.53 -57.61 138.96Z"/><path d="M14.93 113.94Q14.93 117.71 13.23 120.48Q11.54 123.26 8.54 124.76Q5.55 126.26 1.63 126.26Q-0.67 126.26 -3.15 125.73Q-5.64 125.21 -7.47 124.11L-7.07 121.91Q-5.78 122.78 -4.3 123.23Q-2.82 123.68 -1.43 123.83Q-0.03 123.98 0.94 123.98Q3.95 123.98 6.23 122.81Q8.5 121.63 9.77 119.38Q11.05 117.13 11.05 113.85Q11.05 110.45 9.54 107.81Q8.02 105.18 5.16 103.66Q2.29 102.14 -1.75 102.14H-5.51V135.67Q-5.51 136.45 -5.16 136.91Q-4.82 137.38 -4.16 137.49L-1.37 137.82Q-0.8 137.91 -0.51 138.19Q-0.22 138.46 -0.22 138.96Q-0.22 139.46 -0.53 139.73Q-0.85 140 -1.47 140H-12.43Q-13.03 140 -13.36 139.73Q-13.69 139.46 -13.69 138.96Q-13.69 138.05 -12.58 137.79L-10.6 137.49Q-9.89 137.33 -9.56 136.88Q-9.23 136.43 -9.23 135.67V104.33Q-9.23 103.55 -9.56 103.11Q-9.89 102.67 -10.6 102.51L-12.58 102.21Q-13.69 101.95 -13.69 101.04Q-13.69 100.52 -13.36 100.26Q-13.03 100 -12.43 100H-1.67Q3.58 100 7.28 101.87Q10.98 103.73 12.96 106.89Q14.93 110.04 14.93 113.94Z"/><path d="M42.02 124.17H58.39L58.64 126.35H41.83ZM44.59 138.96Q44.59 139.45 44.29 139.73Q43.98 140 43.34 140H34.99Q34.38 140 34.07 139.73Q33.77 139.45 33.77 138.96Q33.77 138.54 34.05 138.29Q34.33 138.03 34.85 137.84L36 137.54Q36.75 137.33 37.03 136.81Q37.31 136.3 37.7 135.04L47.66 103.93Q47.95 103.03 47.75 102.73Q47.54 102.42 46.71 102.19Q45.93 101.98 45.52 101.74Q45.11 101.5 45.11 101.04Q45.11 100.52 45.44 100.26Q45.77 100 46.36 100H55.53Q56.15 100 56.47 100.28Q56.8 100.57 56.8 101.04Q56.8 101.48 56.4 101.73Q56 101.98 55.22 102.19Q54.53 102.38 54.32 102.65Q54.11 102.91 54.37 103.7L64.63 135.48Q64.98 136.55 65.53 137.02Q66.09 137.48 67.09 137.78Q67.83 138 68.11 138.26Q68.4 138.53 68.4 138.96Q68.4 139.43 68.08 139.72Q67.75 140 67.13 140H57.93Q57.31 140 57 139.73Q56.68 139.45 56.68 138.96Q56.68 138.51 56.99 138.23Q57.29 137.95 57.83 137.83L60.18 137.53Q60.81 137.43 60.9 136.93Q61 136.42 60.64 135.25L49.99 102.08L50.71 101.94L40.14 134.8Q39.87 135.7 39.86 136.26Q39.85 136.82 40.15 137.11Q40.45 137.41 41.06 137.53L43.47 137.85Q44.05 137.97 44.32 138.25Q44.59 138.53 44.59 138.96Z"/><path d="M99.85 138.96Q99.85 139.45 99.53 139.73Q99.21 140 98.59 140H89.75Q89.14 140 88.82 139.73Q88.5 139.45 88.5 138.96Q88.5 138.13 89.65 137.78L91.6 137.49Q92.27 137.34 92.62 136.89Q92.97 136.43 92.97 135.63V108.21Q92.97 107.21 92.86 106.67Q92.75 106.14 92.42 105.75L89.63 102.17Q89.32 101.79 89.18 101.49Q89.03 101.19 89.03 100.86Q89.03 100.45 89.3 100.23Q89.57 100 89.99 100H92.01Q92.65 100 93.05 100.21Q93.45 100.41 93.84 100.95L118.05 133.65L117.23 135.22V104.37Q117.23 103.54 116.89 103.11Q116.54 102.68 115.81 102.51L113.86 102.22Q112.68 101.86 112.68 101.04Q112.68 100.53 113 100.26Q113.32 100 113.93 100H122.78Q123.42 100 123.72 100.26Q124.03 100.53 124.03 101.04Q124.03 101.87 122.85 102.22L120.93 102.51Q120.24 102.67 119.9 103.11Q119.55 103.54 119.55 104.37V134.3Q119.55 134.9 119.66 135.36Q119.76 135.83 120.03 136.25L121.25 137.9Q121.53 138.31 121.68 138.61Q121.83 138.9 121.83 139.15Q121.83 139.49 121.59 139.75Q121.34 140 120.81 140H117.51Q116.62 140 116.62 139.14Q116.62 138.46 116.48 138.03Q116.34 137.59 115.75 136.77L94.04 107.41L95.3 106.42V135.63Q95.3 136.44 95.65 136.88Q96.01 137.33 96.72 137.49L98.66 137.78Q99.85 138.13 99.85 138.96Z"/><path d="M152.33 124.17H168.7L168.95 126.35H152.15ZM154.91 138.96Q154.91 139.45 154.6 139.73Q154.3 140 153.66 140H145.31Q144.7 140 144.39 139.73Q144.08 139.45 144.08 138.96Q144.08 138.54 144.36 138.29Q144.64 138.03 145.17 137.84L146.31 137.54Q147.07 137.33 147.35 136.81Q147.63 136.3 148.01 135.04L157.97 103.93Q158.27 103.03 158.06 102.73Q157.85 102.42 157.03 102.19Q156.25 101.98 155.83 101.74Q155.42 101.5 155.42 101.04Q155.42 100.52 155.75 100.26Q156.08 100 156.67 100H165.84Q166.46 100 166.79 100.28Q167.11 100.57 167.11 101.04Q167.11 101.48 166.71 101.73Q166.31 101.98 165.53 102.19Q164.85 102.38 164.64 102.65Q164.43 102.91 164.68 103.7L174.94 135.48Q175.29 136.55 175.85 137.02Q176.41 137.48 177.41 137.78Q178.14 138 178.43 138.26Q178.71 138.53 178.71 138.96Q178.71 139.43 178.39 139.72Q178.07 140 177.44 140H168.25Q167.63 140 167.31 139.73Q166.99 139.45 166.99 138.96Q166.99 138.51 167.3 138.23Q167.61 137.95 168.14 137.83L170.5 137.53Q171.12 137.43 171.22 136.93Q171.31 136.42 170.95 135.25L160.3 102.08L161.02 101.94L150.46 134.8Q150.18 135.7 150.17 136.26Q150.16 136.82 150.46 137.11Q150.77 137.41 151.37 137.53L153.78 137.85Q154.37 137.97 154.64 138.25Q154.91 138.53 154.91 138.96Z"/></g></svg></a>
-    <ul><li><a href="#idea">Idea</a></li><li><a href="#place">Place</a></li><li><a href="#day">A day</a></li><li><a href="#journeys">Journeys</a></li><li><a href="#app">App</a></li><li><a href="#seva">Seva</a></li><li><a href="#numbers">Numbers</a></li><li><a href="#road">Road</a></li></ul>
+    <ul><li><a href="#idea">Idea</a></li><li><a href="#estates">Estates</a></li><li><a href="#journeys">Catalogue</a></li><li><a href="#competition">Competition</a></li><li><a href="#constraints">Constraints</a></li><li><a href="#numbers">Numbers</a></li><li><a href="#road">Road</a></li></ul>
   </div></nav>
   <div class="breath-cap" aria-hidden="true"><span id="bw">in</span><small>one breath</small></div>
   <button class="bpause" id="bpause" type="button" aria-pressed="false" aria-label="Pause breathing animation"><span class="bh" aria-hidden="true">Pause</span></button>
   <div class="hero-in"><div class="wrap">
-    <p class="label"><b>Anapana</b> &nbsp;·&nbsp; <span class="deva" style="font-size:15px;letter-spacing:0;text-transform:none">आनापान</span> &nbsp;·&nbsp; Sahyadri hills, India</p>
+    <p class="label"><b>Anapana</b> (working name) &nbsp;·&nbsp; Sahyadri hills, India</p>
     <h1><span>Go out</span><span class="in">to go <em>in.</em></span></h1>
-    <p class="lede">Small-group journeys through the hills between Mumbai and Pune. A ridge walk from one fort to the next, hours of guided meditation, culture from the people who live here, silence under the stars. Movement and practice, planned as one thing.</p>
+    <p class="lede">We take small groups out into the Sahyadri hills, between Mumbai and Pune, to practise one thing: steady attention, through the breath. The walk, the table and the stories of the land are there to hold that practice.</p>
   </div></div>
 </header>
 <div class="strip"><div class="wrap">
   <div><strong class="num">2–3 hours</strong><span>from Mumbai and Pune, by road</span></div>
-  <div><strong class="num">7 lines</strong><span>from one day to seven, busy in all 12 months</span></div>
-  <div><strong class="num">Jun 2028</strong><span>paid monsoon pilots; full launch on 6 October, using partner lodges</span></div>
-  <div><strong class="num">Oct 2030</strong><span>our own basecamp of 12 tented suites, if bookings prove it</span></div>
+  <div><strong class="num">6 lines</strong><span>from one day to seven, with the practice in every one</span></div>
+  <div><strong class="num">Jun 2028</strong><span>paid monsoon pilots; launch on 6 October, using partner lodges</span></div>
+  <div><strong class="num">Oct 2030</strong><span>a basecamp of garden cottages, only after Gate B2</span></div>
 </div></div>
 <main>
 <section id="idea"><div class="wrap">
   <div class="idea-grid">
     <div class="rv">
       <p class="label" style="margin-bottom:22px">The idea</p>
-      <p class="pitch">Anapana means <em>breathing in and out</em>. It also reads the same in both directions. The journey out into the hills and the journey inward are one movement.</p>
+      <p class="pitch">Practice at the centre. <em>The land as the teacher.</em></p>
       <div class="rule" style="margin:34px 0 26px"></div>
-      <p class="lede muted" style="font-size:18px">We take up to 14 guests at a time into the Sahyadri. Certified guides, proper food, quiet places, and every detail included: transport from the city, kit, meals, stays. Each day joins something for the body, something for the mind, and time with the land and the people who live on it.</p>
+      <p class="lede muted" style="font-size:18px">Every trip is built around one practice. Movement is how we practise: days on foot through the range. The land and its stories are what we practise with. The standard is uncompromised quality and quiet comfort: a good bed, a hot shower, a fine vegetarian table, twelve to fourteen guests and one named host. No marble, no private pools, no bar.</p>
     </div>
     <div class="pillars rv">
-      <div class="pillar"><div class="k">Out<small>Body</small></div><p><b>Long walks through the range.</b> Fort to fort on the ridges, old ghat paths down the escarpment, caves on foot, plateau to sea. A dawn paddle where the lake is licensed, and one half day on rock with a partner school if you wish.</p></div>
-      <div class="pillar"><div class="k">In<small>Mind</small></div><p><b>Guided Anapana meditation in every trip.</b> Four hours in a day, ten in a weekend, twenty in a week, thirty on retreat. With yoga, and silence at night.</p></div>
-      <div class="pillar"><div class="k">Whole<small><span class="deva" lang="sa" style="font-size:15px;letter-spacing:0;text-transform:none">पूर्ण</span> · both as one</small></div><p><b>The land, the hosts, the care, each other.</b> Ayurvedic massage after the walk. Village cooks, farmers and historians as hosts. Fair pay, clean camps. Each trip closes with one line: may all be well.</p></div>
+      <div class="pillar"><div class="k">In<small>Why · practice</small></div><p><b>One practice: steady attention, through the breath.</b> Guided on every trip, in stated hours: 4 on a Day, 10 on a Weekend, 15 on a Short retreat, 20 on a Journey, 30 on a Retreat. Never charged for. A free weekly sit online for anyone, and a year of home practice after every trip.</p></div>
+      <div class="pillar"><div class="k">Out<small>How · movement</small></div><p><b>Days on foot through the range.</b> Fort to fort on the ridges, old ghat paths down the escarpment, caves on foot, plateau to sea. The first hour of every walk is silent. One half day on rock with a partner school, if you wish.</p></div>
+      <div class="pillar"><div class="k">Whole<small>With what · the land</small></div><p><b>The land, its stories and its table.</b> Caves taught as practice, forts walked and told, culture taught by named people where it belongs. The house table: vegetarian, seasonal, no alcohol. Each trip closes with one line: may all be well.</p></div>
     </div>
   </div>
 </div></section>
 
-<section id="gap" style="padding-top:0"><div class="wrap">
-  <div class="head rv"><p class="label">The gap</p><h2>Trek groups move. Estates stay. <em>We do both.</em></h2><p class="lede muted">Budget groups sell movement: cheap treks in large groups. The luxury estates sell depth: rooms, spas and doctors, and a morning outing before you return to the grounds. Our edge is movement and depth together, days across the range with practice and culture in each one. Where we are not better, in rooms, spas or clinical care, we do not claim to be.</p></div>
-  <div class="gap rv">
-    <div><p class="label">Budget trek groups</p><p class="price num">₹700–2,900</p><p class="muted">a trek, some over several days</p><ul><li>Groups of 30 to 50</li><li>Tents or village floors, basic food</li><li>No practice, little safety cover</li></ul></div>
-    <div class="mid"><p class="label"><b>Anapana weekend</b></p><p class="price num">₹36,000</p><p>a guest, Friday to Sunday, everything included</p><ul><li>Up to 14 guests, one guide for every 6</li><li>Fort to fort on foot, with ten hours of guided meditation</li><li>Good beds, regional cooking, a camp where no lodge reaches</li><li>Door to door from the city</li></ul></div>
-    <div><p class="label">Luxury estates</p><p class="price num">₹23,000+</p><p class="muted">a guest-night at Atmantan (51% IHCL, Taj) or Dharana at Shillim</p><ul><li>Rooms, spas and doctors</li><li>Fort treks and cave meditation for a morning</li><li>You sleep inside the gate</li></ul></div>
+<section id="estates" style="padding-top:0"><div class="wrap">
+  <div class="head rv"><p class="label">Why the estates help us, and how we differ</p><h2>At the estates you are treated inside the gate. <em>With us you are taught outside it.</em></h2><p class="lede muted">Two well-known luxury wellness estates already sell wellbeing in our hills: Atmantan in Mulshi, 51% owned by IHCL (the Taj group) since November 2025, and Dharana at Shillim near Pawna, which also takes its guests on Tikona and Lohagad fort treks and to meditate in the Bhaja caves. Their presence helps us. They prove the price, the place and the category, and they give every guest a reference point. Our task is to differ in three ways a guest can check.</p></div>
+  <div class="proofs rv">
+    <article><div class="n">1</div><h3>One practice on every trip</h3><p>In stated hours, from 4 to 30, led by a named head teacher, with a year of home practice after. Never charged for. At an estate, meditation is one line on a programme menu.</p></article>
+    <article><div class="n">2</div><h3>Every trip leaves the gate</h3><p>The route decides where we sleep: a hosted Day, a two-night Weekend, and from October 2029 our own camp where no good lodge exists. An estate earns from nights on the estate, and neither has rooms on those routes.</p></article>
+    <article><div class="n">3</div><h3>Twelve to fourteen guests, one host, one table</h3><p>One named host from enquiry to the last morning, phones away, one long table. Atmantan has 97 keys and Dharana 99. Scale is their model.</p></article>
+  </div>
+  <div class="two">
+    <div class="rv"><p class="label" style="margin-bottom:16px">What their presence proves</p>
+      <ul class="list">
+        <li><b>The price.</b> Affluent guests already pay about ₹23,000–50,000 a person a night in these hills. Our ₹15,000–22,500 a guest-night needs no defence.</li>
+        <li><b>The category.</b> IHCL paid about ₹240 crore for 51% of Atmantan. Nobody needs to be told why one drives to Mulshi to feel better.</li>
+        <li><b>That a fort and a sit belong together.</b> Dharana sells both as mornings from its estate. We are the next step: walk between the forts and sleep where the route ends.</li>
+        <li><b>What it does not prove.</b> That anyone will pay for the moving product. To an investor it also says the best-funded name in Indian hospitality is already here. We say both first.</li>
+      </ul></div>
+    <div class="rv"><p class="label" style="margin-bottom:16px">The risks, and our answer</p>
+      <ul class="list">
+        <li><b>IHCL moves into our price band.</b> It plans a more accessible Atmantan for 13 million Taj loyalty members, and a 100-room Atmantan in Hyderabad for 2028–29. It would hit the Short retreat first. We answer with proofs 1 and 2, never with price.</li>
+        <li><b>An estate adds a walking product,</b> or partners with an outfitter. Our answer: speed on the camp sites, depth of teaching, the guest community, and a quarterly watch until Gate 0.</li>
+        <li><b>Being read as the cheaper estate.</b> Certain if we ever say "for less". No price comparison appears in our copy.</li>
+      </ul>
+      <p class="label" style="margin:26px 0 0">What we will never say</p>
+      <ul class="never"><li>That the premium end is empty</li><li>A competitor's name on a public page</li><li>"For less", "cheaper", "affordable", "value"</li><li>"Luxury" about ourselves</li><li>"Reset", "detox", "heal" or any promised result</li><li>Any lineage</li><li>"The only", "the first", "the best"</li></ul>
+    </div>
   </div>
 </div></section>
 
@@ -338,77 +379,77 @@ td:first-child{color:var(--text)}
 <section id="day"><div class="wrap">
   <div class="head rv"><p class="label">A day with Anapana</p><h2>Saturday, on the <em>Forts and Ghats</em> weekend.</h2><p class="lede muted">A sample day from the core weekend. Routes and timings will be fixed after the scouting trips.</p></div>
   <div class="day">
-    <div class="hr rv"><time>05:30</time><i></i><div><h3>Guided sitting at first light <span class="tag i">In</span></h3><p>Tea in the dark, then ninety minutes of guided Anapana: sitting, and slow walking as the valley fills with light.</p></div></div>
-    <div class="hr rv"><time>07:30</time><i></i><div><h3>The walk up Rajgad <span class="tag o">Out</span></h3><p>About two and a half hours up stone steps and ridge to the citadel. A historian walks with the group. The guide carries a satellite messenger; nobody carries more than water.</p></div></div>
+    <div class="hr rv"><time>05:30</time><i></i><div><h3>Guided sitting at first light <span class="tag i">In</span></h3><p>Tea in the dark, then ninety minutes of guided practice: sitting, then slow walking as the valley fills with light.</p></div></div>
+    <div class="hr rv"><time>07:30</time><i></i><div><h3>The walk up Rajgad <span class="tag o">Out</span></h3><p>About two and a half hours up stone steps and ridge to the citadel, the first hour in silence. A historian walks with the group. The guide carries a satellite messenger; nobody carries more than water.</p></div></div>
     <div class="hr rv"><time>11:30</time><i></i><div><h3>Yoga in the shade <span class="tag i">In</span></h3><p>Forty minutes to undo the climb, taught by a teacher trained in Lonavala.</p></div></div>
     <div class="hr rv"><time>13:00</time><i></i><div><h3>Lunch at the farm <span class="tag e">Whole</span></h3><p>Pithla and bhakri off the wood fire, thecha, buttermilk. The family who cooked it eats with you.</p></div></div>
     <div class="hr rv"><time>14:15</time><i></i><div><h3>Rest, or a treatment <span class="tag">Option</span></h3><p>A sixty-minute massage for tired legs, ₹4,500, or a foot massage with a bronze bowl, ₹2,000. Or sleep.</p></div></div>
     <div class="hr rv"><time>15:30</time><i></i><div><h3>Afternoon practice <span class="tag i">In</span></h3><p>Two guided hours. The body is tired enough to sit still.</p></div></div>
     <div class="hr rv"><time>17:45</time><i></i><div><h3>Paddle at sunset <span class="tag o">Out</span></h3><p>Kayaks on still water as the ridge turns to silhouette, where the lake is licensed. Otherwise a slow walk to the edge of the plateau.</p></div></div>
-    <div class="hr rv"><time>19:30</time><i></i><div><h3>Dinner by lamplight <span class="tag e">Whole</span></h3><p>A long table, brass lamps, no screens.</p></div></div>
+    <div class="hr rv"><time>19:30</time><i></i><div><h3>The house table <span class="tag e">Whole</span></h3><p>Vegetarian, seasonal, no alcohol. A long table, brass lamps, phones away.</p></div></div>
     <div class="hr rv"><time>21:00</time><i></i><div><h3>Evening sit, then silence <span class="tag i">In</span></h3><p>One more hour, then quiet until breakfast. The app goes dark too.</p></div></div>
   </div>
 </div></section>
 
 <section id="journeys"><div class="wrap">
-  <div class="head rv"><p class="label">The catalogue</p><h2>A base journey. Then <em>make it yours</em>.</h2><p class="lede muted">Seven lines on fixed dates. Each price covers transport from the city, guides, food, kit, the stay and the guided practice. Options are added at booking or on the trip. Prices exclude GST and are the first thing the 2028 pilots will test.</p></div>
+  <div class="head rv"><p class="label">The catalogue</p><h2>Six lines, one practice. <em>Opened in stages.</em></h2><p class="lede muted">Each price covers transport from the city, guides, the house table, kit, the stay and the guided practice. Options are added at booking or on the trip. Prices exclude GST and are the first thing the 2028 pilots will test. Each line opens only when its stage threshold is met.</p></div>
   <div class="lines rv">
-    <article><h3>Days</h3><p class="p num">₹7,500<small>a guest · about $85</small></p><p>One day out of the city, up to 16 guests: a guided walk, breakfast and lunch, and the practice.</p><p class="hrs"><b>4 hours</b> of guided Anapana</p><p class="when">All year · from Jun 2028</p></article>
-    <article><h3>Weekends</h3><p class="p num">₹36,000<small>a guest · about $410 · ₹41,000 at the basecamp</small></p><p>Friday to Sunday, up to 14 guests. Forts and Ghats, the Monsoon Weekend on a private estate, Silent, Darshana, Sea Forts; Firefly Nights in late May and June.</p><p class="hrs"><b>10 hours</b> of guided Anapana</p><p class="when">All year · monsoon pilots Jun 2028 at ₹30,000</p></article>
-    <article><h3>Journeys</h3><p class="p num">₹2.46 lakh<small>a guest · about $2,800</small></p><p>Seven days, up to 12 guests: forts, caves and ghats, from Mumbai to Ajanta and back. One massage included.</p><p class="hrs"><b>20 hours</b> of guided Anapana</p><p class="when">Oct–Mar · from Dec 2028</p></article>
-    <article><h3>Retreats</h3><p class="p num">₹75,000<small>a guest · about $850</small></p><p>Five nights at the basecamp: daily yoga, a full day of silence, a doctor's consultation and a massage.</p><p class="hrs"><b>30 hours</b> of guided Anapana</p><p class="when">Monsoon, spring · from Oct 2030</p></article>
-    <article><h3>Short retreats</h3><p class="p num">₹45,000<small>a guest · about $510 · ₹50,000 at the basecamp</small></p><p>Three midweek days for people who cannot take five nights, with a Practice or a Yoga focus. An Ayurveda focus waits for the basecamp.</p><p class="hrs"><b>Up to 15 hours</b> of guided Anapana</p><p class="when">All year · from 2029</p></article>
-    <article><h3>Teams</h3><p class="p num">₹15,000<small>a guest-day · about $170</small></p><p>Two to three midweek days for leadership teams from Mumbai and Pune companies.</p><p class="hrs"><b>1 hour</b> a day, or the 4-hour day on request</p><p class="when">All year · from Oct 2028</p></article>
-    <article><h3>Schools</h3><p class="p num">₹6,000<small>a student-day</small></p><p>Three days of outdoor learning for international and premium schools: forts as history, short walks, short sits.</p><p class="hrs"><b>Short sits</b> suited to age</p><p class="when">Nov–Feb · from 2030</p></article>
+    <article><h3>Days</h3><p class="p num">₹7,500<small>a guest · about $85</small></p><p>One day out of the city, up to 16 guests: a guided walk, breakfast and lunch, and the practice.</p><p class="hrs"><b>4 hours</b> of guided practice</p><p class="when">All year · from Jun 2028</p></article>
+    <article><h3>Weekends</h3><p class="p num">₹36,000<small>a guest · about $410 · ₹32,000 in the valley stay until our camp · ₹41,000 at the basecamp</small></p><p>Friday to Sunday, up to 14 guests. Led by the Silent Weekend and Forts and Ghats; the Monsoon Weekend on a private estate.</p><p class="hrs"><b>10 hours</b> of guided practice</p><p class="when">All year · monsoon pilots Jun 2028 at ₹30,000</p></article>
+    <article><h3>Short retreats</h3><p class="p num">₹45,000<small>a guest · about $510 · ₹50,000 at the basecamp</small></p><p>Three midweek days at a cool lodge, up to 12 guests, with a Practice or a Yoga focus.</p><p class="hrs"><b>15 hours</b> of guided practice</p><p class="when">All year · from Mar 2029 (Stage 2)</p></article>
+    <article><h3>Journeys</h3><p class="p num">₹2.46 lakh<small>a guest · about $2,800</small></p><p>Seven days, up to 12 guests: forts, caves and ghats. Made to order: two dated departures a season, private departures from 8 guests.</p><p class="hrs"><b>20 hours</b> of guided practice</p><p class="when">Oct–Mar · from Dec 2028</p></article>
+    <article><h3>Teams</h3><p class="p num">₹15,000<small>a guest-day · about $170</small></p><p>Two to three midweek days for 8 to 20 people from Mumbai and Pune companies, at the house table.</p><p class="hrs"><b>1 hour</b> a day, and a year of home practice for the team</p><p class="when">Once 40 pilot guests have paid</p></article>
+    <article><h3>Retreats</h3><p class="p num">₹75,000<small>a guest · about $850</small></p><p>Five nights at the basecamp: practice, yoga and walking, a full day of silence, a routine-and-diet consultation and one massage.</p><p class="hrs"><b>30 hours</b> of guided practice</p><p class="when">Monsoon, spring · from Oct 2030</p></article>
+    <article class="free"><h3>Practice, free</h3><p class="p num">₹0<small>for anyone, booked or not</small></p><p>A weekly online sit, a basic guided practice in the app, and a talk with the teacher on request. The practice is never on an invoice.</p><p class="when">From the waitlist stage, 2027</p></article>
     <article class="found"><h3>Foundations</h3><p style="color:#cfe0d6">Free with every booking, in the app before you arrive.</p><ul><li><b>Circle-up</b>30 minutes together at the start: who is here, what to expect, how we keep safe.</li><li><b>Route briefing</b>Distance, climb, water, exits and timing.</li><li><b>Trail craft</b>Footing on basalt, poles, layers, monsoon kit.</li><li><b>Fort stories</b>How the forts were built and what happened on them.</li></ul></article>
   </div>
 
-  <div class="sub rv"><p class="label">À la carte</p><h3 style="font-size:clamp(26px,2.8vw,36px)">Five menus of options</h3><p class="muted">A few from each: Body, Mind, Trail, Comfort and Culture. Simple treatments, five culture classes and First Rope start at launch; the full treatment menu arrives with the basecamp in October 2030. First Rope closes for the monsoon.</p></div>
+  <div class="sub rv"><p class="label">À la carte</p><h3 style="font-size:clamp(26px,2.8vw,36px)">Five menus of options</h3><p class="muted">A few from each: Body, Mind, Trail, Comfort and Culture. Simple treatments, five culture classes and First Rope start at launch; the full treatment menu arrives with the basecamp in October 2030. First Rope closes for the monsoon. School programmes, Paddle and Pedal and several smaller items were cut after scoring the catalogue.</p></div>
   <div class="alc rv">
     <div><p class="who">Body</p><h3>Ayurveda and massage</h3><dl>
       <div><dt>Pada abhyanga<small>foot massage, bronze bowl · 30 min</small></dt><dd>₹2,000</dd></div>
+      <div><dt>Walker's recovery<small>legs and back · 60 min</small></dt><dd>₹4,500</dd></div>
       <div><dt>Abhyanga<small>full-body warm oil · 60 min</small></dt><dd>₹4,500</dd></div>
-      <div><dt>Shirodhara<small>45 min · basecamp</small></dt><dd>₹5,500</dd></div>
-      <div><dt>Seasonal reset<small>doctor, two treatments, a meal · half day</small></dt><dd>₹12,000</dd></div></dl></div>
+      <div><dt>Shirodhara<small>45 min · basecamp</small></dt><dd>₹5,500</dd></div></dl></div>
     <div><p class="who">Mind</p><h3>Practice</h3><dl>
-      <div><dt>Breath clinic<small>small group · 90 min</small></dt><dd>₹1,500</dd></div>
-      <div><dt>Private sit with a teacher<small>60 min</small></dt><dd>₹3,000</dd></div>
+      <div><dt>Talk with the teacher<small>30 min · on request</small></dt><dd>Free</dd></div>
+      <div><dt>Weekly online sit<small>for anyone</small></dt><dd>Free</dd></div>
       <div><dt>Private yoga<small>60 min</small></dt><dd>₹3,000</dd></div>
-      <div><dt>Silent extension<small>one more night, a silent day</small></dt><dd>₹12,000</dd></div></dl></div>
-    <div><p class="who">Trail</p><h3>Rope and ride</h3><dl>
+      <div><dt>Silent extension<small>one more night, a silent day · from Oct 2029</small></dt><dd>₹12,000</dd></div></dl></div>
+    <div><p class="who">Trail</p><h3>Rope and route</h3><dl>
       <div><dt>First Rope<small>half day · a partner school · 4 to an instructor</small></dt><dd>₹5,000</dd></div>
-      <div><dt>E-bike day<small>a ghat road · per day</small></dt><dd>₹2,500</dd></div>
-      <div><dt>Dawn paddle<small>where the lake is licensed</small></dt><dd>Later</dd></div>
+      <div><dt>Monsoon kit<small>leech socks, gaiters, dry bags · at cost</small></dt><dd>₹1,000</dd></div>
+      <div><dt>Dawn paddle<small>only where the lake is licensed</small></dt><dd>Later</dd></div>
       <div><dt>Private guide<small>for a longer route</small></dt><dd>Later</dd></div></dl></div>
     <div><p class="who">Comfort</p><h3>Stay and travel</h3><dl>
       <div><dt>Single room<small>weekend</small></dt><dd>₹12,000</dd></div>
       <div><dt>Private car from the city<small>up to 4, return</small></dt><dd>₹9,000</dd></div>
       <div><dt>Trail kit<small>poles, shell, pack · at cost</small></dt><dd>₹2,500</dd></div>
-      <div><dt>Children 8 to 15<small>sharing with parents</small></dt><dd>30% off</dd></div></dl></div>
+      <div><dt>Extra night<small>full board</small></dt><dd>₹12,000</dd></div></dl></div>
     <div><p class="who">Culture</p><h3>Kitchens, talks, art</h3><dl>
-      <div><dt>Kitchens of India<small>demonstration, then lunch · 2.5 h</small></dt><dd>₹3,500</dd></div>
+      <div><dt>Kitchens of India<small>vegetarian, demonstration, then lunch · 2.5 h</small></dt><dd>₹3,500</dd></div>
       <div><dt>Darshana talk<small>history, Upanishads, ragas · 2 h</small></dt><dd>₹3,000</dd></div>
       <div><dt>Warli painting<small>art of the northern Sahyadris · 3 h</small></dt><dd>₹4,000</dd></div>
       <div><dt>Village half day<small>farm work by season, a farm lunch</small></dt><dd>₹4,500</dd></div></dl></div>
   </div>
 
-  <div class="sub rv"><p class="label">For people who live nearby</p><h3 style="font-size:clamp(26px,2.8vw,36px)">Reasons to come back each season</h3><p class="muted">Twenty minutes a day in the app. A Day each month or each season. A weekend or retreat each year. The stages of one long route to walk, and practice that deepens from 4 hours to 30. Passes last 12 months and are shared by a household; the Circle is per person.</p></div>
+  <div class="sub rv"><p class="label">For people who live nearby</p><h3 style="font-size:clamp(26px,2.8vw,36px)">Reasons to come back each season</h3><p class="muted">Twenty minutes a day in the app. The free weekly sit. A Day each month or each season. A Weekend or a Retreat each year. The stages of one long route to walk, and practice that deepens from 4 hours to 30. Passes last 12 months at most; nothing is sold that runs longer.</p></div>
   <div class="passes rv">
+    <div><p class="label"><b>Weekly sit</b></p><strong>Free</strong><span>Online, for anyone, booked or not.</span></div>
     <div><p class="label"><b>Ritu Pass</b></p><strong>₹39,000</strong><span>Six Days, one in each of the six Indian seasons.</span></div>
     <div><p class="label"><b>The Line</b></p><strong>About 12 stages</strong><span>One long route through the range. The app draws your line.</span></div>
-    <div><p class="label"><b>Wellbeing Card</b></p><strong>₹20,000</strong><span>Five 60-minute treatments, on any visit.</span></div>
-    <div><p class="label"><b>Anapana Circle</b></p><strong>₹1.25 lakh</strong><span>A year: two Weekends, four Days, six treatments, 10% off the rest.</span></div>
+    <div><p class="label"><b>The Circle</b></p><strong>₹1.25 lakh</strong><span>A year, from October 2030: two Weekends, four Days, six treatments, 10% off the rest.</span></div>
   </div>
   <div class="sig">
-    <div class="rv"><p class="label" style="margin-bottom:14px">Signature journey</p><h3 style="font-size:clamp(28px,3vw,40px);line-height:1.08">Forts, Caves and Ghats</h3><p class="muted" style="margin-top:16px;max-width:42ch">Seven days for travellers from abroad and the diaspora, at about $400 a day, with twenty hours of guided practice and a half-day sit near Igatpuri. In line with good small-group cycling and walking trips elsewhere in Asia, and well under India's luxury wellness resorts.</p><p class="muted" style="margin-top:14px;max-width:42ch">Dated editions follow the six Indian seasons: fireflies in Grishma, the Wari pilgrimage walk in Varsha, a Diwali journey on the Konkan coast in Hemant, fort walks in Shishir.</p></div>
+    <div class="rv"><p class="label" style="margin-bottom:14px">Signature journey</p><h3 style="font-size:clamp(28px,3vw,40px);line-height:1.08">Forts, Caves and Ghats</h3><p class="muted" style="margin-top:16px;max-width:42ch">Seven days for travellers from abroad and the diaspora, at about $400 a day, with twenty hours of guided practice, one five-hour sit and a walk every day. A road trip with depth, not a week on foot. Made to order until two inbound agents commit; private departures from 8 guests.</p><p class="muted" style="margin-top:14px;max-width:42ch">Dated editions follow the Indian seasons: fireflies in Grishma, the Wari pilgrimage walk in Varsha, fort walks in Shishir.</p></div>
     <ol class="rv">
       <li><span><b>Mumbai to Bhandardara.</b> Lakeside camp.</span></li>
       <li><span><b>Kalsubai at sunrise,</b> then a paddle on Arthur Lake where licensed.</span></li>
-      <li><span><b>A meditation morning at Igatpuri,</b> then the road to Ellora.</span></li>
+      <li><span><b>A five-hour sit through the morning,</b> then the road to Ellora.</span></li>
       <li><span><b>Ellora and Ajanta.</b> An art historian talks outside; inside, silence.</span></li>
       <li><span><b>To the basecamp near Pune.</b> Yoga, a massage and rest.</span></li>
       <li><span><b>Rajgad on foot,</b> then the Tamhini ghat by e-bike, if you wish.</span></li>
-      <li><span><b>Rafting at Kolad</b> when the dam releases, or a farm cooking class. Back to Mumbai.</span></li>
+      <li><span><b>A vegetarian farm cooking class,</b> or rafting at Kolad when the dam releases. Back to Mumbai.</span></li>
     </ol>
   </div>
 </div></section>
@@ -418,15 +459,15 @@ td:first-child{color:var(--text)}
   <div class="year">
     <svg id="wheel" class="rv" viewBox="0 0 440 440" role="img" aria-label="Wheel of the year: October to February 58 percent of revenue, March to May 15 percent, June to September 27 percent"></svg>
     <div class="seasons rv">
-      <div class="season"><div class="s num" style="color:var(--brass)">58%</div><div><h3>October to February</h3><p>Clear, cool days. Signature journeys, Forts and Ghats Weekends in our camp, First Rope, school programmes, offsites. Travellers from abroad, families, schools.</p></div></div>
-      <div class="season"><div class="s num" style="color:var(--laterite)">15%</div><div><h3>March to May</h3><p>Heat. Retreats, Silent and Darshana Weekends at a cool lodge, dawn walks, Firefly Nights, the Konkan in mango season, and from 2031 a partner-run Himalayan trip for past guests.</p></div></div>
+      <div class="season"><div class="s num" style="color:var(--brass)">58%</div><div><h3>October to February</h3><p>Clear, cool days. Journeys, Forts and Ghats Weekends in our camp, First Rope, offsites. Travellers from abroad, families, companies.</p></div></div>
+      <div class="season"><div class="s num" style="color:var(--laterite)">15%</div><div><h3>March to May</h3><p>Heat, and the weakest months for demand. Retreats and Short retreats, Silent and Darshana Weekends at a cool lodge, dawn walks, Firefly Nights, the Konkan in mango season.</p></div></div>
       <div class="season"><div class="s num" style="color:var(--ghat)">27%</div><div><h3>June to September</h3><p>Rain. Monsoon Weekends on private estates, rice planting with a village, retreats, offsites and the Wari walk. Never into an area under a district order; every route has a fallback.</p></div></div>
     </div>
   </div>
 </div></section>
 
 <section id="app"><div class="wrap">
-  <div class="head rv"><p class="label">The app</p><h2>Built by a technology founder. <em>Quiet by design.</em></h2><p class="lede muted">One app carries a guest from booking to the last evening, and it knows when to switch itself off. Planned for launch; the screens below are illustrations.</p></div>
+  <div class="head rv"><p class="label">The app</p><h2>One app, built in-house. <em>Quiet by design.</em></h2><p class="lede muted">One app carries a guest from booking to the last evening, and it knows when to switch itself off. Planned for launch; the screens below are illustrations.</p></div>
   <div class="appgrid">
     <div class="stage rv" id="stage" aria-label="Three illustrative app screens: today, trail and breath">
       <div class="phone"><div class="scr"><span class="t">Today · Sat</span><h4>Forts and Ghats</h4>
@@ -447,20 +488,37 @@ td:first-child{color:var(--text)}
       <div><b>Breath</b><span>Guided breathing, yoga and timed sits tied to places on the route.</span></div>
       <div><b>Safe</b><span>Live group tracking to our operations desk, weather and district alerts, satellite fallback, one-touch help.</span></div>
       <div><b>Share</b><span>Post a trip and friends can join your departure. A highlights reel after each trip, private until you share it.</span></div>
-      <div><b>After</b><span>Twelve months of home practice, your passes, a treatment on the house when a friend you invited completes a first trip, and the Seva projects you joined.</span></div>
+      <div><b>After</b><span>Twelve months of home practice (a basic practice stays free for anyone), your passes, a treatment on the house when a friend you invited completes a first trip, and the Seva projects you joined.</span></div>
     </div>
   </div>
 </div></section>
 
-<section id="why" style="padding-top:0"><div class="wrap">
-  <div class="head rv"><p class="label">Why it holds</p><h2>Six things an estate or a trek club <em>cannot copy quickly</em>.</h2></div>
-  <div class="why rv">
-    <article><div class="n">1</div><h3>Movement through the land</h3><p>Fort to fort, valley to valley, plateau to sea, over two to seven days, with practice each day and culture taught by named people on the ground it belongs to. An estate's guests go out for a morning; we sleep where the route ends.</p></article>
-    <article><div class="n">2</div><h3>Safety as the product</h3><p>One guide for every six guests, lead guides certified as Wilderness First Responders. A written go or no-go rule, private land in the monsoon, satellite messengers, a yearly outside audit. The one half day on rock is run by a registered school.</p></article>
-    <article><div class="n">3</div><h3>Twelve months, and reasons to return</h3><p>City households and companies fill the months foreign travellers avoid. Seasonal passes, the stages of one long route and a practice that deepens bring them back.</p></article>
-    <article><div class="n">4</div><h3>Software from day one</h3><p>Booking, readiness, offline trails and live safety in one app, built by a founder who has built technology companies.</p></article>
-    <article><div class="n">5</div><h3>Our own camp, then a basecamp</h3><p>A six-tent camp from October 2029 where no luxury lodge stands: Rajgad and Torna, Harishchandragad, Bhandardara. Then Anapana Vihara: 12 tented suites on leased land, with a yoga hall, a silent room and treatment rooms. It lifts the margin on a weekend from 36% to about 70%.</p></article>
-    <article><div class="n">6</div><h3>A founder from both worlds</h3><p>Raised in Mumbai, 25 years building companies in the United States, a lifelong hiker, 15 years of yoga and meditation practice.</p></article>
+<section id="competition" style="padding-top:0"><div class="wrap">
+<div class="head rv"><p class="label">Competition</p><h2>Five groups want the same guest. <em>Each is stronger somewhere.</em></h2><p class="lede muted">Prices are as the research found them; (s) marks a search summary, to be opened at source before investors see it. None of these names appears on our public pages.</p></div>
+<div class="comp rv">
+<h3>Luxury wellness estates in our hills</h3><div class="tablewrap"><table><thead><tr><th>Who</th><th>What and price</th><th>Their strength against us</th><th>Where they are weaker</th></tr></thead><tbody><tr><td>Atmantan, Mulshi (51% IHCL)</td><td>Doctor-led yoga, Ayurveda and fitness; hikes on the estate. About ₹23,000–49,000 a person a night, 3–7 night minimum (s)</td><td>Taj capital and distribution, 13 million loyalty members, 97 keys, doctors and a spa</td><td>Stays on the estate; no forts, journeys or culture; a clinical tone</td></tr><tr><td>Dharana at Shillim, Maval</td><td>Medically guided programmes of 3–28 days; Tikona and Lohagad treks and Bhaja cave meditation as outings. About $569 a room night (s)</td><td>99 villas with private pools on 2,500 acres; already sells a fort and a sit, well</td><td>Its outings are mornings from the estate; no multi-day route</td></tr></tbody></table></div>
+<h3>Other Indian wellness and practice centres, the free ones included</h3><div class="tablewrap"><table><thead><tr><th>Who</th><th>What and price</th><th>Their strength against us</th><th>Where they are weaker</th></tr></thead><tbody><tr><td>Kanha Shanti Vanam (Heartfulness), near Hyderabad</td><td>Free meditation and free meals; rooms ₹250–5,000; retreats ₹15,000–26,000 plus stay</td><td>Free practice at scale, a living teacher, deep trust</td><td>A campus, not a walk; far from Mumbai</td></tr><tr><td>Dhamma Giri (VRI), Igatpuri</td><td>Free 10-day Vipassana courses; Anapana sessions with "no charge whatsoever"</td><td>The source tradition, two hours from Mumbai</td><td>Not commercial, and not a rival: we claim no lineage and send anyone who wants Vipassana there</td></tr><tr><td>Kaivalyadhama, Lonavala</td><td>Residential yoga and naturopathy, about ₹3,200–7,200 a night all-in</td><td>A century of credibility, in our hills, at a fraction of our price</td><td>No walking; not hosted small groups; a possible partner for teachers</td></tr><tr><td>SwaSwara, Ananda, Vana, Shreyas; Isha</td><td>Upscale yoga and Ayurveda programmes, about ₹22,000–87,000 a person a night; Isha Inner Engineering ₹30,000 for 4 days (s)</td><td>Established names, programme depth; Isha owns breath practice at scale</td><td>Far from Mumbai and Pune; long stays; no walking</td></tr></tbody></table></div>
+<h3>Trek groups and day operators</h3><div class="tablewrap"><table><thead><tr><th>Who</th><th>What and price</th><th>Their strength against us</th><th>Where they are weaker</th></tr></thead><tbody><tr><td>Mass trek operators (Treks and Trails, Bhatakna, Thrillophilia and others)</td><td>Day and overnight fort treks, ₹699–2,299 (s)</td><td>Volume, communities, low prices, the same forts</td><td>Groups of 30–50; no comfort or practice; uneven safety</td></tr><tr><td>Range-trek sellers (SG Trekkers, TrekGuru)</td><td>Rajgad to Torna about ₹1,500; three days about ₹3,900 (s)</td><td>They already sell movement across the range</td><td>Tents or village floors; no practice, culture or table</td></tr><tr><td>Della Adventure; paragliding; small retreat listings</td><td>Day passes ₹2,000–5,500; flights ₹3,000–5,300 (s)</td><td>Easy, cheap entry; corporate scale</td><td>Thrills or short stays, not practice</td></tr></tbody></table></div>
+<h3>Lodges and villas: suppliers first, substitutes second</h3><div class="tablewrap"><table><thead><tr><th>Who</th><th>What and price</th><th>Their strength against us</th><th>Where they are weaker</th></tr></thead><tbody><tr><td>The Machan, the Radissons</td><td>Treehouses and branded resorts; about ₹9,000 a person a night, room only, at The Machan (s)</td><td>A couple's two nights cost about ₹36,000–46,000 room only: a direct substitute for our Weekend</td><td>A stay, not a programme; partner candidates</td></tr><tr><td>Small lodges, villas and Pawna glamping</td><td>₹6,500–13,550 a night; villas ₹12,000–50,000+ (s)</td><td>Character, privacy, modest prices</td><td>Stay only; our suppliers, and a possible channel for a guided Morning</td></tr></tbody></table></div>
+<h3>International alternatives</h3><div class="tablewrap"><table><thead><tr><th>Who</th><th>What and price</th><th>Their strength against us</th><th>Where they are weaker</th></tr></thead><tbody><tr><td>Hosted walking brands (Mountain Lodges of Peru, Shakti Himalaya, Butterfield & Robinson)</td><td>About $500–1,000 a day</td><td>Global trust, agent networks, track records</td><td>None found walking the Maharashtra Sahyadris</td></tr><tr><td>Better-known Indian regions; Plum Village walking retreats</td><td>Kerala, Goa, Udaipur, Rishikesh score above us abroad; Plum Village about ₹6,600–23,600 a night (s)</td><td>Name recognition; the proven form of practice through walking</td><td>Further from Mumbai; abroad; non-profit</td></tr></tbody></table></div>
+</div>
+<div class="facts">
+    <div class="rv"><p class="label" style="margin-bottom:16px">What we are not better at</p>
+      <ul class="list">
+        <li><b>Rooms, spas and clinical Ayurveda.</b> The estates, Shreyas, Soukya, Ananda. We sleep in other people's rooms until our camp (October 2029) and basecamp (October 2030).</li>
+        <li><b>Free practice.</b> Kanha, Dhamma Giri, Isha: free or nearly free, at scale, with a living teacher or a lineage.</li>
+        <li><b>Brand trust on day one.</b> The Taj and the walking brands. We have no guests, reviews or safety record yet.</li>
+        <li><b>Big offsites, a cheap day trek, teaching climbing.</b> Della and the Lonavala venues; the trek groups at ₹700–2,300; the Pune climbing schools.</li>
+        <li><b>Capital.</b> IHCL. We need ₹9.13 crore and have not raised it.</li>
+      </ul></div>
+    <div class="rv"><p class="label" style="margin-bottom:16px">Where we are genuinely different</p>
+      <ul class="list">
+        <li><b>One practice at the centre of every trip, never priced.</b> No upscale operator found built this way. Limit: absence of evidence is not proof, and the head teacher is not hired.</li>
+        <li><b>Movement through the land, over one to seven days, at a high standard.</b> Limit: a summary-level search; the Journey is mostly a road trip today.</li>
+        <li><b>A camp on the routes with no good lodge.</b> Limit: not built, not quoted, no site signed; closed in the monsoon.</li>
+        <li><b>Culture taught by named people where it happened.</b> Limit: five items at launch; talks move outside ASI monuments.</li>
+        <li><b>Each is a plan.</b> The gap is real but narrower than an empty market, and it does not show that guests will pay us to fill it.</li>
+      </ul></div>
   </div>
 </div></section>
 
@@ -468,88 +526,121 @@ td:first-child{color:var(--text)}
   <div class="head rv"><p class="label">Seva · सेवा</p><h2>The hills host us. <em>We give back.</em></h2><p class="lede muted">A community programme built into the business, run with an established NGO, and modest about what it claims.</p></div>
   <div class="seva rv">
     <article><div class="k">70%</div><h3>Local first</h3><p>Of field staff from within 30 km by 2032, with paid apprenticeships for young guides from the villages we walk through.</p></article>
-    <article><div class="k">1%</div><h3>Of revenue</h3><p>Goes to the Seva fund every year, about ₹35 lakh by 2032, for projects the NGO has vetted.</p></article>
+    <article><div class="k">1%</div><h3>Of revenue</h3><p>Goes to the Seva fund every year, about ₹33 lakh by 2032, for projects the NGO has vetted.</p></article>
     <article><div class="k">4</div><h3>Kinds of project</h3><p>School libraries and labs, water and toilets, scholarships for girls, care of the fort trails. Guests join one and follow it in the app after they go home.</p></article>
     <article><div class="k">₹500</div><h3>From every village day</h3><p>Goes to that village's fund. Food and crafts come from village suppliers.</p></article>
   </div>
   <p class="seva-note rv">Donations go straight to the NGO, never through Anapana. Companies can direct their CSR budget to the project their team visited.</p>
 </div></section>
 
+<section id="constraints"><div class="wrap">
+<div class="head rv"><p class="label">Constraints</p><h2>Ten things that could stop us, <em>stated plainly</em>.</h2><p class="lede muted">The top ten of 33 in the research register. High means it could stop the launch, end a product line or move the investment materially. The full list, with what we do about each, is in the business plan.</p></div>
+<div class="cons rv">
+<ul class="list">
+<li><span class="sev h">High</span><b>Demand at our price is unproven.</b> Nobody has shown that guests pay this much for a practice trip that moves. Tested before money is committed: the price survey by April 2027, 40 refundable holds by Gate 0, 40 paying pilot guests by Gate A.</li>
+<li><span class="sev h">High</span><b>Monsoon orders.</b> Districts close the famous forts, falls and lakes for most of June–September, at a few days' notice. Monsoon trips run on private estates and village land, each with a fallback route.</li>
+<li><span class="sev h">High</span><b>Registration and insurance come before revenue.</b> Adventure registration is mandatory for every paid trek and camp, pilots included; the insurance market is thin. No launch without both.</li>
+<li><span class="sev h">High</span><b>Lodge supply and cost.</b> Good stays exist only around Lonavala, Pawna and Mulshi, and the two best are competitors. Every ₹1,000 on the lodge night costs about 4 points of Weekend margin. Five written group rates by August 2027.</li>
+<li><span class="sev h">High</span><b>Teams and Journeys carry 45% of 2032 revenue with no demand signal.</b> Both stay behind gates: Teams after 40 paid pilot guests, Journeys made to order. Both at half volume: ₹10.4 crore needed, payback 2036.</li>
+</ul>
+<ul class="list">
+<li><span class="sev h">High</span><b>IHCL moves into our band.</b> A more accessible Atmantan for 13 million loyalty members would hit the Short retreat first. We answer with the proofs, not with price.</li>
+<li><span class="sev h">High</span><b>The money.</b> ₹9.13 crore is needed and none is raised. If bookings run 35% low, ₹11.6 crore is needed and it is not paid back by 2040.</li>
+<li><span class="sev h">High</span><b>Land and buildings.</b> The camp and the cottages sit on leased farmland. No architect is paid before counsel answers on buildings there.</li>
+<li><span class="sev h">High</span><b>The name.</b> "Anapana" names a free practice taught next door and may be weak as a trademark. The rename is decided; the choice is due by 28 February 2027.</li>
+<li><span class="sev m">Medium</span><b>People.</b> One founder carries the setup until the head of operations starts in February 2028. A practice-led brand needs a head teacher and a kitchen lead we have not yet found.</li>
+</ul>
+</div>
+</div></section>
+
 <section id="numbers"><div class="wrap">
-  <div class="head rv"><p class="label">The numbers</p><h2>A plan that spends in <em>stages</em>.</h2><p class="lede muted">Base case, from the financial model. These are planning assumptions, not results. Volumes and prices get tested with paying guests in 2028 before any large sum is committed.</p></div>
+  <div class="head rv"><p class="label">The numbers</p><h2>A plan that spends in <em>stages</em>.</h2><p class="lede muted">Base case, model v3.5. These are planning assumptions, not results. Volumes and prices get tested with paying guests in 2028 before any large sum is committed.</p></div>
   <div class="nums">
     <div class="rv">
       <div class="big">
-        <div><strong>₹34.6 cr</strong><span>revenue in 2032, about $3.9 million</span></div>
-        <div><strong>18%</strong><span>operating margin in 2032: ₹6.3 crore</span></div>
-        <div><strong>₹8.57 cr</strong><span>founder investment in all, about $970,000, with a ₹75 lakh buffer, the app and the camp</span></div>
+        <div><strong>₹33.1 cr</strong><span>revenue in 2032, about $3.8 million</span></div>
+        <div><strong>18%</strong><span>operating margin in 2032: ₹5.8 crore</span></div>
+        <div><strong>₹9.13 cr</strong><span>founder investment in all, about $1.04 million, with a ₹75 lakh buffer, the app, the camp and the basecamp</span></div>
         <div><strong>2033</strong><span>the investment is paid back, after founder draws</span></div>
-        <div><strong>₹4.5 cr</strong><span>the most needed if the basecamp is never built, with the camp</span></div>
+        <div><strong>₹5.1 cr</strong><span>the most needed if the basecamp is never built, with the camp</span></div>
         <div><strong>1.2%</strong><span>of the reachable market is all the 2032 plan needs</span></div>
       </div>
     </div>
     <div class="rv">
       <div class="chart">
         <div class="legend"><span><i style="background:#6FA387"></i>Revenue, ₹ crore</span><span><i style="background:#D6AE63"></i>Operating profit, ₹ crore</span></div>
-        <svg viewBox="0 0 560 300" role="img" aria-label="Revenue rises from 1.4 crore rupees in 2028 to 34.6 crore in 2032. Operating profit moves from a loss of 0.9 crore to a profit of 6.3 crore.">
+        <svg viewBox="0 0 560 300" role="img" aria-label="Revenue rises from 1.4 crore rupees in 2028 to 33.1 crore in 2032. Operating profit moves from a loss of 1.0 crore to a profit of 5.8 crore.">
           <line x1="20" y1="244" x2="548" y2="244" stroke="rgba(233,238,234,.3)"/>
-          <g fill="#6FA387"><rect x="42" y="235.8" width="40" height="8.2" rx="2"/><rect x="148" y="207.6" width="40" height="36.4" rx="2"/><rect x="254" y="157.8" width="40" height="86.2" rx="2"/><rect x="360" y="95.1" width="40" height="148.9" rx="2"/><rect x="466" y="44.9" width="40" height="199.1" rx="2"/></g>
-          <g fill="#D6AE63"><rect x="86" y="244" width="22" height="5.3" rx="1.5"/><rect x="192" y="244" width="22" height="5.1" rx="1.5"/><rect x="298" y="242.6" width="22" height="1.4" rx="0.7"/><rect x="404" y="223" width="22" height="21" rx="2"/><rect x="510" y="208" width="22" height="36" rx="2"/></g>
-          <g text-anchor="middle" style="fill:#EEF1EC"><text x="62" y="228">1.4</text><text x="168" y="200">6.3</text><text x="274" y="151">15.0</text><text x="380" y="88">25.9</text><text x="486" y="38">34.6</text></g>
-          <g text-anchor="middle" style="fill:#D6AE63"><text x="97" y="266">−0.9</text><text x="203" y="266">−0.9</text><text x="309" y="236">0.3</text><text x="415" y="216">3.7</text><text x="521" y="201">6.3</text></g>
+          <g fill="#6FA387"><rect x="42" y="235.8" width="40" height="8.2" rx="2"/><rect x="148" y="207.5" width="40" height="36.5" rx="2"/><rect x="254" y="160.9" width="40" height="83.1" rx="2"/><rect x="360" y="101.4" width="40" height="142.6" rx="2"/><rect x="466" y="53.8" width="40" height="190.2" rx="2"/></g>
+          <g fill="#D6AE63"><rect x="86" y="244" width="22" height="5.6" rx="1.5"/><rect x="192" y="244" width="22" height="6.3" rx="1.5"/><rect x="298" y="244" width="22" height="1.4" rx="0.7"/><rect x="404" y="225.2" width="22" height="18.8" rx="2"/><rect x="510" y="210.7" width="22" height="33.3" rx="2"/></g>
+          <g text-anchor="middle" style="fill:#EEF1EC"><text x="62" y="228.8">1.4</text><text x="168" y="200.5">6.3</text><text x="274" y="153.9">14.4</text><text x="380" y="94.4">24.8</text><text x="486" y="46.8">33.1</text></g>
+          <g text-anchor="middle" style="fill:#D6AE63"><text x="97" y="266">−1.0</text><text x="203" y="266">−1.1</text><text x="309" y="266">−0.05</text><text x="415" y="218">3.3</text><text x="521" y="203.7">5.8</text></g>
           <g text-anchor="middle"><text x="75" y="290">2028</text><text x="181" y="290">2029</text><text x="287" y="290">2030</text><text x="393" y="290">2031</text><text x="499" y="290">2032</text></g>
         </svg>
       </div>
       <div class="tablewrap"><table>
-        <thead><tr><th>If</th><th>Money in</th><th>2032 revenue</th><th>2032 margin</th></tr></thead>
+        <thead><tr><th>If</th><th>Money in</th><th>2032 revenue</th><th>2032 margin</th><th>Payback</th></tr></thead>
         <tbody>
-          <tr><td>The plan holds</td><td>₹8.6 crore</td><td>₹34.6 crore</td><td>18%</td></tr>
-          <tr><td>Journeys and Teams sell half</td><td>₹9.9 crore</td><td>₹26.6 crore</td><td>16%</td></tr>
-          <tr><td>Bookings run 35% lower</td><td>₹10.9 crore</td><td>₹22.5 crore</td><td>10%</td></tr>
-          <tr><td>The basecamp is never built</td><td>₹4.5 crore</td><td>₹28.2 crore</td><td>9%</td></tr>
+          <tr><td>The plan holds</td><td>₹9.1 crore</td><td>₹33.1 crore</td><td>18%</td><td>2033</td></tr>
+          <tr><td>Bookings run 20% lower</td><td>₹10.2 crore</td><td>₹26.4 crore</td><td>13%</td><td>2036</td></tr>
+          <tr><td>Bookings run 35% lower</td><td>₹11.6 crore</td><td>₹21.5 crore</td><td>9%</td><td>After 2040</td></tr>
+          <tr><td>Journeys and Teams both sell half</td><td>₹10.4 crore</td><td>₹25.1 crore</td><td>15%</td><td>2036</td></tr>
+          <tr><td>The basecamp is never built</td><td>₹5.1 crore</td><td>₹26.6 crore</td><td>8%</td><td>2036</td></tr>
+          <tr><td>Simpler stays, same price</td><td>₹8.8 crore</td><td>₹33.1 crore</td><td>18%</td><td>2033</td></tr>
         </tbody></table></div>
     </div>
+  </div>
+  <div class="facts">
+    <div class="rv"><p class="label" style="margin-bottom:16px">The downside, stated plainly</p>
+      <ul class="list">
+        <li><b>If bookings run 35% below plan,</b> the founder puts in ₹11.6 crore and does not get it back by 2040.</li>
+        <li><b>If Journeys and Teams both sell half,</b> the plan needs ₹10.4 crore and pays back in 2036. Together they carry 45% of 2032 revenue, and neither has a demand signal yet.</li>
+        <li><b>The basecamp is the big swing.</b> It lifts 2032 operating profit from ₹2.0 crore to ₹5.8 crore and adds about ₹4.2 crore of capital. That is why the build contract waits for Gate B2.</li>
+        <li><b>The head teacher and the kitchen lead are fixed costs,</b> about ₹42 lakh a year by 2032, so every downside is worse than before.</li>
+      </ul></div>
+    <div class="rv"><p class="label" style="margin-bottom:16px">Decisions that shape the money</p>
+      <ul class="list">
+        <li><b>The price tier is held.</b> Overnight trips at about ₹15,000–22,500 a guest-night all-in, nothing below ₹13,500. A ₹30,000 Weekend in cheaper stays would cut 2032 profit to ₹5.3 crore and push payback to 2034. A request for something cheaper is answered by format: free practice, then a Day, then a Weekend.</li>
+        <li><b>The cost lever is the stay, not the price.</b> The same ₹36,000 Weekend in simpler, characterful lodges lifts 2032 profit to ₹6.0 crore. Tested in the April 2027 survey and the August 2027 lodge quotes.</li>
+        <li><b>The basecamp is garden cottages:</b> 12–16 hard-roofed cottages in a planted garden, about ₹4.2 crore (₹3.5–5.5 crore until two quotes).</li>
+        <li><b>No timeshare, no pre-sales, nothing prepaid beyond 12 months.</b> Small founding-guest credits only if counsel clears them, as a demand test, not funding.</li>
+      </ul></div>
   </div>
 </div></section>
 
 <section id="road" style="padding-top:0"><div class="wrap">
-  <div class="head rv"><p class="label">The road</p><h2>Four gates. The big money waits for <em>the third</em>.</h2><p class="lede muted">If a gate is missed, the next phase waits and the business keeps running on partner lodges.</p></div>
+  <div class="head rv"><p class="label">The road</p><h2>Five stages, each with a threshold. The big money waits for <em>Gate B2</em>.</h2><p class="lede muted">A missed threshold holds the stage: no new fixed cost until it is met. Products with no capital need 70% of plan; anything that commits capital needs 80%. At 80% of plan the investment still pays back in 2036; at 70%, not before 2040.</p></div>
   <ol class="road rv">
-    <li><time>Dec 2026–Apr 2027</time><b>Groundwork from the US.</b> Lawyer and accountant answers, trademark and domain search, app design, a website waitlist with a price survey, talks with recent guests of the estates, a long-list of partner lodges.</li>
-    <li><time>May–Aug 2027</time><b>First India stay.</b> The company set up, the founder's investment filed, routes walked in the monsoon with a log of every district order, written lodge rates, land letters for monsoon routes and a camp site, a first meeting with the First Rope school.</li>
-    <li><time>Sep 2027–Jan 2028</time><b>App build.</b> The app is built from the US, then a second India stay (Nov–Feb) walks every route in the dry season.</li>
-    <li class="gate"><time>End Jan 2028</time><b>Gate 0.</b> Company and GST live, acceptable legal answers, lodges at ₹8,000 a guest-night or less, 40 refundable holds for named dates, the land letters, a head of operations chosen, ₹1.5 crore set aside. If two of four tests fail, the choice of region is reopened; if the gate is missed, launch moves to October 2029.</li>
-    <li><time>Feb–Apr 2028</time><b>Team, then on the ground.</b> The head of operations starts in February and guides are hired; the founder is on the ground full time from April.</li>
-    <li><time>Jun–Sep 2028</time><b>Monsoon pilots.</b> Paid Days and weekends from Mumbai and Pune on private estates and village paths, testing demand at real prices.</li>
-    <li class="gate"><time>End Sep 2028</time><b>Gate A.</b> 40 paying pilot guests, no serious incident, a head of operations in post, insurance and registration in place, every route on private land.</li>
-    <li><time>Fri 6 Oct 2028</time><b>Launch.</b> Days, weekends and team offsites from partner lodges, with first treatments, culture classes and First Rope. Journeys on sale from June; first departures in December.</li>
-    <li><time>Feb–Apr 2029</time><b>Camp test.</b> A hired camp on Rajgad and Torna: two four-day Crossings and a Forts and Ghats Weekend at full price.</li>
-    <li class="gate"><time>Jun 2029</time><b>Gate B.</b> 300 guests booked in nine months, a quarter of them repeat or referred, and a lease site with clear title. It also decides the camp.</li>
-    <li><time>Oct 2029</time><b>Our camp opens.</b> Six tents on the routes no lodge reaches.</li>
-    <li><time>Nov 2029–May 2030</time><b>Build.</b> The basecamp goes up in the dry season, for about ₹4.2 crore.</li>
-    <li><time>Oct 2030</time><b>Anapana Vihara opens.</b> Retreats and the full treatment menu begin. School programmes follow.</li>
+    <li><time>Dec 2026–Apr 2027</time><b>Stage 0 begins.</b> The free weekly sit and the waitlist, the price survey with three new cards, the name chosen by 28 February 2027, counsel briefed, talks with recent guests of the estates.</li>
+    <li><time>May–Aug 2027</time><b>First field stay.</b> The company set up, routes walked in the monsoon with a log of every district order, written lodge rates, land letters for monsoon routes and a camp site.</li>
+    <li><time>Sep 2027–Jan 2028</time><b>App build.</b> Then a second field stay (Nov–Feb) walks every route in the dry season.</li>
+    <li class="gate"><time>End Jan 2028</time><b>Gate 0.</b> Company and GST live, acceptable legal answers, lodges at ₹8,000 a guest-night or less, 40 refundable ₹5,000 holds each naming a departure within 365 days of payment, and for camp products and the Crossing 15 named sign-ups at the stated price with no money taken, each turned into a hold within 365 days of its departure. Fewer than 15 holds in all reopens the region. A head of operations chosen, ₹1.7 crore set aside. Missed: launch moves to October 2029.</li>
+    <li><time>Jun–Sep 2028</time><b>Monsoon pilots.</b> Paid Days and Weekends on private estates and village paths, testing demand at real prices.</li>
+    <li class="gate"><time>End Sep 2028</time><b>Gate A.</b> 40 paying pilot guests, no serious incident, a head of operations in post, insurance and registration in place.</li>
+    <li><time>Fri 6 Oct 2028</time><b>Stage 1: launch.</b> Weekends and Days from partner lodges, the head teacher in post; Teams once 40 pilot guests have paid; Journeys made to order from December.</li>
+    <li><time>1 Mar 2029</time><b>Stage 2.</b> Short retreats, the Darshana Weekend, Firefly Nights, Sea Forts. Needs ₹2.0 crore of trailing revenue, 25 departures with no serious incident and an average Weekend of 9 guests.</li>
+    <li class="gate"><time>Jun 2029</time><b>Gate B.</b> 300 guests booked in nine months, a quarter of them repeat or referred, and a lease site with clear title. It decides the camp.</li>
+    <li><time>Oct 2029</time><b>Stage 3: our camp.</b> Six tents on the routes no lodge reaches. Needs Gate B and ₹3.0 crore of trailing revenue.</li>
+    <li class="gate"><time>30 Nov 2029</time><b>Gate B2.</b> Before the build contract of about ₹3.4 crore: ₹4.8 crore of trailing revenue, the camp at 65 guest-nights in October–November, 30 Retreat holds, counsel clear on buildings, two quotes within ₹3.5–5.5 crore. If it fails, the build waits a year.</li>
+    <li><time>Oct 2030</time><b>Stage 4: the Basecamp.</b> Garden cottages, Retreats, the full treatment menu, the Circle and Basecamp Sessions.</li>
     <li class="gate"><time>Dec 2031</time><b>Gate C.</b> Basecamp 40% full and a 10% operating margin, before any expansion.</li>
-    <li><time>2032</time><b>Scale.</b> Four more suites, and a partner-run Himalayan season for past guests.</li>
+    <li><time>2032</time><b>Stage 5.</b> A second camp, four more cottages, international and Konkan Journey editions. Needs ₹19.8 crore of revenue in 2031 and 30% of home guests rebooking within a year.</li>
   </ol>
 </div></section>
 
-<section id="honest" style="padding-top:0"><div class="wrap">
+<section id="next" style="padding-top:0"><div class="wrap">
   <div class="two">
-    <div class="rv"><p class="label" style="margin-bottom:16px">What could go wrong</p>
-      <ul class="list">
-        <li><b>A serious accident.</b> The guide ratio, certified guides, the go or no-go rule, private land in the monsoon and a registered school for the one half day on rock exist for this.</li>
-        <li><b>Monsoon orders.</b> Districts close the famous forts and falls at a few days' notice. Monsoon trips run on private estates and village land, each with a fallback route.</li>
-        <li><b>Will guests pay for the moving product?</b> Tested before money is committed: a price survey, 40 refundable holds by January 2028, the Crossing test in 2029.</li>
-        <li><b>Building before demand is proven.</b> The basecamp waits for Gate B.</li>
-        <li><b>Land rules.</b> A founder with overseas citizenship cannot buy farmland, so the company leases, on a lawyer's advice.</li>
-        <li><b>The app.</b> The founder builds it with AI coding tools from September 2027 to January 2028; the risk is the founder's time, not the budget.</li>
-      </ul></div>
     <div class="rv"><p class="label" style="margin-bottom:16px">What comes next</p>
       <ul class="list">
-        <li><b>December 2026 to April 2027.</b> Groundwork from the US: the company questions, trademark and domain search, app design. Scouting in India starts in May 2027.</li>
-        <li><b>Advisers.</b> An Indian lawyer and accountant on structure, funding, the lease and tax.</li>
-        <li><b>People.</b> The search for a head of operations begins in September 2027.</li>
-        <li><b>Proof.</b> Paid monsoon pilots from June 2028, 15 conversations with companies, 10 with US travel advisers.</li>
+        <li><b>By 15 January 2027.</b> The founder confirms the mission, the positioning line and "Uncompromised quality. Quiet comfort."</li>
+        <li><b>By 28 February 2027.</b> The new name, after one-line stories are read aloud to five people and counsel searches the shortlist.</li>
+        <li><b>By 30 April 2027.</b> The free weekly sit live with the waitlist; the price survey with three new cards; fifteen interviews with recent estate guests.</li>
+        <li><b>Advisers.</b> An Indian lawyer and accountant on structure, the lease, deposits and credits, GST on Retreats, and tax.</li>
+      </ul></div>
+    <div class="rv"><p class="label" style="margin-bottom:16px">People and proof</p>
+      <ul class="list">
+        <li><b>People.</b> The search for a head of operations begins in September 2027; the first conversations with a head teacher and a kitchen lead come before Gate 0.</li>
+        <li><b>Proof.</b> Paid monsoon pilots from June 2028, 15 conversations with companies (including the house table), 10 with travel advisers abroad.</li>
       </ul>
       <p class="muted" style="margin-top:22px;font-size:15px">Read more: <a href="../catalogue/">the product catalogue</a>, <a href="../business-plan/">the business plan</a>, <a href="../model-walkthrough/">the numbers explained</a>, <a href="../financial-model/">the financial model</a> and <a href="../brand-kit/">the brand kit</a>.</p></div>
   </div>
@@ -564,7 +655,7 @@ td:first-child{color:var(--text)}
 </div></section>
 </main>
 <footer class="foot"><div class="wrap">
-  <p>Anapana is a working name and has not yet been checked for trademark or web domain. This page describes a business in planning, written in December 2026. Figures are planning assumptions drawn from web research and a financial model, and several legal points still need professional advice.</p>
+  <p>Anapana is the working name. The founder has decided to rename the business, and a shortlist is under review. This page describes a business in planning, written in December 2026 and updated on 14 December 2026 for the positioning review and model v3.5. Figures are planning assumptions drawn from web research and a financial model, and several legal points still need professional advice. Prices exclude GST.</p>
   <p>Currency: ₹88 to the US dollar. 1 lakh is 100,000 rupees; 1 crore is 100 lakh.</p>
 </div></footer>
 <script>

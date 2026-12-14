@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anapana financial model walkthrough</title>
-<meta name="claude:search" content="A plain-language walkthrough of the Anapana financial model, the five-year plan for an adventure and wellbeing outfitter in the Sahyadri hills. It explains how revenue, costs and cash are built up, then lets the reader switch scenarios and move volume and price sliders to see the investment needed, a cumulative cash chart and a year-by-year table. Also called a financial explainer or scenario calculator.">
+<meta name="claude:search" content="A plain-language walkthrough of the Anapana financial model (v3.5), the five-year plan for a small-group outfitter in the Sahyadri hills built around one practice. It explains how revenue, costs and cash are built up, then lets the reader switch scenarios, stays and staffing choices and move volume and price sliders to see the investment needed, a cumulative cash chart and a year-by-year table. Also called a financial explainer or scenario calculator.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Anek+Latin:wght@300..700&display=swap" rel="stylesheet">
@@ -106,7 +106,10 @@ td.neg{color:var(--ink)}
 .slider output{font-weight:600;font-variant-numeric:tabular-nums}
 .slider input[type=range]{grid-column:1 / -1;width:100%;accent-color:var(--brand);margin:4px 0 0}
 .check{display:flex;align-items:center;gap:10px;font-size:15px}
-.check input{width:18px;height:18px;accent-color:var(--brand)}
+.check input{width:18px;height:18px;accent-color:var(--brand);flex:none}
+.check input:disabled{opacity:.45}
+.check:has(input:disabled){color:var(--muted)}
+.levers{display:flex;flex-direction:column;gap:10px;margin-top:6px}
 .unit{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .unit .seg button{padding:5px 12px;font-size:14px}
 .results{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
@@ -131,7 +134,7 @@ td.neg{color:var(--ink)}
 .check-ok{font-size:13px;color:var(--muted)}
 
 /* gates */
-.gates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.gates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 @media (max-width:820px){.gates{grid-template-columns:1fr}}
 .gate{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:8px}
 .gate .when{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--brass-ink)}
@@ -153,85 +156,103 @@ footer{font-size:15px;color:var(--muted);border-top:1px solid var(--rule);paddin
 <header class="stack col">
   <div class="wordmark">ANAPANA</div>
   <h1>How the money works</h1>
-  <p class="lede">Anapana is a planned adventure and wellbeing outfitter in the Sahyadri hills between Mumbai and Pune. This page explains its financial model in plain words: one year of groundwork, then five trading years: what goes in, what could come back, and how much is at risk.</p>
-  <p class="muted">Reading time about fifteen minutes. Every figure comes from the working spreadsheet, model v3.4 of December 2026, which stops at 2032. Figures are plans and estimates, not results.</p>
+  <p class="lede">Anapana (the working name) is a planned outfitter that takes small groups out into the Sahyadri hills between Mumbai and Pune to practise one thing: steady attention, through the breath. The walk, the table, the room and the stories of the land are there to hold that practice. This page explains its financial model in plain words: one year of groundwork, then five trading years: what goes in, what could come back, and how much is at risk.</p>
+  <p class="muted">Reading time about fifteen minutes. Every figure comes from the working spreadsheet, model v3.5 of December 2026, which stops at 2032. Figures are plans and estimates, not results.</p>
 </header>
 
 <section aria-labelledby="h-answer">
-  <div class="sec-head col"><span class="label">The answer first</span><h2 id="h-answer">About ₹8.6 crore goes in, and the plan returns it in 2033</h2></div>
+  <div class="sec-head col"><span class="label">The answer first</span><h2 id="h-answer">About ₹9.1 crore goes in, and the plan returns it in 2033</h2></div>
   <div class="tiles">
-    <div class="tile"><span class="label">Money put in</span><span class="big">₹8.6 crore</span><span class="sub">About $970,000 from the founder, spread over 2027 to 2030. It includes a ₹75 lakh safety buffer.</span></div>
+    <div class="tile"><span class="label">Money put in</span><span class="big">₹9.1 crore</span><span class="sub">About $1.04 million from the founder, spread over 2027 to 2030. It includes a ₹75 lakh safety buffer.</span></div>
     <div class="tile"><span class="label">Money back</span><span class="big">2033</span><span class="sub">The year the business has returned all of it, after paying the founder a salary from 2031.</span></div>
-    <div class="tile"><span class="label">Sales in 2032</span><span class="big">₹34.6 crore</span><span class="sub">About $3.9 million a year, from about 3,740 guests plus company and school groups.</span></div>
-    <div class="tile"><span class="label">Operating profit in 2032</span><span class="big">₹6.3 crore</span><span class="sub">18% of sales, before tax and equipment spending.</span></div>
+    <div class="tile"><span class="label">Sales in 2032</span><span class="big">₹33.1 crore</span><span class="sub">About $3.8 million a year, from about 3,740 guests plus company groups.</span></div>
+    <div class="tile"><span class="label">Operating profit in 2032</span><span class="big">₹5.8 crore</span><span class="sub">18% of sales, before tax and equipment spending.</span></div>
   </div>
-  <p class="col">That is the base case. Three other cases matter just as much.</p>
+  <p class="col">That is the base case. Four other cases matter just as much.</p>
     <div class="tablewrap">
       <table>
         <thead><tr><th>Case</th><th>Money put in</th><th>Sales in 2032</th><th>Operating profit in 2032</th><th>Money back</th></tr></thead>
         <tbody>
-          <tr><th>Base case</th><td>₹8.6 crore</td><td>₹34.6 crore</td><td>₹6.3 crore (18%)</td><td>2033</td></tr>
-          <tr><th>The basecamp is never built<br><span class="muted">The business keeps using partner lodges and the mobile camp</span></th><td>₹4.5 crore</td><td>₹28.2 crore</td><td>₹2.5 crore (9%)</td><td>2034</td></tr>
-          <tr><th>Bookings come in 35% lower<br><span class="muted">The basecamp is built anyway</span></th><td>₹10.9 crore</td><td>₹22.5 crore</td><td>₹2.2 crore (10%)</td><td>After 2040</td></tr>
-          <tr><th>Journeys and Teams sell half the plan<br><span class="muted">Everything else as planned</span></th><td>₹9.9 crore</td><td>₹26.6 crore</td><td>₹4.2 crore (16%)</td><td>2035</td></tr>
+          <tr><th>Base case</th><td>₹9.1 crore</td><td>₹33.1 crore</td><td>₹5.8 crore (18%)</td><td>2033</td></tr>
+          <tr><th>The basecamp is never built<br><span class="muted">The business keeps using partner lodges and the mobile camp</span></th><td>₹5.1 crore</td><td>₹26.6 crore</td><td>₹2.0 crore (8%)</td><td>2036</td></tr>
+          <tr><th>Bookings come in 20% lower<br><span class="muted">The level the stage thresholds test before capital is committed</span></th><td>₹10.2 crore</td><td>₹26.4 crore</td><td>₹3.6 crore (13%)</td><td>2036</td></tr>
+          <tr><th>Bookings come in 35% lower<br><span class="muted">The basecamp is built anyway</span></th><td>₹11.6 crore</td><td>₹21.5 crore</td><td>₹1.9 crore (9%)</td><td>After 2040</td></tr>
+          <tr><th>Journeys and Teams sell half the plan<br><span class="muted">Everything else as planned</span></th><td>₹10.4 crore</td><td>₹25.1 crore</td><td>₹3.8 crore (15%)</td><td>2036</td></tr>
         </tbody>
       </table>
     </div>
     <p class="key col"><b>Reading the units.</b> 1 lakh is ₹100,000, about $1,140. 1 crore is 100 lakh, about $114,000. The model converts at ₹88 to the dollar and leaves out GST, India's sales tax.</p>
-    <p class="col"><b>What changed in this version.</b> This is model v3.4. Version 3.3 priced the partner lodges honestly and raised the Weekend price to match, added a mobile tented camp, made the monsoon product realistic, and costed insurance, training and fees the plan had missed. Version 3.4 cuts climbing to one add-on run by a partner school and uses the checked fee for the guides’ first-aid course. Together they raise the money needed from ₹7.45 crore to ₹8.6 crore and lower 2032 operating profit from ₹6.5 crore to ₹6.3 crore. The next section takes each change in turn.</p>
-    <p class="col"><b>AI and founder-built digital work.</b> The base case assumes the founder builds the app, website and marketing material with AI tools rather than hiring an agency. The app’s first version costs ₹12 lakh (design, test phones, a security review, store accounts, short specialist contracts) instead of ₹45 lakh, with ₹8 lakh of releases a year. The video library still needs a real film crew for forts, guides and drone shots, at ₹8 lakh. One product engineer joins half-time in 2029, rising to one and a half by 2032, because payments, offline maps and safety need someone accountable in India. AI cuts the cost of making ads, not of buying reach, so paid media stays at 8% of sales. AI tools add about ₹3 lakh a year. The caveats: the founder’s time is not costed, and the build has to happen from September 2027 to January 2028, before the founder moves to India full time in April 2028. If it slips and contractors build it, the money needed rises by about ₹1 crore, to about ₹9.5 crore.</p>
+    <p class="col"><b>What changed in this version.</b> This is model v3.5. It puts practice at the centre of the business and costs what that takes: a head teacher of real standing from launch, a kitchen lead for the house table from mid-2029, guides whose numbers follow guest numbers, practice never charged for, and two cuts to the catalogue (Schools, and two basecamp treatments). Prices and the basecamp budget hold. Together the changes raise the money needed from ₹8.6 crore to ₹9.1 crore and lower 2032 operating profit from ₹6.3 crore to ₹5.8 crore. The money still comes back in 2033. The next section takes each change in turn.</p>
+    <p class="col"><b>AI and founder-built digital work.</b> The base case assumes the founder builds the app, website and marketing material with AI tools rather than hiring an agency. The app’s first version costs ₹12 lakh (design, test phones, a security review, store accounts, short specialist contracts) instead of ₹45 lakh, with ₹8 lakh of releases a year. The video library still needs a real film crew for forts, guides and drone shots, at ₹8 lakh. One product engineer joins half-time in 2029, rising to one and a half by 2032, because payments, offline maps and safety need someone accountable in India. AI cuts the cost of making ads, not of buying reach, so paid media stays at 8% of sales. AI tools add about ₹3 lakh a year. The caveats: the founder’s time is not costed, and the build has to happen from September 2027 to January 2028, before full-time work on the ground starts in April 2028. If it slips and contractors build it, the money needed rises by about ₹1 crore, to about ₹10.1 crore.</p>
 </section>
 
 <section aria-labelledby="h-changes">
-  <div class="sec-head col"><span class="label">What changed in v3.3 and v3.4</span><h2 id="h-changes">From ₹7.45 crore to ₹8.6 crore, one change at a time</h2>
+  <div class="sec-head col"><span class="label">What changed in v3.5</span><h2 id="h-changes">From ₹8.6 crore to ₹9.1 crore, one change at a time</h2>
   <p>Each step below adds one change to the step before it. The money put in includes the ₹75 lakh buffer.</p></div>
   <div class="tablewrap">
     <table>
       <thead><tr><th>Step</th><th>Money put in, ₹ lakh</th><th>Change</th><th>Operating profit 2032, ₹ lakh</th><th>Change</th><th>Money back</th></tr></thead>
       <tbody>
-        <tr class="strong"><th>Version 3.2</th><td>745</td><td></td><td>654 (19%)</td><td></td><td>2033</td></tr>
-        <tr><th>Lodges at ₹8,000 a guest-night</th><td>813</td><td>+68</td><td>603</td><td>−51.5</td><td>2033</td></tr>
-        <tr><th>Weekend at ₹36,000 (monsoon pilots ₹30,000)</th><td>736</td><td>−77</td><td>682</td><td>+79.2</td><td>2033</td></tr>
-        <tr><th>Weekends on routes with no luxury lodge sell ₹4,000 lower</th><td>747</td><td>+12</td><td>668</td><td>−13.8</td><td>2033</td></tr>
-        <tr><th>Mobile tented camp from October 2029</th><td>817</td><td>+69</td><td>693</td><td>+25.1</td><td>2033</td></tr>
-        <tr><th>Monsoon closures, refunds and lower demand</th><td>829</td><td>+12</td><td>672</td><td>−21.0</td><td>2033</td></tr>
-        <tr class="strong"><th>New fixed costs, middle level = version 3.3</th><td>888</td><td>+59</td><td>623 (18%)</td><td>−48.9</td><td>2033</td></tr>
-        <tr><th>Climbing becomes one add-on, First Rope</th><td>855</td><td>−33</td><td>627</td><td>+4.1</td><td>2033</td></tr>
-        <tr class="strong"><th>Guide first-aid course at ₹26,100 a seat = version 3.4</th><td>857</td><td>+2</td><td>627 (18%)</td><td>−0.6</td><td>2033</td></tr>
+        <tr class="strong"><th>Version 3.4</th><td>857</td><td></td><td>627 (18%)</td><td></td><td>2033</td></tr>
+        <tr><th>Guides follow guest numbers (60% of the line above plan, 30% below)</th><td>857</td><td>+0</td><td>627</td><td>+0.0</td><td>2033</td></tr>
+        <tr><th>A head teacher of real standing, ₹20 lakh a year, from launch</th><td>886</td><td>+29</td><td>616</td><td>−10.5</td><td>2033</td></tr>
+        <tr><th>A kitchen lead for the house table, ₹12 lakh a year, from mid-2029</th><td>906</td><td>+20</td><td>601</td><td>−15.7</td><td>2033</td></tr>
+        <tr><th>Practice never priced: the private sit and the breath clinic become free</th><td>907</td><td>+1</td><td>598</td><td>−2.2</td><td>2033</td></tr>
+        <tr><th>Schools cut</th><td>913</td><td>+6</td><td>581</td><td>−17.9</td><td>2033</td></tr>
+        <tr><th>Two basecamp treatments cut (Potli and the Seasonal reset)</th><td>913</td><td>+0</td><td>579</td><td>−1.2</td><td>2033</td></tr>
+        <tr class="strong"><th>Version 3.5</th><td>913</td><td></td><td>579 (18%)</td><td></td><td>2033</td></tr>
       </tbody>
     </table>
   </div>
   <div class="col stack">
-    <h3>The new inputs, one by one</h3>
+    <h3>The v3.5 inputs, one by one</h3>
+    <p><b>Guides follow guest numbers.</b> Version 3.4 fixed the number of lead guides by year: 1.4, 4, 6, 8 and 9. Now 40% of that line is a fixed core (head guides, training, cover for the season) and 60% follows guest-days on the trail. Above plan, more guests need more guides. Below plan, only 30% is released, because a departure of eight needs the same guides as a departure of twelve. In the base case this changes nothing, apart from the guides Schools would have needed. It matters in the downsides, which it keeps honest in both directions: with bookings 35% lower the money needed is ₹11.6 crore, against ₹11.9 crore with guides fixed.</p>
+    <p><b>A head teacher.</b> Practice is the centre of every trip, so it is led by a teacher of real standing: about ₹20 lakh a year (a guess in a range of ₹18–24 lakh), a quarter of a year in 2028 (October to December) and full time after. Version 3.4 had a ₹12 lakh practice lead from 2029. The 2028 monsoon pilots use freelance teachers, paid inside the trip cost. Alone, this adds ₹29 lakh to the money needed.</p>
+    <p><b>A kitchen lead.</b> The house table is vegetarian, seasonal and alcohol-free. A kitchen lead joins in mid-2029 to set the menus at partner lodges and open the camp kitchen in October 2029: ₹12 lakh a year, a guess. Alone, ₹20 lakh more money needed.</p>
+    <p><b>Practice never priced.</b> The private sit (₹3,000) and the breath clinic (₹1,500) become free. The model removes 3% of extras spend on Weekends, Days and Short retreats. Small in money, large in meaning: practice is never on an invoice.</p>
+    <p><b>Schools cut.</b> Schools scored lowest of 81 catalogue elements: minors, a 30% margin and a heavy safeguarding load. The line held 800 to 2,000 student-days a year from 2030. Cutting it costs ₹18 lakh of 2032 operating profit once the guides it would have needed are released.</p>
+    <p><b>Two basecamp treatments cut.</b> Potli and the Seasonal reset leave the Body menu. Most of that spend is assumed to move to abhyanga with steam or shirodhara, which stay, so the model removes 5% of Retreat extras.</p>
+    <p><b>The basecamp, now garden cottages.</b> The basecamp is built as garden cottages instead of tented suites, inside the same ₹4.2 crore, the same October 2030 date and the same gates. The range is ₹3.5–5.5 crore until two written quotes: at ₹3.5 crore the money needed is ₹8.4 crore; at ₹5.5 crore, ₹10.4 crore and the money back in 2034.</p>
+
+    <h3>Simpler stays: the cost lever</h3>
+    <p>The same ₹36,000 Weekend, in simpler stays of real character at ₹6,500 a guest-night instead of ₹8,000, needs ₹8.75 crore and earns ₹6.0 crore in 2032, money back in 2033. At ₹7,000 a night: ₹8.9 crore and ₹5.9 crore. It stays a test, not the base, until the lodges quote by 31 August 2027. The calculator has it under “Stays and Weekend price”.</p>
+
+    <h3>Why the price is not stepped down</h3>
+    <p>A cheaper tier was tested and rejected (decision STRA-17). A ₹30,000 Weekend in ₹6,500 stays needs ₹9.5 crore and earns ₹5.3 crore in 2032, money back in 2034. A ₹27,000 Weekend in ₹5,000 stays needs ₹9.45 crore and earns ₹5.1 crore, also 2034. Both are worse than the base, because more guests need more guides and the margin per guest falls. So nothing overnight is sold below ₹13,500 a night. A lower way in is answered by format instead: free practice first, then a Day, then a Weekend. Packages are taxed at 5% either way, so a lower room tier would not lower the guest’s GST.</p>
+
+    <h3>The inputs added in v3.3 and v3.4, still in the model</h3>
+    <p>Version 3.3 priced the partner lodges honestly and raised the Weekend price to match, added a mobile tented camp, made the monsoon product realistic, and costed insurance, training and fees the plan had missed. Version 3.4 cut climbing to one add-on run by a partner school and used the checked fee for the guides’ first-aid course. Together they took the money needed from ₹7.45 crore to ₹8.6 crore. Each input is described below.</p>
+
     <p><b>Lodge cost.</b> Version 3.2 priced a partner-lodge night, with all meals, at about ₹6,000 a guest. Luxury rack rates run ₹9,000 to ₹11,500 with tax. The model now uses ₹8,000, a group rate below rack, until lodges quote. Alone, it adds ₹68 lakh to the money needed.</p>
     <p><b>Weekend price.</b> The Weekend moves from ₹30,000 to ₹36,000 from launch, which keeps its margin at the higher lodge cost. At the basecamp it is ₹41,000. The 2028 monsoon pilots stay at ₹30,000. A higher price is assumed to cost some guests: 20% more on the price means about 9% fewer Weekend guests. That rate is a guess. Net, this change saves ₹77 lakh.</p>
     <p><b>Routes with no luxury lodge.</b> Rajgad and Torna, Harishchandragad and Bhandardara have no luxury lodge, and about a quarter of dry-season Weekends go there. With only the best valley stay, those Weekends would sell about ₹4,000 lower. The camp removes that discount where it serves.</p>
     <p><b>The mobile camp.</b> Six guest tents for twelve guests, October to May, from October 2029. It serves the weak routes, two nights of each Journey, and Short retreats until the basecamp opens. It costs ₹70 lakh to buy (range ₹45 to ₹95 lakh) and ₹39 lakh a year to run (range ₹27 to ₹52 lakh).</p>
     <p><b>Monsoon.</b> Monsoon trips run only on private estates, villages and lodge land, with a rule that moves a departure when an order closes its route. The model assumes 20% of monsoon departures are hit, half of those are refunded and the rest move, and demand is 90% of plan.</p>
     <p><b>New fixed costs.</b> Liability and staff insurance, cover for every guest, guide first-aid training, forest and approved-guide fees, and registration and safety certification. Each has a low, middle and high level. The base uses the middle: ₹49 lakh in 2032. Most are guesses until a broker and the course providers quote.</p>
-    <p><b>Basecamp delay.</b> A test, not the base. It moves the basecamp’s opening, spending and uplift by whole years. Opening in October 2031 needs about ₹51 lakh less, but 2032 operating profit falls to ₹5.3 crore.</p>
+    <p><b>Basecamp delay.</b> A test, not the base: what happens if Gate B2 fails in November 2029. It moves the basecamp’s opening, spending and uplift by whole years. Opening in October 2031, with the camp kept, needs about ₹14 lakh less, but 2032 operating profit falls to ₹4.8 crore and the money comes back in 2034.</p>
     <p><b>Climbing.</b> Five inputs carry the change described below: the head guide’s allowance, the hardware taken out of the launch purchases, the share of the safety line kept, the share of Weekend and Day extras that was climbing (25%, range 15 to 35%) and the share First Rope keeps (40%), at a 35% margin.</p>
     <p><b>First-aid course fee.</b> Lead guides train as Wilderness First Responders. Version 3.3 used ₹7,500 a seat from a search summary. The course provider’s own page says ₹26,100 with GST. The model adds the difference for every seat in the training budget.</p>
     <p><b>Journey and Teams volume.</b> Two dials that set Journeys and Teams against plan. At 1 they change nothing. The downside below sets them to half.</p>
 
     <h3>Camp or basecamp?</h3>
-    <p>They do different jobs, so the plan keeps both. The basecamp is the big earner: Retreats with the full treatment menu, Schools and more than 30 beds. With it, 2032 operating profit is ₹6.3 crore; without it, ₹2.5 crore. The camp costs a sixth as much and reaches the routes where no one else has rooms. It also frees the Short retreats from competitors’ lodges, gives the team practice in running its own stays, and is the fallback if the basecamp waits.</p>
-    <p>Beside the basecamp, the camp is close to neutral on money: without it the money needed falls by ₹70 lakh and 2032 profit by ₹25 lakh. Without the basecamp it matters more: it lifts 2032 profit from ₹2.0 crore to ₹2.5 crore and brings the money back a year sooner, in 2034. So the camp is strategic, not the first cut. It is cut only if Gate B, in June 2029, fails on demand for camp products. The test: three full-price departures from a hired camp, February to April 2029. Two of them must sell.</p>
+    <p>They do different jobs, so the plan keeps both. The basecamp is the big earner: Retreats with the full treatment menu, garden cottages for more than 30 guests, and rooms that work in the monsoon and the hot season, when tents are weakest. With it, 2032 operating profit is ₹5.8 crore; without it, ₹2.0 crore. The camp costs a sixth as much and reaches the routes where no one else has rooms. It also frees the Short retreats from competitors’ lodges, gives the team practice in running its own stays, and is the fallback if the basecamp waits.</p>
+    <p>Beside the basecamp, the camp is close to neutral on money: without it the money needed falls by ₹69 lakh and 2032 profit by ₹25 lakh. Without the basecamp it matters more: it lifts 2032 profit from ₹1.5 crore to ₹2.0 crore and brings the money back in 2036 instead of 2040. It is also where the house table first cooks in its own kitchen, from October 2029. So the camp is strategic, not the first cut. It is cut only if Gate B, in June 2029, fails on demand for camp products. The test: three full-price departures from a hired camp, February to April 2029. Two of them must sell.</p>
 
     <h3>Climbing: one add-on, First Rope</h3>
     <p>Climbing is no longer a programme. It is one add-on, First Rope: a half day at ₹5,000, run by a registered partner school with its own instructors and gear, four guests to one instructor, October to May. Indian guests can book it from October 2028. Guests with OCI cards or foreign passports wait until the lawyer confirms the rules. The founder has no role on the rock.</p>
-    <p>In the model, the chief climbing instructor becomes a ₹3 lakh allowance for a head guide who owns safety. The school’s gear replaces Anapana’s, which takes ₹6 lakh off the launch purchases and ₹3 lakh a year after. The climbing safety line is halved. Weekend and Day extras fall 15%, because First Rope keeps 40% of what climbing sold. First Rope earns 35% after the school’s fee. The low training wall stays in the basecamp build, at ₹12 lakh, and is decided at Gate B. Net: ₹33 lakh less money needed and ₹4 lakh more operating profit in 2032.</p>
+    <p>In the model, the chief climbing instructor becomes a ₹3 lakh allowance for a head guide who owns safety. The school’s gear replaces Anapana’s, which takes ₹6 lakh off the launch purchases and ₹3 lakh a year after. The climbing safety line is halved. Weekend and Day extras fall 15%, because First Rope keeps 40% of what climbing sold. First Rope earns 35% after the school’s fee. The low training wall stays in the basecamp build, at ₹12 lakh, and is decided at Gate B, where dropping it is recommended. Net, in v3.4: ₹33 lakh less money needed and ₹4 lakh more operating profit in 2032.</p>
 
     <h3>If Journeys or Teams sell half</h3>
-    <p>Journeys and Teams are 43% of 2032 sales, and both depend on travel advisers and companies the business has not met yet. At half the plan, the business still makes money, but the founder waits longer:</p>
+    <p>Journeys and Teams are 45% of 2032 sales, and neither has a demand signal yet: both depend on travel advisers and companies the business has not met. They score lowest of the core lines on evidence, so both stay behind gates: Teams open only after 40 paid pilot guests, and Journeys are made to order. At half the plan, the business still makes money, but the founder waits longer:</p>
     <div class="tablewrap">
       <table>
         <thead><tr><th>Case</th><th>Money put in</th><th>Operating profit in 2032</th><th>Money back</th></tr></thead>
         <tbody>
-          <tr><th>Base case</th><td>₹8.6 crore</td><td>₹6.3 crore (18%)</td><td>2033</td></tr>
-          <tr><th>Journeys at half</th><td>₹9.1 crore</td><td>₹5.5 crore (18%)</td><td>2034</td></tr>
-          <tr><th>Teams at half</th><td>₹9.4 crore</td><td>₹5.0 crore (16%)</td><td>2034</td></tr>
-          <tr><th>Both at half</th><td>₹9.9 crore</td><td>₹4.2 crore (16%)</td><td>2035</td></tr>
+          <tr><th>Base case</th><td>₹9.1 crore</td><td>₹5.8 crore (18%)</td><td>2033</td></tr>
+          <tr><th>Teams at 80%<br><span class="muted">Some companies turn down the house table</span></th><td>₹9.4 crore</td><td>₹5.3 crore (17%)</td><td>2034</td></tr>
+          <tr><th>Journeys at half</th><td>₹9.7 crore</td><td>₹5.0 crore (17%)</td><td>2034</td></tr>
+          <tr><th>Teams at half</th><td>₹9.9 crore</td><td>₹4.5 crore (15%)</td><td>2034</td></tr>
+          <tr><th>Both at half</th><td>₹10.4 crore</td><td>₹3.8 crore (15%)</td><td>2036</td></tr>
         </tbody>
       </table>
     </div>
@@ -256,7 +277,7 @@ footer{font-size:15px;color:var(--muted);border-top:1px solid var(--rule);paddin
         </tbody>
       </table>
     </div>
-    <p>The ₹17 lakh is the first step of the running total, so it adds ₹17 lakh to the money the founder puts in. It also counts as an early loss for tax, so later tax is a little lower. Spending stays this small until Gate 0 at the end of January 2028, the decision to launch at all. If it is missed, launch moves to October 2029 and spending stays near zero.</p>
+    <p>The ₹17 lakh is the first step of the running total, so it adds ₹17 lakh to the money the founder puts in. It also counts as an early loss for tax, so later tax is a little lower. Spending stays this small until Gate 0 at the end of January 2028, the decision to launch at all. Gate 0 asks for 40 refundable ₹5,000 holds by 31 January 2028, each naming a departure within 365 days of payment. For camp products and the Crossing it asks instead for 15 named sign-ups at the stated price, with no money taken, each converted into a hold within 365 days of its departure. Fewer than 15 holds in total reopens the plan. If Gate 0 is missed, launch moves to October 2029 and spending stays near zero.</p>
   </div>
 </section>
 
@@ -266,12 +287,12 @@ footer{font-size:15px;color:var(--muted);border-top:1px solid var(--rule);paddin
   <ol class="steps col" id="steps">
     <li class="step">
       <h3>Guests times price gives sales</h3>
-      <p>There are seven product lines. Each has a number of guests and a price, and prices rise 6% a year from 2028. Guests can also add optional extras, such as a treatment, First Rope (a half day on the rock with a partner school), a cooking class or rented gear.</p>
+      <p>There are six product lines. Each has a number of guests and a price, and prices rise 6% a year from 2028. Guests can also add optional extras, such as a treatment, First Rope (a half day on the rock with a partner school), a cooking class or rented gear. Practice is never one of them: it is in every trip and never charged for.</p>
       <div class="tablewrap"><table id="t-rev"><thead><tr><th>Product line</th><th>Volume</th><th>Price each</th><th>Sales, ₹ lakh</th></tr></thead><tbody></tbody></table></div>
     </li>
     <li class="step">
       <h3>Take away what each trip costs to run</h3>
-      <p>Lodging, food, transport, activity fees, therapists and the meditation teacher on every trip. What remains is gross profit. Trips at the owned basecamp keep more, because Anapana is no longer paying a partner lodge. From October 2029 the mobile camp does the same on the routes with no luxury lodge.</p>
+      <p>Lodging, food, transport, activity fees, therapists and the practice teacher on every trip. What remains is gross profit. Trips at the basecamp keep more, because the business is no longer paying a partner lodge. From October 2029 the mobile camp does the same on the routes with no luxury lodge.</p>
       <div class="sum" id="s-gp"></div>
     </li>
     <li class="step">
@@ -282,7 +303,7 @@ footer{font-size:15px;color:var(--muted);border-top:1px solid var(--rule);paddin
     </li>
     <li class="step">
       <h3>Take away tax and big purchases</h3>
-      <p>Company tax is about 25% of profit, and nothing is due until earlier losses are used up. Big purchases are the guest app, bikes, kayaks, the mobile camp, vehicles and the basecamp itself. The next section explains the tax. What remains is the cash the business made or used that year.</p>
+      <p>Company tax is about 25% of profit, and nothing is due until earlier losses are used up. Big purchases are the guest app, bikes, kayaks, the mobile camp, vehicles and the basecamp cottages themselves. The next section explains the tax. What remains is the cash the business made or used that year.</p>
       <div class="sum" id="s-fcf"></div>
     </li>
     <li class="step">
@@ -303,16 +324,33 @@ footer{font-size:15px;color:var(--muted);border-top:1px solid var(--rule);paddin
         <span class="label" id="lbl-case">Case</span>
         <div class="seg" role="group" aria-labelledby="lbl-case" id="presets">
           <button type="button" id="p-base" data-vm="100" data-bc="1" aria-pressed="true">Base case</button>
+          <button type="button" id="p-down20" data-vm="80" data-bc="1" aria-pressed="false">Bookings 20% lower</button>
           <button type="button" id="p-down" data-vm="65" data-bc="1" aria-pressed="false">Bookings 35% lower</button>
           <button type="button" id="p-light" data-vm="100" data-bc="0" aria-pressed="false">No basecamp</button>
           <button type="button" id="p-lightdown" data-vm="65" data-bc="0" aria-pressed="false">No basecamp, bookings 35% lower</button>
         </div>
         <p class="note" id="case-note"></p>
+        <span class="label" id="lbl-stay">Stays and Weekend price</span>
+        <div class="seg" role="group" aria-labelledby="lbl-stay" id="stays">
+          <button type="button" data-stay="plan" aria-pressed="true">Plan: ₹36,000, lodges at ₹8,000</button>
+          <button type="button" data-stay="simple" aria-pressed="false">Simpler stays: ₹36,000, ₹6,500</button>
+          <button type="button" data-stay="step30" aria-pressed="false">Step-down: ₹30,000, ₹6,500</button>
+          <button type="button" data-stay="step27" aria-pressed="false">Step-down: ₹27,000, ₹5,000</button>
+        </div>
+        <p class="note">Weekend price, then the partner-lodge cost a guest-night. Both step-downs were tested and rejected.</p>
+        <span class="label" id="lbl-v35">The v3.5 choices</span>
+        <div class="levers" role="group" aria-labelledby="lbl-v35">
+          <label class="check" for="teacher"><input type="checkbox" id="teacher" checked> A head teacher of standing from launch (₹20 lakh)</label>
+          <label class="check" for="kitchen"><input type="checkbox" id="kitchen" checked> A kitchen lead from mid-2029 (₹12 lakh)</label>
+          <label class="check" for="guides"><input type="checkbox" id="guides" checked> Guide numbers follow guest numbers</label>
+          <label class="check" for="schools"><input type="checkbox" id="schools" checked> Schools cut</label>
+        </div>
       </div>
       <div class="sliders">
         <div class="slider"><label for="vol">Bookings, compared with plan</label><output id="vol-out" for="vol">100%</output><input type="range" id="vol" min="50" max="120" step="5" value="100"></div>
         <div class="slider"><label for="price">Prices, compared with plan</label><output id="price-out" for="price">100%</output><input type="range" id="price" min="80" max="110" step="5" value="100"></div>
-        <label class="check" for="bc"><input type="checkbox" id="bc" checked> Build the basecamp in 2029–30</label>
+        <label class="check" for="bc"><input type="checkbox" id="bc" checked> Build the basecamp cottages in 2029–30</label>
+        <label class="check" for="b2"><input type="checkbox" id="b2"> Gate B2 fails: the basecamp opens a year later, October 2031</label>
         <label class="check" for="camp"><input type="checkbox" id="camp" checked> Run the mobile camp from October 2029</label>
         <label class="check" for="half"><input type="checkbox" id="half"> Journeys and Teams sell half the plan</label>
         <div class="unit"><span class="label" id="lbl-unit">Show amounts in</span>
@@ -343,55 +381,61 @@ footer{font-size:15px;color:var(--muted);border-top:1px solid var(--rule);paddin
     <p class="check-ok" id="selfcheck"></p>
   </div>
   <div class="col stack">
-    <p>Three things to try. Set bookings to 50% and prices to 80% with the basecamp built: the money needed about doubles, to ₹16.9 crore, and the business loses money in 2032. Untick the basecamp with the same settings: nearly ₹3.8 crore less is at risk. That gap is why the basecamp waits for proof of demand. Then return to the base case and tick the Journeys and Teams box: the money needed rises to ₹9.9 crore and the money comes back in 2035.</p>
+    <p>Three things to try. Set bookings to 50% and prices to 80% with the basecamp built: the money needed about doubles, to ₹17.7 crore, and the business loses money in 2032. Untick the basecamp with the same settings: nearly ₹3.8 crore less is at risk. That gap is why the basecamp waits for proof of demand. Then return to the base case and tick the Journeys and Teams box: the money needed rises to ₹10.4 crore and the money comes back in 2036. Last, try the two step-downs under “Stays and Weekend price”: each needs more money than the base and earns less.</p>
   </div>
 </section>
 
 <section aria-labelledby="h-uses">
-  <div class="sec-head col"><span class="label">Where it goes</span><h2 id="h-uses">About half of the ₹8.6 crore is the basecamp</h2>
-  <p>In the base case, ₹4.2 crore of the ₹8.6 crore builds the basecamp. Early operating losses come next, then the app, video library and gear, then the mobile camp. The pre-launch year is small by comparison.</p></div>
+  <div class="sec-head col"><span class="label">Where it goes</span><h2 id="h-uses">Nearly half of the ₹9.1 crore is the basecamp</h2>
+  <p>In the base case, ₹4.2 crore of the ₹9.1 crore builds the basecamp. Early operating losses come next, then the app, video library and gear, then the mobile camp. The pre-launch year is small by comparison.</p></div>
   <div class="col stack">
     <div class="tablewrap">
       <table>
         <thead><tr><th>Use</th><th>₹ lakh</th><th>About US$</th><th>When</th></tr></thead>
         <tbody>
-          <tr><th>Basecamp: 12 tented suites, dining, yoga hall, treatment rooms, a low training wall, utilities, lease deposit, pre-opening, 15% contingency</th><td>420</td><td>$477,000</td><td>2029–2030</td></tr>
-          <tr><th>Operating losses before the business covers its own costs</th><td>155</td><td>$176,000</td><td>2028–2030</td></tr>
+          <tr><th>Basecamp in garden cottages: 12 to 16 hard-roofed cottages in a planted garden, dining, a practice hall, treatment rooms, a low training wall (decided at Gate B), utilities, lease deposit, pre-opening, 15% contingency. A guess in a range of ₹350–550 lakh until two written quotes</th><td>420</td><td>$477,000</td><td>2029–2030</td></tr>
+          <tr><th>Operating losses before the business covers its own costs</th><td>211</td><td>$240,000</td><td>2028–2030</td></tr>
           <tr><th>Guest and guide app (₹12 lakh, founder-built with AI tools, then ₹8 lakh of releases a year), video library (₹8 lakh), bikes, kayaks, camping and safety gear, brand, website</th><td>120</td><td>$136,000</td><td>2028–2030</td></tr>
           <tr><th>Mobile tented camp: six guest tents with bathrooms, dining and practice tents, kitchen, power, a light vehicle, contingency</th><td>70</td><td>$80,000</td><td>2029</td></tr>
           <tr><th>Pre-launch year: company, trademark, scouting, safety courses, tools</th><td>17</td><td>$19,000</td><td>2027</td></tr>
           <tr><th>Cash buffer, held in the bank</th><td>75</td><td>$85,000</td><td>Throughout</td></tr>
-          <tr class="strong"><th>Total</th><td>857</td><td>$974,000</td><td></td></tr>
+          <tr class="strong"><th>Total</th><td>913</td><td>$1,038,000</td><td></td></tr>
         </tbody>
       </table>
     </div>
-    <p>Later spending is paid from the business's own cash, not by the founder: a vehicle in 2031 (₹45 lakh), four more suites in 2032 if the basecamp is busy (₹70 lakh), and gear replacement, app releases and video updates each year (₹24 lakh).</p>
+    <p>Later spending is paid from the business's own cash, not by the founder: a vehicle in 2031 (₹45 lakh), four more cottages in 2032 if the basecamp is busy (₹70 lakh), and gear replacement, app releases and video updates each year (₹24 lakh).</p>
     <p class="muted">Running costs also carry the app: one and a half product engineers by 2032 and hosting, software and AI tools of ₹7–15 lakh a year.</p>
   </div>
 </section>
 
 <section aria-labelledby="h-gates">
-  <div class="sec-head col"><span class="label">How the risk is staged</span><h2 id="h-gates">Three gates decide when more money goes in</h2>
-  <p>The basecamp is the big swing. It more than doubles 2032 profit, and it is also the one way to lose a large sum if guests do not come. So the money is released in stages, and each stage has to be earned. Gate 0, the decision to launch at all, is explained above.</p></div>
+  <div class="sec-head col"><span class="label">How the risk is staged</span><h2 id="h-gates">Four gates decide when more money goes in</h2>
+  <p>The basecamp is the big swing. It nearly triples 2032 profit, and it is also the one way to lose a large sum if guests do not come. So the money is released in stages, and each stage has to be earned. Gate 0, the decision to launch at all, is explained above.</p></div>
   <div class="gates">
     <div class="gate"><span class="when">Gate A · September 2028</span><h3>Is it worth launching?</h3>
       <ul><li>40 or more paying guests on the monsoon pilots, June to September</li><li>Every pilot route on the approved list of private land, none under a closure order</li><li>Guests rate it highly (NPS of 60 or more)</li><li>Head of operations hired</li><li>Insurance and registration in place</li></ul>
-      <p class="then">If yes, weekend trips and company offsites start on 6 October 2028, using partner lodges.</p></div>
-    <div class="gate"><span class="when">Gate B · June 2029</span><h3>Is it worth building?</h3>
-      <ul><li>300 or more guests booked in the first nine months</li><li>A quarter of bookings from repeat guests or referrals</li><li>A lease site with clear title and permits</li></ul>
-      <p class="then">If yes, the lease is signed and the basecamp is built in the dry season, opening October 2030. The camp is bought if two of its three full-price test departures sold. If the basecamp waits, the business runs on partner lodges and the camp and needs about ₹4.5 crore in total.</p></div>
+      <p class="then">If yes, Weekends, Days and company offsites start on 6 October 2028, using partner lodges.</p></div>
+    <div class="gate"><span class="when">Gate B · June 2029</span><h3>Is it worth preparing?</h3>
+      <ul><li>300 or more guests booked in the first nine months</li><li>A quarter of bookings from repeat guests or referrals</li><li>A lease site with clear title and permits</li><li>Trailing twelve-month sales of ₹3.0 crore or more</li></ul>
+      <p class="then">If yes, the camp is bought (if two of its three full-price test departures sold), and the lease, design and planting begin: ₹80 lakh in 2029. The build contract waits for Gate B2. If the basecamp waits for good, the business runs on partner lodges and the camp and needs about ₹5.1 crore in total.</p></div>
+    <div class="gate"><span class="when">Gate B2 · 30 November 2029</span><h3>Is it worth building?</h3>
+      <ul><li>Trailing twelve-month sales of ₹4.8 crore or more</li><li>The camp at 65 or more guest-nights in October and November</li><li>30 Retreat holds</li><li>The lawyer clears cottages on leased land</li><li>Two written build quotes within ₹3.5–5.5 crore</li></ul>
+      <p class="then">If yes, the ₹3.4 crore build contract is signed and the cottages open in October 2030. If not, the build waits a year: about ₹9.0 crore in total, ₹4.8 crore of profit in 2032, money back in 2034.</p></div>
     <div class="gate"><span class="when">Gate C · December 2031</span><h3>Is it worth growing?</h3>
-      <ul><li>Basecamp at least 40% full</li><li>Operating profit at least 10% of sales</li></ul>
-      <p class="then">If yes, four more suites are added in 2032 and a second region can be considered.</p></div>
+      <ul><li>2031 sales of ₹19.8 crore or more</li><li>30% of domestic guests book again within twelve months</li><li>Basecamp at least 40% full</li><li>Operating profit at least 10% of sales</li></ul>
+      <p class="then">If yes, four more cottages are added in 2032, and a second camp and a second region can be considered.</p></div>
   </div>
-  <p class="col">If a gate is missed, the next stage waits and the business keeps running as it is. In the base case the running total is ₹17 lakh down at the end of 2027, ₹1.81 crore down at the end of 2028 and ₹4.43 crore down at the end of 2029. The 2029 figure already includes ₹80 lakh of early basecamp spending and the ₹70 lakh camp, both after Gate B. So less than ₹3 crore is committed before the basecamp decision.</p>
+  <div class="col stack">
+    <p><b>Thresholds between the gates.</b> The catalogue opens in five stages, and each opens only when the one before has earned it. Short retreats and the next set of trips open in March 2029 only if trailing twelve-month sales reach ₹2.0 crore, with 25 departures and no serious incident and at least nine guests on an average Weekend. The camp needs ₹3.0 crore. Two rules sit over every stage: sales at 70% of plan before adding any product that needs no capital, and 80% before committing capital. They are set where the model still works. At 80% of plan the money needed is ₹10.2 crore and comes back in 2036; at 70%, ₹11.0 crore and not before 2040.</p>
+    <p>If a gate is missed, the next stage waits and the business keeps running as it is. In the base case the running total is ₹17 lakh down at the end of 2027, ₹1.86 crore down at the end of 2028 and ₹4.69 crore down at the end of 2029. The 2029 figure already includes ₹80 lakh of early basecamp spending and the ₹70 lakh camp, both after Gate B. So about ₹3.2 crore is committed before Gate B, and the ₹3.4 crore build waits for Gate B2.</p>
+  </div>
 </section>
 
 <section aria-labelledby="h-tax">
   <div class="sec-head col"><span class="label">Tax</span><h2 id="h-tax">How tax is calculated</h2>
   <p>Company tax is in the model; GST, India's sales tax, sits on top of every price and passes through to the government.</p></div>
   <div class="col stack">
-    <p><b>Company tax: 25.17% of profit.</b> The company would choose India's lower company rate (section 115BAA): 22%, plus a 10% surcharge and 4% cess. Losses can be carried forward for eight years, so no tax is due until the profits of later years have used up the early losses. The ₹17 lakh spent in 2027 counts among those early losses. In the base case the losses are used up in 2032: no tax is due before then, and about ₹1.1 crore is due in 2032.</p>
+    <p><b>Company tax: 25.17% of profit.</b> The company would choose India's lower company rate (section 115BAA): 22%, plus a 10% surcharge and 4% cess. Losses can be carried forward for eight years, so no tax is due until the profits of later years have used up the early losses. The ₹17 lakh spent in 2027 counts among those early losses. In the base case the losses are used up in 2032: no tax is due before then, and about ₹73 lakh is due in 2032.</p>
     <p>One simplification: the model uses the same depreciation for tax as for the accounts, spread evenly over 4 or 8 years. Indian tax rules allow faster write-offs on equipment and software, which would push some tax later, so the model's tax figure errs on the high side.</p>
     <div class="tablewrap">
       <table>
@@ -405,7 +449,7 @@ footer{font-size:15px;color:var(--muted);border-top:1px solid var(--rule);paddin
         </tbody>
       </table>
     </div>
-    <p><b>What reaches the founder.</b> Profit is paid out as dividends after company tax, and dividends are taxed again: about 24% withheld while the founder lives abroad, or up to about 36% once resident in India. Of ₹100 of company profit before tax, roughly ₹48 to ₹57 reaches the founder before any US tax, which can be reduced by a credit for Indian tax. A cross-border tax adviser should design the mix of salary and dividends. These figures are estimates to be confirmed by an accountant.</p>
+    <p><b>What reaches the founder.</b> Profit is paid out as dividends after company tax, and dividends are taxed again. Of ₹100 of company profit before tax, about ₹75 is left after company tax; how much of that reaches the founder depends on their tax residence when it is paid. A cross-border tax adviser should design the mix of salary and dividends. These figures are estimates to be confirmed by an accountant.</p>
   </div>
 </section>
 
@@ -413,13 +457,14 @@ footer{font-size:15px;color:var(--muted);border-top:1px solid var(--rule);paddin
   <div class="sec-head col"><span class="label">What is not yet proven</span><h2 id="h-assume">The model is a set of assumptions, and these are the ones that matter</h2></div>
   <div class="col stack">
     <ul class="plain">
-      <li><b>Guest numbers.</b> The plan starts from 160 weekend guests in 2028, including four monsoon pilot weekends, and 1,700 a year by 2032. The higher price and monsoon closures bring paying guests to about 140 and 1,490, about 29 each weekend. Day trips grow from about 190 paying guests in 2028, mostly monsoon days, to about 1,170 a year. Short retreats reach 450 guests a year. These are targets. Nothing has been sold yet.</li>
+      <li><b>Guest numbers.</b> The plan starts from 160 weekend guests in 2028, including four monsoon pilot weekends, and 1,700 a year by 2032. The higher price and monsoon closures bring paying guests to about 140 and 1,490, about 29 each weekend. Day trips grow from about 190 paying guests in 2028, mostly monsoon days, to about 1,170 a year. Short retreats reach 450 guests a year. Schools are no longer in the plan. These are targets. Nothing has been sold yet.</li>
       <li><b>Prices.</b> ₹7,500 a guest for a day, ₹36,000 for a weekend from launch (₹30,000 on the 2028 monsoon pilots, ₹41,000 once the basecamp opens) and about ₹2.46 lakh ($2,800) for the seven-day journey. Paid test weekends in the 2028 monsoon are the first check of demand; the launch price is tested from October 2028.</li>
-      <li><b>Optional extras.</b> Treatments, First Rope, culture classes, gear and comforts are about 8% of 2032 sales. The plan does not depend on them.</li>
+      <li><b>Optional extras.</b> Treatments, First Rope, culture classes, gear and comforts are about 9% of 2032 sales. Practice is never among them. The plan does not depend on them.</li>
       <li><b>The app.</b> The plan assumes the founder builds it with AI coding tools for ₹12 lakh, plus one engineer from 2029. If contractors have to build it instead, the money needed rises by about ₹1 crore. Holding social features back to 2030 is the remaining lever.</li>
       <li><b>The size of the market.</b> The plan needs about 1.2% of an estimated ₹2,800 crore local market. That estimate is built from working assumptions, not from a published source.</li>
-      <li><b>Costs.</b> The lodge rate, the basecamp and camp costs, lease rents, insurance premiums and the new fixed costs are estimates until there are quotes.</li>
-      <li><b>Legal points.</b> The founder holds Overseas Citizen of India status. That bars buying farmland, so the company leases. A lawyer still has to confirm that the company itself can register a tented camp on leased farmland. Money invested this way largely has to stay in India.</li>
+      <li><b>Costs.</b> The lodge rate, the basecamp and camp costs, lease rents, insurance premiums, the new fixed costs and the head teacher’s and kitchen lead’s pay are estimates until there are quotes and offers.</li>
+      <li><b>People.</b> The head teacher and the kitchen lead are fixed costs. They make every downside a little deeper than in v3.4, which is why the gates and thresholds matter more.</li>
+      <li><b>Legal points.</b> The company leases its land rather than buying it. A lawyer still has to confirm that it can build and run garden cottages, and register a tented camp, on leased farmland. No architect is paid before that answer, and it is part of Gate B2.</li>
       <li><b>The sources.</b> The research came from web sources in December 2026. Some figures are from summaries, not full documents.</li>
     </ul>
     <p>The model also leaves out a few things on purpose. It ignores the deposits guests pay in advance, which would ease the early cash need. It assumes no outside investors and no loans.</p>
@@ -429,7 +474,7 @@ footer{font-size:15px;color:var(--muted);border-top:1px solid var(--rule);paddin
 <section aria-labelledby="h-gloss">
   <div class="sec-head col"><span class="label">Glossary</span><h2 id="h-gloss">Six terms the spreadsheet uses</h2></div>
   <dl class="col">
-    <dt>Gross margin</dt><dd>The share of the trip price left after paying for that trip's lodging, food, transport and activities. Anapana's rises from 36% in 2028 to 49% in 2032 as the basecamp and the mobile camp take over from partner lodges.</dd>
+    <dt>Gross margin</dt><dd>The share of the trip price left after paying for that trip's lodging, food, transport and activities. The business's rises from 36% in 2028 to 50% in 2032 as the basecamp and the mobile camp take over from partner lodges.</dd>
     <dt>EBITDA</dt><dd>Operating profit: sales minus trip costs and the cost of running the company, before tax and before big purchases. It shows whether the day-to-day business makes money.</dd>
     <dt>Capex</dt><dd>Money spent on things that last for years, such as kayaks, a vehicle or the basecamp. It leaves the bank at once, even though the thing is used for a long time.</dd>
     <dt>Free cash flow</dt><dd>The cash actually made or used in a year, after tax and capex. A business can show a profit and still use cash in a year when it builds something.</dd>
@@ -447,109 +492,288 @@ footer{font-size:15px;color:var(--muted);border-top:1px solid var(--rule);paddin
 </main>
 
 <script id="model">
-/* The model (v3.4 base, decision log 18.3). Same formulas as the v3.4 model script and the Inputs, Workings and Financials tabs of the spreadsheet.
-   Amounts in ₹ lakh. Pre-launch year 2027, trading years 2028-2032. Options: vm (bookings), pm (prices), basecamp, camp, half (Journeys and Teams at half). */
+/* The model: planning/model-v35.js (v3.5 base, decision log 19.5), copied without change except that each year also
+   reports its running-cost lines for the page. Same formulas as the Inputs, Workings and Financials tabs of the spreadsheet.
+   Amounts in ₹ lakh. Pre-launch year 2027, trading years 2028-2032. pageModel() below turns the calculator's settings into options. */
+var LAKH = 1e5;
+
+/* ---------- Inputs. Each is a named option; pass any of them to runModel() to build a scenario. ---------- */
+var DEFAULTS = {
+  // v3.2 switches (unchanged meaning)
+  ai: 0, vm: 1, pm: 1, pre: 17, basecamp: true,
+  bcDelay: 0,              // years the basecamp opens after Oct 2030 (1 = Oct 2031). Shifts its capex, running cost and every uplift.
+
+  // (a) Weekend direct cost, built bottom-up, per guest (₹, 2028 prices). See model-v34.js for the full notes.
+  lodge: 6000, wkNights: 2, wkOther: 6900, wkPrice: 30000, wkElast: 0.5, wkPartnerShare: 0.6, wkPilotPrice: 30000,
+
+  // (b) Mobile tented camp (6 tents, 12 guests, October-May). See model-v34.js.
+  camp: false, campStart: 1, campFirstFrac: 0.35, campCapex: 70, campFixed: 39, campSetup: 4, campVar: 2250,
+  campWeakShare: 0.25, campJourneyNights: 2, campJourneyStay: 5000, campSrShare: 0.6, campSrSaving: 12000, campCapacity: 2400,
+  weakDiscount: 0,
+
+  // (c) Monsoon realism. See model-v34.js.
+  closure: 0, refundShare: 0.5, monsoonDemand: 1, sunkShare: 0.25, moveCost: 0.05,
+  pilotWk: 40, pilotDay: 180, monsoonShareWk: 0.20, monsoonShareDay: 0.35, gateAGuests: 40,
+
+  // (d) Pricing options. See model-v34.js.
+  retPrice: 75000, retElast: 0.5, intlShare: 0, intlUsd: 4200, fx: 88, intlExtraCost: 95000, intlExtraComm: 0.10, corpVol: 1,
+
+  // (e) New fixed costs. See model-v34.js.
+  newCosts: null, wfrSeat: 7500,
+
+  // (f) Climbing scaled to First Rope. See model-v34.js.
+  ciFte: 1, climbAssetCut: [0,0,0,0,0], climbSafety: 1, climbShare: 0.25, climbKeep: 1, climbKeepGm: null, climbWall: true,
+
+  // (g) Downside input
+  sigVol: 1,
+
+  /* (h) v3.5 inputs (positioning v4 section 5.5 and the catalogue scoring). Defaults = v3.4 behaviour. */
+  bcCapex: 420,            // BASECAMP BUILD, ₹ lakh (garden cottages, CAMP-05 proposed). v3.4 hard-codes 80 (2029: lease, design, planting,
+                           //   services) + 340 (2030: build) in cap8. This scales both by bcCapex / 420. Positioning v4: low 350, mid 420,
+                           //   high 550 (GUESS until two written contractor quotes before Gate B). The 45 (2031) and 70 (2032) in cap8 are
+                           //   not scaled: 45 sits in the asset-light case too; 70 is the basecamp's 2032 addition (v3 cap8), kept as is.
+  bcLife: 8,               // years over which the 8-year assets (cap8) are depreciated. 12 or 15 for buildings is a case. Tax timing only.
+  pwFte: [0,.5,1,1,1],     // PRACTICE LEAD (head teacher), FTE by year. v3.4: 0 / 0.5 / 1 / 1 / 1 (v2's "practice and wellbeing lead").
+  pwCost: 12,              //   ₹ lakh a year at 2028 wages. Positioning v4: a head teacher of real standing, ₹18-24 lakh (GUESS).
+                           //   V35: 20, from launch (0.25 FTE in 2028 = October to December, so TEAM-03's "only operations head and
+                           //   guides before launch" still holds; the 2028 pilots use freelance teachers inside wkOther).
+  kitchenLead: [0,0,0,0,0],// KITCHEN LEAD for the house table (PROD-26 proposed), FTE by year. V35: 0 / 0.5 / 1 / 1 / 1 (hired mid-2029 to set
+  kitchenCost: 12,         //   the lodge menus and open the camp kitchen in October 2029). ₹12 lakh at 2028 wages (GUESS, positioning v4 1.9).
+  practiceShare: 0,        // share of Weekend, Day and Short-retreat add-on spend that was priced practice (private sit ₹3,000, breath clinic
+                           //   ₹1,500), removed by PROD-25 (proposed). V35 0.03 (GUESS, positioning v4 5.5 #9; extended to Short retreats).
+  retBodyTrim: 0,          // share of Retreat add-on spend lost when Potli and the Seasonal reset are cut from the basecamp Body menu.
+                           //   V35 0.05 (GUESS: most of that spend moves to abhyanga with steam or shirodhara, which stay).
+  schVol: 1,               // Schools volume multiplier. V35 0: Schools cut (catalogue scoring: lowest score of the core lines).
+  guideLink: 0,            // GUIDES TIED TO VOLUME (positioning v4 5.5 #10). v3.4 holds guide FTE fixed by year (1.4 / 4 / 6 / 8 / 9), sized
+                           //   for the v3.4 base plan. With guideLink = L, guide FTE = plan FTE x ((1 - L) + L x field guest-days / field
+                           //   guest-days of the v3.4 base in that year). Field guest-days = Weekend x 3 + Day + Journey x 7 + Teams guest-days
+                           //   + Short retreat x 3 + Schools student-days (Retreats excluded: basecamp staff sit in bcOps). V35 0.6: a fixed
+                           //   core of 40% (head guides, training, cover for the season) and 60% that follows departures. Works both ways:
+                           //   more guests need more guides (step-down and recovery cases are no longer flattered); fewer guests release some.
+  guideLinkDown: null,     // variable share used for guest-days BELOW the catalogue plan. null = guideLink. V35 0.3: in a shortfall the load
+                           //   per departure falls before the number of departures does (a departure of 8 needs the same guides as one of 12),
+                           //   so only half the variable share is released. This keeps downside cases from being flattered by the link.
+                           //   The catalogue plan = the v3.4 base guest-days less any line the catalogue cuts on purpose (Schools via
+                           //   schVol): guides for a cut line are never hired, so that part uses guideLink in full. Formula, per year:
+                           //   guide FTE = plan FTE x [ (1 - L) + L x plan/ref + Lv x (actual - plan)/ref ], Lv = L above plan, Ldown below.
+  retGst: 0.05             // GST rate the guest pays on a basecamp Retreat. 0.05 = tour package (plan assumption). 0.18 = taxed as
+                           //   accommodation (counsel L31, proposed): Retreat volume falls by ((1 + retGst) / 1.05) ^ -retElast. A flag case.
+};
+
+var CAMP_CAPEX = {
+  guestTents:[18,22,27], ensuites:[5,6,7.5], commonTents:[6,8,10], kitchen:[3,4,5], staffTents:[1.5,2,2.5], power:[4,5,7],
+  water:[1,1.5,2], vehicle:[0,10,14], safetyComms:[1.5,2,2.5], contingency:[4,9.5,15.5]
+};
+var CAMP_OPEX = { crew:[16,22,30], moves:[4,6,9], maintenance:[5,8,9], permits:[1,2,3], insurance:[1,1,1] };
+var NEW_COSTS = {
+  insurance:   { low:[3,4,5,6,7], mid:[5,6,8,10,11], high:[9,11,14,17,19] },
+  partMulti:   { low:210, mid:350, high:525 }, partDay: { low:90, mid:150, high:225 }, partTeam: { low:60, mid:100, high:150 },
+  training:    { low:[1.5,1.5,2,2,2.5], mid:[2.7,2.5,3,3.5,4], high:[4,4,5,5,6] },
+  siteFee:     { low:100, mid:200, high:400 },
+  registration:{ low:[1.5,2,1,1,1], mid:[3,3.5,1.5,1.5,1.5], high:[5,6,2.5,2.5,2.5] }
+};
+var WFR_SEATS = { low:[3,1,2,2,2], mid:[4,2,3,3,3], high:[6,3,4,4,4] };
+var BC_CAPEX = { low:350, mid:420, high:550 };
+
+function ext(a, b){ var o = {}, k; for (k in a) o[k] = a[k]; for (k in b) o[k] = b[k]; return o; }
+
+/* v3.3 and v3.4 base cases, as in model-v34.js */
+var V33 = { ai:1, lodge:8000, wkPrice:36000, camp:true, weakDiscount:4000, closure:0.20, refundShare:0.5, monsoonDemand:0.9, newCosts:'mid' };
+var V34 = ext(V33, { ciFte:0.25, climbAssetCut:[6,3,3,3,3], climbSafety:0.5, climbShare:0.25, climbKeep:0.40, climbKeepGm:0.35, wfrSeat:26100 });
+var NO_CLIMB = { ciFte:0, climbAssetCut:[6,3,3,3,3], climbSafety:0, climbKeep:0 };
+
+/* v3.5 candidate base: V34 + positioning v4 inputs + the optimised catalogue (each step is a row of the bridge below) */
+var V35_STEPS = [
+  ['Guides tied to volume (60% variable up, 30% down)',            { guideLink: 0.6, guideLinkDown: 0.3 }],
+  ['Head teacher of standing (₹20 lakh, from launch)',             { pwFte: [0.25,1,1,1,1], pwCost: 20 }],
+  ['Kitchen lead for the house table (from mid-2029)',             { kitchenLead: [0,0.5,1,1,1], kitchenCost: 12 }],
+  ['Priced practice removed (private sit, breath clinic)',         { practiceShare: 0.03 }],
+  ['Schools cut',                                                  { schVol: 0 }],
+  ['Basecamp Body menu trimmed (Potli, Seasonal reset)',           { retBodyTrim: 0.05 }]
+];
+var V35 = (function(){ var o = ext(V34, {}); V35_STEPS.forEach(function(s){ o = ext(o, s[1]); }); o.bcCapex = 420; o.bcLife = 8; return o; })();
+
+/* Field guest-days of the v3.4 base, by year: the volume the fixed guide line was sized for (guideLink reference). */
+var _refGD = null;
+function refGuideDays(){ if (!_refGD) _refGD = runModel(V34).years.map(function(y){ return { gd:y.guideDays, sch:y.units.sch }; }); return _refGD; }
+
 function runModel(opt){
-  opt = opt || {};
-  var vm = opt.vm == null ? 1 : opt.vm, pm = opt.pm == null ? 1 : opt.pm, basecamp = opt.basecamp !== false, camp = opt.camp !== false;
-  var sigVol = opt.half ? 0.5 : 1, corpVol = opt.half ? 0.5 : 1;
-  var L = 1e5, N = 5;
-  /* v3.2 plan, basecamp case */
+  var o = {}, k; for (k in DEFAULTS) o[k] = DEFAULTS[k]; opt = opt || {}; for (k in opt) o[k] = opt[k];
+  var vm = o.vm, pm = o.pm, N = 5, START = 2028, PRE = o.pre;
+
   var vol = { wk:[160,500,1000,1400,1700], sig:[16,70,140,200,250], corp:[240,1200,2400,3200,3800], ret:[0,0,40,250,380], sch:[0,0,800,1500,2000], day:[220,350,650,950,1250], sr:[0,60,200,350,450] };
   var price = { wk:[30000,30000,30000,35000,35000], sig:[246000,246000,246000,246000,246000], corp:[15000,15000,15000,15000,15000], ret:[75000,75000,75000,75000,75000], sch:[6000,6000,6000,6000,6000], day:[7500,7500,7500,7500,7500], sr:[45000,45000,50000,50000,50000] };
   var gm = { wk:[.37,.37,.38,.47,.49], sig:[.37,.37,.39,.39,.39], corp:[.36,.36,.37,.44,.46], ret:[0,0,.50,.55,.55], sch:[0,0,.30,.30,.30], day:[.40,.40,.42,.52,.55], sr:[.40,.40,.50,.52,.52] };
-  /* optional extras (treatments, First Rope, culture classes, gear, comforts): spend per guest (Teams: per guest-day) in 2028 rupees */
   var addon = { wk:[3000,3500,4000,5000,5000], sig:[5000,15000,15000,18000,18000], ret:[0,0,8000,10000,10000], day:[1300,1300,1500,1800,1800], sr:[0,4000,5000,6000,6000], corp:[0,800,800,1000,1000] };
   var gmAdd = [.50,.50,.50,.60,.60], bcOps = [0,0,40,85,92], cap8 = [0,80,340,45,70];
-  if (!basecamp){
-    vol.ret = [0,0,0,0,0]; gm.wk = [.37,.37,.37,.37,.37]; gm.corp = [.36,.36,.36,.36,.36]; gm.day = [.40,.40,.40,.40,.40]; gm.ret = [0,0,0,0,0];
-    addon.wk = [3000,3500,4000,4000,4000]; addon.day = [1300,1300,1500,1500,1500]; addon.ret = [0,0,0,0,0]; gmAdd = [.50,.50,.50,.50,.50];
-    gm.sr = [.40,.40,.40,.40,.40]; price.sr = [45000,45000,45000,45000,45000]; vol.sr = [0,60,150,250,300];
-    bcOps = [0,0,0,0,0]; cap8 = [0,0,0,45,0]; price.wk = [30000,30000,30000,30000,30000];
-  }
-  var bcW = basecamp ? [0,0,.25,1,1] : [0,0,0,0,0];     /* share of the year the basecamp is open (October 2030) */
-  /* v3.4 inputs */
-  var LODGE = 8000, WK_PRICE = 36000, WK_ELAST = 0.5, WK_PILOT = 30000, WK_PARTNER = 0.6, WK_OTHER = 6900, NIGHTS = 2;
-  var CAMP = { start:1, first:.35, capex:70, fixed:39, setup:4, cost:2250, weak:.25, jNights:2, jStay:5000, srShare:.6, srSaving:12000, capacity:2400 }, WEAK_DISC = 4000;
-  var CLOSURE = .20, REFUND = .5, MON_DEMAND = .9, SUNK = .25, MOVE = .05, PILOT_WK = 40, PILOT_DAY = 180, MON_WK = .20, MON_DAY = .35;
-  var CLIMB_SHARE = .25, CLIMB_KEEP = .40, CLIMB_GM = .35;
-  var INS = [5,6,8,10,11], TRAIN = [2.7,2.5,3,3.5,4], WFR_SEATS = [4,2,3,3,3], WFR = 26100, REG = [3,3.5,1.5,1.5,1.5], P_MULTI = 350, P_DAY = 150, P_TEAM = 100, SITE = 200;
-  var fte = { ops:[.67,1,1,1,1], g:[1.4,4,6,8,9], s:[.67,2,3,4,4], m:[.67,1,1,1,1], f:[0,1,1,1,1], c:[0,0,1,1,1], ci:[0,.25,.25,.25,.25], pw:[0,.5,1,1,1], tech:[0,.5,1,1,1.5], cl:[0,.5,1,1,1] };
-  var cost = { ops:30, g:7, s:8, m:12, f:10, c:12, ci:12, pw:12, tech:24, cl:10 };
-  var cap4 = [72,24,24,24,24];                            /* app, video library, gear and brand; climbing hardware now with the partner school */
-  if (camp) cap4[CAMP.start] += CAMP.capex;
-  var mktFixed = [20,15,15,15,15], admin = [28,30,38,44,48], safety = [1.5,2.5,3,3.5,4], travel = 8, draw = [0,0,0,40,80], cloud = [7,9,11,13,15], SEVA = 0.01;
-  var TAX = 0.2517, BUFFER = 75, START = 2028, PRE = 17; /* pre-launch 2027: company, lawyer, accountant 7; trademark, domains 1; two scouting stays 6; safety courses 2; app and web tools 1 */
-  var keys = ['wk','sig','corp','ret','sch','day','sr'], addKeys = ['wk','sig','ret','day','sr','corp'];
-  var wkVolF = Math.pow(WK_PRICE / 30000, -WK_ELAST);
-  var years = [], cum = -PRE, cumEbit = -PRE, taxPaid = 0, minCum = -PRE, lowYear = START - 1;
-  var pre = { year:START-1, pre:true, lines:{ day:0, sr:0, add:0 }, rev:0, gmPct:0, opex:PRE, ebitda:-PRE, margin:0, tax:0, capex:0, fcf:-PRE, draw:0, net:-PRE, cum:-PRE };
+  // (h) basecamp build scaled by bcCapex (v3.4: 420 = 80 + 340)
+  if (o.bcCapex !== 420){ var fB = o.bcCapex / 420; cap8[1] = 80 * fB; cap8[2] = 340 * fB; }
+  var light = { 'vol.ret':[0,0,0,0,0], 'gm.wk':[.37,.37,.37,.37,.37], 'gm.corp':[.36,.36,.36,.36,.36], 'gm.day':[.40,.40,.40,.40,.40],
+    'addon.wk':[3000,3500,4000,4000,4000], 'addon.day':[1300,1300,1500,1500,1500], 'gm.sr':[.40,.40,.40,.40,.40], 'price.sr':[45000,45000,45000,45000,45000],
+    'vol.sr':[0,60,150,250,300], 'gmAdd':[.50,.50,.50,.50,.50], 'bcOps':[0,0,0,0,0], 'cap8':[0,0,0,45,0], 'price.wk':[30000,30000,30000,30000,30000],
+    'gm.ret':[0,0,0,0,0], 'addon.ret':[0,0,0,0,0] };
+  var bcW0 = [0,0,.25,1,1];
+  var d = o.basecamp === false ? 99 : o.bcDelay;
+  function adj(base, lt){ var r = []; for (var i = 0; i < N; i++){ var j = i - d; r.push(lt[i] + (j >= 0 ? base[j] - lt[j] : 0)); } return r; }
+  var B = { vol:vol, gm:gm, addon:addon, price:price };
+  Object.keys(light).forEach(function(key){
+    var p = key.split('.');
+    if (p.length === 1){ var a = adj(key === 'gmAdd' ? gmAdd : key === 'bcOps' ? bcOps : cap8, light[key]); if (key === 'gmAdd') gmAdd = a; else if (key === 'bcOps') bcOps = a; else cap8 = a; }
+    else B[p[0]][p[1]] = adj(B[p[0]][p[1]], light[key]);
+  });
+  var bcW = []; for (var i0 = 0; i0 < N; i0++) bcW.push(i0 - d >= 0 ? bcW0[i0 - d] : 0);
+
+  var fte = { ops:[.67,1,1,1,1], g:[1.4,4,6,8,9], s:[.67,2,3,4,4], m:[.67,1,1,1,1], f:[0,1,1,1,1], c:[0,0,1,1,1], ci:[0,o.ciFte,o.ciFte,o.ciFte,o.ciFte], pw:o.pwFte.slice(), tech: o.ai ? [0,.5,1,1,1.5] : [0,1,1,1.5,2], cl:[0,.5,1,1,1], k:o.kitchenLead.slice() };
+  var cost = { ops:30, g:7, s:8, m:12, f:10, c:12, ci:12, pw:o.pwCost, tech:24, cl:10, k:o.kitchenCost };
+  var cap4 = o.ai ? [78,27,27,27,27] : [128,44,34,34,34]; cap4 = cap4.slice();
+  var mktFixed = o.ai ? [20,15,15,15,15] : [30,20,20,20,20], admin = [28,30,38,44,48], safety = [3,5,6,7,8], travel = 8, draw = [0,0,0,40,80], cloud = o.ai ? [7,9,11,13,15] : [4,6,8,10,12], SEVA = 0.01;
+  var TAX = 0.2517, BUFFER = 75;
+  var keys = ['wk','sig','corp','ret','sch','day','sr'];
+  if (o.camp) cap4[o.campStart] += o.campCapex;
+  safety = safety.map(function(x){ return x * o.climbSafety; });
+  for (var q = 0; q < N; q++) cap4[q] -= o.climbAssetCut[q];
+  if (o.climbWall === false && 2 + d < N) cap8[2 + d] -= 12;
+
+  var wkVolF = Math.pow(o.wkPrice / 30000, -o.wkElast), retVolF = Math.pow(o.retPrice / 75000, -o.retElast);
+  if (o.retGst !== 0.05) retVolF *= Math.pow((1 + o.retGst) / 1.05, -o.retElast);   // (h) GST flag on basecamp Retreats
+  var refGD = o.guideLink > 0 ? refGuideDays() : null;
+  var years = [], cum = -PRE, cumEbit = -PRE, taxPaid = 0, minCum = -PRE, lowYear = START - 1, gateA = null;
   for (var i = 0; i < N; i++){
     var pi = pm * Math.pow(1.06, i), wi = Math.pow(1.07, i);
-    var r = {}, rev = 0, gp = 0, units = {}, P = {}, G = {}, unitPrice = {};
+    var units = {}, r = {}, rev = 0, gp = 0, P = {}, G = {};
     keys.forEach(function(k){ units[k] = vol[k][i] * vm; P[k] = price[k][i]; G[k] = gm[k][i]; });
-    units.wk *= wkVolF; units.corp *= corpVol; units.sig *= sigVol;
-    /* Weekend: lodge at ₹8,000 a guest-night on the partner-lodge share, price ₹36,000 (₹41,000 at the basecamp) */
-    var sPartner = 1 - (1 - WK_PARTNER) * bcW[i];
-    var wkCost = (1 - gm.wk[i]) * price.wk[i] + sPartner * NIGHTS * (LODGE - 6000) + (WK_OTHER - 6900);
-    P.wk = price.wk[i] + (WK_PRICE - 30000); G.wk = 1 - wkCost / P.wk;
-    /* monsoon: demand at 90% of plan, 20% of departures hit by closures, half of those refunded */
-    var mShare = { wk: i === 0 ? PILOT_WK / vol.wk[0] : MON_WK, day: i === 0 ? PILOT_DAY / vol.day[0] : MON_DAY };
-    var wkNonMon = units.wk * (1 - mShare.wk), monExtra = 0, wkPaying = 0;
+    units.wk *= wkVolF; units.corp *= o.corpVol; units.ret *= retVolF; units.sig *= o.sigVol; units.sch *= o.schVol;
+
+    var sPartner = 1 - (1 - o.wkPartnerShare) * bcW[i];
+    var wkCost = (1 - gm.wk[i]) * price.wk[i] + sPartner * o.wkNights * (o.lodge - 6000) + (o.wkOther - 6900);
+    P.wk = price.wk[i] + (o.wkPrice - 30000); G.wk = 1 - wkCost / P.wk;
+    if (o.retPrice !== 75000){ var retCost = (1 - gm.ret[i]) * 75000; P.ret = o.retPrice; G.ret = gm.ret[i] > 0 ? 1 - retCost / o.retPrice : 0; }
+
+    var mShare = { wk: i === 0 ? o.pilotWk / vol.wk[0] : o.monsoonShareWk, day: i === 0 ? o.pilotDay / vol.day[0] : o.monsoonShareDay };
+    var wkNonMon = units.wk * (1 - mShare.wk), monExtra = 0, mon = {};
     ['wk','day'].forEach(function(k){
-      var planned = units[k] * mShare[k], went = planned * MON_DEMAND, refunded = went * CLOSURE * REFUND, moved = went * CLOSURE * (1 - REFUND);
+      var planned = units[k] * mShare[k], went = planned * o.monsoonDemand, refunded = went * o.closure * o.refundShare, moved = went * o.closure * (1 - o.refundShare);
       units[k] -= (planned - went) + refunded;
-      monExtra += (refunded * P[k] * (1 - G[k]) * SUNK + moved * P[k] * MOVE) * pi / L;
-      if (k === 'wk') wkPaying = went - refunded;
+      monExtra += (refunded * P[k] * (1 - G[k]) * o.sunkShare + moved * P[k] * o.moveCost) * pi / LAKH;
+      mon[k] = { planned:planned, paying:went - refunded, refunded:refunded, moved:moved };
     });
-    keys.forEach(function(k){ r[k] = units[k] * P[k] * pi / L; rev += r[k]; gp += r[k] * G[k]; });
-    if (i === 0){ var pilotGap = wkPaying * (WK_PRICE - WK_PILOT) * pi / L; r.wk -= pilotGap; rev -= pilotGap; gp -= pilotGap; }   /* 2028 monsoon pilots stay at ₹30,000 */
-    /* mobile tented camp from October 2029; weak-route Weekends it does not serve sell ₹4,000 lower */
-    var cover = camp && i >= CAMP.start ? (i === CAMP.start ? CAMP.first : 1) : 0;
-    var weakAll = wkNonMon * CAMP.weak, disc = weakAll * (1 - cover) * WEAK_DISC * pi / L;
-    rev -= disc; gp -= disc; r.wk -= disc;
-    var campOpex = 0;
-    if (cover > 0){
-      var weakG = weakAll * cover, jGN = units.sig * CAMP.jNights * cover, srG = bcW[i] < 1 ? units.sr * CAMP.srShare * cover : 0;
-      var gn = weakG * 2 + jGN + srG * 2, sc = Math.min(1, CAMP.capacity * cover / Math.max(gn, 1e-9));
-      gp += (weakG * 2 * (LODGE - CAMP.cost) + jGN * (CAMP.jStay - CAMP.cost) + srG * CAMP.srSaving) * sc * pi / L;
-      campOpex = CAMP.fixed * wi * cover + (i === CAMP.start ? CAMP.setup : 0);
+    if (i === 0) gateA = { planned: mon.wk.planned + mon.day.planned, paying: mon.wk.paying + mon.day.paying };
+
+    keys.forEach(function(k){ r[k] = units[k] * P[k] * pi / LAKH; rev += r[k]; gp += r[k] * G[k]; });
+    if (i === 0 && o.wkPrice > o.wkPilotPrice){ var pilotGap = mon.wk.paying * (o.wkPrice - o.wkPilotPrice) * pi / LAKH; r.wk -= pilotGap; rev -= pilotGap; gp -= pilotGap; }
+
+    var intlRev = 0;
+    if (o.intlShare > 0 && i >= 1){
+      var s = o.intlShare, Pint = o.intlUsd * o.fx, Pind = P.sig, cInd = Pind * (1 - G.sig);
+      rev -= r.sig; gp -= r.sig * G.sig;
+      intlRev = units.sig * s * Pint * pi / LAKH;
+      r.sig = units.sig * ((1 - s) * Pind + s * Pint) * pi / LAKH;
+      rev += r.sig; gp += units.sig * ((1 - s) * Pind * G.sig + s * (Pint - cInd - o.intlExtraCost)) * pi / LAKH;
     }
-    var add = 0, addGuests = 0;
-    addKeys.forEach(function(k){ add += units[k] * addon[k][i] * pi / L; addGuests += units[k]; });
-    /* climbing: a quarter of Weekend and Day extras was climbing; First Rope keeps 40% of it, at a 35% margin */
-    var climbSpend = (units.wk * addon.wk[i] + units.day * addon.day[i]) * pi / L * CLIMB_SHARE, climbKept = climbSpend * CLIMB_KEEP;
-    add -= climbSpend * (1 - CLIMB_KEEP);
-    r.add = add; rev += add; gp += add * gmAdd[i] + climbKept * (CLIMB_GM - gmAdd[i]);
-    keys.forEach(function(k){ unitPrice[k] = units[k] ? r[k] * L / units[k] : P[k] * pi; });
-    var team = 0; Object.keys(fte).forEach(function(k){ team += fte[k][i] * cost[k]; }); team *= wi;
-    var mkt = mktFixed[i] + 0.08 * rev, comm = 0.12 * r.sig, fees = 0.03 * rev, seva = SEVA * rev;
-    /* new fixed costs (mid): insurance, participant cover, guide training with WFR at ₹26,100 a seat, forest and site fees, registration */
-    var participant = ((units.wk + units.sig + units.ret + units.sr) * P_MULTI + units.day * P_DAY + (units.corp + units.sch) * P_TEAM) * pi / L;
-    var training = TRAIN[i] + WFR_SEATS[i] * (WFR - 7500) / L, siteFees = (units.wk + units.day + units.sig * 3 + units.corp * 0.3) * SITE * pi / L;
-    var newCosts = INS[i] + participant + training + siteFees + REG[i];
-    var opex = team + mkt + comm + fees + admin[i] + safety[i] + travel + bcOps[i] + cloud[i] + seva + monExtra + campOpex + newCosts;
+
+    var cover = o.camp && i >= o.campStart ? (i === o.campStart ? o.campFirstFrac : 1) : 0;
+    var weakAll = wkNonMon * o.campWeakShare, disc = weakAll * (1 - cover) * o.weakDiscount * pi / LAKH;
+    rev -= disc; gp -= disc; r.wk -= disc;
+    var campRow = { gn:0, occ:0, gp:0, opex:0, ebitda:0, capex:0 };
+    if (cover > 0){
+      var weakG = weakAll * cover, jGN = units.sig * o.campJourneyNights * cover, srG = bcW[i] < 1 ? units.sr * o.campSrShare * cover : 0;
+      var gn = weakG * 2 + jGN + srG * 2, sc = Math.min(1, o.campCapacity * cover / Math.max(gn, 1e-9));
+      var saving = (weakG * 2 * (o.lodge - o.campVar) + jGN * (o.campJourneyStay - o.campVar) + srG * o.campSrSaving) * sc * pi / LAKH;
+      gp += saving;
+      campRow.gn = gn * sc; campRow.occ = gn * sc / o.campCapacity;
+      campRow.gp = saving + weakG * o.weakDiscount * pi / LAKH;
+      campRow.opex = o.campFixed * wi * cover + (i === o.campStart ? o.campSetup : 0);
+      campRow.ebitda = campRow.gp - campRow.opex; campRow.capex = i === o.campStart ? o.campCapex : 0;
+    }
+
+    var add = 0; ['wk','sig','ret','day','sr','corp'].forEach(function(k){ add += units[k] * addon[k][i] * pi / LAKH; });
+    var climbSpend = (units.wk * addon.wk[i] + units.day * addon.day[i]) * pi / LAKH * o.climbShare;
+    var climbLost = climbSpend * (1 - o.climbKeep), climbKept = climbSpend * o.climbKeep;
+    add -= climbLost;
+    // (h) priced practice out of the Mind menu; two basecamp treatments cut
+    var pracLost = o.practiceShare ? (units.wk * addon.wk[i] + units.day * addon.day[i] + units.sr * addon.sr[i]) * pi / LAKH * o.practiceShare : 0;
+    var bodyLost = o.retBodyTrim ? units.ret * addon.ret[i] * pi / LAKH * o.retBodyTrim : 0;
+    add -= pracLost + bodyLost;
+    r.add = add; rev += add; gp += add * gmAdd[i];
+    if (o.climbKeepGm != null) gp += climbKept * (o.climbKeepGm - gmAdd[i]);
+
+    // (h) guides tied to field guest-days
+    var gd = units.wk * 3 + units.day + units.sig * 7 + units.corp + units.sr * 3 + units.sch, gF = 1;
+    if (refGD){ var ref = refGD[i].gd, plan = ref - refGD[i].sch * (1 - o.schVol), Lu = o.guideLink, Ld = o.guideLinkDown != null ? o.guideLinkDown : Lu;
+      gF = (1 - Lu) + Lu * plan / ref + (gd >= plan ? Lu : Ld) * (gd - plan) / ref; }
+    var team = 0; Object.keys(fte).forEach(function(k){ team += fte[k][i] * (k === 'g' ? gF : 1) * cost[k]; }); team *= wi;
+    var mkt = mktFixed[i] + 0.08 * rev, comm = 0.12 * r.sig + o.intlExtraComm * intlRev, fees = 0.03 * rev, seva = SEVA * rev;
+
+    var nc = { insurance:0, participant:0, training:0, siteFees:0, registration:0, total:0 };
+    if (o.newCosts){
+      var lv = o.newCosts;
+      nc.insurance = NEW_COSTS.insurance[lv][i];
+      nc.participant = ((units.wk + units.sig + units.ret + units.sr) * NEW_COSTS.partMulti[lv] + units.day * NEW_COSTS.partDay[lv] + (units.corp + units.sch) * NEW_COSTS.partTeam[lv]) * pi / LAKH;
+      nc.training = NEW_COSTS.training[lv][i] + WFR_SEATS[lv][i] * (o.wfrSeat - 7500) / LAKH;
+      nc.siteFees = (units.wk + units.day + units.sig * 3 + units.corp * 0.3) * NEW_COSTS.siteFee[lv] * pi / LAKH;
+      nc.registration = NEW_COSTS.registration[lv][i];
+      nc.total = nc.insurance + nc.participant + nc.training + nc.siteFees + nc.registration;
+    }
+
+    var opex = team + mkt + comm + fees + admin[i] + safety[i] + travel + bcOps[i] + cloud[i] + seva + monExtra + campRow.opex + nc.total;
     var e = gp - opex;
-    var dep = 0, j; for (j = Math.max(0, i - 3); j <= i; j++) dep += cap4[j] / 4; for (j = 0; j <= i; j++) dep += cap8[j] / 8;
+    var dep = 0, j; for (j = Math.max(0, i - 3); j <= i; j++) dep += cap4[j] / 4; for (j = 0; j <= i; j++) dep += cap8[j] / o.bcLife;
     cumEbit += e - dep;
     var tax = Math.max(0, TAX * cumEbit) - taxPaid; taxPaid += tax;
     var capex = cap4[i] + cap8[i], fcf = e - tax - capex, net = fcf - draw[i];
     cum += net; if (cum < minCum){ minCum = cum; lowYear = START + i; }
-    years.push({ year:START+i, units:units, unitPrice:unitPrice, lines:r, addGuests:addGuests, addPerGuest:addGuests ? add * L / addGuests : 0, rev:rev, gp:gp, gmPct:rev ? gp/rev : 0, team:team, mkt:mkt, comm:comm, fees:fees,
-      admin:admin[i], safety:safety[i], travel:travel, bcOps:bcOps[i], cloud:cloud[i], seva:seva, monExtra:monExtra, campOpex:campOpex, newCosts:newCosts, opex:opex, ebitda:e, margin:rev ? e/rev : 0, dep:dep, tax:tax, capex:capex, fcf:fcf, draw:draw[i], net:net, cum:cum });
+    years.push({ year:START+i, units:units, lines:r, rev:rev, gp:gp, gmPct:gp/rev, wkMargin:G.wk, team:team, mkt:mkt, comm:comm, fees:fees, seva:seva, admin:admin[i], safety:safety[i], travel:travel, bcOps:bcOps[i], cloud:cloud[i], campOpex:campRow.opex, ncTotal:nc.total,
+      monsoon:mon, monExtra:monExtra, camp:campRow, climb:{ lost:climbLost, kept:climbKept, safety:safety[i] }, cap4:cap4[i], cap8:cap8[i], newCosts:nc,
+      guideDays:gd, guideFte:fte.g[i] * gF, pwCostY:fte.pw[i] * cost.pw * wi, kitchenCostY:fte.k[i] * cost.k * wi, pracLost:pracLost, bodyLost:bodyLost,
+      opex:opex, ebitda:e, margin:e/rev, dep:dep, tax:tax, capex:capex, fcf:fcf, draw:draw[i], net:net, cum:cum });
   }
-  var last = years[N-1], payback;
-  if (last.cum >= 0){ var py = 2032; for (var q = N - 1; q >= 0 && years[q].cum >= 0; q--) py = years[q].year; payback = { kind:'done', label:String(py) }; }
-  else if (last.net <= 0) payback = { kind:'never', label:'Not on this path' };
-  else { var y = 2032 + Math.ceil(-last.cum / last.net); payback = y > 2040 ? { kind:'late', label:'After 2040' } : { kind:'year', label:String(y) }; }
-  return { years:years, pre:pre, invest:Math.max(0, BUFFER - minCum), low:minCum, lowYear:lowYear, buffer:BUFFER, payback:payback };
+  var last = years[N - 1], pb = null;
+  for (var y = 0; y < N; y++) if (years[y].cum >= 0){ pb = years[y].year; break; }
+  if (pb === null) pb = last.net > 0 ? 2032 + Math.ceil(-last.cum / last.net) : 'never';
+  if (typeof pb === 'number' && pb > 2040) pb = 'after 2040';
+  return { years:years, pre:{ year:START-1, opex:PRE, cum:-PRE }, invest:Math.max(0, BUFFER - minCum), low:minCum, lowYear:lowYear, payback:pb, gateA:gateA, opt:o };
 }
-if (typeof module !== 'undefined') module.exports = runModel;
+
+/* The page's view of a case. s: { vm, pm, basecamp, camp, half, teacher, kitchen, guides, schoolsCut, stay ('plan'|'simple'|'step30'|'step27'), b2fail } */
+var STAYS = { plan:{}, simple:{ lodge:6500 }, step30:{ wkPrice:30000, lodge:6500 }, step27:{ wkPrice:27000, lodge:5000 } };
+function caseOptions(s){
+  s = s || {};
+  var o = ext(V35, {});
+  if (s.vm != null) o.vm = s.vm; if (s.pm != null) o.pm = s.pm;
+  if (s.basecamp === false) o.basecamp = false; if (s.camp === false) o.camp = false;
+  if (s.half){ o.sigVol = 0.5; o.corpVol = 0.5; }
+  if (s.teacher === false){ o.pwFte = [0,.5,1,1,1]; o.pwCost = 12; }        /* v3.4 practice lead */
+  if (s.kitchen === false) o.kitchenLead = [0,0,0,0,0];
+  if (s.guides === false) o.guideLink = 0;                                   /* guides fixed by year, as in v3.4 */
+  if (s.schoolsCut === false) o.schVol = 1;
+  if (s.stay && STAYS[s.stay]) o = ext(o, STAYS[s.stay]);
+  if (s.b2fail && s.basecamp !== false) o.bcDelay = 1;
+  if (s.extra) o = ext(o, s.extra);
+  return o;
+}
+function pageModel(s){
+  var m = runModel(caseOptions(s)), L = LAKH;
+  var addKeys = ['wk','sig','ret','day','sr','corp'];
+  m.years.forEach(function(y){
+    y.unitPrice = {}; Object.keys(y.units).forEach(function(k){ y.unitPrice[k] = y.units[k] ? y.lines[k] * L / y.units[k] : 0; });
+    y.addGuests = 0; addKeys.forEach(function(k){ y.addGuests += y.units[k]; });
+    y.addPerGuest = y.addGuests ? y.lines.add * L / y.addGuests : 0;
+  });
+  m.pre = { year:m.pre.year, pre:true, lines:{ day:0, sr:0, add:0 }, rev:0, gmPct:0, opex:m.pre.opex, ebitda:-m.pre.opex, margin:0, tax:0, capex:0, fcf:-m.pre.opex, draw:0, net:-m.pre.opex, cum:m.pre.cum };
+  m.buffer = 75;
+  var pb = m.payback;
+  m.paybackRaw = pb;
+  m.payback = typeof pb === 'number' ? (pb <= 2032 ? { kind:'done', label:String(pb) } : { kind:'year', label:String(pb) })
+    : pb === 'never' ? { kind:'never', label:'Not on this path' } : { kind:'late', label:'After 2040' };
+  return m;
+}
+if (typeof module !== 'undefined'){ module.exports = runModel; module.exports.pageModel = pageModel; module.exports.caseOptions = caseOptions; module.exports.V35 = V35; }
 </script>
 <script>
 (function(){
   var R = Math.round, $ = function(id){ return document.getElementById(id); };
-  var state = { vm:100, pm:100, bc:true, camp:true, half:false, unit:'inr' };
+  var state = { vm:100, pm:100, bc:true, camp:true, half:false, b2:false, stay:'plan', teacher:true, kitchen:true, guides:true, schools:true, unit:'inr' };
+  function caseOf(st){ return { vm:st.vm/100, pm:st.pm/100, basecamp:st.bc, camp:st.camp, half:st.half, b2fail:st.b2, stay:st.stay, teacher:st.teacher, kitchen:st.kitchen, guides:st.guides, schoolsCut:st.schools }; }
   var USD = 100000 / 88 / 1000; // ₹ lakh to US$ thousand
   var MINUS = '−';
   function n0(x){ return Math.abs(R(x)).toLocaleString('en-US'); }
@@ -563,23 +787,23 @@ if (typeof module !== 'undefined') module.exports = runModel;
   function el(tag, attrs, text){ var e = document.createElementNS('http://www.w3.org/2000/svg', tag); for (var k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; }
   function row(cells, cls){ var tr = document.createElement('tr'); if (cls) tr.className = cls; cells.forEach(function(c, i){ var td = document.createElement(i === 0 ? 'th' : 'td'); if (i === 0) td.scope = 'row'; td.textContent = c; tr.appendChild(td); }); return tr; }
 
-  var BASE = runModel({});
+  var BASE = pageModel({});
 
   /* ---------- the five steps, worked for 2032 in the base case ---------- */
   (function steps(){
     var y = BASE.years[4];
-    var names = { wk:['Weekends','guests'], sig:['Journeys, seven days','guests'], corp:['Teams, company offsites','guest-days'], ret:['Retreats at the basecamp','guests'], sch:['Schools','student-days'], day:['Days, one-day trips','guests'], sr:['Short retreats, three days','guests'] };
+    var names = { wk:['Weekends','guests'], sig:['Journeys, seven days','guests'], corp:['Teams, company offsites','guest-days'], ret:['Retreats at the basecamp','guests'], day:['Days, one-day trips','guests'], sr:['Short retreats, three days','guests'] };
     var tb = $('t-rev').tBodies[0];
-    ['wk','sig','corp','ret','sch','day','sr'].forEach(function(k){
+    ['wk','sig','corp','ret','day','sr'].forEach(function(k){
       tb.appendChild(row([names[k][0], n0(y.units[k]) + ' ' + names[k][1], '₹' + (R(y.unitPrice[k]/100)*100).toLocaleString('en-US'), lakh(y.lines[k])]));
     });
     tb.appendChild(row(['À la carte extras, average spend per guest or Teams guest-day', n0(y.addGuests), '₹' + (R(y.addPerGuest/100)*100).toLocaleString('en-US'), lakh(y.lines.add)]));
     tb.appendChild(row(['Sales in 2032', '', '', lakh(y.rev)], 'strong'));
     $('s-gp').innerHTML = 'Sales <b>' + lakh(y.rev) + '</b><span class="op">minus trip costs</span><b>' + lakh(y.rev - y.gp) + '</b><span class="op">=</span>gross profit <b>' + lakh(y.gp) + '</b><span class="op">(' + pct(y.gmPct) + ' of sales)</span>';
     var ob = $('t-opex').tBodies[0];
-    [['Team: operations head, 9 guides, practice lead, product engineering (1.5 people), community lead, sales, marketing, finance, and a head guide’s allowance for climbing safety', y.team], ['Marketing: 8% of sales plus a fixed brand budget', y.mkt], ['Commission to travel advisers, 12% of Journeys sales', y.comm],
+    [['Team: operations head, about 8 lead guides (the number follows guest numbers), the head teacher, the kitchen lead, product engineering (1.5 people), community lead, sales, marketing, finance, and a head guide’s allowance for climbing safety', y.team], ['Marketing: 8% of sales plus a fixed brand budget', y.mkt], ['Commission to travel advisers, 12% of Journeys sales', y.comm],
      ['Card fees and refunds for cancellations, 3% of sales', y.fees], ['Office, tech, legal and accounts', y.admin], ['Basecamp lease, staff and upkeep', y.bcOps], ['Mobile camp: crew, moves, upkeep and permits', y.campOpex],
-     ['Insurance, guest cover, guide training (WFR at ₹26,100 a seat), forest and site fees, registration', y.newCosts], ['Monsoon refunds and moved departures', y.monExtra], ['Safety cover for First Rope (the partner school insures the rope work)', y.safety],
+     ['Insurance, guest cover, guide training (WFR at ₹26,100 a seat), forest and site fees, registration', y.ncTotal], ['Monsoon refunds and moved departures', y.monExtra], ['Safety cover for First Rope (the partner school insures the rope work)', y.safety],
      ['App hosting, app stores, software and AI tools', y.cloud], ['Seva fund: 1% of sales to community projects', y.seva], ['Founder travel', y.travel]]
       .forEach(function(r){ ob.appendChild(row([r[0], lakh(r[1])])); });
     ob.appendChild(row(['Running costs in 2032', lakh(y.opex)], 'strong'));
@@ -596,17 +820,30 @@ if (typeof module !== 'undefined') module.exports = runModel;
   var presets = [].slice.call(document.querySelectorAll('#presets button'));
   var notes = {
     'p-base':'The plan as written: the basecamp opens in October 2030.',
+    'p-down20':'Every product sells 20% fewer places than planned. The stage thresholds hold capital back at this level.',
     'p-down':'Every product sells 35% fewer places than planned, and the basecamp is still built.',
-    'p-light':'Gate B is missed. No basecamp and no Retreats. Trips keep using partner lodges and the mobile camp.',
+    'p-light':'The basecamp is never built. No Retreats. Trips keep using partner lodges and the mobile camp.',
     'p-lightdown':'Bookings are 35% lower and the basecamp is never built. This is what the stage gate protects.',
     'custom':'Your own settings.'
   };
   function syncPresets(){
     var hit = null;
-    presets.forEach(function(b){ var on = state.pm === 100 && state.camp && !state.half && +b.dataset.vm === state.vm && (b.dataset.bc === '1') === state.bc; b.setAttribute('aria-pressed', on ? 'true' : 'false'); if (on) hit = b.id; });
+    presets.forEach(function(b){ var on = levelsAtPlan() && +b.dataset.vm === state.vm && (b.dataset.bc === '1') === state.bc; b.setAttribute('aria-pressed', on ? 'true' : 'false'); if (on) hit = b.id; });
     $('case-note').textContent = notes[hit || 'custom'];
   }
-  presets.forEach(function(b){ b.addEventListener('click', function(){ state.vm = +b.dataset.vm; state.pm = 100; state.bc = b.dataset.bc === '1'; state.camp = true; state.half = false; $('vol').value = state.vm; $('price').value = 100; $('bc').checked = state.bc; $('camp').checked = true; $('half').checked = false; render(); }); });
+  function levelsAtPlan(){ return state.pm === 100 && state.camp && !state.half && !state.b2 && state.stay === 'plan' && state.teacher && state.kitchen && state.guides && state.schools; }
+  var stays = [].slice.call(document.querySelectorAll('#stays button'));
+  function syncControls(){
+    if (!state.bc) state.b2 = false;
+    $('vol').value = state.vm; $('price').value = state.pm; $('bc').checked = state.bc; $('camp').checked = state.camp; $('half').checked = state.half;
+    $('b2').checked = state.b2 && state.bc; $('b2').disabled = !state.bc;
+    ['teacher','kitchen','guides'].forEach(function(id){ $(id).checked = state[id]; }); $('schools').checked = state.schools;
+    stays.forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.stay === state.stay ? 'true' : 'false'); });
+  }
+  presets.forEach(function(b){ b.addEventListener('click', function(){ state.vm = +b.dataset.vm; state.pm = 100; state.bc = b.dataset.bc === '1'; state.camp = true; state.half = false; state.b2 = false; state.stay = 'plan'; state.teacher = state.kitchen = state.guides = state.schools = true; render(); }); });
+  stays.forEach(function(b){ b.addEventListener('click', function(){ state.stay = b.dataset.stay; render(); }); });
+  $('b2').addEventListener('change', function(){ state.b2 = this.checked; render(); });
+  ['teacher','kitchen','guides','schools'].forEach(function(id){ $(id).addEventListener('change', function(){ state[id] = this.checked; render(); }); });
   $('vol').addEventListener('input', function(){ state.vm = +this.value; render(); });
   $('price').addEventListener('input', function(){ state.pm = +this.value; render(); });
   $('bc').addEventListener('change', function(){ state.bc = this.checked; render(); });
@@ -615,10 +852,11 @@ if (typeof module !== 'undefined') module.exports = runModel;
   [].slice.call(document.querySelectorAll('#units button')).forEach(function(b){ b.addEventListener('click', function(){ state.unit = b.dataset.u; [].slice.call(document.querySelectorAll('#units button')).forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); render(); }); });
 
   var current = BASE;
-  function isBase(){ return state.vm === 100 && state.pm === 100 && state.bc && state.camp && !state.half; }
+  function isBase(){ return state.vm === 100 && state.bc && levelsAtPlan(); }
 
   function render(){
-    current = runModel({ vm:state.vm/100, pm:state.pm/100, basecamp:state.bc, camp:state.camp, half:state.half });
+    syncControls();
+    current = pageModel(caseOf(state));
     var m = current, y31 = m.years[4];
     $('vol-out').textContent = state.vm + '%'; $('price-out').textContent = state.pm + '%';
     syncPresets();
@@ -671,7 +909,7 @@ if (typeof module !== 'undefined') module.exports = runModel;
     var cum = cols.map(function(y){ return y.cum * k; }), net = cols.map(function(y){ return y.net * k; }), ref = baseCols.map(function(y){ return y.cum * k; });
     var all = cum.concat(showRef ? ref : []);
     // fixed frame so cases can be compared; it only grows when a case goes outside it
-    var lo = Math.min(-800 * k, Math.min.apply(null, all)), hi = Math.max(200 * k, Math.max.apply(null, all));
+    var lo = Math.min(-1000 * k, Math.min.apply(null, all)), hi = Math.max(200 * k, Math.max.apply(null, all));
     var st = niceStep(hi - lo, 5); lo = Math.floor((lo - 0.3 * st) / st) * st; hi = Math.ceil(hi / st) * st;
     var blo = Math.min(-400 * k, Math.min.apply(null, net)), bhi = Math.max(400 * k, Math.max.apply(null, net));
     var bst = niceStep(bhi - blo, 4); blo = Math.floor((blo - 0.4 * bst) / bst) * bst; bhi = Math.ceil((bhi + 0.3 * bst) / bst) * bst;
@@ -753,13 +991,15 @@ if (typeof module !== 'undefined') module.exports = runModel;
     $('chart-desc').textContent = 'Running total of cash by year: ' + cols.map(function(yy){ return yy.year + ' ' + money(yy.cum); }).join(', ') + '. Deepest point ' + money(m.low) + (m.lowYear ? ' in ' + m.lowYear : '') + '.';
   }
 
-  /* self-check against the spreadsheet's published results */
+  /* self-check against the spreadsheet's and the model script's published v3.5 results */
   (function(){
-    var ok = true;
-    function chk(o, inv, rev, e){ var m = runModel(o), y = m.years[4]; if (R(m.invest) !== inv || R(y.rev) !== rev || R(y.ebitda) !== e) ok = false; }
-    chk({}, 857, 3464, 627); chk({ vm:.65 }, 1094, 2252, 219); chk({ basecamp:false }, 449, 2817, 249); chk({ vm:.65, basecamp:false }, 881, 1831, 5); chk({ vm:.5, pm:.8 }, 1693, 1386, -72);
-    chk({ camp:false }, 787, 3448, 602); chk({ half:true }, 991, 2664, 418);
-    $('selfcheck').textContent = ok ? 'Checked on load: this page reproduces seven of the spreadsheet’s v3.4 cases to the lakh.' : 'Warning: this page’s calculation no longer matches the spreadsheet. Use the spreadsheet’s figures.';
+    var ok = true, n = 0;
+    function chk(o, inv, rev, e, pb){ n++; var m = pageModel(o), y = m.years[4]; if (R(m.invest) !== inv || R(y.rev) !== rev || R(y.ebitda) !== e || m.payback.label !== pb) ok = false; }
+    chk({}, 913, 3306, 579, '2033'); chk({ vm:.65 }, 1164, 2149, 189, 'After 2040'); chk({ vm:.8 }, 1020, 2644, 356, '2036');
+    chk({ basecamp:false }, 507, 2662, 204, '2036'); chk({ vm:.65, basecamp:false }, 978, 1730, -23, 'Not on this path'); chk({ vm:.5, pm:.8 }, 1769, 1322, -92, 'Not on this path');
+    chk({ camp:false }, 844, 3290, 554, '2033'); chk({ half:true }, 1042, 2505, 375, '2036'); chk({ stay:'simple' }, 875, 3306, 602, '2033');
+    chk({ b2fail:true }, 899, 3132, 482, '2034'); chk({ schoolsCut:false }, 907, 3457, 597, '2033'); chk({ stay:'step30' }, 947, 3263, 528, '2034'); chk({ stay:'step27' }, 945, 3241, 513, '2034');
+    $('selfcheck').textContent = ok ? 'Checked on load: this page reproduces ' + n + ' of the v3.5 model’s cases to the lakh, including the base case.' : 'Warning: this page’s calculation no longer matches the spreadsheet. Use the spreadsheet’s figures.';
   })();
 
   render();
