@@ -1,101 +1,133 @@
 ---
-// Private list of the project documents at /x (founder's choice: the /x route, no password).
+// Private document library at /x (founder's choice: the /x route, no password).
 // Not linked anywhere, noindex (meta tag here, X-Robots-Tag in vercel.json, Disallow in
 // robots.txt). The old secret path /x/dvy24z37ezfd/ redirects here; the copies stay there.
-// Each item opens the copy exported to public/x/dvy24z37ezfd/ by scripts/export-docs.mjs,
-// which also writes the sizes and dates in src/data/shared-docs.json. The small "Claude"
-// link opens the live version and only works for the owner signed in to claude.ai.
+// Groups, order and descriptions: src/data/library.ts (one line per document). Files, sizes and
+// dates: src/data/shared-docs.json, written by scripts/export-docs.mjs. Search: Pagefind index
+// of the copies at /x/_pagefind/, built after astro by scripts/search-index.mjs. The small
+// "Claude" link opens the live version and only works for the owner signed in to claude.ai.
 import Base from '../../layouts/Base.astro';
 import Mark from '../../components/Mark.astro';
 import shared from '../../data/shared-docs.json';
 import short from '../../data/short-links.json';
+import { groups, library } from '../../data/library';
 const SITE = 'https://anapana.gozaika.in';
+
+type Entry = { href: string; claude: string; exportedAt: string; updated?: string; files: { label: string; href: string; bytes: number }[] };
+const docs = shared.docs as Record<string, Entry>;
 // Short share link for a document: /d/<code>/ (rewritten to the copy; /x never shows).
 const codes = short.links as Record<string, string>;
 const link = (key: string, href: string) => { const e = docs[key]; return codes[key] ? href.replace(e.href, `/d/${codes[key]}/`) : href; };
 
-type Entry = { href: string; claude: string; exportedAt: string; files: { label: string; href: string; bytes: number }[] };
-const docs = shared.docs as Record<string, Entry>;
+for (const it of library) if (!it.href && !docs[it.key]) throw new Error(`library.ts: "${it.key}" has no exported copy in shared-docs.json`);
+for (const key of Object.keys(docs)) if (!library.some((it) => it.key === key)) console.warn(`[x] ${key} is exported but not listed in src/data/library.ts`);
 
-const groups: { name: string; items: [key: string, title: string, desc: string][] }[] = [
-  { name: 'Strategy', items: [
-    ['business-plan', 'Business plan', 'The full case: market, segments, operations, risks and the roadmap.'],
-    ['roadmap', 'Launch roadmap and checklist', 'Dated tasks, owners and gates from now to launch on 6 October 2028.'],
-    ['counsel-questions', 'Questions for the lawyer and accountant', 'What we need answered before the company is formed: answers due 31 March 2027.'],
-    ['geography-scorecard', 'Geography scorecard', 'How fourteen regions were weighed, and why the Sahyadris won.'],
-    ['business-idea', 'Business idea page', 'The idea in one visual page, to share with family.'],
-  ]},
-  { name: 'Product', items: [
-    ['catalogue', 'Product catalogue', 'Seven base lines, à la carte menus, passes and prices.'],
-    ['app-spec', 'App specification', 'Accounts, trips, sharing, giving circles and the build plan.'],
-  ]},
-  { name: 'Money', items: [
-    ['financial-model', 'Financial model', 'Volumes, prices, costs, tax and cash flow, with an Excel file that keeps every formula.'],
-    ['model-walkthrough', 'Financial model walkthrough', 'How the model fits together, in plain words, with a calculator.'],
-    ['investor-deck', 'Investor deck', 'The pitch, with the elevator version up front.'],
-  ]},
-  { name: 'Brand and web', items: [
-    ['brand-kit', 'Brand kit', 'Name, type, colour, voice and the rules for using them.'],
-    ['website-spec', 'Website specification', 'What the site must do, page by page.'],
-  ]},
-];
-const preview = { title: 'The website', desc: 'The latest build of this site.', claude: 'https://claude.ai/artifact/CWtrgL273bWwTiZ62Ans6L' };
-
+const shown = groups.map((g) => ({ ...g, items: library.filter((it) => it.group === g.id) })).filter((g) => g.items.length);
 const size = (n: number) => (n >= 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
-const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const day = (iso: string) => { const [y, m, d] = iso.split('-').map(Number); return `${d} ${MONTHS[m - 1]} ${y}`; };
-const updated = day(shared.updatedAt);
+// For the search results: which document and group a result URL belongs to.
+const index = Object.fromEntries(library.filter((it) => docs[it.key]).map((it) => [it.key, { t: it.title, g: it.group }]));
+const groupNames = Object.fromEntries(groups.map((g) => [g.id, g.name]));
+const count = library.filter((it) => docs[it.key]).length;
 ---
 <Base title="Documents" description="Project documents." noindex bare bodyClass="x">
   <div class="xw">
     <header class="xh">
       <a href="/" class="xm" aria-label="Anapana home"><Mark size={30} /></a>
       <h1>Documents</h1>
-      <p>Copies of the Anapana project documents, last exported on {updated}. Each opens in a new tab. “Share link” gives a short address for that one document; it never shows this page.</p>
+      <p>{count} Anapana documents. Each opens in a new tab. “Share link” gives a short address for one document; it never shows this page.</p>
     </header>
-    {groups.map((g) => (
-      <section class="xg">
-        <h2>{g.name}</h2>
-        <ul>
-          {g.items.map(([key, t, d]) => {
-            const e = docs[key];
-            return (
-              <li>
-                <a class="xa" href={link(key, e.href)} target="_blank" rel="noopener"><span class="t">{t}</span><span class="d">{d}</span><span class="ar" aria-hidden="true">→</span></a>
-                <div class="xs">
-                  {e.files.map((f) => <a href={link(key, f.href)} download>{f.label} · {size(f.bytes)}</a>)}
-                  <button class="sh" type="button" data-url={SITE + link(key, e.href)} data-title={t}>Share link</button>
-                  <span class="dt">Exported {day(e.exportedAt)}</span>
-                  <a class="cl" href={e.claude} target="_blank" rel="noopener noreferrer" title="The live version in Claude (owner only)">Claude ↗</a>
-                </div>
-              </li>
-            );
-          })}
-          {g.name === 'Brand and web' && (
-            <li>
-              <a class="xa" href="/" target="_blank" rel="noopener"><span class="t">{preview.title}</span><span class="d">{preview.desc}</span><span class="ar" aria-hidden="true">→</span></a>
-              <div class="xs"><a class="cl" href={preview.claude} target="_blank" rel="noopener noreferrer" title="The private preview in Claude (owner only)">Claude ↗</a></div>
-            </li>
-          )}
-        </ul>
-      </section>
-    ))}
-    <p class="xf">सर्वे भवन्तु सुखिनः</p>
+
+    <search class="xq" aria-label="Documents">
+      <label for="q" class="lb">Search every document</label>
+      <div class="box">
+        <svg class="ic" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="7.5" cy="7.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m12 12 4.5 4.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        <input id="q" type="search" placeholder="GST, Sinhagad, Trail Fellows…" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-describedby="qs" aria-controls="res" />
+        <kbd class="kb" aria-hidden="true">/</kbd>
+      </div>
+      <div class="ch" role="group" aria-label="Show group">
+        <button type="button" class="c" data-g="" aria-pressed="true">All</button>
+        {shown.map((g) => <button type="button" class="c" data-g={g.id} aria-pressed="false">{g.name}</button>)}
+      </div>
+      <p id="qs" class="qs" role="status" aria-live="polite"></p>
+    </search>
+
+    <ol id="res" class="res" hidden></ol>
+
+    <div id="lib">
+      {shown.map((g) => (
+        <section class="xg" data-g={g.id} aria-labelledby={`g-${g.id}`}>
+          <h2 id={`g-${g.id}`}>{g.name}</h2>
+          <ul>
+            {g.items.map((it) => {
+              if (it.href) return (
+                <li>
+                  <a class="xa" href={it.href} target="_blank" rel="noopener"><span class="t">{it.title}</span><span class="d">{it.desc}</span><span class="ar" aria-hidden="true">→</span></a>
+                  <div class="xs">{it.claude && <a class="cl" href={it.claude} target="_blank" rel="noopener noreferrer" title="The private preview in Claude (owner only)">Claude ↗</a>}</div>
+                </li>
+              );
+              const e = docs[it.key];
+              const up = e.updated || e.exportedAt;
+              return (
+                <li>
+                  <a class="xa" href={link(it.key, e.href)} target="_blank" rel="noopener"><span class="t">{it.title}<span class="nw" data-updated={up} title="Updated in the last 7 days" hidden><span class="vh">, updated this week</span></span></span><span class="d">{it.desc}</span><span class="ar" aria-hidden="true">→</span></a>
+                  <div class="xs">
+                    {e.files.map((f) => <a href={link(it.key, f.href)} download>{f.label} · {size(f.bytes)}</a>)}
+                    <button class="sh" type="button" data-url={SITE + link(it.key, e.href)} data-title={it.title}>Share link</button>
+                    <span class="dt">Updated <time datetime={up}>{day(up)}</time></span>
+                    <a class="cl" href={e.claude} target="_blank" rel="noopener noreferrer" title="The live version in Claude (owner only)">Claude ↗</a>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))}
+    </div>
+    <p class="xf" lang="sa">सर्वे भवन्तु सुखिनः</p>
   </div>
+  <script is:inline type="application/json" id="xdata" set:html={JSON.stringify({ docs: index, groups: groupNames, base: shared.base })} />
 </Base>
 <style>
   .xw { max-width: 640px; margin: 0 auto; padding: max(36px, env(safe-area-inset-top)) 20px 56px; }
-  .xh { margin-bottom: 36px; }
+  .xh { margin-bottom: 28px; }
   .xm { display: inline-flex; color: var(--brass); margin-bottom: 28px; }
   .xh h1 { font-size: clamp(44px, 12vw, 72px); }
   .xh p { color: var(--muted); margin: 14px 0 0; font-size: 16px; }
+
+  .xq { display: block; margin-bottom: 8px; }
+  .lb { display: block; font: 500 13px/1.4 var(--ui); letter-spacing: .14em; text-transform: uppercase; color: var(--brass); margin-bottom: 10px; }
+  .box { position: relative; display: flex; align-items: center; border-bottom: 1px solid var(--line); transition: border-color .4s var(--ease); }
+  .box:focus-within { border-color: var(--brass); box-shadow: 0 1px 0 var(--brass); }
+  .ic { position: absolute; left: 0; color: var(--muted); pointer-events: none; }
+  #q { flex: 1; min-width: 0; font: 300 22px/1.3 var(--display); color: var(--text); background: none; border: 0; outline: none; padding: 12px 36px 12px 30px; -webkit-appearance: none; appearance: none; border-radius: 0; }
+  #q::placeholder { color: var(--muted); opacity: .55; }
+  #q::-webkit-search-cancel-button { -webkit-appearance: none; }
+  .kb { position: absolute; right: 0; font: 400 12px/1 var(--ui); color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 4px 7px; }
+  #q:focus ~ .kb, #q:not(:placeholder-shown) ~ .kb { display: none; }
+  @media (pointer: coarse) { .kb { display: none; } }
+
+  .ch { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 16px -20px 0; padding: 2px 20px 4px; }
+  .ch::-webkit-scrollbar { display: none; }
+  .c { flex: none; font: 400 13px/1 var(--ui); letter-spacing: .02em; color: var(--muted); background: none; border: 1px solid var(--line); border-radius: 999px; padding: 0 14px; min-height: 36px; cursor: pointer; transition: color .3s var(--ease), border-color .3s var(--ease); }
+  @media (min-width: 700px) { .ch { flex-wrap: wrap; overflow: visible; } }
+  .c:hover { color: var(--text); }
+  .c[aria-pressed='true'] { color: var(--basalt); background: var(--brass); border-color: var(--brass); }
+  .c:focus-visible, .sh:focus-visible, .xs a:focus-visible, .xa:focus-visible { outline: 1px solid var(--brass); outline-offset: 3px; }
+  .qs { min-height: 1.4em; margin: 14px 0 0; font-size: 14px; color: var(--muted); }
+  .qs:empty { margin: 0; min-height: 0; }
+
   .xg { margin-top: 34px; }
   .xg h2 { font-family: var(--ui); font-size: 13px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--brass); margin-bottom: 8px; }
-  ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
-  li { border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+  .xg ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .xg li { border-bottom: 1px solid var(--line); padding-bottom: 12px; }
   .xa { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; padding: 16px 2px 8px; color: var(--text); text-decoration: none; transition: background .4s var(--ease); }
-  .xa:hover, .xa:focus-visible { background: rgba(214, 174, 99, .06); }
+  .xa:hover { background: rgba(214, 174, 99, .06); }
   .t { font-family: var(--display); font-size: 22px; font-weight: 300; line-height: 1.2; }
+  .nw { display: inline-block; width: 6px; height: 6px; margin: 0 0 0 10px; border-radius: 50%; background: var(--brass); vertical-align: 5px; }
+  li:has(.nw:not([hidden])) .dt { color: var(--brass); }
+  .vh { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .d { grid-column: 1; color: var(--muted); font-size: 15px; line-height: 1.45; }
   .ar { grid-column: 2; grid-row: 1 / span 2; align-self: center; color: var(--brass); font-size: 20px; transition: transform .4s var(--ease); }
   .xa:hover .ar { transform: translateX(4px); }
@@ -107,6 +139,21 @@ const updated = day(shared.updatedAt);
   .xf { margin-top: 48px; font-family: var(--dev); color: var(--muted); font-size: 18px; text-align: center; }
   .sh { font: inherit; color: var(--brass); background: none; border: 0; padding: 10px 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(214,174,99,.4); }
   .sh.done { color: var(--chuna); text-decoration: none; }
+  [hidden] { display: none !important; }
+</style>
+<style is:global>
+  /* search results are built in the browser, so their styles are global (scoped to #res) */
+  #res { list-style: none; margin: 18px 0 0; padding: 0; border-top: 1px solid var(--line); }
+  #res li { border-bottom: 1px solid var(--line); }
+  #res a { display: block; padding: 16px 2px; color: var(--text); text-decoration: none; transition: background .4s var(--ease); }
+  #res a:hover { background: rgba(214, 174, 99, .06); }
+  #res .g { display: block; font: 500 11px/1.4 var(--ui); letter-spacing: .14em; text-transform: uppercase; color: var(--brass); margin-bottom: 4px; }
+  #res .t { display: block; font-family: var(--display); font-size: 22px; font-weight: 300; line-height: 1.2; }
+  #res .s { font-family: var(--ui); font-weight: 400; color: var(--muted); font-size: 14px; }
+  #res .x { display: block; margin-top: 6px; color: var(--muted); font-size: 15px; line-height: 1.5; overflow-wrap: anywhere; }
+  #res mark { background: none; color: var(--text); box-shadow: inset 0 -1px 0 var(--brass); }
+
+  #res a:focus-visible { outline: 1px solid var(--brass); outline-offset: 3px; }
 </style>
 <script>
   // Share: the phone's share sheet where there is one (WhatsApp, Mail…), otherwise copy to the clipboard.
@@ -118,4 +165,92 @@ const updated = day(shared.updatedAt);
       setTimeout(() => { b.textContent = 'Share link'; b.classList.remove('done'); }, 2200);
     } catch { /* share sheet dismissed */ }
   }));
+
+  // "updated" marker: changed in the last 7 days (worked out in the browser, so it fades without a rebuild).
+  const now = Date.now();
+  document.querySelectorAll<HTMLElement>('.nw').forEach((el) => {
+    const t = Date.parse(el.dataset.updated + 'T00:00:00');
+    if (now - t < 7 * 864e5) el.hidden = false;
+  });
+
+  // Group chips and full-text search (Pagefind index at /x/_pagefind/, loaded on first use).
+  type Data = { docs: Record<string, { t: string; g: string }>; groups: Record<string, string>; base: string };
+  const D: Data = JSON.parse(document.getElementById('xdata')!.textContent!);
+  const q = document.getElementById('q') as HTMLInputElement;
+  const res = document.getElementById('res') as HTMLOListElement;
+  const lib = document.getElementById('lib')!;
+  const status = document.getElementById('qs')!;
+  const chips = [...document.querySelectorAll<HTMLButtonElement>('.c')];
+  let group = '';
+  let pf: any = null;
+  let seq = 0;
+
+  const loadPagefind = async () => {
+    if (pf) return pf;
+    const url = '/x/_pagefind/pagefind.js';
+    pf = await import(/* @vite-ignore */ url);
+    await pf.options({ baseUrl: '/', excerptLength: 28 }); // URLs as on the site, not relative to /x/
+    pf.init();
+    return pf;
+  };
+  const keyOf = (u: string) => (u.startsWith(D.base) ? u.slice(D.base.length).split('/')[0] : '');
+  const plural = (n: number) => `${n} document${n === 1 ? '' : 's'}`;
+
+  function showGroups() {
+    document.querySelectorAll<HTMLElement>('.xg').forEach((s) => { s.hidden = !!group && s.dataset.g !== group; });
+  }
+
+  async function run() {
+    const term = q.value.trim();
+    const my = ++seq;
+    if (!term) { res.hidden = true; res.replaceChildren(); lib.hidden = false; status.textContent = ''; showGroups(); return; }
+    let p;
+    try { p = await loadPagefind(); } catch { status.textContent = 'Search is not available here.'; return; }
+    const s = await p.debouncedSearch(term, {}, 180);
+    if (s === null || my !== seq) return;
+    const all = await Promise.all(s.results.slice(0, 30).map((r: any) => r.data()));
+    if (my !== seq) return;
+    const hits = all.map((d: any) => ({ d, k: keyOf(d.url) })).filter(({ k }) => !group || D.docs[k]?.g === group);
+    lib.hidden = true;
+    res.hidden = false;
+    res.replaceChildren(...hits.map(({ d, k }) => {
+      // the section with the most matches, so the link opens the document at that heading
+      const sub = (d.sub_results || []).reduce((b: any, x: any) => (!b || (x.locations?.length || 0) > (b.locations?.length || 0) ? x : b), null);
+      const li = document.createElement('li');
+      const a = document.createElement('a');
+      a.href = sub ? sub.url : d.url;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      const g = document.createElement('span'); g.className = 'g'; g.textContent = D.groups[D.docs[k]?.g] || '';
+      const t = document.createElement('span'); t.className = 't'; t.textContent = D.docs[k]?.t || d.meta?.title || k;
+      if (sub?.title && sub.title !== t.textContent && sub.title !== d.meta?.title) { const st = document.createElement('span'); st.className = 's'; st.textContent = ` · ${sub.title}`; t.append(st); }
+      const x = document.createElement('span'); x.className = 'x'; x.innerHTML = (sub?.excerpt || d.excerpt); // Pagefind escapes the text; only <mark> is markup
+      a.append(g, t, x);
+      li.append(a);
+      return li;
+    }));
+    const where = group ? ` in ${D.groups[group]}` : '';
+    status.textContent = hits.length ? `${plural(hits.length)} mention “${term}”${where}.` : `Nothing found for “${term}”${where}.`;
+  }
+
+  q.addEventListener('input', run);
+  q.addEventListener('focus', () => { loadPagefind().catch(() => {}); }, { once: true });
+  q.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') { q.value = ''; run(); }
+    if (e.key === 'ArrowDown') { const first = res.querySelector('a'); if (first) { e.preventDefault(); (first as HTMLElement).focus(); } }
+  });
+  chips.forEach((c) => c.addEventListener('click', () => {
+    group = c.dataset.g || '';
+    chips.forEach((o) => o.setAttribute('aria-pressed', String(o === c)));
+    run();
+  }));
+  // "/" jumps to the search box (desktop), unless you are already typing somewhere.
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey) return;
+    const el = document.activeElement as HTMLElement | null;
+    if (el && (el.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName))) return;
+    e.preventDefault();
+    q.focus();
+    q.select();
+  });
 </script>

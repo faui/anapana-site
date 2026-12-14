@@ -17,6 +17,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
@@ -111,11 +112,11 @@ function page({ title, body, downloads = [], footer = '', mainClass = 'doc' }) {
 <link rel="stylesheet" href="../assets/doc.css">
 </head>
 <body>
-<header class="dh"><a class="back" href="../">${BACK}Anapana documents</a><div class="dl">${dl}</div></header>
+<header class="dh" data-pagefind-ignore><a class="back" href="../">${BACK}Anapana documents</a><div class="dl">${dl}</div></header>
 <main class="${mainClass}">
 ${body}
 </main>
-<footer class="df">${footer}<div class="om" lang="sa">सर्वे भवन्तु सुखिनः</div></footer>
+<footer class="df" data-pagefind-ignore>${footer}<div class="om" lang="sa">सर्वे भवन्तु सुखिनः</div></footer>
 </body>
 </html>
 `;
@@ -210,7 +211,7 @@ async function buildDoc(key) {
   });
   const title = text((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || key);
   if (toc.length > 3) {
-    const nav = `<details class="toc"><summary>Contents</summary><ol>${toc.join('')}</ol></details>`;
+    const nav = `<details class="toc" data-pagefind-ignore><summary>Contents</summary><ol>${toc.join('')}</ol></details>`;
     html = /<p class="byline">[\s\S]*?<\/p>/.test(html) ? html.replace(/(<p class="byline">[\s\S]*?<\/p>)/, `$1\n${nav}`) : html.replace(/(<\/h1>)/, `$1\n${nav}`);
   }
   const out = page({ title, body: html, downloads, footer: exportedNote('live document', meta.exportedAt, 'The live version may be newer.') });
@@ -260,7 +261,9 @@ async function buildDeck(key) {
     const notes = text((h.match(/<aside[^>]*>([\s\S]*?)<\/aside>/) || [])[1] || '');
     const eyebrow = text((h.match(/<p class="eyebrow[^"]*"[^>]*>([\s\S]*?)<\/p>/) || [])[1] || '');
     const head = text((h.match(/<h[12][^>]*>([\s\S]*?)<\/h[12]>/) || [])[1] || '');
-    slides.push({ id, html: h, notes, title: [head, eyebrow && eyebrow !== head ? eyebrow.charAt(0) + eyebrow.slice(1).toLowerCase() : ''].filter(Boolean).join(' · ') });
+    // the words on the slide (the pictures carry none): visually hidden, for screen readers and the /x search
+    const words = text(h.replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<aside[\s\S]*?<\/aside>/g, ' ').replace(/<(?:td|th|p|h\d|div|li)[\s>]/g, (m) => ' ' + m));
+    slides.push({ id, html: h, notes, words, title: [head, eyebrow && eyebrow !== head ? eyebrow.charAt(0) + eyebrow.slice(1).toLowerCase() : ''].filter(Boolean).join(' · ') });
   }
   const doc = `<!doctype html><html><head><meta charset="utf-8">${fonts}<style>${DECK_BASE_CSS}</style><style>${css}</style></head><body>${slides.map((s) => s.html).join('\n')}</body></html>`;
   const dir = path.join(OUT, key);
@@ -291,7 +294,7 @@ async function buildDeck(key) {
   const items = slides.map((s, i) => {
     const nn = String(i + 1).padStart(2, '0');
     return `<li id="slide-${i + 1}"><a href="slides/${nn}.webp"><img src="slides/${nn}-960.webp" srcset="slides/${nn}-960.webp 960w, slides/${nn}.webp 1920w" sizes="(min-width: 1160px) 1080px, calc(100vw - 40px)" width="1920" height="1080" alt="Slide ${i + 1}: ${esc(s.title)}"${i > 1 ? ' loading="lazy"' : ''} decoding="async"></a>
-<div class="meta"><span>${i + 1} / ${slides.length}</span><span>${esc(s.title)}</span></div>${s.notes ? `\n<details><summary>Speaker notes</summary><p>${esc(s.notes)}</p></details>` : ''}</li>`;
+<div class="meta"><span>${i + 1} / ${slides.length}</span><span>${esc(s.title)}</span></div>${s.words ? `\n<div class="vh">${esc(s.words)}</div>` : ''}${s.notes ? `\n<details><summary>Speaker notes</summary><p>${esc(s.notes)}</p></details>` : ''}</li>`;
   }).join('\n');
   const body = `<h1>${esc(deck.title || 'Investor deck')}</h1>
 <p class="byline">${slides.length} slides. Tap a slide to open it full size; the PDF has every slide as a page.</p>
@@ -409,6 +412,26 @@ ${data.sheets.map((s) => `<h2 id="${esc(s.name.toLowerCase().replace(/[^a-z0-9]+
   return { exportedAt: data.readAt || TODAY, source: `revision ${data.revision}, ${res.formulas} formulas`, files: [{ label: 'Excel', href: `${BASE}${key}/${xlsx}`, bytes }] };
 }
 
+// ---------- updated date ----------
+// `updated` (shown on /x) moves only when a document's inputs change, so re-running the export
+// does not mark every page as new. `exportedAt` stays the date of the last export.
+function filesOf(p) {
+  if (!fs.existsSync(p)) return [];
+  if (!fs.statSync(p).isDirectory()) return [p];
+  return fs.readdirSync(p).sort().flatMap((f) => filesOf(path.join(p, f)));
+}
+function inputHash(key) {
+  const d = DOCS[key];
+  const files = d.kind === 'doc' ? ['html', 'pdf'].map((x) => path.join(IN, 'docs', `${key}.${x}`)) : filesOf(path.join(ROOT, d.src));
+  const h = createHash('sha256');
+  for (const f of files) if (fs.existsSync(f)) {
+    let b = fs.readFileSync(f);
+    if (d.kind === 'sheet') { const j = JSON.parse(b); delete j.readAt; b = Buffer.from(JSON.stringify(j)); }
+    h.update(path.basename(f)).update(b);
+  }
+  return h.digest('hex').slice(0, 16);
+}
+
 // ---------- main ----------
 async function build(what) {
   fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
@@ -421,7 +444,11 @@ async function build(what) {
     const r = d.kind === 'doc' ? await buildDoc(key) : d.kind === 'page' ? buildPage(key) : d.kind === 'deck' ? await buildDeck(key) : buildSheet(key);
     if (!r) continue;
     const htmlBytes = fs.statSync(path.join(OUT, key, 'index.html')).size;
-    manifest.docs[key] = { href: `${BASE}${key}/`, claude: `https://claude.ai/artifact/${d.claude}`, bytes: htmlBytes, ...r };
+    const prev = manifest.docs[key] || {};
+    const inputs = inputHash(key);
+    // first run with this field: assume the inputs were unchanged since the last export
+    const updated = prev.inputs && prev.inputs !== inputs ? r.exportedAt : (prev.updated || prev.exportedAt || r.exportedAt);
+    manifest.docs[key] = { href: `${BASE}${key}/`, claude: `https://claude.ai/artifact/${d.claude}`, bytes: htmlBytes, ...r, updated, inputs };
   }
   manifest.updatedAt = TODAY;
   fs.mkdirSync(path.dirname(MANIFEST), { recursive: true });

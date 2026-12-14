@@ -5,7 +5,7 @@
     "business-plan": {
       "href": "/x/dvy24z37ezfd/business-plan/",
       "claude": "https://claude.ai/artifact/Me9VJ2CBPU2HgsGCPAfzkH",
-      "bytes": 157778,
+      "bytes": 157841,
       "exportedAt": "2026-12-14",
       "source": "rev 324",
       "figures": "2/2",
@@ -15,12 +15,14 @@
           "href": "/x/dvy24z37ezfd/business-plan/anapana-business-plan.pdf",
           "bytes": 650837
         }
-      ]
+      ],
+      "updated": "2026-12-14",
+      "inputs": "9f92acfa94e419a3"
     },
     "roadmap": {
       "href": "/x/dvy24z37ezfd/roadmap/",
       "claude": "https://claude.ai/artifact/EngsM6kP24UFEhoe5XPSNm",
-      "bytes": 50214,
+      "bytes": 50277,
       "exportedAt": "2026-12-13",
       "source": "rev 33",
       "figures": "1/1",
@@ -30,12 +32,14 @@
           "href": "/x/dvy24z37ezfd/roadmap/anapana-launch-roadmap.pdf",
           "bytes": 358392
         }
-      ]
+      ],
+      "updated": "2026-12-13",
+      "inputs": "dbeb16be7bddccef"
     },
     "catalogue": {
       "href": "/x/dvy24z37ezfd/catalogue/",
       "claude": "https://claude.ai/artifact/U8kZsYHagAKGWpKJYvrDWe",
-      "bytes": 40015,
+      "bytes": 40078,
       "exportedAt": "2026-12-13",
       "source": "rev 102",
       "figures": "2/2",
@@ -45,12 +49,14 @@
           "href": "/x/dvy24z37ezfd/catalogue/anapana-product-catalogue.pdf",
           "bytes": 469510
         }
-      ]
+      ],
+      "updated": "2026-12-13",
+      "inputs": "a81995bc5ab0c3cf"
     },
     "app-spec": {
       "href": "/x/dvy24z37ezfd/app-spec/",
       "claude": "https://claude.ai/artifact/P2WhHGgopfdNXWNCyY7fai",
-      "bytes": 47583,
+      "bytes": 47646,
       "exportedAt": "2026-12-13",
       "source": "rev 47",
       "figures": "1/1",
@@ -60,12 +66,14 @@
           "href": "/x/dvy24z37ezfd/app-spec/anapana-app-specification.pdf",
           "bytes": 247323
         }
-      ]
+      ],
+      "updated": "2026-12-13",
+      "inputs": "4e7ce3bdf55b8e7e"
     },
     "website-spec": {
       "href": "/x/dvy24z37ezfd/website-spec/",
       "claude": "https://claude.ai/artifact/DSqvt2qnvAnDZCHhgYTdpj",
-      "bytes": 92308,
+      "bytes": 92371,
       "exportedAt": "2026-12-14",
       "source": "rev 126",
       "figures": "2/2",
@@ -75,7 +83,9 @@
           "href": "/x/dvy24z37ezfd/website-spec/anapana-website-specification.pdf",
           "bytes": 522232
         }
-      ]
+      ],
+      "updated": "2026-12-14",
+      "inputs": "4b64074ba0137ff9"
     },
     "business-idea": {
       "href": "/x/dvy24z37ezfd/business-idea/",
@@ -104,7 +114,7 @@
     "investor-deck": {
       "href": "/x/dvy24z37ezfd/investor-deck/",
       "claude": "https://claude.ai/artifact/EtFG1LmYUQC916DtZW8NRr",
-      "bytes": 33745,
+      "bytes": 50064,
       "exportedAt": "2026-12-14",
       "source": "21 slides",
       "files": [
@@ -113,12 +123,14 @@
           "href": "/x/dvy24z37ezfd/investor-deck/anapana-investor-deck.pdf",
           "bytes": 757986
         }
-      ]
+      ],
+      "updated": "2026-12-14",
+      "inputs": "33ec7cfa6e2a4fb2"
     },
     "financial-model": {
       "href": "/x/dvy24z37ezfd/financial-model/",
       "claude": "https://claude.ai/artifact/81SCyndpY4GnY76TDiTABV",
-      "bytes": 30861,
+      "bytes": 30903,
       "exportedAt": "2026-12-13",
       "source": "revision 24, 227 formulas",
       "files": [
@@ -127,26 +139,30 @@
           "href": "/x/dvy24z37ezfd/financial-model/anapana-financial-model.xlsx",
           "bytes": 17698
         }
-      ]
+      ],
+      "updated": "2026-12-13",
+      "inputs": "1344f96baf7b0cb1"
     },
     "geography-scorecard": {
       "href": "/x/dvy24z37ezfd/geography-scorecard/",
       "claude": "https://claude.ai/artifact/8LsbtrSKbyZT9DAmNRr99o",
-      "bytes": 20462,
+      "bytes": 20504,
       "exportedAt": "2026-12-13",
       "source": "revision 6, 40 formulas",
       "files": [
         {
           "label": "Excel",
           "href": "/x/dvy24z37ezfd/geography-scorecard/anapana-geography-scorecard.xlsx",
-          "bytes": 14534
+          "bytes": 14535
         }
-      ]
+      ],
+      "updated": "2026-12-13",
+      "inputs": "a44bd1a0d435be34"
     },
     "counsel-questions": {
       "href": "/x/dvy24z37ezfd/counsel-questions/",
       "claude": "https://claude.ai/artifact/X9Hf8fFagtdon6hUW1rerT",
-      "bytes": 13375,
+      "bytes": 13438,
       "exportedAt": "2026-12-14",
       "source": "rev 10",
       "figures": "0/0",
@@ -156,7 +172,9 @@
           "href": "/x/dvy24z37ezfd/counsel-questions/anapana-questions-for-lawyer-and-accountant.pdf",
           "bytes": 48606
         }
-      ]
+      ],
+      "updated": "2026-12-14",
+      "inputs": "d606227d4656ed60"
     }
   },
   "updatedAt": "2026-12-14"

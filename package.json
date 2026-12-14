@@ -4,7 +4,7 @@
   "description": "Anapana website",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/search-index.mjs",
     "preview": "astro preview",
     "bake:terrain": "node scripts/bake-terrain.mjs",
     "media:generate": "node scripts/generate-media.mjs"
@@ -25,6 +25,7 @@
   },
   "devDependencies": {
     "@types/three": "^0.187.0",
+    "pagefind": "^1.6.0",
     "pngjs": "^7.0.0",
     "sharp": "^0.35.6",
     "typescript": "^7.0.2"

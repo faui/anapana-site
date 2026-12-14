@@ -126,3 +126,4 @@ strong, b { font-weight: 600; }
   .doc h2 { break-after: avoid; }
   .doc figure, .doc tr { break-inside: avoid; }
 }
+.vh { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
