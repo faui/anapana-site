@@ -1663,16 +1663,16 @@
       "id": "BRND-09",
       "area": "BRND",
       "title": "The name: keep “Anapana” or rename",
-      "status": "pending",
+      "status": "decided",
       "owner": "founder",
       "score": 1,
       "raised": "2026-12-14",
       "due": "2027-02-28",
-      "decided": null,
+      "decided": "2026-12-14",
       "question": "Keep “Anapana” (with a disclaimer and the label changes in BRND-11) or rename. Path: the quiet guest test (BRND-10) and counsel’s answer to L27 (word mark in classes 41 and 44, a full search with sound-alikes, Anapana srl in the EU), both by February 2027. Both clean: keep. Either fails: rename. Fallbacks in order: Mauna, Dahara (if cleared against Dharana), Umbara, Karvi.",
       "recommendation": "Decide on 28 February 2027 on the two tests, not before; no contact with VRI before then. The adviser leans to rename (about 70% confidence). Score 1: it blocks brand, label and domain work soon, not strategy work.",
-      "decision": null,
-      "reason": "“Anapana” names a free practice taught by VRI, which sits at Igatpuri, and may be weak as a mark.",
+      "decision": "Rename. “Anapana” stays the working name until the replacement is chosen (BRND-13).",
+      "reason": "Founder, 14 Dec 2026: “We have to replace Anapana and we will continue to brainstorm name options.” Matches the adviser’s memo (rename, about 70% confidence).",
       "note": "Founder, 14 Dec 2026: we will get back to the product name after re-verifying and re-orienting on the big idea.",
       "links": [
         {
@@ -1692,7 +1692,7 @@
           "href": "/x/dvy24z37ezfd/counsel-questions/"
         }
       ],
-      "log": "update-v3.md §17.4",
+      "log": "update-v3.md §19",
       "supersedes": null,
       "supersededBy": null
     },
@@ -1700,16 +1700,16 @@
       "id": "BRND-10",
       "area": "BRND",
       "title": "Run the quiet guest test on the name",
-      "status": "pending",
+      "status": "superseded",
       "owner": "founder",
       "score": 1,
       "raised": "2026-12-14",
       "due": "2027-01-15",
-      "decided": null,
+      "decided": "2026-12-14",
       "question": "Will you run the quiet guest test in January–February 2027: 12–15 people who have sat a 10-day course, including three serious old students and two possible teachers? Options: run it (Claude prepares the script and a neutral page); or skip it and decide on counsel’s answer alone.",
       "recommendation": "Run it. It costs nothing and is the only evidence on how practitioners hear the name. A yes by mid-January leaves time to recruit for the 15 February test date. Score 1: the name decision depends on it.",
-      "decision": null,
-      "reason": "Asked on 14 Dec 2026; part of the name path.",
+      "decision": "Not run on “Anapana”: the founder decided to rename (BRND-09). The guest test moves to the candidate names (BRND-13).",
+      "reason": "The test was a keep-or-rename check; the question is answered.",
       "note": null,
       "links": [
         {
@@ -1725,24 +1725,24 @@
           "href": "/x/dvy24z37ezfd/roadmap/"
         }
       ],
-      "log": "update-v3.md §17.4, §17.6",
+      "log": "update-v3.md §19",
       "supersedes": null,
-      "supersededBy": null
+      "supersededBy": "BRND-13"
     },
     {
       "id": "BRND-11",
       "area": "BRND",
       "title": "Product labels without “Anapana”",
-      "status": "pending",
-      "owner": "founder",
+      "status": "decided",
+      "owner": "claude",
       "score": 2,
       "raised": "2026-12-14",
       "due": "2027-02-28",
-      "decided": null,
+      "decided": "2026-12-14",
       "question": "Rename the labels: guided Anapana → “guided practice”; Anapana Circle → “The Circle”; Anapana Vihara → “the Basecamp” (later the village’s name); Anapana Sessions → “Basecamp Sessions”; review “Sangha”; stop naming Igatpuri beside the five-hour sit. Options: adopt now; adopt only if the name is kept; keep the labels.",
       "recommendation": "Adopt with the name decision (parked with it). The labels are right whichever name wins, because the brand should not claim a practice taught free elsewhere; the Igatpuri change can go ahead at once. Score 2: the propagation pass can proceed without it.",
-      "decision": null,
-      "reason": "Parked with the name on 14 Dec 2026.",
+      "decision": "Adopt now: guided Anapana → “guided practice”; Anapana Circle → “The Circle”; Anapana Vihara → “the Basecamp”; Anapana Sessions → “Basecamp Sessions”; “Sangha” → “the guest community” in copy; Igatpuri not named beside the five-hour sit.",
+      "reason": "Follows from the rename (BRND-09): product labels must survive any new name, and the practice is never sold under its own name (PROD-25).",
       "note": null,
       "links": [
         {
@@ -1758,7 +1758,7 @@
           "href": "/x/dvy24z37ezfd/brand-kit/"
         }
       ],
-      "log": "update-v3.md §17.4",
+      "log": "update-v3.md §19",
       "supersedes": null,
       "supersededBy": null
     },
@@ -2128,7 +2128,7 @@
       "recommendation": null,
       "decision": "Free for anyone who books at least once a year; otherwise a subscription (about ₹499 or $8 a month), sold on its own as an acquisition channel. Not in the model.",
       "reason": "Keeps past guests close and opens a low-cost entry point.",
-      "note": null,
+      "note": "Touched by PROD-28 (pending): a free basic practice for anyone.",
       "links": [
         {
           "label": "App specification",
@@ -2405,7 +2405,7 @@
       "id": "CAMP-02",
       "area": "CAMP",
       "title": "Basecamp opens October 2030",
-      "status": "decided",
+      "status": "superseded",
       "owner": "claude",
       "score": 2,
       "raised": "2026-12-13",
@@ -2432,7 +2432,7 @@
       ],
       "log": "update-v3.md §14",
       "supersedes": "CAMP-01",
-      "supersededBy": null
+      "supersededBy": "CAMP-05"
     },
     {
       "id": "CAMP-03",
@@ -2742,7 +2742,7 @@
       "recommendation": null,
       "decision": "Lead with movement across the range (fort to fort, valley to valley, plateau to sea), practice in every product and culture taught by named people. Positioning map axis: \"stays on one estate → travels through the land\". Never claim the premium end is empty.",
       "reason": "Dharana sells fort treks and cave meditation; Atmantan is IHCL-owned. Nobody sells the moving product at luxury standard.",
-      "note": null,
+      "note": "To be superseded by STRA-15 if the founder adopts it; the documents follow STRA-15’s default.",
       "links": [
         {
           "label": "Sahyadri re-evaluation",
@@ -2775,7 +2775,7 @@
       "recommendation": null,
       "decision": "Gate 0 adds: 40 refundable ₹5,000 holds by 31 Jan 2028 (15 for camp products or the Crossing); three in-principle land letters by 31 Aug 2027; two school quotes for First Rope by 31 Mar 2028; fifteen guest interviews and four concept cards in the waitlist survey by 30 Apr 2027; a broker call by 31 Oct 2027. Reopen the region if two of four triggers fire.",
       "reason": "The three biggest risks can be tested for almost nothing before money is committed.",
-      "note": null,
+      "note": "Holds are run under OPER-06 (365-day rule).",
       "links": [
         {
           "label": "Sahyadri re-evaluation",
@@ -3254,6 +3254,560 @@
         }
       ],
       "log": "update-v3.md §18.3",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-15",
+      "area": "STRA",
+      "title": "Mission and positioning: practice at the centre, the land as the teacher",
+      "status": "pending",
+      "owner": "founder",
+      "score": 1,
+      "raised": "2026-12-14",
+      "due": "2027-01-15",
+      "decided": null,
+      "question": "Adopt the mission “We take small groups out into the Sahyadri hills to practise one thing: steady attention, through the breath. The walk, the table, the room and the stories of the land are there to hold that practice, and each is done to the standard of the best small outfitters in the world.” and the positioning line “Practice at the centre. The land as the teacher.”? Movement stays as how we practise (all of STRA-13 kept). The mission wording is yours to edit.",
+      "recommendation": "Yes. It is your sattvic-immersion idea with one centre (attention through the breath) and three supports (the walk, the table, the land and its stories), which map onto Out / In / Whole. It supersedes STRA-13 in the register; STRA-08 and BRND-03 stay. The documents follow this default until you answer.",
+      "decision": null,
+      "reason": "Founder’s note of 14 Dec 2026 (sattvic immersion; practice at the centre; everything else reinforces it).",
+      "note": null,
+      "links": [
+        {
+          "label": "Positioning v4 (analysis)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
+        },
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        },
+        {
+          "label": "Positioning facts (Kanha, prices, timeshare)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-facts.md"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-16",
+      "area": "STRA",
+      "title": "Tenet 1: “Uncompromised quality. Quiet comfort.”",
+      "status": "pending",
+      "owner": "founder",
+      "score": 1,
+      "raised": "2026-12-14",
+      "due": "2027-01-15",
+      "decided": null,
+      "question": "Change core tenet 1 from “Uncompromised luxury” to “Uncompromised quality. Quiet comfort.”? The execution standard (best small outfitters in the world) and the price tier stay; opulence and the word “luxury” leave our own description.",
+      "recommendation": "Yes. It answers your “not overtly material but very comfortable” and makes the tenet match what we can deliver every time. Only you can change a tenet (STRA-11). Until you answer, status.md keeps the old wording and public copy stops calling ourselves luxury (BRND-12).",
+      "decision": null,
+      "reason": "Founder’s note of 14 Dec 2026 (step away from luxury; upscale; garden cottages; not overtly material).",
+      "note": null,
+      "links": [
+        {
+          "label": "Positioning v4 (analysis)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
+        },
+        {
+          "label": "Brand kit",
+          "href": "/x/dvy24z37ezfd/brand-kit/"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-17",
+      "area": "STRA",
+      "title": "Price tier held; no step-down to a cheaper tier",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Overnight products stay at about ₹15,000–22,500 a guest-night all-in; nothing overnight below ₹13,500 a night. “Affordable” is answered by format: free practice, then a Day, then a Weekend. A simpler, characterful lodge tier is a cost lever and a fallback, tested in the April 2027 survey and the August 2027 lodge quotes.",
+      "reason": "We already sit under the estates. A ₹24,000 Weekend cuts 2032 EBITDA from 627 to 520 and a ₹20,000 Weekend to 466 (₹ lakh, scratch runs of model v3.4); free centres cap what practice can earn; IHCL is moving into the accessible band with far greater reach.",
+      "note": null,
+      "links": [
+        {
+          "label": "Positioning v4 (analysis)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
+        },
+        {
+          "label": "Positioning facts (Kanha, prices, timeshare)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-facts.md"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-18",
+      "area": "STRA",
+      "title": "Halo and contrast: the estates as proof, never as a comparison",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "The plan, deck and idea page use the estates’ presence (IHCL’s Atmantan, Dharana at Shillim) as proof of price, place and category, with the contrast “At the estates you are treated inside the gate. With us you are taught outside it.” and three proofs: one practice on every trip in stated hours, never charged for; every trip leaves the gate; twelve to fourteen guests and one named host. No competitor named on any public page; no price comparison; never “for less”.",
+      "reason": "They validate what we would otherwise have to prove; on their ground (rooms, spa, clinic) we lose.",
+      "note": "Extends STRA-10 (kept).",
+      "links": [
+        {
+          "label": "Positioning v4 (analysis)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
+        },
+        {
+          "label": "Constraints and competition register",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/constraints-competition.md"
+        },
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-25",
+      "area": "PROD",
+      "title": "One centre, three supports; the practice is never priced",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "The catalogue is one practice (attention through the breath) held by three supports: the walk, the table, the land and its stories. The private sit and the breath clinic are no longer priced. House rules: silent first hour, one silent meal, phones away on the trail and at the table. No “reset”, “recharge” or outcome claims. Caves are taught as practice; forts stay a walk and a story.",
+      "reason": "Eight equal dimensions is an activity menu; selling practice beside free centres (Kanha, Vipassana) is the weakest point of the position.",
+      "note": null,
+      "links": [
+        {
+          "label": "Positioning v4 (analysis)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-26",
+      "area": "PROD",
+      "title": "The house table: vegetarian and alcohol-free",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Vegetarian, fresh, seasonal; no alcohol at our table on any practice product. “Sattvic” is claimed only where we run the kitchen (camp from October 2029, basecamp from October 2030). No health claims. Teams: PROD-27.",
+      "reason": "Sattvic food is a common claim (Kanha, SwaSwara, Vana, Shreyas), so execution is the difference, and we do not control lodge kitchens.",
+      "note": null,
+      "links": [
+        {
+          "label": "Positioning v4 (analysis)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
+        },
+        {
+          "label": "Positioning facts (Kanha, prices, timeshare)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-facts.md"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-27",
+      "area": "PROD",
+      "title": "Does the house table apply to Teams offsites?",
+      "status": "pending",
+      "owner": "founder",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": "2028-01-31",
+      "decided": null,
+      "question": "Apply the vegetarian, alcohol-free table to Teams offsites too?",
+      "recommendation": "Yes on every day we run; test it first in the ten buyer conversations. If more than three of ten refuse, allow the client’s own dinner on the last night, off our programme. Teams at 80% volume: investment ₹8.89 crore, 2032 EBITDA ₹5.75 crore, payback 2033 (scratch run).",
+      "decision": null,
+      "reason": "Teams are a large revenue line; corporate buyers may want a bar.",
+      "note": null,
+      "links": [
+        {
+          "label": "Positioning v4 (analysis)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        },
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-28",
+      "area": "PROD",
+      "title": "A free basic practice and a weekly online sit, for anyone",
+      "status": "pending",
+      "owner": "founder",
+      "score": 4,
+      "raised": "2026-12-14",
+      "due": "2027-08-31",
+      "decided": null,
+      "question": "Make a basic guided practice and a weekly online sit free to anyone, for good? This changes APPS-05 (home practice sold at about ₹499 a month to people who do not book).",
+      "recommendation": "Yes. “We never charge for the practice” is worth more than the fee, and the subscription is not in the model. Keep a paid tier only for trip-linked content if wanted. If adopted, the app side is recorded as APPS-10, superseding APPS-05.",
+      "decision": null,
+      "reason": "Kanha’s first lesson: free entry, paid depth.",
+      "note": null,
+      "links": [
+        {
+          "label": "Positioning v4 (analysis)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
+        },
+        {
+          "label": "App specification",
+          "href": "/x/dvy24z37ezfd/app-spec/"
+        },
+        {
+          "label": "Positioning facts (Kanha, prices, timeshare)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-facts.md"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "BRND-12",
+      "area": "BRND",
+      "title": "Vocabulary for the practice-led position",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Public copy does not use, about ourselves: 4-star, affordable, value, reset, recharge, detox, dharana, dhyana, or any lineage; “luxury” goes with STRA-16. It uses: attention, quiet comfort, hosted, small group, the house table. Positioning line: “Practice at the centre. The land as the teacher.”",
+      "reason": "“Dharana” is a competitor’s name; “luxury” invites a comparison on rooms; outcome words break the voice rules.",
+      "note": null,
+      "links": [
+        {
+          "label": "Positioning v4 (analysis)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
+        },
+        {
+          "label": "Brand kit",
+          "href": "/x/dvy24z37ezfd/brand-kit/"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "BRND-13",
+      "area": "BRND",
+      "title": "Choose the new name",
+      "status": "pending",
+      "owner": "founder",
+      "score": 1,
+      "raised": "2026-12-14",
+      "due": "2027-02-28",
+      "decided": null,
+      "question": "Which name replaces “Anapana”? Shortlist, in order: Bhuma (भूमा, “the vast”, Chandogya Upanishad 7.23: “there is no joy in the small”; the outer vastness said of the self), Nivata (निवात, “windless”, Gita 6.19: a lamp in a windless place does not flicker), Mauna (मौन, “silence”), Dahara (दहर, the space in the heart as vast as the space outside; sounds close to Dharana, needs counsel). Your ideas checked: Poorna stays our Whole pillar (Purna Yoga holds the sound in US class 41; also means “finished”); Svarupa, Prajna and Padmam are blocked or loaded; Svabhava means “temperament” in Hindi.",
+      "recommendation": "Read the four one-line stories aloud to five people (two of them foreign) by 31 January 2027; counsel searches Bhuma and Nivata with sound-alikes under L27; decide by 28 February 2027. Lean: Bhuma. Path and journey words (Yatra, Marga, Charaiveti) are taken or loaded, so the tagline carries the path, not the name.",
+      "decision": null,
+      "reason": "Founder, 14 Dec 2026: rename (BRND-09); ideas Poorna, Prajna, Svarupa, Svabhava, Padmam; focus dharana–dhyana.",
+      "note": null,
+      "links": [
+        {
+          "label": "Sanskrit name research",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/name-sanskrit.md"
+        },
+        {
+          "label": "Decision memo on the name",
+          "href": "/x/dvy24z37ezfd/name-memo/"
+        },
+        {
+          "label": "Questions for lawyer and accountant",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": "BRND-10",
+      "supersededBy": null
+    },
+    {
+      "id": "CAMP-05",
+      "area": "CAMP",
+      "title": "The basecamp is garden cottages",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "12–16 hard-roofed cottages in a planted garden, with a dry hall, a kitchen and treatment rooms. Same opening (October 2030), same gate (Gate B), same planning budget (about ₹4.2 crore; range ₹3.5–5.5 crore is a guess until two written quotes). Planting starts at lease signing. No architect is paid before counsel answers on buildings on leased farmland (L30). The mobile camp stays tented.",
+      "reason": "Founder’s idea (garden cottages that evoke serenity). The basecamp serves the monsoon and the hot season, when tents are weakest; cost per key is about the same.",
+      "note": null,
+      "links": [
+        {
+          "label": "Positioning v4 (analysis)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
+        },
+        {
+          "label": "Positioning facts (Kanha, prices, timeshare)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-facts.md"
+        },
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": "CAMP-02",
+      "supersededBy": null
+    },
+    {
+      "id": "FINA-11",
+      "area": "FINA",
+      "title": "Model v3.5: positioning inputs and the optimised catalogue",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Build model v3.5 on v3.4 with the positioning inputs (basecamp cottages, kitchen lead, head teacher, guides tied to volume, priced practice out) and the optimised catalogue; base decision recorded in §19.",
+      "reason": "The model must carry the new levers and one correction (guides were not tied to volume, which flattered downside cases).",
+      "note": null,
+      "links": [
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        },
+        {
+          "label": "Positioning v4 (analysis)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "FINA-12",
+      "area": "FINA",
+      "title": "No timeshare, fractional ownership, pre-sales or multi-year memberships",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "We sell no ownership, share or pre-sale of any cottage, and no prepaid product that runs beyond twelve months. Passes are limited to twelve months.",
+      "reason": "The holiday-club consumer record (NCDRC, 30 Oct 2026: a no-refund clause “patently unfair”); advances count as deposits unless used within 365 days (Companies (Acceptance of Deposits) Rules 2014); the bar on real-estate business for the company’s investment route.",
+      "note": null,
+      "links": [
+        {
+          "label": "Positioning facts (Kanha, prices, timeshare)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-facts.md"
+        },
+        {
+          "label": "Positioning v4 (analysis)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "FINA-13",
+      "area": "FINA",
+      "title": "Founding-guest credits as a small demand test",
+      "status": "pending",
+      "owner": "founder",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": "2027-09-30",
+      "decided": null,
+      "question": "Offer founding-guest credits (₹50,000 or ₹1,00,000, used within 365 days or refunded in full, no bonus value, about 50 guests at most) from November 2027, if counsel clears L28 and L29?",
+      "recommendation": "Yes, as a test of demand, not as funding. No if counsel has any doubt.",
+      "decision": null,
+      "reason": "The safe form of your timeshare idea: a real commitment from early guests without the deposit or holiday-club risks.",
+      "note": null,
+      "links": [
+        {
+          "label": "Positioning v4 (analysis)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
+        },
+        {
+          "label": "Questions for lawyer and accountant",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        },
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "LEGL-08",
+      "area": "LEGL",
+      "title": "New questions for counsel and the accountant (L28–L32)",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Add, due 30 Sep 2027: L28 prepaid credits, holds and passes under the 365-day deposit rule; L29 unfair-contract terms for credits and passes; L30 buildings on leased farmland (non-agricultural permission, agro-tourism route, lease length, who owns the cottages); L31 GST on a retreat at our own property (tour package at 5% or accommodation at 18%); L32 coastal zone rules for any Konkan stay we rely on. Add to L21: a group sitting in silence inside an ASI monument.",
+      "reason": "Each is a legal fact the new positioning leans on without an answer.",
+      "note": null,
+      "links": [
+        {
+          "label": "Questions for lawyer and accountant",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        },
+        {
+          "label": "Positioning v4 (analysis)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "OPER-06",
+      "area": "OPER",
+      "title": "Refundable holds name a date within 365 days",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Until counsel answers L28, every refundable hold names a departure within 365 days of payment, or is refunded and retaken.",
+      "reason": "A hold taken in November 2027 for a 2029 date may count as a deposit.",
+      "note": "Amends how STRA-14 is run; STRA-14 kept.",
+      "links": [
+        {
+          "label": "Positioning v4 (analysis)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
+        },
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "MKTG-06",
+      "area": "MKTG",
+      "title": "Free entry, paid depth; three survey cards",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "From the waitlist stage, a free weekly online sit and a free basic guided practice (app side waits for PROD-28). The April 2027 survey adds a message card (“movement” against “practice at the centre”), a stay card (restored bungalow against resort) and one question on a vegetarian, alcohol-free table.",
+      "reason": "Kanha’s first lesson, and the cheapest evidence for the whole positioning.",
+      "note": null,
+      "links": [
+        {
+          "label": "Positioning v4 (analysis)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
+        },
+        {
+          "label": "Positioning facts (Kanha, prices, timeshare)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-facts.md"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "TEAM-04",
+      "area": "TEAM",
+      "title": "A head teacher of standing is the first practice hire",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "The first hire the positioning depends on is a head teacher of standing (own training, no lineage claim made for us), engaged part-time for pilots from June 2028 and full-time by launch; cost in model v3.5.",
+      "reason": "Proof point 1 (one practice on every trip, taught the same way) needs a named teacher.",
+      "note": null,
+      "links": [
+        {
+          "label": "Positioning v4 (analysis)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
+        },
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        }
+      ],
+      "log": "update-v3.md §19",
       "supersedes": null,
       "supersededBy": null
     }
