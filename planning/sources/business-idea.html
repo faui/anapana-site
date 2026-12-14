@@ -68,6 +68,12 @@ section{padding:clamp(64px,9vw,128px) 0;position:relative}
 .breath-cap{position:absolute;left:74%;top:40%;pointer-events:none;z-index:1}
 .breath-cap span{font-family:var(--display);font-style:italic;font-size:22px;color:var(--brass)}
 .breath-cap small{display:block;color:var(--muted);font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-top:2px}
+.bpause{position:absolute;z-index:3;margin:0;padding:0;border:0;border-radius:50%;background:transparent;color:var(--muted);cursor:pointer;min-width:44px;min-height:44px;-webkit-tap-highlight-color:transparent}
+.bpause .bh{position:absolute;left:50%;top:100%;transform:translate(-50%,4px);padding:8px 6px;font:500 11px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;opacity:.7;transition:opacity .3s,color .3s}
+.bpause.up .bh{top:auto;bottom:100%;transform:translate(-50%,-4px)}
+.bpause:hover .bh,.bpause:focus-visible .bh,.bpause[aria-pressed=true] .bh{opacity:1;color:var(--brass)}
+.bpause:focus-visible{outline:2px solid var(--brass);outline-offset:4px;border-radius:50%}
+.held .ring{animation-play-state:paused}
 @media(max-width:720px){.breath-cap{text-align:center}.breath-cap span{font-size:18px}.breath-cap small{display:none}}
 .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(15,19,21,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
@@ -260,7 +266,7 @@ td:first-child{color:var(--text)}
 .close .sa{font-family:var(--deva);font-size:clamp(24px,3vw,38px);color:var(--brass);margin-top:44px}
 .foot{border-top:1px solid var(--line);padding:26px 0 44px;color:var(--muted);font-size:13.5px;line-height:1.55}
 .foot .wrap{display:grid;gap:10px;max-width:900px}
-@media (prefers-reduced-motion: reduce){.rv{transform:none;transition:none}.ring{animation:none}html{scroll-behavior:auto}.phone{transition:none}}
+@media (prefers-reduced-motion: reduce){.rv{transform:none;transition:none}.ring{animation:none}.bpause{display:none}html{scroll-behavior:auto}.phone{transition:none}}
 </style>
 </head>
 <body>
@@ -273,6 +279,7 @@ td:first-child{color:var(--text)}
     <ul><li><a href="#idea">Idea</a></li><li><a href="#place">Place</a></li><li><a href="#day">A day</a></li><li><a href="#journeys">Journeys</a></li><li><a href="#app">App</a></li><li><a href="#seva">Seva</a></li><li><a href="#numbers">Numbers</a></li><li><a href="#road">Road</a></li></ul>
   </div></nav>
   <div class="breath-cap" aria-hidden="true"><span id="bw">in</span><small>one breath</small></div>
+  <button class="bpause" id="bpause" type="button" aria-pressed="false" aria-label="Pause breathing animation"><span class="bh" aria-hidden="true">Pause</span></button>
   <div class="hero-in"><div class="wrap">
     <p class="label"><b>Anapana</b> &nbsp;·&nbsp; <span class="deva" style="font-size:15px;letter-spacing:0;text-transform:none">आनापान</span> &nbsp;·&nbsp; Sahyadri hills, India</p>
     <h1><span>Go out</span><span class="in">to go <em>in.</em></span></h1>
@@ -577,8 +584,9 @@ var R=rng(7), stars=[], flies=[], mists=[];
 for(var i=0;i<90;i++)stars.push([R(),R()*.5,R()*1.1+.2,R()*6.28]);
 for(i=0;i<46;i++)flies.push({x:R(),y:.62+R()*.36,ph:R()*6.28,sp:.7+R()*.9,dx:(R()-.5)*.006,r:1+R()*1.6});
 for(i=0;i<5;i++)mists.push({x:R(),y:.56+i*.085,w:.5+R()*.4,sp:.004+R()*.006,a:.07+R()*.06});
-var cap=document.querySelector('.breath-cap');
+var cap=document.querySelector('.breath-cap'), pb=document.getElementById('bpause');
 function size(){var b=cv.getBoundingClientRect();DPR=Math.min(window.devicePixelRatio||1,2);W=Math.max(320,b.width);H=Math.max(320,b.height);cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0);
+  if(pb){var pn=W<720,pcx=pn?W*.78:W*.74,pcy=pn?H*.24:H*.40,pr=pn?46:Math.min(W,H)*.105;pb.style.left=(pcx-pr)+'px';pb.style.top=(pcy-pr)+'px';pb.style.width=(pr*2)+'px';pb.style.height=(pr*2)+'px';pb.classList.toggle('up',pn);}
   if(cap){var nw=W<720,cx=nw?W*.78:W*.74,cy=nw?H*.24:H*.40,Rm=nw?46:Math.min(W,H)*.105; if(nw){cap.style.left=(cx-60)+'px';cap.style.width='120px';cap.style.top=(cy+Rm+8)+'px';}else{cap.style.left=(cx+Rm+26)+'px';cap.style.width='auto';cap.style.top=(cy-26)+'px';}}}
 /* one breath: in 4 s (ring opens), still 2 s, out 6 s (ring closes) */
 function breath(t){var c=t%12; return c<4 ? .5-.5*Math.cos(Math.PI*c/4) : c<6 ? 1 : .5+.5*Math.cos(Math.PI*(c-6)/6);}
@@ -614,12 +622,19 @@ function draw(ts){var t=ts/1000; px+=(tx-px)*.04; py+=(ty-py)*.04;
   }
   var fade=ctx.createLinearGradient(0,H*.5,0,H); fade.addColorStop(0,'rgba(15,19,21,0)'); fade.addColorStop(1,'rgba(15,19,21,.88)'); ctx.fillStyle=fade; ctx.fillRect(0,H*.5,W,H*.5);
 }
-var running=false, vis=true;
-function loop(ts){ if(!running) return; draw(ts); requestAnimationFrame(loop); }
-function start(){ if(reduce){draw(5000);return;} if(!running&&vis){running=true;requestAnimationFrame(loop);} }
+/* vt is the animation's own clock in ms: it stops while paused or out of view, so the picture freezes in place and resumes from the same breath */
+var running=false, vis=true, held=false, vt=reduce?5000:0, last=null;
+function loop(ts){ if(!running) return; if(last!==null)vt+=Math.min(ts-last,100); last=ts; draw(vt); requestAnimationFrame(loop); }
+function start(){ if(reduce){draw(vt);return;} if(!running&&vis&&!held){running=true;last=null;requestAnimationFrame(loop);} }
 size(); start();
-window.addEventListener('resize',function(){size(); if(reduce||!running)draw(5000);});
+window.addEventListener('resize',function(){size(); if(reduce||!running)draw(vt);});
 if('IntersectionObserver' in window){new IntersectionObserver(function(e){vis=e[0].isIntersecting; if(vis)start(); else running=false;}).observe(cv);}
+if(pb){ if(reduce){pb.hidden=true;} else {
+  var ph=pb.querySelector('.bh');
+  pb.addEventListener('click',function(){held=!held; pb.setAttribute('aria-pressed',held?'true':'false'); pb.setAttribute('aria-label',held?'Resume breathing animation':'Pause breathing animation'); ph.textContent=held?'Resume':'Pause'; document.documentElement.classList.toggle('held',held); if(held)running=false; else start();});
+}}
+var ringEl=document.querySelector('.ring');
+if(ringEl&&'IntersectionObserver' in window){new IntersectionObserver(function(e){ringEl.style.animationPlayState=e[0].isIntersecting?'':'paused';}).observe(ringEl);}
 document.querySelector('.hero').addEventListener('pointermove',function(e){tx=e.clientX/W-.5; ty=e.clientY/H-.5;});
 
 /* ---------- the sky moves through one day as the page scrolls ---------- */
