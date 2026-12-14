@@ -92,6 +92,7 @@ table { width:100%; font-size:28px; line-height:1.3; }
 .dark table { color:#EEF1EC; }
 .light table { color:#1B2420; }
 table.t26 { font-size:26px; }
+table.t24 { font-size:24px; }
 .dark th { color:#D6AE63; font-weight:600; text-align:left; }
 .light th { color:#174036; font-weight:600; text-align:left; }
 .dark .hl { background:#1C2226; }
@@ -144,3 +145,10 @@ table.t26 { font-size:26px; }
 .dark .opt p { color:#EEF1EC; }
 .opt .pr { font-weight:600; white-space:nowrap; }
 .dark .opt .pr { color:#D6AE63; }
+
+/* plain rows: one line of text with a rule above */
+.opt2 { padding-top:12px; border-top:1px solid #C9D2CC; }
+.opt2 p { font-size:26px; line-height:1.35; }
+.light .opt2 p { color:#1B2420; }
+.dark .opt2 { border-top-color:#3A444A; }
+.dark .opt2 p { color:#EEF1EC; }
