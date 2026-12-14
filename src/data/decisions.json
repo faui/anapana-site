@@ -3971,6 +3971,31 @@
       "log": "update-v3.md §19",
       "supersedes": "STRA-14",
       "supersededBy": null
+    },
+    {
+      "id": "STRA-21",
+      "area": "STRA",
+      "title": "Handoff line at the end of every task",
+      "status": "decided",
+      "owner": "founder",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Every closing message of a task ends with a handoff line: whether it is safe to start a new thread now, or better to continue in this one, and why. Safe means: everything committed and pushed to main, status.md updated, no helper still running, no scheduled check-in left for this thread, and the latest deploy succeeded (or no site file changed).",
+      "reason": "Founder, 14 Dec 2026: “safe to start new thread or should I continue with you after compacting. Make this a standard response after every task.”",
+      "note": "Adds to STRA-11 (kept).",
+      "links": [
+        {
+          "label": "status.md (operating model)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/status.md"
+        }
+      ],
+      "log": "status.md tenet 3",
+      "supersedes": null,
+      "supersededBy": null
     }
   ]
 }

@@ -10,7 +10,7 @@ Anapana (working name; a rename is decided, BRND-13) is a planned practice-led o
 
 ## How to work in this project
 - Start every session by reading this file, then `planning/status.md` (core tenets: quality bar, drift protocol, operating model, /y; then current state, next tasks), then the pending decisions in `src/data/decisions.json` (shown at /y), then the relevant section of `planning/update-v3.md`. The tenets in status.md bind every thread: no change without a decision id, never relitigate a decided item, questions for the founder go on /y.
-- End every work block by updating `planning/status.md`, then commit and push. That file is the handoff between threads.
+- End every work block by updating `planning/status.md`, then commit and push. That file is the handoff between threads. End every task's closing message with the handoff line (STRA-21): whether it is safe to start a new thread, and why.
 - This thread orchestrates; helpers do bounded jobs: Sonnet for mechanical work, Opus for analysis and writing, Fable only for hard judgement calls. Check a helper's result before reporting it.
 - The founder wants autonomous, high-quality work: do not stop to ask when a sensible default exists; batch questions that truly need the founder.
 - The founder's notes are ideas, not directives. Act as CMO and COO: reject or change what does not make business or operational sense, and say why.

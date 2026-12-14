@@ -24,6 +24,7 @@ Updated: 15 Dec 2026 (early UTC). Update this file at the end of every work bloc
 - **Never relitigate.** Do not reopen a decided item, re-derive settled facts or re-ask a question the register already answers. Do not contradict the register in a document, a reply or a helper brief.
 - **Questions for the founder go on /y, not only in chat.** Each gets a pending entry with a score, a due date, a recommended default and links to what the founder needs to decide. In chat, list only the new ones by id.
 - **End:** update the register (new decisions, answers recorded with dates), this file, commit, push.
+- **Handoff line (STRA-21):** every closing message of a task ends with "Thread: safe to start a new one" or "Thread: continue here", with the reason. Safe means everything is committed and pushed to main, this file is updated, no helper is still running, no scheduled check-in is left for the thread, and the latest deploy succeeded (or no site file changed). A new thread needs only CLAUDE.md, this file, /y and the decision log; continuing after compaction keeps less detail than a fresh start from this file.
 
 ### 4. Managing /y (the decision register)
 - **File:** `src/data/decisions.json` is the permanent archive of every decision, in git. Protocol details: `planning/decisions-protocol.md`.
