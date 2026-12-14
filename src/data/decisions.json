@@ -106,7 +106,8 @@
     "17.4": "174-pending-the-founders-call-proposals-not-adopted",
     "17.5": "175-what-each-change-touches-in-the-published-documents-for-the-propagation-pass",
     "17.6": "176-roadmap-additions",
-    "17.7": "177-source-checks-14-dec-2026-after-the-network-was-opened"
+    "17.7": "177-source-checks-14-dec-2026-after-the-network-was-opened",
+    "20": "20-the-name-is-bhuma-14-dec-2026"
   },
   "decisions": [
     {
@@ -1920,10 +1921,10 @@
       "score": 2,
       "raised": "2026-12-14",
       "due": "2027-01-31",
-      "decided": null,
+      "decided": "2026-12-14",
       "question": "Spend about ₹2,000–2,500 in all to register anapana.in, mauna.in and dahara.in (all free on 14 Dec 2026). It breaks the zero budget. Options: all three; anapana.in only; none until the name decision. Also check anapana.com, .in and .co from a normal network.",
       "recommendation": "Register all three now. It is cheap insurance for whichever name wins; losing one to a squatter would cost far more. Score 2: needed this quarter, nothing is blocked today.",
-      "decision": null,
+      "decision": "Not answered: the name is now Bhuma, so the question moved to SITE-12.",
       "reason": "The roadmap has the founder reserving domains by 31 January 2027.",
       "note": "Superseded 14 Dec 2026 by SITE-12: the name is now Bhuma (BRND-13).",
       "links": [
