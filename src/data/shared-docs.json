@@ -164,19 +164,70 @@
     "counsel-questions": {
       "href": "/x/dvy24z37ezfd/counsel-questions/",
       "claude": "https://claude.ai/artifact/X9Hf8fFagtdon6hUW1rerT",
-      "bytes": 13438,
+      "bytes": 17193,
       "exportedAt": "2026-12-14",
-      "source": "rev 10",
+      "source": "rev 14",
       "figures": "0/0",
       "files": [
         {
           "label": "PDF",
           "href": "/x/dvy24z37ezfd/counsel-questions/anapana-questions-for-lawyer-and-accountant.pdf",
-          "bytes": 48606
+          "bytes": 56248
         }
       ],
       "updated": "2026-12-14",
-      "inputs": "d606227d4656ed60"
+      "inputs": "acdad86e058885e3"
+    },
+    "friction-permissions": {
+      "href": "/x/dvy24z37ezfd/friction-permissions/",
+      "claude": "https://claude.ai/artifact/EoRkzXd6faWAvygk6A9BQo",
+      "bytes": 77986,
+      "exportedAt": "2026-12-14",
+      "source": "rev 5",
+      "figures": "0/0",
+      "files": [
+        {
+          "label": "PDF",
+          "href": "/x/dvy24z37ezfd/friction-permissions/anapana-friction-dossier-1-permissions.pdf",
+          "bytes": 164941
+        }
+      ],
+      "updated": "2026-12-14",
+      "inputs": "b44d878126dfbf26"
+    },
+    "friction-market": {
+      "href": "/x/dvy24z37ezfd/friction-market/",
+      "claude": "https://claude.ai/artifact/SD1eVgaHXEdTK8SmikCL8k",
+      "bytes": 80078,
+      "exportedAt": "2026-12-14",
+      "source": "rev 7",
+      "figures": "0/0",
+      "files": [
+        {
+          "label": "PDF",
+          "href": "/x/dvy24z37ezfd/friction-market/anapana-friction-dossier-2-market-and-name.pdf",
+          "bytes": 189349
+        }
+      ],
+      "updated": "2026-12-14",
+      "inputs": "f405f10cf725ab3e"
+    },
+    "name-memo": {
+      "href": "/x/dvy24z37ezfd/name-memo/",
+      "claude": "https://claude.ai/artifact/GjuEqn2es6PkVhAvbr53M3",
+      "bytes": 15208,
+      "exportedAt": "2026-12-14",
+      "source": "rev 2",
+      "figures": "0/0",
+      "files": [
+        {
+          "label": "PDF",
+          "href": "/x/dvy24z37ezfd/name-memo/anapana-decision-memo-on-the-name.pdf",
+          "bytes": 53500
+        }
+      ],
+      "updated": "2026-12-14",
+      "inputs": "b19b718a10423688"
     }
   },
   "updatedAt": "2026-12-14"

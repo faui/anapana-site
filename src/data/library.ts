@@ -30,5 +30,8 @@ export const library: Item[] = [
   { key: 'catalogue', group: 'product', title: 'Product catalogue', desc: 'Seven base lines, à la carte menus, passes and prices.' },
   { key: 'app-spec', group: 'product', title: 'App specification', desc: 'Accounts, trips, sharing, giving circles and the build plan.' },
   { key: 'counsel-questions', group: 'legal', title: 'Questions for the lawyer and accountant', desc: 'What we need answered before the company is formed: answers due 31 March 2027.' },
+  { key: 'friction-permissions', group: 'research', title: 'Friction dossier 1: permission to operate, monsoon rules, safety and insurance', desc: 'What could stop or slow the launch: OCI rules, registration, monsoon closures, forts, insurance, rescue.' },
+  { key: 'friction-market', group: 'research', title: 'Friction dossier 2: demand, competition, partner supply and the name', desc: 'Prices against real competitors, the two luxury incumbents, partner-lodge gaps, demand signals and the name.' },
+  { key: 'name-memo', group: 'research', title: 'Decision memo on the name', desc: 'An independent view on keeping or changing the name, with the cheap tests and fallback names.' },
   { key: 'geography-scorecard', group: 'research', title: 'Geography scorecard', desc: 'How fourteen regions were weighed, and why the Sahyadris won.' },
 ];

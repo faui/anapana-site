@@ -256,6 +256,42 @@
     {
       "source": "/d/nqllt7/:path+",
       "destination": "/x/dvy24z37ezfd/counsel-questions/:path+"
+    },
+    {
+      "source": "/d/gojfpa",
+      "destination": "/x/dvy24z37ezfd/friction-permissions/"
+    },
+    {
+      "source": "/d/gojfpa/",
+      "destination": "/x/dvy24z37ezfd/friction-permissions/"
+    },
+    {
+      "source": "/d/gojfpa/:path+",
+      "destination": "/x/dvy24z37ezfd/friction-permissions/:path+"
+    },
+    {
+      "source": "/d/ihmh4l",
+      "destination": "/x/dvy24z37ezfd/friction-market/"
+    },
+    {
+      "source": "/d/ihmh4l/",
+      "destination": "/x/dvy24z37ezfd/friction-market/"
+    },
+    {
+      "source": "/d/ihmh4l/:path+",
+      "destination": "/x/dvy24z37ezfd/friction-market/:path+"
+    },
+    {
+      "source": "/d/991lx2",
+      "destination": "/x/dvy24z37ezfd/name-memo/"
+    },
+    {
+      "source": "/d/991lx2/",
+      "destination": "/x/dvy24z37ezfd/name-memo/"
+    },
+    {
+      "source": "/d/991lx2/:path+",
+      "destination": "/x/dvy24z37ezfd/name-memo/:path+"
     }
   ]
 }
