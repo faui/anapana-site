@@ -440,7 +440,7 @@
       "id": "PROD-02",
       "area": "PROD",
       "title": "Short retreats, the “booster”",
-      "status": "decided",
+      "status": "superseded",
       "owner": "claude",
       "score": 3,
       "raised": "2026-12-12",
@@ -463,7 +463,7 @@
       ],
       "log": "update-v3.md §2c, §0",
       "supersedes": null,
-      "supersededBy": null
+      "supersededBy": "PROD-19"
     },
     {
       "id": "PROD-03",
@@ -698,7 +698,7 @@
       "id": "PROD-12",
       "area": "PROD",
       "title": "Climbing classes for foreign guests on hold",
-      "status": "decided",
+      "status": "superseded",
       "owner": "claude",
       "score": 2,
       "raised": "2026-12-14",
@@ -721,7 +721,7 @@
       ],
       "log": "update-v3.md §17.3, §17.7",
       "supersedes": null,
-      "supersededBy": null
+      "supersededBy": "PROD-16"
     },
     {
       "id": "PROD-13",
@@ -988,17 +988,17 @@
       "id": "FINA-07",
       "area": "FINA",
       "title": "Accept model v3.3 as the new base case",
-      "status": "pending",
+      "status": "decided",
       "owner": "founder",
       "score": 0,
       "raised": "2026-12-14",
       "due": null,
-      "decided": null,
+      "decided": "2026-12-14",
       "question": "Replace v3.2 with v3.3: investment ₹8.88 crore (about $1.0 million), 2032 EBITDA ₹6.23 crore (18%), payback 2033. It brings a lodge cost of ₹8,000 a guest-night, the Weekend at ₹36,000 from launch (pilots ₹30,000), a 6-tent mobile camp from October 2029 (₹70 lakh), monsoon closures and new insurance, training and site costs. The downside is worse: bookings 35% lower needs ₹11.4 crore. Options: accept; accept without the camp (₹8.19 crore); keep v3.2 until written lodge rates are in.",
       "recommendation": "Accept. v3.2 implies lodge nights at about ₹6,000, below every rate found; v3.3 is the honest base, and the camp stays the first cut if money is tight. Score 0: the propagation pass to every document waits on this.",
-      "decision": null,
-      "reason": "Research round 1 changed the cost base.",
-      "note": null,
+      "decision": "v3.3 replaces v3.2, and v3.4 (climbing scaled down, WFR cost corrected) becomes the base for every document.",
+      "reason": "The founder asked on 14 Dec 2026 to update the strategy documents with the v3 findings (monsoon bans, incumbents, cost changes).",
+      "note": " Answered 14 Dec 2026.",
       "links": [
         {
           "label": "Financial model",
@@ -1017,7 +1017,7 @@
           "href": "https://claude.ai/artifact/81SCyndpY4GnY76TDiTABV"
         }
       ],
-      "log": "update-v3.md §17.2",
+      "log": "update-v3.md §18",
       "supersedes": null,
       "supersededBy": null
     },
@@ -1265,7 +1265,7 @@
       "id": "OPER-02",
       "area": "OPER",
       "title": "Forts, crags and water: activity limits",
-      "status": "decided",
+      "status": "superseded",
       "owner": "claude",
       "score": 2,
       "raised": "2026-12-14",
@@ -1288,7 +1288,7 @@
       ],
       "log": "update-v3.md §17.1",
       "supersedes": null,
-      "supersededBy": null
+      "supersededBy": "OPER-05"
     },
     {
       "id": "OPER-03",
@@ -2688,6 +2688,506 @@
         }
       ],
       "log": "planning/status.md (Core tenets)",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-12",
+      "area": "STRA",
+      "title": "Hold the Sahyadris with a lower score?",
+      "status": "pending",
+      "owner": "founder",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": "2027-01-31",
+      "decided": null,
+      "question": "After research round 1 the region scores 6.53 (was 7.09), sixth of 14 and 0.61 behind Rishikesh. It was never top of the sheet. Options: (a) hold, with four reopen triggers at Gate 0; (b) run an equal-scrutiny round on Rishikesh now; (c) reopen the choice.",
+      "recommendation": "(a) Hold. The case rests on the wealthy home market within three hours, the only legal route to an owned basecamp, the founder’s network and the air links, which the sheet does not weigh. Reopen at Gate 0 if two of the four triggers fire. The documents follow this default until answered.",
+      "decision": null,
+      "reason": null,
+      "note": null,
+      "links": [
+        {
+          "label": "Sahyadri re-evaluation",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/sahyadri-revaluation.md"
+        },
+        {
+          "label": "Geography scorecard",
+          "href": "/x/dvy24z37ezfd/geography-scorecard/"
+        },
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        },
+        {
+          "label": "Decision log §18.1",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/update-v3.md"
+        }
+      ],
+      "log": "update-v3.md §18",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-13",
+      "area": "STRA",
+      "title": "Positioning: movement and depth",
+      "status": "decided",
+      "owner": "claude",
+      "score": 1,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Lead with movement across the range (fort to fort, valley to valley, plateau to sea), practice in every product and culture taught by named people. Positioning map axis: \"stays on one estate → travels through the land\". Never claim the premium end is empty.",
+      "reason": "Dharana sells fort treks and cave meditation; Atmantan is IHCL-owned. Nobody sells the moving product at luxury standard.",
+      "note": null,
+      "links": [
+        {
+          "label": "Sahyadri re-evaluation",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/sahyadri-revaluation.md"
+        },
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        },
+        {
+          "label": "Friction dossier 2",
+          "href": "/x/dvy24z37ezfd/friction-market/"
+        }
+      ],
+      "log": "update-v3.md §18",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-14",
+      "area": "STRA",
+      "title": "Gate 0 reopen triggers and cheap demand tests",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": "2028-01-31",
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Gate 0 adds: 40 refundable ₹5,000 holds by 31 Jan 2028 (15 for camp products or the Crossing); three in-principle land letters by 31 Aug 2027; two school quotes for First Rope by 31 Mar 2028; fifteen guest interviews and four concept cards in the waitlist survey by 30 Apr 2027; a broker call by 31 Oct 2027. Reopen the region if two of four triggers fire.",
+      "reason": "The three biggest risks can be tested for almost nothing before money is committed.",
+      "note": null,
+      "links": [
+        {
+          "label": "Sahyadri re-evaluation",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/sahyadri-revaluation.md"
+        },
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        },
+        {
+          "label": "Decision log §18",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/update-v3.md"
+        }
+      ],
+      "log": "update-v3.md §18",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-16",
+      "area": "PROD",
+      "title": "Climbing becomes one add-on: First Rope",
+      "status": "decided",
+      "owner": "founder",
+      "score": 1,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "A half-day introduction (₹5,000 a guest, 4:1, partner school, single-pitch natural crag on private land, October to May). Indian citizens from October 2028; OCI and foreign guests after counsel answers L5 and L19. Dropped: Rock Skills, Gorge Descent, Lead and Trad, Pinnacle Day, Mountain Foundations, Rock Weekend, Rock Card, chief climbing instructor, owned hardware, the climbers segment. Basecamp wall decided at Gate B.",
+      "reason": "The founder’s proposal, agreed: peak rule and OCI permission, liability, the founder cannot inspect rock work, a skill ladder is a climbing school’s business, and it earned what it cost.",
+      "note": "Founder, 14 Dec 2026: \"I am not a climber myself … climbing should scale down to sport introduction and basics as an add-on and not a main activity.\"",
+      "links": [
+        {
+          "label": "Sahyadri re-evaluation",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/sahyadri-revaluation.md"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        },
+        {
+          "label": "Friction dossier 1",
+          "href": "/x/dvy24z37ezfd/friction-permissions/"
+        },
+        {
+          "label": "Questions for lawyer and accountant",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        }
+      ],
+      "log": "update-v3.md §18",
+      "supersedes": "PROD-12",
+      "supersededBy": null
+    },
+    {
+      "id": "OPER-05",
+      "area": "OPER",
+      "title": "Activity limits: no Gorge Descent, no pinnacles, no masonry",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "No rappelling on fort masonry, no pinnacle days, no gorge descents. First Rope only on one or two crags chosen with the school, with written consent. Kayaking an option, not a promise, until L23. The founder takes no role on rock, permanently.",
+      "reason": "High consequence, low revenue; the founder is not a climber.",
+      "note": null,
+      "links": [
+        {
+          "label": "Sahyadri re-evaluation",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/sahyadri-revaluation.md"
+        },
+        {
+          "label": "Friction dossier 1",
+          "href": "/x/dvy24z37ezfd/friction-permissions/"
+        }
+      ],
+      "log": "update-v3.md §18",
+      "supersedes": "OPER-02",
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-17",
+      "area": "PROD",
+      "title": "Walking is the body pillar; “the Line”; menus Body, Mind, Trail, Culture, Comfort",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "The body pillar is long routes on foot: ridge walks fort to fort, ghat paths, caves on foot, plateau to sea. One long route in about twelve stages, drawn after two scouting seasons; the app draws each guest’s line. The Rock menu becomes Trail (First Rope, dawn paddle where licensed, e-bike day, private guide).",
+      "reason": "What an estate cannot copy, and a reason for nearby guests to return.",
+      "note": null,
+      "links": [
+        {
+          "label": "Sahyadri re-evaluation",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/sahyadri-revaluation.md"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §18",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-18",
+      "area": "PROD",
+      "title": "Weekend themes re-ordered; Firefly dated; no lineage claim",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Lead with Forts and Ghats, Monsoon Weekend, Silent, Darshana, Sea Forts. Firefly Nights a dated edition; Paddle and Pedal a format; Rock Weekend dropped; no \"Igatpuri Vipassana\" link on the Silent Weekend; Days from Mumbai on the near side only.",
+      "reason": "Lead with what incumbents cannot copy and what runs in every season.",
+      "note": null,
+      "links": [
+        {
+          "label": "Sahyadri re-evaluation",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/sahyadri-revaluation.md"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §18",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-19",
+      "area": "PROD",
+      "title": "Short retreats: Practice and Yoga first",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Three days, two nights, midweek, up to 12 guests, ₹45,000 at a non-competing partner lodge from 2029 (₹50,000 at the basecamp). Two focuses, Practice and Yoga; \"Ayurveda reset\" waits for the basecamp. Hot-season departures at a cool lodge, not in tents. \"Booster\" is internal only.",
+      "reason": "Ayurveda is the incumbents’ strongest ground and needs rooms and a doctor.",
+      "note": null,
+      "links": [
+        {
+          "label": "Sahyadri re-evaluation",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/sahyadri-revaluation.md"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §18",
+      "supersedes": "PROD-02",
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-20",
+      "area": "PROD",
+      "title": "Season plan",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "The season matrix in the re-evaluation is adopted. Oct–Feb about 58% of revenue; monsoon about 27%, weakest for control; Mar–May about 15%, weakest for demand, filled with Retreats, Short retreats, Silent and Darshana Weekends at a cool lodge, dawn and night formats, Firefly Nights and the Konkan with a mango edition.",
+      "reason": "Guests and investors should see what runs when, and on what condition.",
+      "note": null,
+      "links": [
+        {
+          "label": "Sahyadri re-evaluation",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/sahyadri-revaluation.md"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §18",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-21",
+      "area": "PROD",
+      "title": "Journey corrections",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Ajanta, Ellora and the Konkan forts join L21; the historian talks outside, the group is silent inside. Kolad rafting optional. \"On foot, by kayak and by bicycle\" corrected. Journeys at half volume shown as a named downside.",
+      "reason": "A headline inclusion meets a verified rule; the line is 22% of 2032 revenue on the weakest demand signal.",
+      "note": null,
+      "links": [
+        {
+          "label": "Sahyadri re-evaluation",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/sahyadri-revaluation.md"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        },
+        {
+          "label": "Questions for lawyer and accountant",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        }
+      ],
+      "log": "update-v3.md §18",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-22",
+      "area": "PROD",
+      "title": "Prices: single room, Circle, Darshana Weekend",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Weekend single-room supplement ₹12,000 (was ₹8,000; confirm with lodge rates); Anapana Circle ₹1,25,000 (was ₹1,05,000); Darshana Weekend ₹46,000 (was ₹40,000). Weekend ₹36,000 from launch (pilots ₹30,000), basecamp Weekend ₹41,000.",
+      "reason": "The supplement was below cost at a ₹8,000 lodge night; the others follow the Weekend price.",
+      "note": null,
+      "links": [
+        {
+          "label": "Sahyadri re-evaluation",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/sahyadri-revaluation.md"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §18",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-23",
+      "area": "PROD",
+      "title": "Culture menu staged",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Five at launch: Kitchens (demonstration and hands-on), Darshana talk, Baithak evening, Village half day, Warli studio on Warli Days. First sitar, Sanskrit recitation and the Darshana series from 2029.",
+      "reason": "Quality on the menu that carries the depth claim matters more than breadth in year one.",
+      "note": null,
+      "links": [
+        {
+          "label": "Sahyadri re-evaluation",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/sahyadri-revaluation.md"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §18",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-24",
+      "area": "PROD",
+      "title": "The Crossing: lead multi-day product for Indian guests?",
+      "status": "pending",
+      "owner": "founder",
+      "score": 5,
+      "raised": "2026-12-14",
+      "due": "2029-06-30",
+      "decided": null,
+      "question": "A four-day, three-night walk (about ₹66,000, a guess) is tested in Feb–Apr 2029 with the hired camp. If it sells, should it become the lead multi-day product for Indian guests, with the seven-day Journey kept for diaspora and foreign guests?",
+      "recommendation": "Test it as planned and decide at Gate B (June 2029) on the sales. Nothing changes before then.",
+      "decision": null,
+      "reason": null,
+      "note": null,
+      "links": [
+        {
+          "label": "Sahyadri re-evaluation",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/sahyadri-revaluation.md"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        },
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        }
+      ],
+      "log": "update-v3.md §18",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "CAMP-04",
+      "area": "CAMP",
+      "title": "The mobile camp is strategic, not the first cut",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Cut the camp only if Gate B fails on demand for camp products (was \"the first cut if money is tight\").",
+      "reason": "It reaches the routes where incumbents have no rooms: the moat, for ₹70 lakh.",
+      "note": null,
+      "links": [
+        {
+          "label": "Sahyadri re-evaluation",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/sahyadri-revaluation.md"
+        },
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        }
+      ],
+      "log": "update-v3.md §18",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "FINA-08",
+      "area": "FINA",
+      "title": "Spend about ₹1–1.5 lakh on discovery stays at Dharana and Atmantan?",
+      "status": "pending",
+      "owner": "founder",
+      "score": 4,
+      "raised": "2026-12-14",
+      "due": "2027-10-31",
+      "decided": null,
+      "question": "One paying night each at Dharana and Atmantan before Gate 0, inside the ₹6 lakh scouting budget but real spend against the zero budget. Yes or no?",
+      "recommendation": "Yes, on the Nov 2027–Jan 2028 stay, so the lesson arrives before Gate 0.",
+      "decision": null,
+      "reason": null,
+      "note": null,
+      "links": [
+        {
+          "label": "Sahyadri re-evaluation",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/sahyadri-revaluation.md"
+        },
+        {
+          "label": "Friction dossier 2",
+          "href": "/x/dvy24z37ezfd/friction-market/"
+        },
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        }
+      ],
+      "log": "update-v3.md §18",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "MKTG-05",
+      "area": "MKTG",
+      "title": "Our guided Morning on other lodges’ activity menus?",
+      "status": "pending",
+      "owner": "founder",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": "2027-08-31",
+      "decided": null,
+      "question": "Offer a four-hour guided Morning (a walk and two sits) to in-house guests of five non-competing lodges and one villa platform, under our name, with our guides, for 15% commission?",
+      "recommendation": "Yes, never white-label. Ask during the lodge rate talks (by 31 Aug 2027). Cheap channel; small dilution.",
+      "decision": null,
+      "reason": null,
+      "note": null,
+      "links": [
+        {
+          "label": "Sahyadri re-evaluation",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/sahyadri-revaluation.md"
+        },
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        }
+      ],
+      "log": "update-v3.md §18",
       "supersedes": null,
       "supersededBy": null
     }
