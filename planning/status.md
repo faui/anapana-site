@@ -1,26 +1,30 @@
 # Status and handoff (read after CLAUDE.md)
 
-Updated: 14 Dec 2026. Update this file at the end of every work block, then commit and push. A new session needs only CLAUDE.md, this file and the decision log (`planning/update-v3.md`).
+Updated: 14 Dec 2026 (evening UTC). Update this file at the end of every work block, then commit and push. A new session needs only CLAUDE.md, this file and the decision log (`planning/update-v3.md`).
 
 ## Where things stand
-- Business: v3.2 base case, launch 6 Oct 2028, timeline worked backward (decision log section 14). Twelve documents published (table in CLAUDE.md), all copied to /x with short links.
-- Website: live at anapana.gozaika.in. Vercel deploys on every push to `main` through the GitHub link; `ignoreCommand` in vercel.json skips the build when no site file changed. Retention: production 1 week, previews, canceled and errored 1 day (set 14 Dec 2026). Old deployments deleted.
-- Brand: tagline "Go out to go in."; One breath wordmark; breath rhythm in 4 s, still 2 s, out 6 s (decision log section 16).
-- Counsel brief published 14 Dec 2026 (short link /d/nqllt7); answers due 31 Mar 2027.
+- Business: published documents still show the v3.2 base case. Model v3.3 (`planning/model-v33.js`, decision log section 17) is the new proposed base after research round 1: investment ₹8.88 crore (was 7.45), EBITDA 2032 ₹6.23 crore (18%), payback 2033; Weekend ₹36,000 from launch (pilots ₹30,000), lodge cost ₹8,000 per guest-night, mobile camp from Oct 2029, monsoon pilots on private land, new insurance and site costs. Downside is worse than v3.2: bookings 35% lower needs ₹11.4 crore and does not pay back by 2040. Not yet propagated to the documents (list in section 17.5).
+- Research round 1 done (all from search summaries; pages blocked by the network): `planning/research/` friction dossier 1 (permissions, monsoon, safety, insurance), dossier 2 (market, competitors, lodges, name), name decision memo. Published as Claude Docs and on /x (Research group; short links /d/gojfpa, /d/ihmh4l, /d/991lx2).
+- Counsel brief: L19–L27 and an insurance-broker list added 14 Dec. L27 (the name) answer needed by 28 Feb 2027.
+- Website: live at anapana.gozaika.in; deploys on every push to `main`; `ignoreCommand` skips builds when no site file changed; retention production 1 week, others 1 day. /x is a library with Pagefind search and groups (`src/data/library.ts`). Business idea page has a pause control.
+- Brand: "Go out to go in."; One breath wordmark; breath 4 s in, 2 s still, 6 s out.
+- Permissions: repo `.claude/settings.json` (broad allow list, writes anywhere, force-push denied, artifact publish hook). This session also has a copy in `/root/.claude/settings.json` because it started before the repo was attached; sessions started with the repo selected read the repo file.
 
 ## Next (in order)
-1. Pause control for the breathing animation on the business idea page (helper running 14 Dec).
-2. Library: move /x to its own small site with search (proposal sent to the founder 14 Dec; waiting on the go-ahead and a Cloudflare Pages connection).
-3. Deep dives, longest lead and least known first: (a) safety, rescue, monsoon closures and insurance; (b) demand proof: price benchmark, 30 guest interviews, waitlist pre-sale; (c) supply audit of luxury lodges, climbing school and Ayurveda partners; (d) route dossiers; (e) the name: trademark and how the Vipassana community will see a commercial "Anapana".
-4. App: keep extending the spec; build starts September 2027.
+1. Founder's answers (asked 14 Dec): (a) take "Anapana" out of product names now ("guided practice", "The Circle", "the Basecamp"); (b) will they run the quiet guest test (12–15 people who have sat a course) in Jan–Feb 2027. Then prepare the test script and a neutral page.
+2. Propagation pass of v3.3 and research responses to all documents (section 17.5), together with the product-label change if approved; re-export /x; update CLAUDE.md base-case figures.
+3. Verification pass of research facts once the network allows opening pages (each dossier lists "pages to open").
+4. Next deep dives: route dossiers on private land and estates for monsoon pilots; climbing-school and Ayurveda partner long-list; demand test design (interviews, waitlist with a free database).
+5. App: keep extending the spec; build starts September 2027.
 
 ## Waiting on the founder
+- The two answers in Next 1; the name decision by 28 Feb 2027.
 - New Resend key (enquiry emails fail: key rejected).
-- Remove the other company's secrets from this environment, then allow full network access, so research can open source pages (today only search summaries).
+- Remove the other company's secrets from this environment, then allow Unrestricted network, so research can open source pages.
 - Native reader for Devanagari, Marathi and Telugu text, including the tagline translations.
-- Optional: password or email PIN on the shared documents.
+- Later: Cloudflare token permissions (Pages, Access, DNS) if the library moves behind an email login.
 
 ## Working rules
 - Decision log first, then every affected document, then re-export /x (CLAUDE.md "Shared documents").
 - Helpers: Sonnet for mechanical work (exports, republishing, tests, data pulls); Opus for analysis, writing and design; Fable only for hard judgement calls. Each gets a narrow brief; this thread checks the result before reporting.
-- Before long work, schedule a check-in about 5 hours ahead (send_later) in case a usage limit stops the session; cancel it when done.
+- Before long work, schedule a check-in about 5 hours ahead (send_later) in case a usage limit stops the session; cancel it when done. One is set for 19:47 UTC on 14 Dec.
