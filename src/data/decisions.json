@@ -897,7 +897,7 @@
       "id": "FINA-04",
       "area": "FINA",
       "title": "Model v3.2 base case",
-      "status": "decided",
+      "status": "superseded",
       "owner": "claude",
       "score": 0,
       "raised": "2026-12-13",
@@ -924,7 +924,7 @@
       ],
       "log": "update-v3.md §14",
       "supersedes": "FINA-03",
-      "supersededBy": null
+      "supersededBy": "FINA-07"
     },
     {
       "id": "FINA-05",
@@ -988,7 +988,7 @@
       "id": "FINA-07",
       "area": "FINA",
       "title": "Accept model v3.3 as the new base case",
-      "status": "decided",
+      "status": "superseded",
       "owner": "founder",
       "score": 0,
       "raised": "2026-12-14",
@@ -1018,8 +1018,8 @@
         }
       ],
       "log": "update-v3.md §18",
-      "supersedes": null,
-      "supersededBy": null
+      "supersedes": "FINA-04",
+      "supersededBy": "FINA-09"
     },
     {
       "id": "LEGL-01",
@@ -3189,6 +3189,39 @@
       ],
       "log": "update-v3.md §18",
       "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "FINA-09",
+      "area": "FINA",
+      "title": "Model v3.4 is the base case",
+      "status": "decided",
+      "owner": "claude",
+      "score": 1,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "v3.3 plus climbing scaled to First Rope and the WFR course at ₹26,100 a seat. Investment ₹8.57 crore (about $970,000), 2032 revenue ₹34.6 crore, 2032 EBITDA ₹6.27 crore (18%), payback 2033. Journeys and Teams both at half: ₹9.9 crore, payback 2035.",
+      "reason": "Follows the founder’s instruction to update the documents with the v3 findings and the climbing decision; every document quotes these figures.",
+      "note": null,
+      "links": [
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        },
+        {
+          "label": "Model outputs",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/model-v34-outputs.md"
+        },
+        {
+          "label": "Decision log §18.3",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/update-v3.md"
+        }
+      ],
+      "log": "update-v3.md §18.3",
+      "supersedes": "FINA-07",
       "supersededBy": null
     }
   ]

@@ -669,8 +669,24 @@ Founder questions (14 Dec 2026): does the Sahyadri idea keep its top score after
 | 14 | **The camp is strategic, not the first cut.** 17.2's note changes to: cut only if Gate B fails on demand for camp products. | The camp reaches the routes where incumbents have no rooms: the moat, for ₹70 lakh. |
 | 15 | **Gorge Descent and rappelling on fort masonry stay out;** crag venues are chosen with the school, replacing the old vetting list (Tail Baila, Vanarlingi, Duke's Nose, Sandhan valley). | High consequence, low revenue. |
 
-### 18.3 Model v3.4 (planning/model-v34.js)
-Filled in below once the run is checked.
+### 18.3 Model v3.4 (planning/model-v34.js; full tables in planning/model-v34-outputs.md; `node planning/model-v34.js --md`)
+v3.3 plus: climbing scaled to First Rope (chief instructor 1 FTE → 0.25 FTE head-guide safety allowance; climbing hardware out of the 4-year assets, 78/27 → 72/24; climbing safety line halved; Weekend and Day add-on spend 15% lower: climbing assumed 25% of it, First Rope keeps 40% of that at a 35% margin) and the WFR course at ₹26,100 a seat (17.7). New named inputs: `ciFte`, `climbAssetCut`, `climbSafety`, `climbShare`, `climbKeep`, `climbKeepGm`, `climbWall`, `wfrSeat`, `sigVol`. `runModel(V33)` in v3.4 reproduces v3.3 to the rupee.
+
+| ₹ lakh | v3.3 | **v3.4 base** |
+|---|---|---|
+| Investment (peak need incl. ₹75 lakh buffer) | 888 | **857 (₹8.6 crore, about $970,000)** |
+| Low point of cash | 813 (2030) | 782 (2030) |
+| Revenue 2028–32 | 144 / 638 / 1,508 / 2,604 / 3,482 | 143 / 634 / 1,500 / 2,590 / 3,464 |
+| EBITDA 2028–32 | −92 / −98 / 16 / 361 / 623 (18%) | −92 / −88 / 25 / 366 / 627 (18%) |
+| Capex 2028–32 | 78 / 177 / 367 / 72 / 97 | 72 / 174 / 364 / 69 / 94 |
+| Cumulative cash 2027–32 | −17 / −187 / −462 / −813 / −564 / −216 | −17 / −181 / −443 / −782 / −524 / −180 |
+| Payback | 2033 | 2033 |
+
+Bridge: v3.3 888 / 623 → climbing to First Rope 855 / 627 (instructor −20 / +11.8; hardware −12 / 0; safety −7 / +4.0; add-ons +4 / −8.7; First Rope margin +1 / −3.0) → WFR ₹26,100 857 / 627 (investment / 2032 EBITDA). The WFR split is a reconstruction (v3.3 kept only totals): the training line becomes 3.4 / 2.9 / 3.6 / 4.1 / 4.6.
+
+Scenarios on v3.4 (investment / 2032 EBITDA / payback): asset-light with camp 449 / 249 (9%) / 2034; asset-light, no camp 376 / 196 / 2035; bookings 35% lower 1,094 / 219 / after 2040; asset-light with camp and 35% lower 881 / 5 / never; severe (half volume, prices −20%) 1,693 / −72 / never; Teams at half 937 / 497 / 2034; **Journeys at half 911 / 548 / 2034; Journeys and Teams both at half 991 / 418 / 2035**; climbing dropped entirely 845 / 632 / 2033; camp high cost 901 / 610; camp low cost 814 / 643; no camp 787 / 602 / 2033; basecamp deferred to Oct 2031 806 / 528 / 2033.
+
+2032 revenue by line: Weekend 773 (22%), Journey 776 (22%), Teams 720 (21%), Retreat 360 (10%), Short retreat 284 (8%), add-ons 289 (8%), Schools 151 (4%), Day 110 (3%).
 
 ### 18.4 Questions for the founder (on /y, each with a default that the documents follow until answered)
 - **STRA: hold the Sahyadris with a lower score?** Default yes, with the reopen triggers.
