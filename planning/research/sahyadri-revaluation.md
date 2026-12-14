@@ -459,6 +459,7 @@ Cheap tests:
 - **By 30 Apr 2027 (zero cost).** Fifteen interviews of 30 minutes with people who have stayed at Dharana, Atmantan or The Machan in the last two years. Three questions: what did you do outside the gate, what was missing, what would you pay for two nights that end somewhere new.
 - **By 31 Aug 2027 (zero cost).** Ask the five lodges whether they would sell our guided Morning to their in-house guests for a commission (3.6).
 - **1 Nov 2027 to 31 Jan 2028 (payment fees only).** Once the company and its own payment gateway exist, open refundable ₹5,000 holds for named 2028–29 dates. **Target 40 holds by 31 Jan 2028**, at least 15 of them for a camp weekend or the Crossing. Fewer than 15 in total is a reopen trigger (1.5).
+- **Note, 14 December 2026 (STRA-20, supersedes the 15 camp holds above):** each hold must name a departure within 365 days of payment (OPER-06), so the 40 holds are for the monsoon pilots (June–September 2028) and Days and Weekends (October 2028–January 2029); camp products and the Crossing take 15 named sign-ups at the stated price, with no money taken, each converted into a hold within 365 days of its departure. Fewer than 15 holds in total is still a reopen trigger.
 - **Before Gate 0 (existing).** Ten corporate buyer conversations on Teams. Add one question: would First Rope or a silent hour make them more or less likely to book.
 
 **Risk 2. The edge depends on access we do not yet hold: private land for the monsoon, camp sites, lodge rates and one crag.**
