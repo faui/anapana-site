@@ -1,6 +1,6 @@
 # Anapana: project context for Claude sessions
 
-Anapana is a planned luxury adventure-and-practice outfitter in the Sahyadri hills between Mumbai and Pune (India): guided Anapana meditation in every trip, hiking, climbing classes, Ayurvedic treatments, culture, and a later owned tented basecamp. Launch Friday 6 October 2028, worked backward (see `planning/update-v3.md` section 14): groundwork and company in 2027, Gate 0 end January 2028, founder on the ground full time from April 2028, monsoon pilots June–September 2028, basecamp opens October 2030. The founder is CTO and builds the app and website with Claude Code. Budget: zero for now (free tiers only).
+Anapana (working name; a rename is decided, BRND-13) is a planned practice-led outfitter in the Sahyadri hills between Mumbai and Pune (India): practice at the centre (steady attention, through the breath, never charged for), held by long walks, a vegetarian house table, the land and its stories; Ayurvedic care, First Rope as the one climbing add-on, and a later owned garden-cottage basecamp. Launch Friday 6 October 2028, worked backward (see `planning/update-v3.md` section 14): groundwork and company in 2027, Gate 0 end January 2028, founder on the ground full time from April 2028, monsoon pilots June–September 2028, basecamp opens October 2030. The founder is CTO and builds the app and website with Claude Code. Budget: zero for now (free tiers only).
 
 ## This repository
 - The marketing website: Astro static site (GSAP, Lenis, three.js), deployed on Vercel at https://anapana.gozaika.in (Vercel team `team_NAkhZyT8h7dhd1PVj6teXKVd`, project `anapana`).
@@ -14,7 +14,7 @@ Anapana is a planned luxury adventure-and-practice outfitter in the Sahyadri hil
 - This thread orchestrates; helpers do bounded jobs: Sonnet for mechanical work, Opus for analysis and writing, Fable only for hard judgement calls. Check a helper's result before reporting it.
 - The founder wants autonomous, high-quality work: do not stop to ask when a sensible default exists; batch questions that truly need the founder.
 - The founder's notes are ideas, not directives. Act as CMO and COO: reject or change what does not make business or operational sense, and say why.
-- Quality bar: uncompromised luxury, for the business and everything that represents it.
+- Quality bar: uncompromised quality, quiet comfort (STRA-16), for the business and everything that represents it.
 - Refer to the founder as "the founder" or they/them (pronouns not stated). Keep the founder's personal details out of anything sent to outside services.
 - Git: commit with `git -c user.name="Anapana" -c user.email="noreply@anthropic.com" commit`, then `git pull --rebase origin main` and `GIT_TERMINAL_PROMPT=0 git -c push.negotiate=true push origin main`. Never force-push.
 - A scheduled check-in fires into the session that created it. A new session schedules its own and deletes stale ones it finds with list_triggers.
@@ -73,4 +73,4 @@ Pre-launch 2027: −17. Investment 913 (₹9.1 crore, ≈ $1.04 million); revenu
 
 ## Open items
 - Enquiry form: RESEND_API_KEY, ENQUIRY_TO and ENQUIRY_FROM are set in Vercel, but the borrowed Resend key is rejected as invalid (13 Dec 2026); needs a new key. The API reply includes `mailed: true/false` for testing.
-- Map marker positions approximate; Devanagari and Telugu text need a native reader.
+- Map marker positions approximate; Devanagari and Marathi text need a native reader.

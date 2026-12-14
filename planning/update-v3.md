@@ -724,20 +724,20 @@ Trigger: the founder's second note of 14 Dec 2026 (a sattvic immersion; practice
 | Kanha (Heartfulness HQ) | **Learn, do not copy the economics.** Copy: free entry and paid depth; never invoice the practice; food as practice; land regeneration from lease signing; room grades around one practice; Teams as a year-long series. Do not copy: volunteers, donations, a guru, scale, free meals, a township. | Kanha's practice and dining-hall meals are free; rooms ₹250–5,000; retreats ₹15,000–26,000 plus stay (FACTS §1). |
 | High-profile competition as a halo | **Accept** (STRA-18). | See 19.2. |
 
-### 19.2 Mission, positioning and the contrast (STRA-15 pending, default adopted in the documents)
+### 19.2 Mission, positioning and the contrast (STRA-15 and STRA-16 adopted by the founder, 14 Dec 2026)
 
 - **Mission (default; wording the founder's to edit):** "We take small groups out into the Sahyadri hills to practise one thing: steady attention, through the breath. The walk, the table, the room and the stories of the land are there to hold that practice, and each is done to the standard of the best small outfitters in the world."
 - **Positioning line:** "Practice at the centre. The land as the teacher." Movement stays as how we practise: everything in STRA-13 holds (axis "stays on one estate → travels through the land"; never claim the premium end is empty). Order of the message: practice (why), movement (how), the land and its stories (with what). STRA-08 and BRND-03 unchanged.
 - **The contrast a guest repeats:** "At the estates you are treated inside the gate. With us you are taught outside it." Three proofs, said as facts with numbers, never as a comparison: (1) one practice on every trip, in stated hours, never charged for; (2) every trip leaves the gate and the route decides where we sleep; (3) twelve to fourteen guests, one named host, one table.
 - **The halo:** IHCL's Atmantan and Dharana at Shillim prove the price, the place and the category to guests and investors. We use that in the plan, deck and idea page; no competitor is named on any public page; no price comparison; never "for less". Biggest risk: IHCL moves into our band (it hits the Short retreat first; answer with proofs 1 and 2, not price).
-- **Tenet 1 (STRA-16 pending):** proposed "Uncompromised quality. Quiet comfort." Execution standard and price tier unchanged; "luxury" leaves our own description (BRND-12). status.md keeps the old wording until the founder answers.
+- **Tenet 1 (STRA-16, adopted):** "Uncompromised quality. Quiet comfort." Execution standard and price tier unchanged; "luxury" leaves our own description (BRND-12). status.md tenet 1 rewritten on 14 Dec 2026.
 
 ### 19.3 Decisions
 
 | Id | Decision | Owner |
 |---|---|---|
-| STRA-15 | Mission and positioning above | founder (pending, default adopted) |
-| STRA-16 | Tenet 1 wording | founder (pending) |
+| STRA-15 | Mission and positioning above (supersedes STRA-13) | founder, adopted 14 Dec 2026 |
+| STRA-16 | Tenet 1: "Uncompromised quality. Quiet comfort." | founder, adopted 14 Dec 2026 |
 | STRA-17 | Price tier held; nothing overnight below ₹13,500 a night; "affordable" answered by format (free practice → Day → Weekend) | claude |
 | STRA-18 | Halo and contrast | claude |
 | STRA-19 | Gate B2 on 30 Nov 2029 before the basecamp build contract | founder (pending, default yes) |

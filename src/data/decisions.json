@@ -2732,7 +2732,7 @@
       "id": "STRA-13",
       "area": "STRA",
       "title": "Positioning: movement and depth",
-      "status": "decided",
+      "status": "superseded",
       "owner": "claude",
       "score": 1,
       "raised": "2026-12-14",
@@ -2742,7 +2742,7 @@
       "recommendation": null,
       "decision": "Lead with movement across the range (fort to fort, valley to valley, plateau to sea), practice in every product and culture taught by named people. Positioning map axis: \"stays on one estate → travels through the land\". Never claim the premium end is empty.",
       "reason": "Dharana sells fort treks and cave meditation; Atmantan is IHCL-owned. Nobody sells the moving product at luxury standard.",
-      "note": "To be superseded by STRA-15 if the founder adopts it; the documents follow STRA-15’s default.",
+      "note": "Superseded by STRA-15 (founder, 14 Dec 2026); its content is kept under the new centre.",
       "links": [
         {
           "label": "Sahyadri re-evaluation",
@@ -2759,7 +2759,7 @@
       ],
       "log": "update-v3.md §18",
       "supersedes": null,
-      "supersededBy": null
+      "supersededBy": "STRA-15"
     },
     {
       "id": "STRA-14",
@@ -3261,16 +3261,16 @@
       "id": "STRA-15",
       "area": "STRA",
       "title": "Mission and positioning: practice at the centre, the land as the teacher",
-      "status": "pending",
+      "status": "decided",
       "owner": "founder",
       "score": 1,
       "raised": "2026-12-14",
       "due": "2027-01-15",
-      "decided": null,
+      "decided": "2026-12-14",
       "question": "Adopt the mission “We take small groups out into the Sahyadri hills to practise one thing: steady attention, through the breath. The walk, the table, the room and the stories of the land are there to hold that practice, and each is done to the standard of the best small outfitters in the world.” and the positioning line “Practice at the centre. The land as the teacher.”? Movement stays as how we practise (all of STRA-13 kept). The mission wording is yours to edit.",
       "recommendation": "Yes. It is your sattvic-immersion idea with one centre (attention through the breath) and three supports (the walk, the table, the land and its stories), which map onto Out / In / Whole. It supersedes STRA-13 in the register; STRA-08 and BRND-03 stay. The documents follow this default until you answer.",
-      "decision": null,
-      "reason": "Founder’s note of 14 Dec 2026 (sattvic immersion; practice at the centre; everything else reinforces it).",
+      "decision": "Adopted. Mission: “We take small groups out into the Sahyadri hills to practise one thing: steady attention, through the breath. The walk, the table, the room and the stories of the land are there to hold that practice, and each is done to the standard of the best small outfitters in the world.” Positioning line: “Practice at the centre. The land as the teacher.” Movement stays as how we practise (all of STRA-13 kept).",
+      "reason": "Founder, 14 Dec 2026: “Adopt both.”",
       "note": null,
       "links": [
         {
@@ -3287,24 +3287,24 @@
         }
       ],
       "log": "update-v3.md §19",
-      "supersedes": null,
+      "supersedes": "STRA-13",
       "supersededBy": null
     },
     {
       "id": "STRA-16",
       "area": "STRA",
       "title": "Tenet 1: “Uncompromised quality. Quiet comfort.”",
-      "status": "pending",
+      "status": "decided",
       "owner": "founder",
       "score": 1,
       "raised": "2026-12-14",
       "due": "2027-01-15",
-      "decided": null,
+      "decided": "2026-12-14",
       "question": "Change core tenet 1 from “Uncompromised luxury” to “Uncompromised quality. Quiet comfort.”? The execution standard (best small outfitters in the world) and the price tier stay; opulence and the word “luxury” leave our own description.",
       "recommendation": "Yes. It answers your “not overtly material but very comfortable” and makes the tenet match what we can deliver every time. Only you can change a tenet (STRA-11). Until you answer, status.md keeps the old wording and public copy stops calling ourselves luxury (BRND-12).",
-      "decision": null,
-      "reason": "Founder’s note of 14 Dec 2026 (step away from luxury; upscale; garden cottages; not overtly material).",
-      "note": null,
+      "decision": "Core tenet 1 is now “Uncompromised quality. Quiet comfort.” The execution standard (the best small outfitters in the world) and the price tier stay; opulence and the word “luxury” leave our own description.",
+      "reason": "Founder, 14 Dec 2026: “Adopt both.”",
+      "note": "Amends tenet 1 of STRA-11; the rest of STRA-11 stays.",
       "links": [
         {
           "label": "Positioning review",
