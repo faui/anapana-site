@@ -1,0 +1,457 @@
+---
+// The founder's decision register at /y (same privacy as /x: noindex meta here, X-Robots-Tag and
+// no-store in vercel.json, Disallow in robots.txt, no navigation link, no sitemap).
+// Data: src/data/decisions.json, the archive of every decision (protocol in
+// planning/decisions-protocol.md). To add a decision, add one object there: the build checks it
+// below and fails on a bad id, area, status, score, date, link or supersede chain.
+// Without JavaScript the page shows the pending decisions sorted by urgency; with it, the filters
+// (view, area, score, dates, sort) work in the browser and are kept in the query string.
+import Base from '../../layouts/Base.astro';
+import Mark from '../../components/Mark.astro';
+import data from '../../data/decisions.json';
+import shared from '../../data/shared-docs.json';
+
+type Link = { label: string; href: string };
+type Decision = {
+  id: string; area: string; title: string; status: 'pending' | 'decided' | 'superseded'; owner: 'founder' | 'claude';
+  score: number; raised: string; due: string | null; decided: string | null; question: string | null;
+  recommendation: string | null; decision: string | null; reason: string | null; note?: string | null;
+  links: Link[]; log: string; supersedes: string | null; supersededBy: string | null;
+};
+const areas = data.areas as { code: string; label: string }[];
+const scores = data.scores as { score: number; label: string }[];
+const anchors = data.logAnchors as Record<string, string>;
+const all = data.decisions as Decision[];
+
+// ── build-time checks: a broken archive fails the build instead of showing a broken page
+const codes = areas.map((a) => a.code);
+const ISO = /^\d{4}-\d{2}-\d{2}$/;
+const docs = shared.docs as Record<string, unknown>;
+const byId = new Map<string, Decision>();
+const fail = (d: Decision, msg: string) => { throw new Error(`decisions.json ${d.id}: ${msg}`); };
+for (const d of all) {
+  if (!/^[A-Z]{4}-(\d{2}|\d{3,})$/.test(d.id)) fail(d, 'id must be AREA-nn');
+  if (byId.has(d.id)) fail(d, 'duplicate id');
+  byId.set(d.id, d);
+  if (d.area !== d.id.slice(0, 4) || !codes.includes(d.area)) fail(d, `area ${d.area} does not match the id or the areas list`);
+  if (!['pending', 'decided', 'superseded'].includes(d.status)) fail(d, `bad status ${d.status}`);
+  if (!['founder', 'claude'].includes(d.owner)) fail(d, `bad owner ${d.owner}`);
+  if (!Number.isInteger(d.score) || d.score < 0 || d.score > 5) fail(d, 'score must be 0–5');
+  if (!d.title) fail(d, 'title missing');
+  for (const k of ['raised', 'due', 'decided'] as const) if (d[k] !== null && !ISO.test(d[k] as string)) fail(d, `${k} must be an ISO date or null`);
+  if (!ISO.test(d.raised)) fail(d, 'raised date missing');
+  if (d.status === 'pending' && (!d.question || !d.recommendation)) fail(d, 'pending needs question and recommendation');
+  if (d.status !== 'pending' && (!d.decision || !d.decided)) fail(d, 'decided or superseded needs decision and decided date');
+  if (d.status === 'superseded' && !d.supersededBy) fail(d, 'superseded needs supersededBy');
+  for (const l of d.links) {
+    if (!l.label || !l.href) fail(d, 'link needs label and href');
+    const m = /^\/x\/dvy24z37ezfd\/([^/]+)\//.exec(l.href);
+    if (m && !docs[m[1]]) fail(d, `link to unknown document ${m[1]}`);
+  }
+}
+for (const d of all) {
+  if (d.supersededBy && byId.get(d.supersededBy)?.supersedes !== d.id) fail(d, `supersededBy ${d.supersededBy} does not point back`);
+  if (d.supersedes && byId.get(d.supersedes)?.supersededBy !== d.id) fail(d, `supersedes ${d.supersedes} does not point back`);
+}
+
+// ── helpers
+const areaLabel = Object.fromEntries(areas.map((a) => [a.code, a.label]));
+const scoreLabel = Object.fromEntries(scores.map((s) => [s.score, s.label]));
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const day = (iso: string) => { const [y, m, d] = iso.split('-').map(Number); return `${d} ${MONTHS[m - 1]} ${y}`; };
+const dateOf = (d: Decision) => (d.status === 'pending' ? d.raised : d.decided!);
+const serial = (id: string) => Number(id.split('-')[1]);
+const today = new Date().toISOString().slice(0, 10);
+// The decision-log link comes from `log` ("update-v3.md §17.4" → that heading on GitHub),
+// unless the decision already links a heading of the log itself.
+const logLink = (d: Decision): Link | null => {
+  if (d.links.some((l) => l.href.startsWith(data.logUrl))) return null;
+  if (!d.log.startsWith('update-v3.md')) return null;
+  const m = /§(\d+(?:\.\d+)?[a-z]?)/.exec(d.log);
+  const anchor = m && anchors[m[1]];
+  return { label: `Decision log ${m ? '§' + m[1] : ''}`.trim(), href: anchor ? `${data.logUrl}#${anchor}` : data.logUrl };
+};
+const external = (href: string) => /^https?:/.test(href);
+const kind = (href: string) => (href.includes('claude.ai/') ? 'cl' : href.includes('github.com/') ? 'gh' : 'doc');
+
+// Without JavaScript: pending first, by urgency (score, then due date), the rest hidden.
+const urgency = (a: Decision, b: Decision) => a.score - b.score || (a.due ?? '9999').localeCompare(b.due ?? '9999') || codes.indexOf(a.area) - codes.indexOf(b.area) || serial(a.id) - serial(b.id);
+const sorted = [...all].sort((a, b) => Number(a.status !== 'pending') - Number(b.status !== 'pending') || urgency(a, b));
+const pendingCount = all.filter((d) => d.status === 'pending').length;
+const blockingCount = all.filter((d) => d.status === 'pending' && d.score === 0).length;
+const areaCounts = Object.fromEntries(codes.map((c) => [c, all.filter((d) => d.area === c).length]));
+const shownAreas = areas.filter((a) => areaCounts[a.code] > 0);
+const statusText = (d: Decision) => (d.status === 'pending' ? 'Pending' : d.status === 'decided' ? 'Decided' : 'Superseded');
+---
+<Base title="Decisions" description="Decision register." noindex bare bodyClass="y">
+  <div class="yw">
+    <header class="yh">
+      <div class="top">
+        <a href="/" class="ym" aria-label="Anapana home"><Mark size={30} /></a>
+        <a href="/x/" class="back">Documents <span aria-hidden="true">→</span></a>
+      </div>
+      <h1>Decisions</h1>
+      <p>Every call made and every call waiting. Score 0 blocks work now; 5 is least critical. Each pending item carries Claude’s recommended default.</p>
+    </header>
+
+    <form id="yf" class="yf" aria-label="Filter decisions" onsubmit="return false">
+      <div class="r1">
+        <fieldset class="seg">
+          <legend class="vh">Show</legend>
+          <input type="radio" name="view" id="v-pending" value="pending" checked /><label for="v-pending">Pending</label>
+          <input type="radio" name="view" id="v-all" value="all" /><label for="v-all">All</label>
+        </fieldset>
+        <div class="fld so">
+          <label for="sort">Sort</label>
+          <select id="sort" name="sort">
+            <option value="urgency">Urgency</option>
+            <option value="date">Date, newest first</option>
+            <option value="area">Area</option>
+          </select>
+        </div>
+      </div>
+
+      <fieldset class="ar">
+        <legend>Area</legend>
+        <div class="chips">
+          <input type="checkbox" id="a-all" value="" checked /><label for="a-all">All</label>
+          {shownAreas.map((a) => <><input type="checkbox" id={`a-${a.code}`} name="area" value={a.code} /><label for={`a-${a.code}`}>{a.label}</label></>)}
+        </div>
+      </fieldset>
+
+      <div class="r3">
+        <div class="fld sp">
+          <label for="max" id="max-l">Score up to</label>
+          <div class="spin">
+            <button type="button" data-step="-1" aria-label="Lower the score limit" aria-controls="max">−</button>
+            <input type="number" id="max" name="max" min="0" max="5" step="1" value="5" inputmode="numeric" aria-describedby="max-h" />
+            <button type="button" data-step="1" aria-label="Raise the score limit" aria-controls="max">+</button>
+          </div>
+          <span id="max-h" class="hint">0 shows only what blocks work now</span>
+        </div>
+        <fieldset class="dr" id="dr" hidden>
+          <legend>Date</legend>
+          <div class="fld"><label for="from">From</label><input type="date" id="from" name="from" /></div>
+          <div class="fld"><label for="to">To</label><input type="date" id="to" name="to" /></div>
+        </fieldset>
+      </div>
+
+      <div class="r4">
+        <p id="count" class="count" role="status" aria-live="polite">{pendingCount} pending · {blockingCount} blocking</p>
+        <button type="button" id="reset" class="reset" hidden>Clear filters</button>
+      </div>
+    </form>
+    <noscript><p class="count">{pendingCount} pending · {blockingCount} blocking. Turn on JavaScript to filter and to see decided items.</p></noscript>
+
+    <ol id="list" class="list" data-areas={codes.join(',')} data-today={today}>
+      {sorted.map((d) => {
+        const log = logLink(d);
+        const rank = { doc: 0, cl: 1, gh: 2 } as const;
+        const links = (log ? [...d.links, log] : d.links).map((l, i) => ({ l, i })).sort((a, b) => rank[kind(a.l.href)] - rank[kind(b.l.href)] || a.i - b.i).map(({ l }) => l);
+        const overdue = d.status === 'pending' && d.due && d.due < today;
+        return (
+          <li class={`dc s-${d.status}`} id={d.id} hidden={d.status !== 'pending'} data-area={d.area} data-status={d.status} data-score={d.score} data-date={dateOf(d)} data-due={d.due ?? ''} data-serial={serial(d.id)}>
+            <article aria-labelledby={`t-${d.id}`}>
+              <div class="meta">
+                <span class="id">{d.id}</span>
+                <span class="area">{areaLabel[d.area]}</span>
+                <span class={`sc sc-${d.score}`} title={`Score ${d.score}: ${scoreLabel[d.score]}`}>
+                  {d.status === 'pending' ? <><b>{d.score}</b>{d.score === 0 ? ' Blocking' : ` ${scoreLabel[d.score]}`}</> : <>Score <b>{d.score}</b></>}
+                </span>
+                <span class={`st st-${d.status}`}>{statusText(d)}</span>
+              </div>
+              <h2 id={`t-${d.id}`}>{d.title}</h2>
+              {d.status === 'pending' ? (
+                <>
+                  <p class="q">{d.question}</p>
+                  <div class="rec"><span class="k">Recommended</span><p>{d.recommendation}</p></div>
+                </>
+              ) : (
+                <>
+                  <p class="q">{d.decision}</p>
+                  {d.reason && <p class="why"><span class="k">Why</span> {d.reason}</p>}
+                </>
+              )}
+              {d.note && <p class="note">{d.note}</p>}
+              <p class="when">
+                {d.status === 'pending'
+                  ? <>Raised <time datetime={d.raised}>{day(d.raised)}</time>{d.due && <> · <span class="due">Due <time datetime={d.due}>{day(d.due)}</time><span class="od" hidden={!overdue}> · Overdue</span></span></>}</>
+                  : <>Decided <time datetime={d.decided!}>{day(d.decided!)}</time></>}
+                {' · '}{d.owner === 'founder' ? 'Founder' : 'Claude (delegated)'}
+                {d.supersedes && <> · Replaces <a href={`#${d.supersedes}`} class="ref">{d.supersedes}</a></>}
+                {d.supersededBy && <> · Replaced by <a href={`#${d.supersededBy}`} class="ref">{d.supersededBy}</a></>}
+              </p>
+              {links.length > 0 && (
+                <ul class="lk">
+                  {links.map((l) => (
+                    <li class={kind(l.href)}>
+                      <a href={l.href} target="_blank" rel={external(l.href) ? 'noopener noreferrer' : 'noopener'}>{l.label}{kind(l.href) !== 'doc' && <span aria-hidden="true"> ↗</span>}</a>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </article>
+          </li>
+        );
+      })}
+    </ol>
+    <p id="none" class="none" hidden>Nothing matches these filters.</p>
+    <p class="yfoot">Archive: <code>src/data/decisions.json</code> · updated {day(data.updated)}</p>
+  </div>
+</Base>
+<style>
+  .yw { max-width: 720px; margin: 0 auto; padding: max(36px, env(safe-area-inset-top)) 20px 56px; }
+  .yh { margin-bottom: 24px; }
+  .top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 28px; }
+  .ym { display: inline-flex; color: var(--brass); }
+  .back { font: 500 13px/1 var(--ui); letter-spacing: .14em; text-transform: uppercase; color: var(--brass); border-bottom: 1px solid rgba(214, 174, 99, .35); padding: 8px 0 6px; }
+  .back:hover { border-color: var(--brass); }
+  .yh h1 { font-size: clamp(44px, 12vw, 72px); }
+  .yh p { color: var(--muted); margin: 14px 0 0; font-size: 16px; }
+  .vh { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  [hidden] { display: none !important; }
+
+  /* filters (shown only with JavaScript: without it the page lists pending items) */
+  :global(html:not(.js)) .yf { display: none; }
+  .yf { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 16px 0 6px; margin-bottom: 8px; }
+  fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+  legend, .fld > label { display: block; font: 500 12px/1.4 var(--ui); letter-spacing: .14em; text-transform: uppercase; color: var(--brass); margin-bottom: 8px; padding: 0; }
+  .r1 { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
+  .seg input, .chips input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; pointer-events: none; }
+  .seg label { font: 400 14px/1 var(--ui); color: var(--muted); padding: 0 18px; min-height: 36px; display: inline-flex; align-items: center; border-radius: 999px; cursor: pointer; transition: color .3s var(--ease), background .3s var(--ease); }
+  .seg label:hover { color: var(--text); }
+  .seg input:checked + label { background: var(--brass); color: var(--basalt); }
+  .seg input:focus-visible + label, .chips input:focus-visible + label { outline: 2px solid var(--brass); outline-offset: 2px; }
+  .so { min-width: 0; }
+  select, input[type='date'], input[type='number'] { font: 400 15px/1.2 var(--ui); color: var(--text); background: var(--basalt-2); border: 1px solid var(--line); border-radius: 8px; min-height: 40px; padding: 0 12px; color-scheme: dark; }
+  select { padding-right: 32px; appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23D6AE63' stroke-width='1.4'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; cursor: pointer; }
+  select:hover, input[type='date']:hover { border-color: rgba(214, 174, 99, .5); }
+  select:focus-visible, input:focus-visible, .spin button:focus-visible, .reset:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
+
+  .ar { margin-top: 18px; }
+  .chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 -20px; padding: 2px 20px 4px; }
+  .chips::-webkit-scrollbar { display: none; }
+  @media (min-width: 700px) { .chips { flex-wrap: wrap; overflow: visible; } }
+  .chips label { flex: none; font: 400 13px/1 var(--ui); letter-spacing: .02em; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 0 14px; min-height: 36px; display: inline-flex; align-items: center; cursor: pointer; transition: color .3s var(--ease), border-color .3s var(--ease); }
+  .chips label:hover { color: var(--text); }
+  .chips input:checked + label { color: var(--basalt); background: var(--brass); border-color: var(--brass); }
+
+  .r3 { display: flex; flex-wrap: wrap; gap: 18px 28px; margin-top: 18px; align-items: flex-start; }
+  .spin { display: inline-flex; align-items: stretch; }
+  .spin input { width: 56px; text-align: center; border-radius: 0; border-left: 0; border-right: 0; -moz-appearance: textfield; font-variant-numeric: tabular-nums; }
+  .spin input::-webkit-inner-spin-button, .spin input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+  .spin button { width: 44px; min-height: 40px; background: var(--basalt-2); border: 1px solid var(--line); color: var(--brass); font-size: 18px; cursor: pointer; }
+  .spin button:first-child { border-radius: 8px 0 0 8px; }
+  .spin button:last-child { border-radius: 0 8px 8px 0; }
+  .spin button:hover { border-color: rgba(214, 174, 99, .5); }
+  .spin button:disabled { color: var(--muted); opacity: .45; cursor: default; }
+  .hint { display: block; margin-top: 6px; font-size: 13px; color: var(--muted); }
+  .dr { display: flex; gap: 12px; flex-wrap: wrap; }
+  .dr legend { width: 100%; }
+  .dr .fld > label { color: var(--muted); letter-spacing: .08em; }
+  .dr input { width: 160px; }
+
+  .r4 { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 14px; }
+  .count { margin: 0; font-size: 14px; color: var(--muted); min-height: 1.4em; }
+  .reset { font: inherit; font-size: 14px; color: var(--brass); background: none; border: 0; padding: 10px 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(214, 174, 99, .4); }
+
+  /* the register */
+  .list { list-style: none; margin: 8px 0 0; padding: 0; }
+  .dc { border-bottom: 1px solid var(--line); padding: 22px 2px 18px; scroll-margin-top: 16px; }
+  .dc:target, .dc.hl { background: rgba(214, 174, 99, .06); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 13px; color: var(--muted); }
+  .id { font: 500 13px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--text); letter-spacing: .02em; }
+  .area { font: 500 11px/1.4 var(--ui); letter-spacing: .14em; text-transform: uppercase; color: var(--brass); }
+  .sc { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; line-height: 1; padding: 5px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
+  .sc b { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--text); }
+  .s-pending .sc-0 { background: var(--laterite); border-color: var(--laterite-l); color: var(--chuna); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+  .s-pending .sc-0 b { color: var(--chuna); }
+  .s-pending .sc-0::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--chuna); margin-right: 2px; }
+  .s-pending .sc-1 { border-color: var(--laterite-l); color: var(--laterite-l); }
+  .s-pending .sc-1 b { color: var(--laterite-l); }
+  .s-pending .sc-2 { border-color: rgba(214, 174, 99, .6); color: var(--brass); }
+  .s-pending .sc-2 b { color: var(--brass); }
+  .st { font-size: 12px; }
+  .st::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; background: currentColor; }
+  .st-pending { color: var(--brass); }
+  .st-decided { color: var(--ghat-l); }
+  .st-superseded { color: var(--muted); }
+  .st-superseded::before { background: none; border: 1px solid currentColor; width: 5px; height: 5px; }
+  .dc h2 { font-size: 24px; line-height: 1.2; letter-spacing: -.01em; margin: 10px 0 8px; }
+  .s-superseded h2 { color: var(--muted); }
+  .q { margin: 0 0 10px; font-size: 16px; line-height: 1.55; color: #D5DBD6; }
+  .k { font: 500 11px/1.4 var(--ui); letter-spacing: .14em; text-transform: uppercase; color: var(--brass); }
+  .rec { border-left: 2px solid var(--brass); padding: 2px 0 2px 14px; margin: 12px 0; }
+  .rec p { margin: 4px 0 0; font-size: 15px; line-height: 1.55; }
+  .why { margin: 0 0 10px; font-size: 15px; line-height: 1.5; color: var(--muted); }
+  .why .k { color: var(--muted); margin-right: 4px; }
+  .note { margin: 0 0 10px; font-size: 14px; line-height: 1.5; color: var(--muted); font-style: italic; }
+  .when { margin: 0; font-size: 13px; color: var(--muted); }
+  .od { color: var(--laterite-l); font-weight: 600; }
+  .ref { color: var(--text); border-bottom: 1px solid var(--line); }
+  .ref:hover { border-color: var(--brass); }
+  .lk { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 8px 0 0; padding: 0; font-size: 13px; }
+  .lk a { display: inline-block; color: var(--text); border-bottom: 1px solid rgba(214, 174, 99, .4); padding: 6px 0 2px; }
+  .lk a:hover { border-color: var(--brass); color: var(--chuna); }
+  .lk .cl a, .lk .gh a { color: var(--muted); border-color: var(--line); }
+  .lk a:focus-visible, .ref:focus-visible, .back:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; }
+  .none { margin: 24px 0; color: var(--muted); }
+  .yfoot { margin-top: 40px; font-size: 13px; color: var(--muted); text-align: center; }
+  .yfoot code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; }
+  @media (min-width: 700px) { .dc h2 { font-size: 26px; } }
+</style>
+<script>
+  // Filters for the register. State lives in the query string (?view=all&area=SITE,BRND&max=2&from=…&to=…&sort=date)
+  // so a filtered view can be bookmarked or shared; only values that differ from the defaults are written.
+  type View = 'pending' | 'all';
+  type Sort = 'urgency' | 'date' | 'area';
+  const list = document.getElementById('list') as HTMLOListElement;
+  const items = [...list.querySelectorAll<HTMLLIElement>('.dc')];
+  const order = list.dataset.areas!.split(',');
+  const form = document.getElementById('yf') as HTMLFormElement;
+  const allBox = document.getElementById('a-all') as HTMLInputElement;
+  const areaBoxes = [...form.querySelectorAll<HTMLInputElement>('input[name="area"]')];
+  const max = document.getElementById('max') as HTMLInputElement;
+  const sortSel = document.getElementById('sort') as HTMLSelectElement;
+  const from = document.getElementById('from') as HTMLInputElement;
+  const to = document.getElementById('to') as HTMLInputElement;
+  const dr = document.getElementById('dr')!;
+  const count = document.getElementById('count')!;
+  const none = document.getElementById('none')!;
+  const reset = document.getElementById('reset')!;
+  const steppers = [...form.querySelectorAll<HTMLButtonElement>('.spin button')];
+  const ISO = /^\d{4}-\d{2}-\d{2}$/;
+  const pad = (n: number) => String(n).padStart(2, '0');
+  const now = new Date();
+  const today = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+
+  const state = { view: 'pending' as View, areas: new Set<string>(), max: 5, from: '', to: '', sort: null as Sort | null };
+  const defaultSort = () => (state.view === 'pending' ? 'urgency' : 'date') as Sort;
+
+  function read() {
+    const p = new URLSearchParams(location.search);
+    state.view = p.get('view') === 'all' ? 'all' : 'pending';
+    state.areas = new Set((p.get('area') || '').split(',').filter((a) => order.includes(a)));
+    const m = Number(p.get('max'));
+    state.max = p.has('max') && Number.isInteger(m) && m >= 0 && m <= 5 ? m : 5;
+    state.from = ISO.test(p.get('from') || '') ? p.get('from')! : '';
+    state.to = ISO.test(p.get('to') || '') ? p.get('to')! : '';
+    const s = p.get('sort');
+    state.sort = s === 'urgency' || s === 'date' || s === 'area' ? s : null;
+  }
+
+  function write() {
+    const p = new URLSearchParams();
+    if (state.view === 'all') p.set('view', 'all');
+    if (state.areas.size) p.set('area', order.filter((a) => state.areas.has(a)).join(','));
+    if (state.max !== 5) p.set('max', String(state.max));
+    if (state.view === 'all' && state.from) p.set('from', state.from);
+    if (state.view === 'all' && state.to) p.set('to', state.to);
+    if (state.sort && state.sort !== defaultSort()) p.set('sort', state.sort);
+    const qs = p.toString().replace(/%2C/g, ',');
+    history.replaceState(null, '', `${location.pathname}${qs ? '?' + qs : ''}${location.hash}`);
+  }
+
+  // form controls ← state
+  function show() {
+    (form.querySelector(`#v-${state.view}`) as HTMLInputElement).checked = true;
+    allBox.checked = state.areas.size === 0;
+    areaBoxes.forEach((b) => { b.checked = state.areas.has(b.value); });
+    max.value = String(state.max);
+    steppers[0].disabled = state.max <= 0;
+    steppers[1].disabled = state.max >= 5;
+    from.value = state.from;
+    to.value = state.to;
+    dr.hidden = state.view !== 'all';
+    sortSel.value = state.sort || defaultSort();
+  }
+
+  const num = (el: HTMLElement, k: string) => Number(el.dataset[k]);
+  const cmp: Record<Sort, (a: HTMLElement, b: HTMLElement) => number> = {
+    urgency: (a, b) => num(a, 'score') - num(b, 'score') || (a.dataset.due || '9999').localeCompare(b.dataset.due || '9999') || cmp.area(a, b),
+    date: (a, b) => b.dataset.date!.localeCompare(a.dataset.date!) || cmp.area(a, b),
+    area: (a, b) => order.indexOf(a.dataset.area!) - order.indexOf(b.dataset.area!) || num(a, 'serial') - num(b, 'serial'),
+  };
+
+  function apply() {
+    show();
+    let shown = 0, pending = 0, blocking = 0;
+    for (const el of items) {
+      const st = el.dataset.status!;
+      const d = el.dataset.date!;
+      const ok = (state.view === 'all' || st === 'pending')
+        && (!state.areas.size || state.areas.has(el.dataset.area!))
+        && num(el, 'score') <= state.max
+        && (state.view !== 'all' || ((!state.from || d >= state.from) && (!state.to || d <= state.to)));
+      el.hidden = !ok;
+      if (!ok) continue;
+      shown++;
+      if (st === 'pending') { pending++; if (num(el, 'score') === 0) blocking++; }
+    }
+    const sorted = [...items].sort(cmp[state.sort || defaultSort()]);
+    list.append(...sorted);
+    none.hidden = shown > 0;
+    const b = `${blocking} blocking`;
+    count.textContent = state.view === 'pending'
+      ? `${pending} pending · ${b}`
+      : `${shown} decision${shown === 1 ? '' : 's'} · ${pending} pending · ${b}`;
+    reset.hidden = !(state.areas.size || state.max !== 5 || (state.view === 'all' && (state.from || state.to)) || (state.sort && state.sort !== defaultSort()));
+    write();
+  }
+
+  // overdue marks are worked out in the browser, so they stay right without a rebuild
+  items.forEach((el) => {
+    const od = el.querySelector<HTMLElement>('.od');
+    if (od) od.hidden = !(el.dataset.status === 'pending' && el.dataset.due && el.dataset.due < today);
+  });
+
+  form.addEventListener('change', (e) => {
+    const t = e.target as HTMLInputElement | HTMLSelectElement;
+    if (t.name === 'view') { state.view = t.value as View; }
+    else if (t === allBox) { state.areas.clear(); }
+    else if (t.name === 'area') {
+      if ((t as HTMLInputElement).checked) state.areas.add(t.value); else state.areas.delete(t.value);
+    }
+    else if (t === max) { const n = Math.round(Number(max.value)); state.max = Number.isFinite(n) ? Math.min(5, Math.max(0, n)) : 5; }
+    else if (t === from) state.from = from.value;
+    else if (t === to) state.to = to.value;
+    else if (t === sortSel) state.sort = sortSel.value as Sort;
+    apply();
+  });
+  // typing in the number box updates as you go (change fires only on blur)
+  max.addEventListener('input', () => {
+    const n = Number(max.value);
+    if (max.value !== '' && Number.isInteger(n) && n >= 0 && n <= 5) { state.max = n; apply(); }
+  });
+  steppers.forEach((b) => b.addEventListener('click', () => {
+    state.max = Math.min(5, Math.max(0, state.max + Number(b.dataset.step)));
+    apply();
+  }));
+  reset.addEventListener('click', () => {
+    state.areas.clear(); state.max = 5; state.from = ''; state.to = ''; state.sort = null;
+    apply();
+  });
+
+  // A link to a decision (#ID) that the filters hide: show everything, then go there.
+  function reveal(id: string, focus: boolean) {
+    const el = document.getElementById(id);
+    if (!el || !el.classList.contains('dc')) return;
+    if (el.hidden) { state.view = 'all'; state.areas.clear(); state.max = 5; state.from = ''; state.to = ''; apply(); }
+    items.forEach((i) => i.classList.toggle('hl', i === el));
+    el.scrollIntoView({ block: 'start' });
+    if (focus) { el.tabIndex = -1; el.focus({ preventScroll: true }); }
+  }
+  list.addEventListener('click', (e) => {
+    const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a.ref');
+    if (!a) return;
+    e.preventDefault();
+    const id = a.hash.slice(1);
+    history.replaceState(null, '', `${location.pathname}${location.search}#${id}`);
+    reveal(id, true);
+  });
+
+  read();
+  apply();
+  if (location.hash) reveal(decodeURIComponent(location.hash.slice(1)), false);
+</script>

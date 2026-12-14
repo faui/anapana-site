@@ -1,0 +1,2695 @@
+{
+  "_note": "The founder's decision register: the archive of every decision, shown at /y. Protocol: planning/decisions-protocol.md. Ids are permanent: never renumber or reuse; a changed decision gets a new id and the old one becomes \"superseded\" with supersededBy. Published with the site: business wording only, no personal details. logAnchors: node scripts/decision-log-anchors.mjs --write.",
+  "updated": "2026-12-14",
+  "logUrl": "https://github.com/faui/anapana-site/blob/main/planning/update-v3.md",
+  "scores": [
+    {
+      "score": 0,
+      "label": "Blocks work now"
+    },
+    {
+      "score": 1,
+      "label": "Blocks soon"
+    },
+    {
+      "score": 2,
+      "label": "Needed this quarter"
+    },
+    {
+      "score": 3,
+      "label": "Needed before Gate 0"
+    },
+    {
+      "score": 4,
+      "label": "Useful"
+    },
+    {
+      "score": 5,
+      "label": "Least critical"
+    }
+  ],
+  "areas": [
+    {
+      "code": "STRA",
+      "label": "Strategy and positioning"
+    },
+    {
+      "code": "PROD",
+      "label": "Products and catalogue"
+    },
+    {
+      "code": "FINA",
+      "label": "Finance and model"
+    },
+    {
+      "code": "LEGL",
+      "label": "Legal, permissions, tax"
+    },
+    {
+      "code": "OPER",
+      "label": "Operations and safety"
+    },
+    {
+      "code": "TEAM",
+      "label": "People and partners"
+    },
+    {
+      "code": "BRND",
+      "label": "Brand and name"
+    },
+    {
+      "code": "SITE",
+      "label": "Website"
+    },
+    {
+      "code": "APPS",
+      "label": "App"
+    },
+    {
+      "code": "ARCH",
+      "label": "Technology and infrastructure"
+    },
+    {
+      "code": "CAMP",
+      "label": "Camp and basecamp"
+    },
+    {
+      "code": "MKTG",
+      "label": "Marketing and sales"
+    }
+  ],
+  "logAnchors": {
+    "0": "0-verdicts-on-the-founders-ideas-cmo-and-coo-judgement",
+    "1": "1-timeline-project-starts-may-2027-superseded-by-section-14-launch-moves-to-6-october-2028",
+    "2": "2-catalogue-additions",
+    "3": "3-konkan-and-damandiu-verdict",
+    "4": "4-community-new-programme",
+    "5": "5-growth-and-virality-cmo-view-feeds-the-app-spec",
+    "6": "6-market-segmentation-framework-for-the-plan",
+    "7": "7-model-v3-changes-all-in-model3js",
+    "8": "8-tax-approach-and-the-numbers-used",
+    "9": "9-legal-and-accounting-verification-list-consolidated-new",
+    "10": "10-what-to-change-in-each-artifact",
+    "11": "11-v31-ai-assisted-founder-built-digital-work-new-base-case-replaces-section-7-figures",
+    "12": "12-crew-beyond-the-paid-guides-trail-fellows-and-volunteers-new-founder-question-a",
+    "13": "13-app-decisions-founder-answers-to-the-app-specs-open-questions-plus-calls-delegated-to-claude",
+    "14": "14-v32-launch-date-chosen-for-the-business-timeline-worked-backward-new-base-timeline-replaces-section-1",
+    "15": "15-founder-ideas-round-5-13-dec-2026-verdicts",
+    "16": "16-breath-motion-the-one-breath-wordmark-and-the-tagline-13-dec-2026",
+    "17": "17-research-round-1-14-dec-2026-what-changes",
+    "2a": "2a-foundations-free-included-with-every-booking-new",
+    "2b": "2b-culture-new-fifth-à-la-carte-menu-paid",
+    "2c": "2c-other-additions",
+    "17.1": "171-findings-and-responses",
+    "17.2": "172-model-v33",
+    "17.3": "173-product-decisions-adopted",
+    "17.4": "174-pending-the-founders-call-proposals-not-adopted",
+    "17.5": "175-what-each-change-touches-in-the-published-documents-for-the-propagation-pass",
+    "17.6": "176-roadmap-additions",
+    "17.7": "177-source-checks-14-dec-2026-after-the-network-was-opened"
+  },
+  "decisions": [
+    {
+      "id": "STRA-01",
+      "area": "STRA",
+      "title": "Region: the Sahyadri hills between Mumbai and Pune",
+      "status": "decided",
+      "owner": "founder",
+      "score": 0,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Base the business in the northern Sahyadris between Mumbai and Pune: forts, caves, crags and two affluent home markets within a few hours’ drive.",
+      "reason": "It scored best of the fourteen regions weighed on the geography scorecard.",
+      "note": null,
+      "links": [
+        {
+          "label": "Geography scorecard",
+          "href": "/x/dvy24z37ezfd/geography-scorecard/"
+        },
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        }
+      ],
+      "log": "Geography scorecard (before the decision log)",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-02",
+      "area": "STRA",
+      "title": "Konkan as a coastal arm; no Daman, Diu not now",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "The Konkan coast is a coastal arm of the same region, October–May (Sea Forts Weekend, Konkan Journey edition). Daman: no. Diu: not now. Dahanu–Bordi–Jawhar is the northern alternative (Warli Day).",
+      "reason": "Sea forts and a winter beach season complement the hills; Daman’s market identity is a drinking getaway and Diu is not drivable.",
+      "note": null,
+      "links": [
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        },
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        }
+      ],
+      "log": "update-v3.md §3, §0",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-03",
+      "area": "STRA",
+      "title": "Start in May 2027, launch October 2027",
+      "status": "superseded",
+      "owner": "founder",
+      "score": 0,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Founder on the ground in May 2027, paid monsoon pilots June–September 2027, full launch October 2027, basecamp October 2029.",
+      "reason": "Monsoon pilots would test demand four months before launch.",
+      "note": null,
+      "links": [
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        }
+      ],
+      "log": "update-v3.md §1, §0",
+      "supersedes": null,
+      "supersededBy": "STRA-04"
+    },
+    {
+      "id": "STRA-04",
+      "area": "STRA",
+      "title": "Launch on Friday 6 October 2028, every milestone worked backward",
+      "status": "decided",
+      "owner": "claude",
+      "score": 0,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "Launch Friday 6 October 2028. Groundwork and company in 2027, Gate 0 end January 2028, founder full time from April 2028, monsoon pilots June–September 2028. App MVP beta April 2028, launch release October 2028.",
+      "reason": "October opens the eight-month dry season, with Diwali, offsites and winter travel in the first two quarters, after a real monsoon test. The founder asked for the ideal date, not a forced one.",
+      "note": null,
+      "links": [
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        },
+        {
+          "label": "Roadmap, live in Claude",
+          "href": "https://claude.ai/artifact/EngsM6kP24UFEhoe5XPSNm"
+        },
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        }
+      ],
+      "log": "update-v3.md §14",
+      "supersedes": "STRA-03",
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-05",
+      "area": "STRA",
+      "title": "Gates 0, A, B and C",
+      "status": "decided",
+      "owner": "claude",
+      "score": 0,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "Gate 0 (end January 2028): company and GST live, acceptable counsel answers on the permission questions, three lodge MOUs, operations head chosen, ₹1.5 crore set aside; if missed, launch moves to October 2029. Gate A (end September 2028): 40 paying pilot guests, no serious incident, insurance and registration. Gate B (June 2029): 300 guests in nine months, a quarter repeat or referred, a lease site with clear title. Gate C (December 2031): basecamp 40% full and a 10% operating margin before any expansion.",
+      "reason": "Money is committed in steps, each only after evidence.",
+      "note": null,
+      "links": [
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        },
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        }
+      ],
+      "log": "update-v3.md §14",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-06",
+      "area": "STRA",
+      "title": "If Gate A is missed",
+      "status": "decided",
+      "owner": "founder",
+      "score": 1,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "Safety, insurance or registration missing: no launch until fixed. Fewer than 40 paying pilot guests but everything else in place: launch on 6 October 2028 with Days and Weekends only; Teams and Journeys open when 40 paying guests are reached; Journey sales pause.",
+      "reason": "Safety gates are absolute; demand gates only narrow the launch.",
+      "note": null,
+      "links": [
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        },
+        {
+          "label": "Decision log §14 follow-ups",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/update-v3.md#section-14-follow-up-decisions-13-dec-2026"
+        }
+      ],
+      "log": "update-v3.md §14 (follow-up decisions)",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-07",
+      "area": "STRA",
+      "title": "Gate additions after research round 1",
+      "status": "decided",
+      "owner": "claude",
+      "score": 1,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Gate 0 adds: lodge rates confirm ₹8,000 a guest-night or less (else re-price the Weekend or use two lodge tiers); the responsible-person decision (L22); ten corporate buyer conversations on Teams price and volume. Gate A adds: every pilot route on the approved private-land list; no departure into an area under an order. Gate B keeps its clear-title rule (counsel L18) and adds the camp purchase and the Retreat price.",
+      "reason": "Research showed lodge cost, monsoon orders and title as the real launch risks.",
+      "note": null,
+      "links": [
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        },
+        {
+          "label": "Friction dossier 1 (permissions)",
+          "href": "/x/dvy24z37ezfd/friction-permissions/"
+        },
+        {
+          "label": "Friction dossier 2 (market and name)",
+          "href": "/x/dvy24z37ezfd/friction-market/"
+        }
+      ],
+      "log": "update-v3.md §17.6, §17.2",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-08",
+      "area": "STRA",
+      "title": "Positioning: “Nature is the canvas. Depth is the product.”",
+      "status": "decided",
+      "owner": "founder",
+      "score": 2,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "Adopted as the positioning line. Well-travelled guests do not come for the best nature; they come for deep, unique experiences with nature as the canvas.",
+      "reason": "Founder’s framing of round 5; it sets what every product must add beyond scenery.",
+      "note": null,
+      "links": [
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        },
+        {
+          "label": "Brand kit",
+          "href": "/x/dvy24z37ezfd/brand-kit/"
+        }
+      ],
+      "log": "update-v3.md §15",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-09",
+      "area": "STRA",
+      "title": "Community and Seva: how giving works",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Curated, NGO-vetted Seva projects; guests join and propose, the NGO publishes money and progress. Money never passes through Anapana. 1% of revenue goes to the Seva fund. Start with an established NGO (12A, 80G, CSR-1, FCRA), later an Anapana Foundation; choose the partner by the most cost-efficient path and ladder it. Schools: a steady programme run by staff and the partner, guests join one planned hour. Village clinic support only, no hospital fundraising. No foster-care or orphanage projects.",
+      "reason": "Avoids voluntourism, safeguarding risk and money disputes, and keeps the brand honest.",
+      "note": null,
+      "links": [
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        },
+        {
+          "label": "App specification",
+          "href": "/x/dvy24z37ezfd/app-spec/"
+        },
+        {
+          "label": "Questions for counsel",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        }
+      ],
+      "log": "update-v3.md §4, §0, §13",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-10",
+      "area": "STRA",
+      "title": "Competition: never depend on Atmantan or Dharana",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Position on movement, forts and culture, not clinical wellness. Short retreats run in 2029 at a non-competing lodge (The Machan, Malhar Machi, Verandah in the Forest), then midweek in our own camp, then at the basecamp. One paying discovery stay at each rival before end February 2028.",
+      "reason": "Atmantan is now majority owned by IHCL (Taj) and Dharana sells treks and meditation on its own estate.",
+      "note": null,
+      "links": [
+        {
+          "label": "Friction dossier 2 (market and name)",
+          "href": "/x/dvy24z37ezfd/friction-market/"
+        },
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        }
+      ],
+      "log": "update-v3.md §17.1, §17.3, §17.7",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-01",
+      "area": "PROD",
+      "title": "Foundations: free with every booking",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Every booking includes Foundations: a mandatory 30-minute Circle-up, and route briefing, trail craft and fort stories in the app. Guests who have not watched catch up on the coach or in the lodge common room, not in a hall. Fort stories are told as heritage and architecture, vetted by historians, never as politics.",
+      "reason": "Cheap, cuts safety incidents and guide time; a hall session would cost a one-day trip an hour; Shivaji’s legacy is politically charged and international guests want history.",
+      "note": null,
+      "links": [
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        },
+        {
+          "label": "App specification",
+          "href": "/x/dvy24z37ezfd/app-spec/"
+        }
+      ],
+      "log": "update-v3.md §2a, §0",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-02",
+      "area": "PROD",
+      "title": "Short retreats, the “booster”",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Three days, two nights, midweek, up to 12 guests: Practice, Yoga or Ayurveda reset. ₹45,000 at a partner wellness lodge, ₹50,000 at the basecamp.",
+      "reason": "Fits the evidence on wellness spending by wealthy Indians and fills weekdays.",
+      "note": null,
+      "links": [
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        },
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        }
+      ],
+      "log": "update-v3.md §2c, §0",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-03",
+      "area": "PROD",
+      "title": "Kitchens, talks and Baithak evenings",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Three house cuisines taught by local home cooks (Maharashtrian, Malvani-Konkani, Parsi) plus one guest chef a month. Darshana series only in Journeys, Retreats and a Darshana Weekend. Music and dance as Baithak evenings, a performance with explanation.",
+      "reason": "Ten cuisines daily or hours of lectures on every trip cannot be delivered at luxury quality.",
+      "note": null,
+      "links": [
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §2b, §0",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-04",
+      "area": "PROD",
+      "title": "Culture rooted in place; no astrology",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Keep Sanskrit recitation (as language and meaning, always optional) and Warli painting. Drop block printing, miniature painting, Taj-style inlay and astrology. Bhajan and kirtan stay free and optional, never sold.",
+      "reason": "Selling another region’s craft undercuts a brand built on place; astrology is a credibility and claims risk; selling devotion jars with the brand.",
+      "note": null,
+      "links": [
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        },
+        {
+          "label": "Brand kit",
+          "href": "/x/dvy24z37ezfd/brand-kit/"
+        }
+      ],
+      "log": "update-v3.md §0, §2b",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-05",
+      "area": "PROD",
+      "title": "Gear rental at cost, boots in limited sizes",
+      "status": "superseded",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Trail kit rental priced to remove a barrier, boots only in limited sizes with new insoles.",
+      "reason": "Removes a barrier to booking.",
+      "note": null,
+      "links": [
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §2c, §0",
+      "supersedes": null,
+      "supersededBy": "PROD-06"
+    },
+    {
+      "id": "PROD-06",
+      "area": "PROD",
+      "title": "Poles yes, boots no; Monsoon kit",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "No boot rental. A boot check before the trip and a partner store that delivers trail shoes at cost. Poles rent on their own (₹500 a trip). Monsoon kit (leech socks, gaiters, dry bags, poncho) ₹1,000 a trip, June–September.",
+      "reason": "Rented boots fit badly and cause blisters; luxury guests will not wear them.",
+      "note": null,
+      "links": [
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §15",
+      "supersedes": "PROD-05",
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-07",
+      "area": "PROD",
+      "title": "Village half day, never “cow hugging”",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Village half day kept: farm work by season, an hour at a village cowshed, lunch in a farm home, ₹500 to the village fund. Never marketed as cow hugging.",
+      "reason": "Cows are religiously and politically sensitive in India and the gimmick cheapens the brand.",
+      "note": null,
+      "links": [
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §0, §2b",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-08",
+      "area": "PROD",
+      "title": "Evening satsang, free and optional",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "“Satsang: sitting with a question.” 30 minutes after dinner: a short reading, a question, silence. Non-devotional. Saturday on Weekends, nightly on Journeys and Retreats.",
+      "reason": "Adds depth at no cost; bhajan stays separate.",
+      "note": null,
+      "links": [
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §15",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-09",
+      "area": "PROD",
+      "title": "Photography yes; drones later, private land only",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "Highlights reel free on every trip. Paid Portrait hour ₹7,500 a group and Trip film for Teams ₹45,000. Drones only at the basecamp or on private land, by a certified partner, from October 2030.",
+      "reason": "Forts are protected monuments and drone rules need registration, a certified pilot and zone permission.",
+      "note": null,
+      "links": [
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §15",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-10",
+      "area": "PROD",
+      "title": "Sitar lessons",
+      "status": "decided",
+      "owner": "claude",
+      "score": 5,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "First sitar, 90 minutes with a Pune musician, ₹4,500 a guest (private ₹9,000), from launch. A Journey edition that follows the Sawai Gandharva festival’s announced dates. A raga retreat at the basecamp from October 2030.",
+      "reason": "A distinctive culture item with a real local teacher base.",
+      "note": null,
+      "links": [
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §15",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-11",
+      "area": "PROD",
+      "title": "Anapana Goods, small and later",
+      "status": "decided",
+      "owner": "claude",
+      "score": 5,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "From 2029: local artisans’ goods on consignment (kansa bowl, oils, Warli prints by named artists, a meditation shawl, a spice box). No branded fast fashion. Not in the model.",
+      "reason": "No stock risk; supports local makers.",
+      "note": null,
+      "links": [
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §15",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-12",
+      "area": "PROD",
+      "title": "Climbing classes for foreign guests on hold",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Climbing classes for foreign guests wait for counsel’s answer to L19. Indian guests climb from October 2028 on natural crags with written landowner consent.",
+      "reason": "Foreigners need central permission to climb any peak not on the open list, and no Maharashtra peak is listed.",
+      "note": null,
+      "links": [
+        {
+          "label": "Friction dossier 1 (permissions)",
+          "href": "/x/dvy24z37ezfd/friction-permissions/"
+        },
+        {
+          "label": "Questions for counsel",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        }
+      ],
+      "log": "update-v3.md §17.3, §17.7",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-13",
+      "area": "PROD",
+      "title": "No “luxury lodge” promise on weak routes",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Rajgad and Torna, Harishchandragad and Bhandardara–Igatpuri carry no luxury-lodge promise: our own camp from October 2029, or “the best stay in the valley” priced ₹4,000 lower.",
+      "reason": "Luxury lodges exist only around Lonavala, Pawna and Mulshi.",
+      "note": null,
+      "links": [
+        {
+          "label": "Friction dossier 2 (market and name)",
+          "href": "/x/dvy24z37ezfd/friction-market/"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §17.3, §17.1",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-14",
+      "area": "PROD",
+      "title": "Price tests stay out of the base case",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Tests, not base: an international Journey at $3,800–4,500 (ask two inbound agents before June 2028); Retreats at ₹1,00,000, decided at Gate B; Teams volume (ten buyer conversations before Gate 0).",
+      "reason": "Each is a lead from search summaries, not evidence of demand.",
+      "note": null,
+      "links": [
+        {
+          "label": "Friction dossier 2 (market and name)",
+          "href": "/x/dvy24z37ezfd/friction-market/"
+        },
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        }
+      ],
+      "log": "update-v3.md §17.1, §17.2",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-15",
+      "area": "PROD",
+      "title": "Foundations videos: founder-filmed first, paid shoot after Gate 0",
+      "status": "decided",
+      "owner": "founder",
+      "score": 3,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "The founder films the Foundations videos on the dry-season stay (phone and gimbal, zero cost). The paid shoot (about ₹8 lakh) moves after Gate 0: February–May 2028, plus July 2028 for the monsoon.",
+      "reason": "No money committed before Gate 0.",
+      "note": null,
+      "links": [
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        },
+        {
+          "label": "Decision log §14 follow-ups",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/update-v3.md#section-14-follow-up-decisions-13-dec-2026"
+        }
+      ],
+      "log": "update-v3.md §14 (follow-up decisions)",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "FINA-01",
+      "area": "FINA",
+      "title": "Zero budget for now: free tiers only",
+      "status": "decided",
+      "owner": "founder",
+      "score": 1,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "No spending until the company exists and Gate 0 approaches. Tools and services on free tiers only; any spend is asked for first.",
+      "reason": "Nothing is committed before the evidence the gates ask for.",
+      "note": null,
+      "links": [
+        {
+          "label": "Project notes (CLAUDE.md)",
+          "href": "https://github.com/faui/anapana-site/blob/main/CLAUDE.md"
+        },
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        }
+      ],
+      "log": "CLAUDE.md (project context)",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "FINA-02",
+      "area": "FINA",
+      "title": "Model v3",
+      "status": "superseded",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "App, video library and tech team costed; investment ₹8.25 crore, payback 2032.",
+      "reason": "First model with the app and community costed.",
+      "note": null,
+      "links": [
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        }
+      ],
+      "log": "update-v3.md §7",
+      "supersedes": null,
+      "supersededBy": "FINA-03"
+    },
+    {
+      "id": "FINA-03",
+      "area": "FINA",
+      "title": "Model v3.1: AI-assisted, founder-built digital work",
+      "status": "superseded",
+      "owner": "founder",
+      "score": 2,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "App MVP built by the founder with AI tools and one contractor (₹12 lakh, releases ₹8 lakh a year); website and brand in-house; investment ₹7.3 crore.",
+      "reason": "The founder asked to assume AI tools and their own work for the digital build.",
+      "note": null,
+      "links": [
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        },
+        {
+          "label": "Model walkthrough",
+          "href": "/x/dvy24z37ezfd/model-walkthrough/"
+        }
+      ],
+      "log": "update-v3.md §11",
+      "supersedes": "FINA-02",
+      "supersededBy": "FINA-04"
+    },
+    {
+      "id": "FINA-04",
+      "area": "FINA",
+      "title": "Model v3.2 base case",
+      "status": "decided",
+      "owner": "claude",
+      "score": 0,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "v3.1 moved one year later (first trading year 2028), plus ₹17 lakh pre-launch spend in 2027. Investment ₹7.45 crore (about $850,000), 2032 EBITDA ₹6.54 crore (19%), payback 2033. Catalogue prices are planning prices for the 2028 launch.",
+      "reason": "Follows the 6 October 2028 launch.",
+      "note": null,
+      "links": [
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        },
+        {
+          "label": "Financial model, live in Claude",
+          "href": "https://claude.ai/artifact/81SCyndpY4GnY76TDiTABV"
+        },
+        {
+          "label": "Model walkthrough",
+          "href": "/x/dvy24z37ezfd/model-walkthrough/"
+        }
+      ],
+      "log": "update-v3.md §14",
+      "supersedes": "FINA-03",
+      "supersededBy": null
+    },
+    {
+      "id": "FINA-05",
+      "area": "FINA",
+      "title": "2028 funding",
+      "status": "decided",
+      "owner": "founder",
+      "score": 1,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "The ₹1.5 crore for 2028 comes from the founder’s own funds, set aside at Gate 0. Funding for the basecamp is weighed at Gate B, when it is needed.",
+      "reason": "Nothing larger is committed before the pilots prove demand.",
+      "note": null,
+      "links": [
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        },
+        {
+          "label": "Decision log §14 follow-ups",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/update-v3.md#section-14-follow-up-decisions-13-dec-2026"
+        }
+      ],
+      "log": "update-v3.md §14 (follow-up decisions)",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "FINA-06",
+      "area": "FINA",
+      "title": "International payments through one Indian gateway",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "One Indian gateway (Razorpay or equivalent) for UPI, cards and international cards, prices shown in USD, GBP and EUR; PayPal as a second option for US guests. No US entity until international revenue passes about 30%.",
+      "reason": "A foreign entity adds tax filings, transfer pricing and FEMA work for little gain.",
+      "note": null,
+      "links": [
+        {
+          "label": "App specification",
+          "href": "/x/dvy24z37ezfd/app-spec/"
+        },
+        {
+          "label": "Questions for counsel",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        }
+      ],
+      "log": "update-v3.md §13",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "FINA-07",
+      "area": "FINA",
+      "title": "Accept model v3.3 as the new base case",
+      "status": "pending",
+      "owner": "founder",
+      "score": 0,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": null,
+      "question": "Replace v3.2 with v3.3: investment ₹8.88 crore (about $1.0 million), 2032 EBITDA ₹6.23 crore (18%), payback 2033. It brings a lodge cost of ₹8,000 a guest-night, the Weekend at ₹36,000 from launch (pilots ₹30,000), a 6-tent mobile camp from October 2029 (₹70 lakh), monsoon closures and new insurance, training and site costs. The downside is worse: bookings 35% lower needs ₹11.4 crore. Options: accept; accept without the camp (₹8.19 crore); keep v3.2 until written lodge rates are in.",
+      "recommendation": "Accept. v3.2 implies lodge nights at about ₹6,000, below every rate found; v3.3 is the honest base, and the camp stays the first cut if money is tight. Score 0: the propagation pass to every document waits on this.",
+      "decision": null,
+      "reason": "Research round 1 changed the cost base.",
+      "note": null,
+      "links": [
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        },
+        {
+          "label": "Friction dossier 2 (market and name)",
+          "href": "/x/dvy24z37ezfd/friction-market/"
+        },
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        },
+        {
+          "label": "Financial model, live in Claude",
+          "href": "https://claude.ai/artifact/81SCyndpY4GnY76TDiTABV"
+        }
+      ],
+      "log": "update-v3.md §17.2",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "LEGL-01",
+      "area": "LEGL",
+      "title": "Company: private limited, formed in the 2027 India stay",
+      "status": "decided",
+      "owner": "founder",
+      "score": 2,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "A private limited company with a resident director, incorporated May–August 2027, with bank, PAN, TAN, GST, the FEMA filing of the founder’s investment and the trademark filing.",
+      "reason": "The slow legal work moves into 2027, well before Gate 0.",
+      "note": null,
+      "links": [
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        },
+        {
+          "label": "Questions for counsel",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        }
+      ],
+      "log": "update-v3.md §14",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "LEGL-02",
+      "area": "LEGL",
+      "title": "Tax approach",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Corporate tax under section 115BAA (25.17%), losses carried forward. GST is a pass-through: prices exclude GST; tour packages at 5% without input credit. The accountant confirms each rate.",
+      "reason": "The concessional regime is simplest and no incentive it gives up applies to us.",
+      "note": null,
+      "links": [
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        },
+        {
+          "label": "Questions for counsel",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        }
+      ],
+      "log": "update-v3.md §8",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "LEGL-03",
+      "area": "LEGL",
+      "title": "Adventure registration filed by 15 January 2028",
+      "status": "decided",
+      "owner": "claude",
+      "score": 1,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Temporary registration filed by 15 January 2028 (was February), final certificate by 30 April 2028; activities list by 31 October 2027. Kayaking needs a separate water certificate.",
+      "reason": "Registration is required before any paid trek or climb, pilots included, and pilot bookings open in May 2028.",
+      "note": null,
+      "links": [
+        {
+          "label": "Friction dossier 1 (permissions)",
+          "href": "/x/dvy24z37ezfd/friction-permissions/"
+        },
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        }
+      ],
+      "log": "update-v3.md §17.1, §17.7",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "LEGL-04",
+      "area": "LEGL",
+      "title": "No guiding on rock by the founder until counsel answers",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "The founder takes no guiding role on rock until counsel answers L19. If counsel advises, apply for the permission by 31 July 2027.",
+      "reason": "Could stop the launch for the founder’s role; cheap to avoid.",
+      "note": null,
+      "links": [
+        {
+          "label": "Questions for counsel",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        },
+        {
+          "label": "Friction dossier 1 (permissions)",
+          "href": "/x/dvy24z37ezfd/friction-permissions/"
+        }
+      ],
+      "log": "update-v3.md §17.1",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "LEGL-05",
+      "area": "LEGL",
+      "title": "Insurance: broker, binding, foreign guests’ own cover",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Broker briefed by 31 January 2028, cover bound by 15 May 2028; no launch without insurance. Foreign guests must hold their own adventure travel cover.",
+      "reason": "The market is thin and the one Indian per-traveller policy read covers Indian nationals and NRIs only.",
+      "note": null,
+      "links": [
+        {
+          "label": "Friction dossier 1 (permissions)",
+          "href": "/x/dvy24z37ezfd/friction-permissions/"
+        },
+        {
+          "label": "Questions for counsel",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        }
+      ],
+      "log": "update-v3.md §17.1, §17.7",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "LEGL-06",
+      "area": "LEGL",
+      "title": "Forest and ASI approvals",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Forest approvals and approved-guide status by 31 March 2028. Site and guide fees are in the model (a guess). Counsel answers L21 and L25.",
+      "reason": "Forest-managed places use approved guides and daily caps; ASI rules bar paid guiding inside its forts without permission.",
+      "note": null,
+      "links": [
+        {
+          "label": "Friction dossier 1 (permissions)",
+          "href": "/x/dvy24z37ezfd/friction-permissions/"
+        },
+        {
+          "label": "Questions for counsel",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        }
+      ],
+      "log": "update-v3.md §17.1",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "LEGL-07",
+      "area": "LEGL",
+      "title": "Who is the company’s named responsible person",
+      "status": "pending",
+      "owner": "founder",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": "2028-01-31",
+      "decided": null,
+      "question": "Decide by Gate 0 whether a resident Indian co-director is the named responsible person for registration and licences, once counsel answers L22.",
+      "recommendation": "Wait for counsel’s answer (due 30 September 2027). If it leaves any doubt, name a resident co-director: low cost, and it removes a low-probability, very-high-impact risk. Score 3: needed before Gate 0, nothing waits on it now.",
+      "decision": null,
+      "reason": "A Gate 0 condition since research round 1.",
+      "note": null,
+      "links": [
+        {
+          "label": "Questions for counsel",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        },
+        {
+          "label": "Counsel questions, live in Claude",
+          "href": "https://claude.ai/artifact/X9Hf8fFagtdon6hUW1rerT"
+        },
+        {
+          "label": "Friction dossier 1 (permissions)",
+          "href": "/x/dvy24z37ezfd/friction-permissions/"
+        }
+      ],
+      "log": "update-v3.md §17.1",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "OPER-01",
+      "area": "OPER",
+      "title": "Monsoon pilots on private land only",
+      "status": "decided",
+      "owner": "claude",
+      "score": 1,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Monsoon pilots and editions run on private land, lodge estates and village paths, each with a fallback route. No waterfalls, dam edges or stream crossings. Booking terms carry a route-change rule: fallback route or date, or a full refund. The model assumes 20% of monsoon departures are hit.",
+      "reason": "District and Forest orders close the famous forts and falls for most of the monsoon at a few days’ notice, with no operator exemption.",
+      "note": null,
+      "links": [
+        {
+          "label": "Friction dossier 1 (permissions)",
+          "href": "/x/dvy24z37ezfd/friction-permissions/"
+        },
+        {
+          "label": "Dossier 1, live in Claude",
+          "href": "https://claude.ai/artifact/EoRkzXd6faWAvygk6A9BQo"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §17.1, §17.3",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "OPER-02",
+      "area": "OPER",
+      "title": "Forts, crags and water: activity limits",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "No rappelling on fort masonry. Natural crags only, with written landowner consent. Pinnacle Day stays “by assessment, from 2029”. Kayaking is an option, not a promise, until counsel answers L23 and lakes are licensed (by 31 March 2028).",
+      "reason": "Damaging a protected monument is an offence; kayak licensing on reservoirs is unclear.",
+      "note": null,
+      "links": [
+        {
+          "label": "Friction dossier 1 (permissions)",
+          "href": "/x/dvy24z37ezfd/friction-permissions/"
+        },
+        {
+          "label": "Questions for counsel",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        }
+      ],
+      "log": "update-v3.md §17.1",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "OPER-03",
+      "area": "OPER",
+      "title": "Transport standard",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "By 30 April 2028: licensed contract carriage, daylight ghat driving, driver rest rules. Cost sits inside the Weekend transport line.",
+      "reason": "Ghat road transfers are a known killer after treks.",
+      "note": null,
+      "links": [
+        {
+          "label": "Friction dossier 1 (permissions)",
+          "href": "/x/dvy24z37ezfd/friction-permissions/"
+        },
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        }
+      ],
+      "log": "update-v3.md §17.1",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "OPER-04",
+      "area": "OPER",
+      "title": "Rescue and first aid are ours",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Founder WFR by 30 November 2027. WFR for every lead guide and WFA for assistants and Fellows by 31 May 2028. Route evacuation plans and introductions to MMRCC and local rescue teams by 30 April 2028.",
+      "reason": "There is no helicopter rescue in the Sahyadris; WFR courses are few (about ₹26,100 a seat).",
+      "note": null,
+      "links": [
+        {
+          "label": "Friction dossier 1 (permissions)",
+          "href": "/x/dvy24z37ezfd/friction-permissions/"
+        },
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        }
+      ],
+      "log": "update-v3.md §17.1, §17.7",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "TEAM-01",
+      "area": "TEAM",
+      "title": "Local first",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Target 70% of field staff from within 30 km by 2031; paid guide apprenticeship; therapists trained through a partner programme, preferring local women.",
+      "reason": "Local employment is part of the brand promise and the hiring pipeline.",
+      "note": null,
+      "links": [
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        }
+      ],
+      "log": "update-v3.md §4, §0",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "TEAM-02",
+      "area": "TEAM",
+      "title": "Trail Fellows, not unpaid volunteers",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "No unpaid volunteers in safety or service roles on commercial trips. Trail Fellows: a paid, part-time crew of alumni and locals with set criteria (two trips or a Journey, fitness check, WFA, police verification, training weekend, two shadow trips), ₹2,500–4,000 a day, insured, never counted in the guide ratio.",
+      "reason": "Unpaid work for a company is employment in all but name, creates insurance gaps and reads badly.",
+      "note": null,
+      "links": [
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        },
+        {
+          "label": "Questions for counsel",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        }
+      ],
+      "log": "update-v3.md §12",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "TEAM-03",
+      "area": "TEAM",
+      "title": "Hiring before launch",
+      "status": "decided",
+      "owner": "founder",
+      "score": 2,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "Only the operations head (February 2028) and guides (from March 2028) start before launch; every other hire moves one year later than in v3.1. A first intake of two or three paid local apprentices starts with the guides in March 2028, inside the guide budget; the full intake of eight a year starts in 2029.",
+      "reason": "Keeps pre-launch cost low while giving the monsoon pilots local Trail Fellows.",
+      "note": null,
+      "links": [
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        },
+        {
+          "label": "Decision log §14 follow-ups",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/update-v3.md#section-14-follow-up-decisions-13-dec-2026"
+        }
+      ],
+      "log": "update-v3.md §14 (follow-up decisions)",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "BRND-01",
+      "area": "BRND",
+      "title": "Working name: Anapana",
+      "status": "decided",
+      "owner": "founder",
+      "score": 0,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "“Anapana” (आनापान, the in-and-out breath) chosen as the working name: a palindrome that says “go out to go in”.",
+      "reason": "Breath is universal and the palindrome carries the idea; held as a placeholder until checked (see BRND-09).",
+      "note": null,
+      "links": [
+        {
+          "label": "Brand kit",
+          "href": "/x/dvy24z37ezfd/brand-kit/"
+        },
+        {
+          "label": "Brand rules (brand.md)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/brand.md"
+        }
+      ],
+      "log": "brand.md (name table)",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "BRND-02",
+      "area": "BRND",
+      "title": "Tagline: “Go out. Go in.”",
+      "status": "superseded",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Primary tagline “Go out. Go in.”",
+      "reason": "Mirrors the palindrome of the name.",
+      "note": null,
+      "links": [
+        {
+          "label": "Brand kit",
+          "href": "/x/dvy24z37ezfd/brand-kit/"
+        },
+        {
+          "label": "Brand rules (brand.md)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/brand.md"
+        }
+      ],
+      "log": "brand.md (taglines)",
+      "supersedes": null,
+      "supersededBy": "BRND-03"
+    },
+    {
+      "id": "BRND-03",
+      "area": "BRND",
+      "title": "Tagline: “Go out to go in.”",
+      "status": "decided",
+      "owner": "founder",
+      "score": 3,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "“Go out to go in.”, set on two lines as “Go out / to go in.” with “in.” in italic. Not “Get out to go in”.",
+      "reason": "Going out is the means of going in, so the “to” belongs; “get out” reads as a dismissal in Indian English.",
+      "note": null,
+      "links": [
+        {
+          "label": "Brand kit",
+          "href": "/x/dvy24z37ezfd/brand-kit/"
+        },
+        {
+          "label": "Brand rules (brand.md)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/brand.md"
+        }
+      ],
+      "log": "update-v3.md §16",
+      "supersedes": "BRND-02",
+      "supersededBy": null
+    },
+    {
+      "id": "BRND-04",
+      "area": "BRND",
+      "title": "Names: Seva and Sangha",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Seva for the giving projects; Sangha for the guest community in the app.",
+      "reason": "Short, meaningful and fit the practice roots.",
+      "note": "“Sangha” is under review with the product labels (BRND-11).",
+      "links": [
+        {
+          "label": "Brand kit",
+          "href": "/x/dvy24z37ezfd/brand-kit/"
+        },
+        {
+          "label": "App specification",
+          "href": "/x/dvy24z37ezfd/app-spec/"
+        }
+      ],
+      "log": "update-v3.md §4",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "BRND-05",
+      "area": "BRND",
+      "title": "Content rules for heritage and giving",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Heritage content is respectful and non-political. Giving content shows no poverty imagery and no children’s photos.",
+      "reason": "Protects the communities we work with and the brand.",
+      "note": null,
+      "links": [
+        {
+          "label": "Brand kit",
+          "href": "/x/dvy24z37ezfd/brand-kit/"
+        },
+        {
+          "label": "Project notes (CLAUDE.md)",
+          "href": "https://github.com/faui/anapana-site/blob/main/CLAUDE.md"
+        }
+      ],
+      "log": "update-v3.md §10, §0",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "BRND-06",
+      "area": "BRND",
+      "title": "One breath wordmark",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "The “One breath” wordmark wherever the name is a logo: a breath line over ANAPANA, the still point over the P, even letter heights, a heavier cut below about 200 px. The symbol (two arcs and a dot) stays the icon. The mountain wordmark and a hidden ॐ stay explorations for one-off art.",
+      "reason": "The breath line already draws the climb; rising letters say it twice and read as poor kerning at nav size.",
+      "note": null,
+      "links": [
+        {
+          "label": "Brand kit",
+          "href": "/x/dvy24z37ezfd/brand-kit/"
+        },
+        {
+          "label": "Brand kit, live in Claude",
+          "href": "https://claude.ai/artifact/DWbSFXuDfo2SecA4ujHA8X"
+        }
+      ],
+      "log": "update-v3.md §16, §15",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "BRND-07",
+      "area": "BRND",
+      "title": "Breath timing: in 4 s, still 2 s, out 6 s",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "Every breathing animation on the site and in the app uses a 12-second breath (5 a minute). The symbol takes one breath, never a loop; the home breathing guide can be paused.",
+      "reason": "Slow breathing near 6 a minute has the best evidence for calm; WCAG requires a pause for motion over 5 seconds.",
+      "note": null,
+      "links": [
+        {
+          "label": "Brand kit",
+          "href": "/x/dvy24z37ezfd/brand-kit/"
+        },
+        {
+          "label": "Website specification",
+          "href": "/x/dvy24z37ezfd/website-spec/"
+        }
+      ],
+      "log": "update-v3.md §16",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "BRND-08",
+      "area": "BRND",
+      "title": "Devanagari spelling: आनापान",
+      "status": "decided",
+      "owner": "founder",
+      "score": 5,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "Keep आनापान, not आनापाना.",
+      "reason": "Standard Pali and Sanskrit spelling.",
+      "note": null,
+      "links": [
+        {
+          "label": "Brand kit",
+          "href": "/x/dvy24z37ezfd/brand-kit/"
+        }
+      ],
+      "log": "update-v3.md §15",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "BRND-09",
+      "area": "BRND",
+      "title": "The name: keep “Anapana” or rename",
+      "status": "pending",
+      "owner": "founder",
+      "score": 1,
+      "raised": "2026-12-14",
+      "due": "2027-02-28",
+      "decided": null,
+      "question": "Keep “Anapana” (with a disclaimer and the label changes in BRND-11) or rename. Path: the quiet guest test (BRND-10) and counsel’s answer to L27 (word mark in classes 41 and 44, a full search with sound-alikes, Anapana srl in the EU), both by February 2027. Both clean: keep. Either fails: rename. Fallbacks in order: Mauna, Dahara (if cleared against Dharana), Umbara, Karvi.",
+      "recommendation": "Decide on 28 February 2027 on the two tests, not before; no contact with VRI before then. The adviser leans to rename (about 70% confidence). Score 1: it blocks brand, label and domain work soon, not strategy work.",
+      "decision": null,
+      "reason": "“Anapana” names a free practice taught by VRI, which sits at Igatpuri, and may be weak as a mark.",
+      "note": "Founder, 14 Dec 2026: we will get back to the product name after re-verifying and re-orienting on the big idea.",
+      "links": [
+        {
+          "label": "Decision memo on the name",
+          "href": "/x/dvy24z37ezfd/name-memo/"
+        },
+        {
+          "label": "Name memo, live in Claude",
+          "href": "https://claude.ai/artifact/GjuEqn2es6PkVhAvbr53M3"
+        },
+        {
+          "label": "Friction dossier 2 (market and name)",
+          "href": "/x/dvy24z37ezfd/friction-market/"
+        },
+        {
+          "label": "Questions for counsel",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        }
+      ],
+      "log": "update-v3.md §17.4",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "BRND-10",
+      "area": "BRND",
+      "title": "Run the quiet guest test on the name",
+      "status": "pending",
+      "owner": "founder",
+      "score": 1,
+      "raised": "2026-12-14",
+      "due": "2027-01-15",
+      "decided": null,
+      "question": "Will you run the quiet guest test in January–February 2027: 12–15 people who have sat a 10-day course, including three serious old students and two possible teachers? Options: run it (Claude prepares the script and a neutral page); or skip it and decide on counsel’s answer alone.",
+      "recommendation": "Run it. It costs nothing and is the only evidence on how practitioners hear the name. A yes by mid-January leaves time to recruit for the 15 February test date. Score 1: the name decision depends on it.",
+      "decision": null,
+      "reason": "Asked on 14 Dec 2026; part of the name path.",
+      "note": null,
+      "links": [
+        {
+          "label": "Decision memo on the name",
+          "href": "/x/dvy24z37ezfd/name-memo/"
+        },
+        {
+          "label": "Name memo, live in Claude",
+          "href": "https://claude.ai/artifact/GjuEqn2es6PkVhAvbr53M3"
+        },
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        }
+      ],
+      "log": "update-v3.md §17.4, §17.6",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "BRND-11",
+      "area": "BRND",
+      "title": "Product labels without “Anapana”",
+      "status": "pending",
+      "owner": "founder",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": "2027-02-28",
+      "decided": null,
+      "question": "Rename the labels: guided Anapana → “guided practice”; Anapana Circle → “The Circle”; Anapana Vihara → “the Basecamp” (later the village’s name); Anapana Sessions → “Basecamp Sessions”; review “Sangha”; stop naming Igatpuri beside the five-hour sit. Options: adopt now; adopt only if the name is kept; keep the labels.",
+      "recommendation": "Adopt with the name decision (parked with it). The labels are right whichever name wins, because the brand should not claim a practice taught free elsewhere; the Igatpuri change can go ahead at once. Score 2: the propagation pass can proceed without it.",
+      "decision": null,
+      "reason": "Parked with the name on 14 Dec 2026.",
+      "note": null,
+      "links": [
+        {
+          "label": "Decision memo on the name",
+          "href": "/x/dvy24z37ezfd/name-memo/"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        },
+        {
+          "label": "Brand kit",
+          "href": "/x/dvy24z37ezfd/brand-kit/"
+        }
+      ],
+      "log": "update-v3.md §17.4",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "SITE-01",
+      "area": "SITE",
+      "title": "Website on anapana.gozaika.in for now",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Keep the site on anapana.gozaika.in for preview and launch. Own the brand’s domain before any international marketing.",
+      "reason": "Fine for a preview; a luxury brand needs its own domain, which waits on the name.",
+      "note": null,
+      "links": [
+        {
+          "label": "Website specification",
+          "href": "/x/dvy24z37ezfd/website-spec/"
+        },
+        {
+          "label": "Decision memo on the name",
+          "href": "/x/dvy24z37ezfd/name-memo/"
+        }
+      ],
+      "log": "update-v3.md §0",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "SITE-02",
+      "area": "SITE",
+      "title": "Truth in media and claims",
+      "status": "decided",
+      "owner": "founder",
+      "score": 1,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Real forts, caves and named places: real photographs only. AI images only for atmosphere, always labelled with the model on /credits/. No fabricated testimonials, press logos, awards or guest counts.",
+      "reason": "A luxury brand is built on trust; invented proof is found out.",
+      "note": null,
+      "links": [
+        {
+          "label": "Credits page",
+          "href": "/credits/"
+        },
+        {
+          "label": "Website specification",
+          "href": "/x/dvy24z37ezfd/website-spec/"
+        },
+        {
+          "label": "Project notes (CLAUDE.md)",
+          "href": "https://github.com/faui/anapana-site/blob/main/CLAUDE.md"
+        }
+      ],
+      "log": "CLAUDE.md (Rules)",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "SITE-03",
+      "area": "SITE",
+      "title": "Shared documents behind a secret link",
+      "status": "superseded",
+      "owner": "founder",
+      "score": 4,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "Static copies of the documents on the website under a secret path, no password.",
+      "reason": "Easy to share with family and advisers at zero cost.",
+      "note": null,
+      "links": [
+        {
+          "label": "Decision log §15, shared documents",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/update-v3.md#shared-documents-on-the-website"
+        }
+      ],
+      "log": "update-v3.md §15 (shared documents)",
+      "supersedes": null,
+      "supersededBy": "SITE-04"
+    },
+    {
+      "id": "SITE-04",
+      "area": "SITE",
+      "title": "Keep the /x route, no password; short share links",
+      "status": "decided",
+      "owner": "founder",
+      "score": 4,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "The document list lives at /x/, copies under /x/dvy24z37ezfd/<key>/; noindex, not in navigation, no sitemap, no password. Short links /d/<code>/ share one document without showing /x.",
+      "reason": "Simple to remember for the founder, invisible to search engines.",
+      "note": null,
+      "links": [
+        {
+          "label": "Document library",
+          "href": "/x/"
+        },
+        {
+          "label": "Decision log §15, shared documents",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/update-v3.md#shared-documents-on-the-website"
+        },
+        {
+          "label": "Project notes (CLAUDE.md)",
+          "href": "https://github.com/faui/anapana-site/blob/main/CLAUDE.md"
+        }
+      ],
+      "log": "update-v3.md §15 (shared documents)",
+      "supersedes": "SITE-03",
+      "supersededBy": null
+    },
+    {
+      "id": "SITE-05",
+      "area": "SITE",
+      "title": "A decision register at /y",
+      "status": "decided",
+      "owner": "founder",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Every decision gets a permanent id (AREA-nn) and lives in src/data/decisions.json, the archive in the repository; /y lists them with scores, filters and links. Ids are never renumbered or reused.",
+      "reason": "One baseline that stops documents drifting apart.",
+      "note": null,
+      "links": [
+        {
+          "label": "Decision protocol",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/decisions-protocol.md"
+        },
+        {
+          "label": "Document library",
+          "href": "/x/"
+        }
+      ],
+      "log": "planning/decisions-protocol.md",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "SITE-06",
+      "area": "SITE",
+      "title": "Register three domains (optional spend)",
+      "status": "pending",
+      "owner": "founder",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": "2027-01-31",
+      "decided": null,
+      "question": "Spend about ₹2,000–2,500 in all to register anapana.in, mauna.in and dahara.in (all free on 14 Dec 2026). It breaks the zero budget. Options: all three; anapana.in only; none until the name decision. Also check anapana.com, .in and .co from a normal network.",
+      "recommendation": "Register all three now. It is cheap insurance for whichever name wins; losing one to a squatter would cost far more. Score 2: needed this quarter, nothing is blocked today.",
+      "decision": null,
+      "reason": "The roadmap has the founder reserving domains by 31 January 2027.",
+      "note": null,
+      "links": [
+        {
+          "label": "Decision memo on the name",
+          "href": "/x/dvy24z37ezfd/name-memo/"
+        },
+        {
+          "label": "Friction dossier 2 (market and name)",
+          "href": "/x/dvy24z37ezfd/friction-market/"
+        },
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        }
+      ],
+      "log": "update-v3.md §17.6, §17.7",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "SITE-07",
+      "area": "SITE",
+      "title": "A new Resend key for enquiry emails",
+      "status": "pending",
+      "owner": "founder",
+      "score": 1,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": null,
+      "question": "The borrowed Resend key is rejected, so enquiries from the site are not emailed and are not stored anywhere. Options: a new key from the other startup’s Resend account; a free Resend account for Anapana (needs DNS records on the sending domain); or take the form down until then.",
+      "recommendation": "A free Resend account for Anapana, so its mail stays separate from the other company. Until then Claude can show a plain email address on the enquiry page. Score 1: nothing is marketed yet, but every enquiry now is lost.",
+      "decision": null,
+      "reason": "The key was rejected on 13 Dec 2026.",
+      "note": null,
+      "links": [
+        {
+          "label": "Enquiry page",
+          "href": "/enquire/"
+        },
+        {
+          "label": "Website specification",
+          "href": "/x/dvy24z37ezfd/website-spec/"
+        },
+        {
+          "label": "Status and handoff",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/status.md"
+        }
+      ],
+      "log": "status.md (waiting on the founder)",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "SITE-08",
+      "area": "SITE",
+      "title": "A native reader for Devanagari and Marathi text",
+      "status": "pending",
+      "owner": "founder",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": null,
+      "question": "Who checks the Devanagari and Marathi text on the site, including the tagline translations? Options: someone you trust who reads Marathi and Sanskrit; a paid proofreader (small spend); a guide candidate in 2027.",
+      "recommendation": "Someone you know, before the site is promoted. Telugu is being removed from the site, so only Devanagari remains. Score 3: needed before Gate 0, not blocking now.",
+      "decision": null,
+      "reason": "Errors in a sacred language would undercut a luxury brand.",
+      "note": null,
+      "links": [
+        {
+          "label": "The website",
+          "href": "/"
+        },
+        {
+          "label": "Brand kit",
+          "href": "/x/dvy24z37ezfd/brand-kit/"
+        },
+        {
+          "label": "Status and handoff",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/status.md"
+        }
+      ],
+      "log": "status.md (waiting on the founder)",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "APPS-01",
+      "area": "APPS",
+      "title": "Growth loop: accounts, trip posts, “Join me”, highlights reel",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Personal accounts (private by default), departure groups, trip posts with open seats that friends and followers can join (not strangers by default), and an automatic highlights reel each guest may share.",
+      "reason": "The core growth loop; safety and group fit rule out open departures to strangers.",
+      "note": null,
+      "links": [
+        {
+          "label": "App specification",
+          "href": "/x/dvy24z37ezfd/app-spec/"
+        }
+      ],
+      "log": "update-v3.md §0, §5",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "APPS-02",
+      "area": "APPS",
+      "title": "The MVP is built with Claude Code; the founder owns the product",
+      "status": "decided",
+      "owner": "founder",
+      "score": 2,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Built with Claude Code and managed by the founder as CTO and hands-on product owner; no product lead hire. ₹12 lakh covers design, QA devices, a security review, store accounts and short specialist contracts.",
+      "reason": "The founder’s edge; AI coding tools cut the build cost sharply.",
+      "note": null,
+      "links": [
+        {
+          "label": "App specification",
+          "href": "/x/dvy24z37ezfd/app-spec/"
+        },
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        }
+      ],
+      "log": "update-v3.md §13",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "APPS-03",
+      "area": "APPS",
+      "title": "Platform: Expo, one codebase for iOS, Android and web",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "One TypeScript codebase with Expo (React Native) and Expo Router, producing iOS, Android and an installable web app. Not web-only.",
+      "reason": "Background GPS, offline maps, SOS, reliable push and watch apps need native apps; TypeScript and React suit Claude Code best.",
+      "note": null,
+      "links": [
+        {
+          "label": "App specification",
+          "href": "/x/dvy24z37ezfd/app-spec/"
+        }
+      ],
+      "log": "update-v3.md §13",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "APPS-04",
+      "area": "APPS",
+      "title": "Music: licensed for reels, no in-app recording",
+      "status": "decided",
+      "owner": "founder",
+      "score": 5,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Reels use royalty-free music at launch, then a paid library licence, then a house catalogue commissioned from Indian musicians once profitable (₹5–8 lakh). No in-app collaborative recording; recorded basecamp Sessions instead.",
+      "reason": "An in-app studio is a separate costly product with rights and moderation burden for a tiny audience.",
+      "note": null,
+      "links": [
+        {
+          "label": "App specification",
+          "href": "/x/dvy24z37ezfd/app-spec/"
+        }
+      ],
+      "log": "update-v3.md §13, §0",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "APPS-05",
+      "area": "APPS",
+      "title": "Home practice after 12 months",
+      "status": "decided",
+      "owner": "founder",
+      "score": 4,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Free for anyone who books at least once a year; otherwise a subscription (about ₹499 or $8 a month), sold on its own as an acquisition channel. Not in the model.",
+      "reason": "Keeps past guests close and opens a low-cost entry point.",
+      "note": null,
+      "links": [
+        {
+          "label": "App specification",
+          "href": "/x/dvy24z37ezfd/app-spec/"
+        }
+      ],
+      "log": "update-v3.md §13",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "APPS-06",
+      "area": "APPS",
+      "title": "App languages",
+      "status": "decided",
+      "owner": "founder",
+      "score": 4,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "English at launch; Hindi and Marathi from Release 2. Telugu only in concierge chat, no Telugu interface.",
+      "reason": "The programme is in Maharashtra.",
+      "note": null,
+      "links": [
+        {
+          "label": "App specification",
+          "href": "/x/dvy24z37ezfd/app-spec/"
+        }
+      ],
+      "log": "update-v3.md §13",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "APPS-07",
+      "area": "APPS",
+      "title": "Watch companions in Release 3",
+      "status": "decided",
+      "owner": "founder",
+      "score": 5,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Apple Watch and Wear OS in Release 3 (check-ins, practice timer, SOS shortcut), written natively inside the Expo project.",
+      "reason": "Useful on trail; not needed at launch.",
+      "note": null,
+      "links": [
+        {
+          "label": "App specification",
+          "href": "/x/dvy24z37ezfd/app-spec/"
+        }
+      ],
+      "log": "update-v3.md §13",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "APPS-08",
+      "area": "APPS",
+      "title": "Operations console built in-house",
+      "status": "decided",
+      "owner": "founder",
+      "score": 3,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Built with Claude Code from the start, on the same backend as the app and website.",
+      "reason": "One guest record across every tool.",
+      "note": null,
+      "links": [
+        {
+          "label": "App specification",
+          "href": "/x/dvy24z37ezfd/app-spec/"
+        }
+      ],
+      "log": "update-v3.md §13",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "APPS-09",
+      "area": "APPS",
+      "title": "WhatsApp group QR at Circle-up, opt-in",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "At Circle-up the app shows the trip group’s invite QR to guests who opted in; consent text says numbers are visible to members. The host leaves 30 days after the trip. Groups are made by hand on the Anapana WhatsApp Business account.",
+      "reason": "Indian guests live on WhatsApp; consent keeps it within the data protection law.",
+      "note": null,
+      "links": [
+        {
+          "label": "App specification",
+          "href": "/x/dvy24z37ezfd/app-spec/"
+        }
+      ],
+      "log": "update-v3.md §15",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "ARCH-01",
+      "area": "ARCH",
+      "title": "Backend: TypeScript on Postgres",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "TypeScript on Postgres (for example Supabase in the Mumbai region, for auth, storage and row-level security), so the website, app and operations console share one guest record.",
+      "reason": "One stack Claude Code knows well; data stays in India.",
+      "note": null,
+      "links": [
+        {
+          "label": "App specification",
+          "href": "/x/dvy24z37ezfd/app-spec/"
+        }
+      ],
+      "log": "update-v3.md §13",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "ARCH-02",
+      "area": "ARCH",
+      "title": "Website stack, hosting and media on free tiers",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Astro static site on Vercel’s free tier, deployed by pushing to main; builds skip when no site file changed. Images: Wikimedia Commons for real places, Pixabay, and Cloudflare Workers AI for labelled atmosphere images. Gemini image models are not used (they need billing).",
+      "reason": "Zero budget, fast pages, few deployments.",
+      "note": null,
+      "links": [
+        {
+          "label": "Project notes (CLAUDE.md)",
+          "href": "https://github.com/faui/anapana-site/blob/main/CLAUDE.md"
+        },
+        {
+          "label": "Website specification",
+          "href": "/x/dvy24z37ezfd/website-spec/"
+        }
+      ],
+      "log": "CLAUDE.md (environment and media)",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "ARCH-03",
+      "area": "ARCH",
+      "title": "Borrowed infrastructure: reuse the pattern, not the account",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "Use Resend and Pixabay now. Anapana gets its own Supabase project, Razorpay merchant account, WhatsApp number and Google accounts. Turnstile and Upstash are useful soon. Remove the other company’s secrets Anapana does not use.",
+      "reason": "Guest data must stay separate under the DPDP Act; payment accounts belong to a legal entity.",
+      "note": null,
+      "links": [
+        {
+          "label": "Decision log §15, borrowed infrastructure",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/update-v3.md#infrastructure-borrowed-from-the-founders-other-startup-env-vars-reviewed-13-dec-2026"
+        }
+      ],
+      "log": "update-v3.md §15 (borrowed infrastructure)",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "ARCH-04",
+      "area": "ARCH",
+      "title": "Claude sessions: open network, dev keys may be reused",
+      "status": "decided",
+      "owner": "founder",
+      "score": 5,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "The cloud environment has unrestricted network access so research can open source pages. The other startup’s development keys may be reused where the infrastructure fits; guest data still needs Anapana’s own project.",
+      "reason": "Research had been blocked; the keys are development keys.",
+      "note": null,
+      "links": [
+        {
+          "label": "Project notes (CLAUDE.md)",
+          "href": "https://github.com/faui/anapana-site/blob/main/CLAUDE.md"
+        },
+        {
+          "label": "Status and handoff",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/status.md"
+        }
+      ],
+      "log": "CLAUDE.md (environment and media)",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "ARCH-05",
+      "area": "ARCH",
+      "title": "Cloudflare token permissions (later)",
+      "status": "pending",
+      "owner": "founder",
+      "score": 5,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": null,
+      "question": "If the document library ever moves behind an email login (Cloudflare Access), the Cloudflare token needs Pages, Access and DNS permissions. Options: widen the token then; keep /x as it is.",
+      "recommendation": "Leave it. /x without a password is your current choice (SITE-04); revisit only if a document must stay private from people who get a link. Score 5: nothing depends on it.",
+      "decision": null,
+      "reason": "Listed as a later item on 14 Dec 2026.",
+      "note": null,
+      "links": [
+        {
+          "label": "Document library",
+          "href": "/x/"
+        },
+        {
+          "label": "Status and handoff",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/status.md"
+        }
+      ],
+      "log": "status.md (waiting on the founder)",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "CAMP-01",
+      "area": "CAMP",
+      "title": "Basecamp opens October 2029",
+      "status": "superseded",
+      "owner": "founder",
+      "score": 2,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "Owned tented basecamp opens October 2029 after the basecamp gate.",
+      "reason": "Follows the May 2027 start.",
+      "note": null,
+      "links": [
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        }
+      ],
+      "log": "update-v3.md §1",
+      "supersedes": null,
+      "supersededBy": "CAMP-02"
+    },
+    {
+      "id": "CAMP-02",
+      "area": "CAMP",
+      "title": "Basecamp opens October 2030",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "The owned tented basecamp is built in the dry season November 2029–May 2030 for about ₹4.2 crore and opens in October 2030, after Gate B (June 2029) confirms demand and a lease site with clear title. Retreats and the full treatment menu begin there; school programmes follow.",
+      "reason": "Moves with the 6 October 2028 launch.",
+      "note": "The basecamp’s name (“Anapana Vihara”) is part of the label question, BRND-11.",
+      "links": [
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        },
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        },
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        }
+      ],
+      "log": "update-v3.md §14",
+      "supersedes": "CAMP-01",
+      "supersededBy": null
+    },
+    {
+      "id": "CAMP-03",
+      "area": "CAMP",
+      "title": "Gate B: basecamp go or defer, camp purchase, Retreat price",
+      "status": "pending",
+      "owner": "founder",
+      "score": 5,
+      "raised": "2026-12-14",
+      "due": "2029-06-30",
+      "decided": null,
+      "question": "At Gate B: build the basecamp or defer a year; buy the mobile camp (go if two of three hired-camp test weekends sell at full price); set the Retreat price at ₹75,000 or ₹1,00,000.",
+      "recommendation": "Decide on the evidence then. In v3.3, deferring the basecamp saves ₹39 lakh of peak cash but costs ₹98 lakh of 2032 EBITDA and a year of payback, so defer only if Gate B fails. Score 5: years away.",
+      "decision": null,
+      "reason": "Scheduled by research round 1.",
+      "note": null,
+      "links": [
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        },
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        },
+        {
+          "label": "Friction dossier 2 (market and name)",
+          "href": "/x/dvy24z37ezfd/friction-market/"
+        }
+      ],
+      "log": "update-v3.md §17.2, §17.6",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "MKTG-01",
+      "area": "MKTG",
+      "title": "Segments and targets; no discounts",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "STP with ten segments: primary are Mumbai–Pune affluent professionals, affluent families, corporate teams, the diaspora and international wellness-adventure travellers. Value-seeking young Indians are secondary and are served through free app content, Days, First Climb and group pricing for six, never discounts.",
+      "reason": "Small groups and senior guides cannot meet the mass-market trek price.",
+      "note": null,
+      "links": [
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        }
+      ],
+      "log": "update-v3.md §6, §0",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "MKTG-02",
+      "area": "MKTG",
+      "title": "Gifts, not discounts",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-12",
+      "due": null,
+      "decided": "2026-12-12",
+      "question": null,
+      "recommendation": null,
+      "decision": "When someone you invite completes a first trip, you both receive a 60-minute abhyanga on your next stay (up to four a year). Copy reads as a gift from the house, never a deal.",
+      "reason": "About ₹1,800 at cost per referred guest, cheaper than paid ads.",
+      "note": null,
+      "links": [
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        },
+        {
+          "label": "App specification",
+          "href": "/x/dvy24z37ezfd/app-spec/"
+        }
+      ],
+      "log": "update-v3.md §5, §0",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "MKTG-03",
+      "area": "MKTG",
+      "title": "The Gulf is the first international target",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-13",
+      "due": null,
+      "decided": "2026-12-13",
+      "question": null,
+      "recommendation": null,
+      "decision": "New segment S11, Gulf residents (Indians in the UAE first). Monsoon Weekends and a four-day Gulf long weekend; two pilot weekends sold in the Gulf in 2028, small and refundable.",
+      "reason": "About three hours from Mumbai with frequent flights and little time difference; Gulf monsoon demand for our hills is a hypothesis for the pilots.",
+      "note": null,
+      "links": [
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        }
+      ],
+      "log": "update-v3.md §15",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "MKTG-04",
+      "area": "MKTG",
+      "title": "Market evidence: home market first",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Days, Weekends and Teams stay the volume core. Use the Hurun millionaire-household counts (flagged) and drop or flag consultancy market sizes. International and Gulf demand stay upside; the Gulf channel runs through Indian professional networks only.",
+      "reason": "The home market is deep; foreign arrivals fell in 2025 and the Mumbai–Dubai flow is mostly migrant workers.",
+      "note": null,
+      "links": [
+        {
+          "label": "Friction dossier 2 (market and name)",
+          "href": "/x/dvy24z37ezfd/friction-market/"
+        },
+        {
+          "label": "Business plan",
+          "href": "/x/dvy24z37ezfd/business-plan/"
+        }
+      ],
+      "log": "update-v3.md §17.1",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "SITE-09",
+      "area": "SITE",
+      "title": "Site languages: English, Hindi, Marathi and Sanskrit only",
+      "status": "decided",
+      "owner": "founder",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "The website and brand materials use English, Hindi, Marathi and Sanskrit. All Telugu is removed: the home-page tagline line, the Telugu font and the brand-kit and website-spec examples.",
+      "reason": "The founder’s call: the guests and the place speak these four; a fifth script adds weight without a market behind it.",
+      "note": null,
+      "links": [
+        {
+          "label": "Brand rules",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/brand.md"
+        },
+        {
+          "label": "Brand kit",
+          "href": "/x/dvy24z37ezfd/brand-kit/"
+        }
+      ],
+      "log": "planning/brand.md (Taglines)",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "SITE-10",
+      "area": "SITE",
+      "title": "Home pillars: Out, In, Whole",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "The three pillars are Out बाहर (the body), In भीतर (the mind) and Whole पूर्ण (both, as one). Out shows a lone walker on a ridge above a sea of cloud; Whole shows a lone tree completed by its reflection in still water. The climbing hands photo and the AI kitchen image are gone.",
+      "reason": "The founder asked for a word meaning unified or complete and a globally readable image of it. \"Whole\" shares its root with health and heal; पूर्ण echoes the Isha Upanishad’s \"That is whole, this is whole\". A form completed by its reflection reads as peace and completeness in any culture and carries no religious symbol.",
+      "note": "Founder note, 14 Dec 2026: the vastness of the space outside is matched by the vastness inside.",
+      "links": [
+        {
+          "label": "Home page",
+          "href": "/"
+        },
+        {
+          "label": "Brand rules",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/brand.md"
+        }
+      ],
+      "log": "planning/brand.md (Idea)",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "SITE-11",
+      "area": "SITE",
+      "title": "Breathing guide: endless stillness",
+      "status": "decided",
+      "owner": "claude",
+      "score": 5,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "During the 2-second pause the ring shows STILLNESS set inside the circle all the way round, in larger letters. Only eight letters are drawn: the last S is also the first, so the word never ends (stillnesstillness…). The word stays \"stillness\".",
+      "reason": "The founder saw that a full wrap puts three S’s at the top. Sharing the S turns that into the idea itself, and echoes the palindrome. \"Pause\" is mechanical, \"silence\" is about sound, \"hold\" suggests holding the breath.",
+      "note": null,
+      "links": [
+        {
+          "label": "Home page",
+          "href": "/"
+        },
+        {
+          "label": "Brand rules",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/brand.md"
+        }
+      ],
+      "log": "planning/brand.md (Home breathing guide)",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-11",
+      "area": "STRA",
+      "title": "Operating model: quality bar, drift protocol, one way of working",
+      "status": "decided",
+      "owner": "founder",
+      "score": 0,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Every thread follows the core tenets in planning/status.md: the luxury quality bar, the drift protocol (register → decision log → model → documents → /x and site; no change without a decision id; decided items change only by a superseding decision), one operating model for every thread, and /y as the place for every founder question.",
+      "reason": "Stops contradiction, relitigation and drift between threads.",
+      "note": null,
+      "links": [
+        {
+          "label": "Status and tenets",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/status.md"
+        },
+        {
+          "label": "Decision protocol",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/decisions-protocol.md"
+        }
+      ],
+      "log": "planning/status.md (Core tenets)",
+      "supersedes": null,
+      "supersededBy": null
+    }
+  ]
+}

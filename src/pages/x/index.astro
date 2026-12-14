@@ -34,7 +34,10 @@ const count = library.filter((it) => docs[it.key]).length;
 <Base title="Documents" description="Project documents." noindex bare bodyClass="x">
   <div class="xw">
     <header class="xh">
-      <a href="/" class="xm" aria-label="Anapana home"><Mark size={30} /></a>
+      <div class="xt">
+        <a href="/" class="xm" aria-label="Anapana home"><Mark size={30} /></a>
+        <a href="/y/" class="xd">Decisions <span aria-hidden="true">→</span></a>
+      </div>
       <h1>Documents</h1>
       <p>{count} Anapana documents. Each opens in a new tab. “Share link” gives a short address for one document; it never shows this page.</p>
     </header>
@@ -92,7 +95,11 @@ const count = library.filter((it) => docs[it.key]).length;
 <style>
   .xw { max-width: 640px; margin: 0 auto; padding: max(36px, env(safe-area-inset-top)) 20px 56px; }
   .xh { margin-bottom: 28px; }
-  .xm { display: inline-flex; color: var(--brass); margin-bottom: 28px; }
+  .xt { display: flex; align-items: center; justify-content: space-between; margin-bottom: 28px; }
+  .xm { display: inline-flex; color: var(--brass); }
+  .xd { font: 500 13px/1 var(--ui); letter-spacing: .14em; text-transform: uppercase; color: var(--brass); border-bottom: 1px solid rgba(214, 174, 99, .35); padding: 8px 0 6px; }
+  .xd:hover { border-color: var(--brass); }
+  .xd:focus-visible { outline: 1px solid var(--brass); outline-offset: 3px; }
   .xh h1 { font-size: clamp(44px, 12vw, 72px); }
   .xh p { color: var(--muted); margin: 14px 0 0; font-size: 16px; }
 
