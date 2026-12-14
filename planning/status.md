@@ -1,6 +1,6 @@
 # Status and handoff (read after CLAUDE.md)
 
-Updated: 14 Dec 2026 (evening UTC). Update this file at the end of every work block, then commit and push. A new session needs only CLAUDE.md, this file, the decision register (`src/data/decisions.json`, shown at https://anapana.gozaika.in/y/) and the decision log (`planning/update-v3.md`).
+Updated: 15 Dec 2026 (early UTC). Update this file at the end of every work block, then commit and push. A new session needs only CLAUDE.md, this file, the decision register (`src/data/decisions.json`, shown at https://anapana.gozaika.in/y/) and the decision log (`planning/update-v3.md`).
 
 ## Core tenets (every thread follows these; they are not reopened)
 
@@ -33,23 +33,23 @@ Updated: 14 Dec 2026 (evening UTC). Update this file at the end of every work bl
 - **/y is private by obscurity, like /x:** noindex, not linked from the site. No personal details in the register: business wording only, with links to the documents.
 
 ## Where things stand
-- **Re-orientation done (14 Dec 2026, decision log §18).** The Sahyadris were never top of the scorecard (7.09, fifth of 14); after research round 1 they score 6.53, sixth. Held, on the home market, the basecamp route, the founder's network and air links, with four reopen triggers at Gate 0. Positioning is movement and depth. Climbing is one add-on, First Rope, via a partner school (founder's proposal, adopted); the founder takes no role on rock. Walking is the body pillar ("the Line"); menus Body, Mind, Trail, Culture, Comfort; the Crossing is a test (Feb–Apr 2029); season plan adopted. Analysis: `planning/research/sahyadri-revaluation.md` (also a Claude Doc and on /x).
-- **Base case is model v3.4** (`planning/model-v34.js`, §18.3, figures in CLAUDE.md): investment ₹8.57 crore (about $970,000), 2032 EBITDA ₹6.27 crore (18%), payback 2033. v3.3 accepted by the founder's 14 Dec instruction to update the documents with the v3 findings.
-- **Propagation pass done 14 Dec:** business plan, catalogue, roadmap, app spec, website spec, counsel questions, geography scorecard, financial model sheet (now formula-driven with all v3.3/v3.4 inputs), model walkthrough (calculator ported to v3.4), investor deck, business idea page, brand kit; website catalogue and pages; /x re-exported. The three research docs now carry the checked text.
-- **Decision register live at /y** (`src/data/decisions.json`, ~110 entries, ids AREA-nn; protocol `planning/decisions-protocol.md`). Core tenets above.
-- **Website:** home page has the endless-stillness ring, pillars Out / In / Whole पूर्ण with new photos, no descender clipping, no Telugu anywhere (font removed). Site languages: English, Hindi, Marathi, Sanskrit.
-- **Name:** parked by the founder until the re-orientation is absorbed (BRND-09, due 28 Feb 2027); 17.4 labels not applied.
+- **Practice at the centre (14 Dec 2026, decision log §19).** Founder's second note answered: one centre (steady attention, through the breath) and three supports (the walk, the table, the land and its stories). Mission and positioning line "Practice at the centre. The land as the teacher." are STRA-15 (pending, default adopted in the documents); movement stays as how we practise (all of STRA-13 kept). Price tier held (STRA-17: nothing overnight below ₹13,500 a night; "affordable" answered by format); proposed tenet 1 "Uncompromised quality. Quiet comfort." is STRA-16 (pending; tenet text below unchanged until answered, but public copy no longer calls us luxury, BRND-12). Halo and contrast (STRA-18): "At the estates you are treated inside the gate. With us you are taught outside it." Practice never priced; free entry, paid depth (PROD-25, PROD-28 pending, MKTG-06). House table vegetarian and alcohol-free (PROD-26). Basecamp in garden cottages, same date, gate and budget (CAMP-05). No timeshare or multi-year products (FINA-12); founding credits only if counsel clears (FINA-13 pending). Holds within 365 days (OPER-06). Analysis: `planning/research/positioning-v4.md`, `positioning-facts.md`, `constraints-competition.md`.
+- **Catalogue staged (PROD-29):** five stages with revenue and proof thresholds (§19.4; scores of 81 elements in `planning/research/catalogue-scoring.md`). Cut: Schools, Paddle and Pedal, Seasonal reset, Potli, Ayurveda reset focus, Sanskrit course, Wellbeing Card. Gate B2 before the basecamp build (STRA-19 pending, default yes). Private departures from 8 (OPER-07).
+- **Base case is model v3.5** (`planning/model-v35.js`, FINA-11, §19.5, figures in CLAUDE.md): investment ₹9.13 crore (about $1.04 million), 2032 EBITDA ₹5.79 crore (18%), payback 2033; head teacher and kitchen lead added (TEAM-04). Downsides are worse than v3.4 (fixed people): bookings 35% lower, no payback by 2040; Journeys and Teams at half, payback 2036.
+- **Name: rename decided by the founder (BRND-09).** "Anapana" stays the working name until BRND-13 (shortlist Bhuma, Nivata, Mauna, Dahara; `planning/research/name-sanskrit.md`; decide by 28 Feb 2027). Product labels without the name adopted (BRND-11).
+- **Propagation pass of 14–15 Dec 2026** (§19.7): business plan and idea page (with explicit constraints, competition and the halo section), catalogue, website and website spec, financial model sheet, walkthrough, deck, roadmap, counsel questions (L28–L32), app spec, brand kit and brand.md, Sahyadri re-evaluation figures; three new documents on /x (positioning review, catalogue scoring, name shortlist).
+- **Earlier (14 Dec, §18):** Sahyadris held at 6.53 with Gate 0 reopen triggers (STRA-12 pending); First Rope the only climbing; the Line; season plan. Decision register live at /y (~130 entries). Website: endless-stillness ring, Out / In / Whole पूर्ण, no Telugu. Vercel ignore step fixed (builds when the previous deploy's commit is outside the shallow clone).
 - Brand: "Go out to go in."; One breath wordmark; breath 4 s in, 2 s still, 6 s out. Network unrestricted; borrowed dev keys may be reused. Permissions: repo `.claude/settings.json`.
 
 ## Next (in order)
-1. Founder's answers on /y (pending items, most urgent first): BRND-10 quiet guest test (due 15 Jan 2027), SITE-07 Resend key, STRA-12 hold the Sahyadris, SITE-06 domains, then the rest. Record answers in the register first, then propagate.
-2. Small follow-ups from the propagation pass: re-run the basecamp unit economics and the deck's 40% occupancy breakeven on v3.4; reconcile the app cost (deck ₹12 lakh first version vs brand.md ₹45 lakh) and the business plan's "app and team about ₹2.0 crore" against the model (about ₹1.7 crore); confirm the Hurun 1.42 lakh figure at source before investors see it; the deck's Stage 1/Stage 2 split (₹3.8 / ₹4.8 crore) is derived, check it against the gates.
-3. Deep dives (unchanged): route dossiers on private land and estates for monsoon pilots (now also camp sites in the Rajgad–Torna valley); partner climbing school (First Rope quotes) and Ayurveda long-list; demand test design (interviews, concept cards, waitlist with a free database, refundable holds from Nov 2027).
+1. Founder's answers on /y, most urgent first: STRA-15 mission and positioning and STRA-16 tenet wording (due 15 Jan 2027), BRND-13 the name (stories by 31 Jan, decide 28 Feb 2027), SITE-07 Resend key, STRA-12, FINA-10 (₹1.7 crore), then the rest. Record answers in the register first, then propagate. If STRA-16 is adopted, rewrite tenet 1 below.
+2. Small follow-ups: confirm the Hurun 1.42 lakh figure at source before investors see it; replace the guessed per-departure cost split, head-teacher and kitchen-lead salaries with quotes (31 Aug 2027 and before Gate 0).
+3. Deep dives (unchanged): monsoon private-land routes and camp sites (Rajgad–Torna valley); First Rope school quotes; Ayurveda long-list; demand test design (now with the message, stay and house-table cards, MKTG-06); five lodge quotes including simpler, characterful stays (the ₹6,500 lever).
 4. Equal-scrutiny research on Rishikesh only if a Gate 0 reopen trigger fires.
-5. App: keep extending the spec; build starts September 2027.
+5. App: extend the spec (free practice per PROD-28 default); build starts September 2027.
 
 ## Waiting on the founder
-- Everything pending on https://anapana.gozaika.in/y/ (14 items on 14 Dec 2026). The documents follow each item's recommended default until answered.
+- Everything pending on https://anapana.gozaika.in/y/ (19 items on 15 Dec 2026). The documents follow each item's recommended default until answered.
 - Native reader for Devanagari and Marathi text (SITE-08).
 
 ## Working rules
