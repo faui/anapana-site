@@ -100,10 +100,12 @@
     "model-walkthrough": {
       "href": "/x/dvy24z37ezfd/model-walkthrough/",
       "claude": "https://claude.ai/artifact/4hFW2xDKeL3zNvNoMJcLmo",
-      "bytes": 57966,
-      "exportedAt": "2026-12-13",
+      "bytes": 72366,
+      "exportedAt": "2026-12-14",
       "source": "planning/sources/model-walkthrough.html",
-      "files": []
+      "files": [],
+      "updated": "2026-12-14",
+      "inputs": "b46181abb3aab76c"
     },
     "brand-kit": {
       "href": "/x/dvy24z37ezfd/brand-kit/",
@@ -134,18 +136,18 @@
     "financial-model": {
       "href": "/x/dvy24z37ezfd/financial-model/",
       "claude": "https://claude.ai/artifact/81SCyndpY4GnY76TDiTABV",
-      "bytes": 30903,
-      "exportedAt": "2026-12-13",
-      "source": "revision 24, 227 formulas",
+      "bytes": 77843,
+      "exportedAt": "2026-12-14",
+      "source": "revision 33, 670 formulas",
       "files": [
         {
           "label": "Excel",
           "href": "/x/dvy24z37ezfd/financial-model/anapana-financial-model.xlsx",
-          "bytes": 17698
+          "bytes": 37100
         }
       ],
-      "updated": "2026-12-13",
-      "inputs": "1344f96baf7b0cb1"
+      "updated": "2026-12-14",
+      "inputs": "04211f5a1fd25e48"
     },
     "geography-scorecard": {
       "href": "/x/dvy24z37ezfd/geography-scorecard/",

@@ -527,7 +527,7 @@ Inputs: `planning/research/friction-1-permissions.md`, `friction-2-market-name.m
 - Incremental payback (pre-tax EBITDA less capex): the camp pays back in 2034 beside the basecamp and in 2032 without it (it keeps the Short retreats). The basecamp, with the camp in both cases, pays back in 2032.
 - **Replace the basecamp? No.** The camp costs a sixth of the basecamp but earns a fraction: 2032 EBITDA ₹2.4 crore against ₹6.2 crore. It cannot host Retreats with the full treatment menu, Schools or 30+ beds.
 - **Defer the basecamp? Only if Gate B fails.** A one-year deferral saves ₹39 lakh of peak cash and costs ₹98 lakh of 2032 EBITDA and a year of payback.
-- **Why the camp is still in the base:** it makes the weak-route products honest, removes the Short-retreat dependence on competitors, gives the basecamp's team owned-stay practice, and is the ready fallback if Gate B fails. On money alone it is close to neutral beside the basecamp, so it is **the first cut if money is tight** (−₹69 lakh investment, −₹25 lakh 2032 EBITDA). Its tents could later furnish the basecamp (₹20–30 lakh, not counted).
+- **Why the camp is still in the base:** it makes the weak-route products honest, removes the Short-retreat dependence on competitors, gives the basecamp's team owned-stay practice, and is the ready fallback if Gate B fails. On money alone it is close to neutral beside the basecamp, so it is **the first cut if money is tight** (superseded 14 Dec 2026 by §18.2 #14: cut only if Gate B fails on demand for camp products) (−₹69 lakh investment, −₹25 lakh 2032 EBITDA). Its tents could later furnish the basecamp (₹20–30 lakh, not counted).
 
 **(c) Monsoon realism** (on v3.2). 2028 pilots in v3.2: 40 Weekend and 180 Day guests.
 
