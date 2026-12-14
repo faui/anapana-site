@@ -5,19 +5,19 @@
     "business-plan": {
       "href": "/x/dvy24z37ezfd/business-plan/",
       "claude": "https://claude.ai/artifact/Me9VJ2CBPU2HgsGCPAfzkH",
-      "bytes": 238148,
+      "bytes": 238196,
       "exportedAt": "2026-12-14",
-      "source": "rev 383",
+      "source": "rev 391",
       "figures": "2/2",
       "files": [
         {
           "label": "PDF",
           "href": "/x/dvy24z37ezfd/business-plan/anapana-business-plan.pdf",
-          "bytes": 813916
+          "bytes": 814036
         }
       ],
       "updated": "2026-12-14",
-      "inputs": "9d020d0531541423"
+      "inputs": "307445dcea6250c7"
     },
     "roadmap": {
       "href": "/x/dvy24z37ezfd/roadmap/",
@@ -73,19 +73,19 @@
     "website-spec": {
       "href": "/x/dvy24z37ezfd/website-spec/",
       "claude": "https://claude.ai/artifact/DSqvt2qnvAnDZCHhgYTdpj",
-      "bytes": 107839,
+      "bytes": 107765,
       "exportedAt": "2026-12-14",
-      "source": "rev 230",
+      "source": "rev 232",
       "figures": "2/2",
       "files": [
         {
           "label": "PDF",
           "href": "/x/dvy24z37ezfd/website-spec/anapana-website-specification.pdf",
-          "bytes": 560089
+          "bytes": 559990
         }
       ],
       "updated": "2026-12-14",
-      "inputs": "5f4e6c5394aa2558"
+      "inputs": "c7d5cacd03c60f7e"
     },
     "business-idea": {
       "href": "/x/dvy24z37ezfd/business-idea/",
@@ -110,12 +110,12 @@
     "brand-kit": {
       "href": "/x/dvy24z37ezfd/brand-kit/",
       "claude": "https://claude.ai/artifact/DWbSFXuDfo2SecA4ujHA8X",
-      "bytes": 150537,
+      "bytes": 150552,
       "exportedAt": "2026-12-14",
       "source": "planning/sources/brand-kit.html",
       "files": [],
       "updated": "2026-12-14",
-      "inputs": "315946fac7bd8a19"
+      "inputs": "936244a6c046a6b5"
     },
     "investor-deck": {
       "href": "/x/dvy24z37ezfd/investor-deck/",
@@ -143,7 +143,7 @@
         {
           "label": "Excel",
           "href": "/x/dvy24z37ezfd/financial-model/anapana-financial-model.xlsx",
-          "bytes": 40161
+          "bytes": 40162
         }
       ],
       "updated": "2026-12-14",
@@ -159,7 +159,7 @@
         {
           "label": "Excel",
           "href": "/x/dvy24z37ezfd/geography-scorecard/anapana-geography-scorecard.xlsx",
-          "bytes": 15006
+          "bytes": 15008
         }
       ],
       "updated": "2026-12-14",
