@@ -25,6 +25,7 @@ var DEFAULTS = {
   wkPrice: 30000,          // partner-lodge Weekend price (2028). Every year moves by (wkPrice - 30,000), the basecamp step of +5,000 included.
   wkElast: 0.5,            // price elasticity of Weekend volume (guess; luxury buyers, short format). Only acts when wkPrice changes.
   wkPartnerShare: 0.6,     // share of Weekends still at partner lodges once the basecamp is fully open (guess)
+  wkPilotPrice: 30000,     // 2028 monsoon pilot Weekends stay at ₹30,000 (dossier: keep pilot prices; test the higher price at launch)
 
   // (b) Mobile luxury tented camp (6 guest tents, 12 guests) for the routes with no luxury lodges:
   //     Rajgad/Torna, Harishchandragad, Bhandardara/Igatpuri. Runs October-May only (those routes close in the monsoon).
@@ -175,6 +176,7 @@ function runModel(opt){
     if (i === 0) gateA = { planned: mon.wk.planned + mon.day.planned, paying: mon.wk.paying + mon.day.paying };
 
     keys.forEach(function(k){ r[k] = units[k] * P[k] * pi / LAKH; rev += r[k]; gp += r[k] * G[k]; });
+    if (i === 0 && o.wkPrice > o.wkPilotPrice){ var pilotGap = mon.wk.paying * (o.wkPrice - o.wkPilotPrice) * pi / LAKH; r.wk -= pilotGap; rev -= pilotGap; gp -= pilotGap; }
 
     // (d) International Journey edition from 2029: a share of Journey guests at the US$ price with higher spec
     var intlRev = 0;
@@ -233,6 +235,7 @@ function runModel(opt){
   var last = years[N - 1], pb = null;
   for (var y = 0; y < N; y++) if (years[y].cum >= 0){ pb = years[y].year; break; }
   if (pb === null) pb = last.net > 0 ? 2032 + Math.ceil(-last.cum / last.net) : 'never';
+  if (typeof pb === 'number' && pb > 2040) pb = 'after 2040';
   return { years:years, pre:{ year:START-1, opex:PRE, cum:-PRE }, invest:Math.max(0, BUFFER - minCum), low:minCum, lowYear:lowYear, payback:pb, gateA:gateA, opt:o };
 }
 
@@ -250,7 +253,7 @@ if (require.main === module){
   var ext = function(a, b){ var o = {}, k; for (k in a) o[k] = a[k]; for (k in b) o[k] = b[k]; return o; };
   var V32 = { ai:1 }, base32 = runModel(V32), base33 = runModel(V33);
   var row = function(m){ var y = m.years; return { inv:R(m.invest), rev:y.map(function(a){return a.rev;}), e:y.map(function(a){return a.ebitda;}), pb:m.payback, m32:R(y[4].margin*100) }; };
-  var line = function(name, m){ var y = m.years; console.log(('  ' + name + '                              ').slice(0, 34) + 'inv ' + ('    ' + R(m.invest)).slice(-5) + ' | rev28 ' + ('   ' + R(y[0].rev)).slice(-4) + ' rev32 ' + ('    ' + R(y[4].rev)).slice(-5) + ' | ebitda ' + f(y.map(function(a){return a.ebitda;})) + ' (' + R(y[4].margin*100) + '%) | payback ' + m.payback); };
+  var line = function(name, m){ var y = m.years; console.log(('  ' + name + '                                        ').slice(0, 42) + 'inv ' + ('    ' + R(m.invest)).slice(-5) + ' | rev28 ' + ('   ' + R(y[0].rev)).slice(-4) + ' rev32 ' + ('    ' + R(y[4].rev)).slice(-5) + ' | ebitda ' + f(y.map(function(a){return a.ebitda;})) + ' (' + R(y[4].margin*100) + '%) | payback ' + m.payback); };
 
   console.log('== Anapana model v3.3 (₹ lakh). Check: v3.2 reproduced by {ai:1}: invest ' + R(base32.invest) + ', 2032 EBITDA ' + R(base32.years[4].ebitda) + ', payback ' + base32.payback);
   console.log('\n== HEADLINE: v3.2 base vs v3.3 base (recommended combination)');
@@ -289,9 +292,11 @@ if (require.main === module){
     var a = runModel(withO).years, b = runModel(withoutO).years, c = 0, out = [];
     for (var i = 0; i < 5; i++){ c += (a[i].ebitda - a[i].capex) - (b[i].ebitda - b[i].capex); out.push(c); }
     var slope = (a[4].ebitda - b[4].ebitda) - (a[4].capex - b[4].capex);
-    return { cum:out, pb: c >= 0 ? (function(){ for (var i = 0; i < 5; i++) if (out[i] >= 0 && (i === 0 || out[i-1] < 0)) return 2028 + i; return 2028; })() : (slope > 0 ? 2032 + Math.ceil(-c / slope) : 'never') };
+    var lastNeg = -1; for (var q = 0; q < 5; q++) if (out[q] < 0) lastNeg = q;
+    return { cum:out, pb: c >= 0 ? 2029 + lastNeg : (slope > 0 ? 2032 + Math.ceil(-c / slope) : 'never') };
   };
   var ic = incr(V33, noCamp), ib = incr(V33, ext(V33, { basecamp:false })), ibl = incr(ext(V33,{basecamp:false}), ext(noCamp,{basecamp:false}));
+  console.log('  (incremental, pre-tax: EBITDA less capex against the same case without the asset)');
   console.log('  camp alone (with basecamp): cumulative EBITDA less capex ' + f(ic.cum) + ' -> pays back ' + ic.pb);
   console.log('  camp alone (no basecamp):   cumulative ' + f(ibl.cum) + ' -> pays back ' + ibl.pb);
   console.log('  basecamp alone (camp in both): cumulative ' + f(ib.cum) + ' -> pays back ' + ib.pb);
@@ -331,5 +336,9 @@ if (require.main === module){
   line('v3.3 bookings 35% lower', runModel(ext(V33, { vm:.65 })));
   line('v3.3 asset-light + camp, 35% lower', runModel(ext(V33, { vm:.65, basecamp:false })));
   line('v3.3 severe (half volume, prices -20%)', runModel(ext(V33, { vm:.5, pm:.8 })));
-  line('v3.3 newCosts high, Weekend elasticity 1', runModel(ext(V33, { newCosts:'high', wkElast:1 })));
+  line('v3.3 Weekend elasticity 1 (not 0.5)', runModel(ext(V33, { wkElast:1 })));
+  line('v3.3 but Weekend kept at 30,000', runModel(ext(V33, { wkPrice:30000 })));
+  line('v3.3 lodge 10,000 at Weekend 36,000', runModel(ext(V33, { lodge:10000 })));
+  line('v3.3 new costs high', runModel(ext(V33, { newCosts:'high' })));
+  line('v3.3 lean: no camp (cut first)', runModel(noCamp));
 }

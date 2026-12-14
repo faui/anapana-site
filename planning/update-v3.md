@@ -449,3 +449,178 @@ All are **search summaries, not opened pages**: page fetches were blocked by thi
 | Wordmark | **"One breath" adopted** wherever the name is spelled as a logo: the breath line over ANAPANA, the still point over the P. The symbol stays as the icon (favicon, app icon, footer, stamp). Website nav: symbol + wordmark. | |
 | Letter heights | **Even letters.** The mountain wordmark's rising letters are not borrowed. | The breath line already draws the climb, the summit and the descent; rising letters say it twice. At nav size (about 110 px wide) the uneven letters read as poor kerning. The mountain wordmark stays an exploration for one-off art: a basecamp sign, a print, merchandise. |
 | Small-size cut | Below about 200 px wide the wordmark uses the "nav" cut: line 4.6 units (not 1.6), dot radius 5.4 (not 2.72), pause widened to ±14 units so the dot never touches the line. | The fine line drops below 1 px at nav size. |
+
+## 17. Research round 1 (14 Dec 2026): what changes
+
+Inputs: `planning/research/friction-1-permissions.md`, `friction-2-market-name.md` and `name-decision-memo.md`. **Every fact in them comes from search summaries; no page was opened.** Treat each figure below as a lead until someone opens the source. Model: `node planning/model-v33.js` (v3.2 kept untouched; `runModel({ai:1})` in v3.3 reproduces v3.2 exactly; the v3.3 base is `runModel(V33)`). All money in ₹ lakh unless stated.
+
+### 17.1 Findings and responses
+
+| # | Finding (one line) | Response | Why |
+|---|---|---|---|
+| 1 | District orders and Forest closures shut the famous monsoon forts, falls and sanctuary trails (Lohagad, Visapur, Rajgad, Torna, Harishchandragad, Andharban) for most of June–September, with days of notice and no operator exemption. | **Adopt.** Monsoon pilots and editions run on private land, lodge estates and village paths only, each with a fallback route. Model: 20% of monsoon departures hit (range 15–25%), half refunded, half moved; demand 90% of plan. | Running a group into a closed area risks prosecution, insurance gaps and the founder's OCI status. |
+| 2 | Maharashtra adventure registration (GR of 24 Aug 2021) is required before any paid trek, climb, rappel or kayak, pilots included; final certificate after checks; staff rules not yet seen. | **Adopt.** File for temporary registration by 15 Jan 2028 (was February); final certificate by 30 Apr 2028. | Pilot bookings open in May 2028. Little slack otherwise. |
+| 3 | OCI holders need special permission for "mountaineering"; a 2019 order bars foreigners from climbing unopened peaks; both may reach the founder and foreign guests. | **Adopt.** The founder takes no guiding role on rock until counsel answers. Climbing classes for foreign guests on hold until counsel answers L19. Apply on the OCI portal by 31 Jul 2027 if advised. | "Could stop launch" for the founder's role; cheap to avoid. |
+| 4 | Since Aug 2025, OCI status can be cancelled if the holder is charge-sheeted for an offence carrying 7+ years. | **Adopt.** Counsel L22; decide by Gate 0 whether a resident Indian co-director is the named responsible person. | Low probability, very high impact. |
+| 5 | Insurance market is thin: no operator rates found; foreign guests may not fit Indian adventure plans; evacuation is the operator's job. | **Adopt.** Broker by 31 Jan 2028, bind by 15 May 2028. Foreign guests must hold their own adventure travel cover. Costs now in the model as a range. | Gate A rule: no launch without insurance. |
+| 6 | Forest-managed places use approved guides, daily caps and online booking; ASI rule 8 bars guiding for money inside ASI forts without permission. | **Adopt.** Site and guide fees in the model (guess). Counsel L21 and L25. Forest approvals by 31 Mar 2028. | Costs time and money; could close one fort product. |
+| 7 | No rule on climbing fort walls, but damaging a protected monument is an offence; pinnacle deaths (2022) involved an unregistered group. | **Adopt.** No rappelling on fort masonry. Natural crags only, with written landowner consent. Pinnacle Day stays "by assessment, from 2029". | Safety and legal exposure. |
+| 8 | Kayak licensing on reservoirs is unclear (collector licence, Water Resources, Pawna evictions in 2018). | **Test.** Counsel L23; choose lakes and apply by 31 Mar 2028; paddle stays an option, not a promise. | Unknown authority. |
+| 9 | Ghat road transfers kill (Pabe Ghat, June 2026, after a corporate Rajgad trek). | **Adopt.** Transport standard by 30 Apr 2028: licensed contract carriage, daylight ghat driving, driver rest. Cost sits inside the Weekend transport line. | Incident risk. |
+| 10 | No helicopter rescue in the Sahyadris; WFR courses are few (Hanifl, Mussoorie; one WFA in Pune). | **Adopt.** Founder WFR by 30 Nov 2027; WFR for lead guides by 31 May 2028; route evacuation plans and MMRCC introductions by 30 Apr 2028. Training in the model. | Evacuation is ours. |
+| 11 | Weekend economics break at luxury rack rates (₹9,000–11,500 per guest-night with tax); v3.2's 37% margin implies about ₹6,000. | **Adopt.** Lodge cost per guest-night is now an input: ₹8,000 in the base (group rate about 30% under rack, a guess). Weekend ₹36,000 from launch (pilots stay ₹30,000). Confirm with five written lodge rates and the waitlist survey. Fallback: two lodge tiers. | Holds the planned margin; see 17.2. |
+| 12 | Luxury lodges exist only around Lonavala, Pawna and Mulshi. Rajgad/Torna, Harishchandragad and Bhandardara/Igatpuri have none. | **Test, then adopt at Gate B.** A 6-tent mobile luxury camp from October 2029, in the v3.3 base. Hired-camp test in Feb–Apr 2029. Never promise a "luxury lodge" on these routes. | Keeps the Forts and Ghats Weekend and Journey days 1–2 honest. See 17.2. |
+| 13 | Atmantan is now 51% IHCL (Taj); Dharana at Shillim is an independent rival with treks and meditation on its estate. | **Adopt.** Short retreats in 2029 at a non-competing lodge (The Machan, Malhar Machi, Verandah in the Forest), then midweek in our camp, then at the basecamp. Never depend on Atmantan or Dharana. Position on movement, forts and culture, not clinical wellness. | The obvious partners are competitors. |
+| 14 | The Journey (about $400 a day) sits below international luxury walking ($420–1,070 a day). | **Test, not in base.** International edition at $3,800–4,500 with single rooms, private transfers and a named scholar. At $4,200 it earns less per guest than the Indian edition. Ask two inbound agents before June 2028. | Positioning, not a profit lever. |
+| 15 | Retreats at ₹75,000 (₹15,000 a night) are under every luxury wellness benchmark (₹23,000–78,000 a night). | **Test, not in base.** ₹1,00,000 when the basecamp opens. Decide at Gate B with the camp's price evidence. | +₹68 lakh EBITDA in 2032 if volume holds. |
+| 16 | Teams at ₹15,000 a guest-day sits at the top of the Lonavala offsite market; volume untested. | **Test.** Base keeps plan volume, flagged. Ten corporate buyer conversations before Gate 0. | Half the volume is the largest single downside tested. |
+| 17 | The home market is deep (1.42 lakh millionaire households in Mumbai, Hurun 2025); short drive-to trips are rising; consultancy market sizes vary up to 25 times. | **Adopt in documents.** Use the Hurun counts, flagged; drop or flag consultancy sizes. Days, Weekends and Teams stay the volume core. | Better evidence. |
+| 18 | Foreign arrivals fell in 2025; the Mumbai–Dubai flow is mostly migrant workers. | **Adopt.** International and Gulf stay upside. The Gulf channel runs through Indian professional networks only. | Weakest demand signal. |
+| 19 | Premium failures in these hills (Lavasa, Aamby Valley) were land, title and finance failures. | **Adopt.** Keep Gate B's clear-title rule; counsel L18 on farmland and the FEMA Schedule IV bar. | Supports the existing gate. |
+| 20 | "Anapana" is the name of a free practice taught by VRI and the state school programme; VRI sits at Igatpuri; the word may be weak as a mark in classes 41 and 44. | **Pending the founder's call** (17.4). | A founder decision. |
+
+### 17.2 Model v3.3
+
+**Named inputs** (all in `planning/model-v33.js`, each documented in place; defaults reproduce v3.2): `lodge`, `wkOther`, `wkPrice`, `wkElast`, `wkPilotPrice`, `wkPartnerShare`; `camp`, `campCapex`, `campFixed`, `campVar`, `campWeakShare`, `campSrShare`, `weakDiscount`; `closure`, `refundShare`, `monsoonDemand`, `sunkShare`, `moveCost`; `retPrice`, `intlShare`, `intlUsd`, `corpVol`; `newCosts` (low, mid, high); `bcDelay` (basecamp opens later).
+
+**v3.3 base (recommended combination):** lodge ₹8,000 a guest-night and Weekend ₹36,000 (elasticity 0.5, pilots ₹30,000); mobile camp from October 2029 with the basecamp kept for October 2030; weak-route Weekends ₹4,000 cheaper wherever the camp does not serve them; monsoon closures 20%, half refunded, demand 90%; new fixed costs at mid. Pricing options (d) are tests and stay out of the base.
+
+| ₹ lakh | v3.2 base | v3.3 base |
+|---|---|---|
+| Investment (peak need incl. ₹75 lakh buffer) | 745 (₹7.45 crore, about $850,000) | **888 (₹8.9 crore, about $1.0 million)** |
+| Peak cash need (low point) | 670 (2030) | 813 (2030) |
+| Revenue 2028 / 2029 / 2030 / 2031 / 2032 | 148 / 636 / 1,499 / 2,605 / 3,483 | 144 / 638 / 1,508 / 2,604 / 3,482 |
+| EBITDA 2028 / 2029 / 2030 / 2031 / 2032 | −76 / −64 / 39 / 393 / 654 (19%) | −92 / −98 / 16 / 361 / 623 (18%) |
+| Capex 2028–32 | 78 / 107 / 367 / 72 / 97 | 78 / 177 / 367 / 72 / 97 |
+| Payback | 2033 | 2033 |
+| Asset-light (no basecamp) | 337 | 481 with the camp; 416 without |
+| Bookings 35% lower | 943 | 1,139 |
+
+**Bridge** (each change added in turn): v3.2 745 / 654 → lodge ₹8,000: 813 / 603 → Weekend ₹36,000: 736 / 682 → weak-route discount: 747 / 668 → camp: 817 / 693 → monsoon: 829 / 672 → new fixed costs: **888 / 623** (investment / 2032 EBITDA).
+
+**(a) Weekend, bottom-up.** Direct cost per guest = other costs ₹6,900 (transport 3,000, activities 1,500, freelance teachers 1,000, staff board 800, kit and sundries 600: estimates) + 2 nights × lodge cost.
+
+| Lodge cost per guest-night | Margin at ₹30,000 | Margin at ₹36,000 | Price for the planned 37% | Model at ₹30,000: investment / 2032 EBITDA |
+|---|---|---|---|---|
+| ₹6,000 (what v3.2 implies) | 37% | 48% | ₹30,000 | 745 / 654 |
+| ₹8,000 | 24% | 36% | **₹36,300** | 813 / 603 |
+| ₹10,000 | 10% | 25% | **₹42,700** | 881 / 551 |
+
+- Reading: every ₹1,000 on the lodge night costs about 4 points of Weekend margin and ₹34 lakh of investment. At ₹36,000 and ₹8,000 the plan is back to v3.2 (736 / 682), if volume falls only 9% (elasticity 0.5, a guess). At elasticity 1: 904 / 591. Keeping ₹30,000 with ₹8,000 lodges in v3.3: 961 / 550, payback 2034.
+- The basecamp Weekend moves by the same ₹6,000 (₹41,000 from 2031).
+
+**(b) Mobile luxury tented camp** (6 guest tents, 12 guests, October–May; Rajgad/Torna, Harishchandragad, Bhandardara/Igatpuri). Estimates from general Indian outfitting prices, no quotes.
+- Capex ₹70 lakh (range 44–93): guest tents with decks and furniture 22 (18–27), en-suite toilet and shower tents 6, dining and practice tent 8, kitchen 4, staff tents 2, solar and generator 5, water 1.5, a light goods vehicle 10 (0 if trucks are hired), safety and comms 2, contingency 9.5. Four-year depreciation.
+- Running cost ₹39 lakh a year (27–52): crew of nine 22 (camp manager, chef, two kitchen hands, four housekeeping and porters, driver), about six moves a season 6, maintenance and consumables 8, permits and landowner agreements 2, kit insurance 1. Plus ₹2,250 per guest-night (food, landowner and village fee) and ₹4 lakh set-up in the first year.
+- Use: weak-route Weekends (25% of dry-season Weekends), Journey nights 1–2 at Bhandardara, and 60% of Short retreats midweek until the basecamp opens. Guest-nights 138 / 885 / 911 / 1,121 (2029–32); occupancy 6 / 37 / 38 / 47%. Camp EBITDA −10 / 12 / 13 / 27.
+
+| Path (all with the other v3.3 changes) | Investment | 2032 EBITDA | Payback |
+|---|---|---|---|
+| Camp Oct 2029 + basecamp Oct 2030 (**v3.3 base**) | 888 | 623 (18%) | 2033 |
+| No camp, basecamp Oct 2030 | 819 | 598 (17%) | 2033 |
+| Camp + basecamp deferred to Oct 2031 | 849 | 525 (16%) | 2034 |
+| Camp instead of the basecamp | 481 | 241 (8%) | 2034 |
+| Neither | 416 | 188 (7%) | 2036 |
+| Camp at high cost (95 capex, 52 a year) | 933 | 606 | 2033 |
+| Camp at low cost (45 capex, 27 a year) | 845 | 639 | 2033 |
+
+- Incremental payback (pre-tax EBITDA less capex): the camp pays back in 2034 beside the basecamp and in 2032 without it (it keeps the Short retreats). The basecamp, with the camp in both cases, pays back in 2032.
+- **Replace the basecamp? No.** The camp costs a sixth of the basecamp but earns a fraction: 2032 EBITDA ₹2.4 crore against ₹6.2 crore. It cannot host Retreats with the full treatment menu, Schools or 30+ beds.
+- **Defer the basecamp? Only if Gate B fails.** A one-year deferral saves ₹39 lakh of peak cash and costs ₹98 lakh of 2032 EBITDA and a year of payback.
+- **Why the camp is still in the base:** it makes the weak-route products honest, removes the Short-retreat dependence on competitors, gives the basecamp's team owned-stay practice, and is the ready fallback if Gate B fails. On money alone it is close to neutral beside the basecamp, so it is **the first cut if money is tight** (−₹69 lakh investment, −₹25 lakh 2032 EBITDA). Its tents could later furnish the basecamp (₹20–30 lakh, not counted).
+
+**(c) Monsoon realism** (on v3.2). 2028 pilots in v3.2: 40 Weekend and 180 Day guests.
+
+| Closures, demand | 2028 revenue (change) | Paying pilot guests (all refunded) | 2032 EBITDA | Investment |
+|---|---|---|---|---|
+| 0%, 100% (v3.2) | 148 | 220 | 654 | 745 |
+| 15%, 90% | 143 (−5) | 183 (168) | 637 | 755 |
+| **20%, 90% (base)** | 143 (−6) | 178 (158) | 634 | 757 |
+| 25%, 90% | 142 (−6) | 173 (149) | 632 | 759 |
+| 25%, 75% | 138 (−10) | 144 (124) | 621 | 764 |
+
+- Gate A (40 paying pilot guests) fails on numbers only if pilot demand falls below about 24% of plan. The real Gate A risks are registration by 30 April, insurance by 15 May and a serious incident. **Gate A wording adds:** every pilot route on the approved private-land list; no departure into an area under an order.
+- Refunded departures lose 25% of their direct cost (deposits); moved ones cost 5% more.
+
+**(d) Pricing options, each alone.**
+
+| Option | On v3.2: investment / 2032 revenue / 2032 EBITDA / payback | On v3.3: investment / 2032 EBITDA / payback |
+|---|---|---|
+| None | 745 / 3,483 / 654 (19%) / 2033 | 888 / 623 / 2033 |
+| Retreats ₹1,00,000 from Oct 2030 (elasticity 0.5) | 738 / 3,533 / 722 (20%) / 2032 | 882 / 691 / 2033 |
+| International Journey, 30% of guests at $3,800 | 787 / 3,567 / 596 / 2033 | – |
+| International Journey, 30% at $4,200 | 771 / 3,601 / 618 / 2033 | – |
+| International Journey, 30% at $4,500 | 759 / 3,626 / 635 / 2033 | 903 / 604 / 2033 |
+| Teams at 50% of plan volume | 828 / 3,100 / 520 (17%) / 2034 | 969 / 493 / 2034 |
+
+- Margin per Journey guest (2028): Indian edition ₹91,020; international at $4,200 ₹82,660; at $4,500 ₹1,06,420, after single rooms, private transfers, a scholar and 10 points more agent commission. Paid media, card fees and Seva (12% of every rupee in the model) then turn $4,500 slightly negative.
+
+**(e) New fixed costs** (on v3.2; nominal ₹ lakh 2028–32).
+
+| Item | Low | Mid (base) | High | Basis |
+|---|---|---|---|---|
+| Insurance: public liability, tour-operator liability, D&O, staff accident, property | 3 → 7 | 5 → 11 | 9 → 19 | **Guess.** No Indian adventure rate found. |
+| Participant cover (₹350 a multi-day guest, ₹150 a Day, ₹100 a Teams or school day at mid) | 1 → 13 | 1 → 22 | 2 → 33 | Lead: one ASC360 sheet, ₹380 for 5 days. Foreign guests bring their own. |
+| WFR for lead guides, WFA for others, recertification | 2 → 3 | 3 → 4 | 4 → 6 | Lead: Hanifl WFR ₹7,500; wages and travel guessed. Founder's WFR (₹0.3–0.6 lakh) fits the 2027 ₹2 lakh course budget. |
+| Forest, approved-guide and ASI guide fees (₹200 a fort or sanctuary guest-day at mid) | 1 → 6 | 1 → 12 | 2 → 24 | **Guess.** |
+| Registration and compliance (fees, ISO 21101 system, BIS certification) | 2 → 1 | 3 → 2 | 5 → 3 | Lead for fees (₹500 + ₹1,500 an activity); the rest a guess. |
+| **Total** | 7 → 30 | **13 → 51** | 22 → 85 | Investment 781 / 806 / 849; 2032 EBITDA 624 / 604 / 569 |
+
+- These sit on top of v3.2's safety uplift (₹3–8 lakh) and admin lines. Some may overlap; v3.3 does not net them out (conservative).
+
+**Downside checks on the v3.3 base:** bookings 35% lower: investment ₹11.4 crore, 2032 EBITDA 211 (9%), payback after 2040. Asset-light with camp and 35% lower: ₹9.4 crore, never pays back. Severe (half volume, prices −20%): ₹17.6 crore. New costs high: 931 / 590.
+
+### 17.3 Product decisions adopted
+
+- **Monsoon product repositioned** from "famous forts in the rain" to private estates, villages and lodge land: rice planting, farm walks, estate trails, cloud forest on private land. No waterfalls, dam edges or stream crossings. Booking terms carry a route-change rule: if an order closes the route, the guest takes the fallback route or date, or a full refund.
+- **Climbing classes for foreign guests: on hold** until counsel answers L19. Indian guests continue from October 2028 on natural crags with landowner consent.
+- **Short retreats:** plan with a non-competing lodge in 2029, or defer to the basecamp. Atmantan is now IHCL-owned and Dharana is a competitor. In the v3.3 base, 60% move into the camp midweek from October 2029.
+- **Weak routes:** no "luxury lodge" promise on Rajgad/Torna, Harishchandragad or Bhandardara/Igatpuri; our camp from October 2029, or "the best stay in the valley" priced ₹4,000 lower.
+
+### 17.4 Pending the founder's call (proposals, not adopted)
+
+- "guided Anapana" → **"guided practice"** ("4 hours of guided practice: breath, sitting and walking"; "sits" in running text).
+- "Anapana Circle" → **"The Circle"**.
+- "Anapana Vihara" → **"the Basecamp"**, then the village's name once the site is chosen. (Also proposed in the memo: "Anapana Sessions" → "Basecamp Sessions"; review "Sangha".)
+- **No named sit at Igatpuri:** move the five-hour sit or do not name the town beside it.
+- **The name decision path:** a quiet guest test (12–15 people who have sat a 10-day course, incl. three serious old students and two possible teachers) and the lawyer's three questions (word mark in 41 and 44; full IP India search with sound-alikes; Anapana srl in the EU), both by February 2027. **Decide by 28 February 2027.** Both clean: keep, with a disclaimer and the label changes above. Either fails: rename. Fallbacks in order: **Mauna, Dahara** (if the lawyer clears it against Dharana), **Umbara, Karvi**. No VRI contact before the decision. The adviser's view: rename (about 70% confidence).
+
+### 17.5 What each change touches in the published documents (for the propagation pass)
+
+- **Business plan:** v3.3 tables (investment ₹8.9 crore, peak, revenue, EBITDA, payback 2033), uses of funds (camp ₹70 lakh), Weekend unit economics with the lodge cost, products (monsoon repositioning, Weekend ₹36,000, Short-retreat partner, climbing hold for foreign guests, weak-route camp), competition (Atmantan under IHCL, Dharana), market sizing (Hurun, flagged), risks (monsoon orders, registration, OCI permission and status, insurance, transport, name), verification list (L19–L26 and the name questions), asset-light case (with and without camp), downside cases, roadmap.
+- **Product catalogue** (and later `src/data/catalogue.ts`): Weekends ₹36,000 from October 2028 (pilots ₹30,000), basecamp Weekend ₹41,000; Monsoon Day and Monsoon Weekend text (no waterfalls; estates and villages; route-change rule); Forts and Ghats "in our own camp from October 2029"; Journey day 1 camp; Short retreats "at a partner lodge from 2029, then our camp"; Rock note for foreign guests; terms (route changes, foreign guests' own adventure cover); labels only if the founder adopts 17.4.
+- **Launch roadmap and checklist:** every dated item in 17.6; registration date moved to 15 Jan 2028; Gate A wording; Gate B adds the camp decision and the Retreat price.
+- **App specification:** booking terms with route-change and refund flow; operations console daily check of collector, SDO, police and Forest notices for six districts with a route status per departure; foreign guests' insurance upload; guide certification tracking (WFR, WFA, renewal dates); Forest bookings and permits per departure; camp inventory and site module (2029); labels if adopted.
+- **Website and website specification:** Weekend price; monsoon copy and imagery (estates, villages, lodge land; not waterfalls); no "luxury lodge" claims on weak routes; climbing note; disclaimer line if the name is kept; labels if adopted.
+- **Investor deck:** numbers slides and the ask (₹8.9 crore, about $1.0 million), uses of funds (camp), competition (IHCL Atmantan, Dharana), market (Hurun, flagged), risks (monsoon, permissions, insurance), roadmap.
+- **Financial model sheet:** the new inputs (lodge cost, Weekend price and elasticity, camp block, monsoon closures, new costs, basecamp delay), v3.3 outputs, the bridge and the scenario tables above.
+- **Model walkthrough:** one paragraph per new input, the v3.2 → v3.3 bridge, the camp-versus-basecamp answer.
+- Also: **Questions for lawyer and accountant** (add L19–L26 and the three name questions, pulled forward to February 2027); **brand kit** and **business idea page** only if the labels or the name change, plus figures where shown. CLAUDE.md base-case figures and `planning/status.md` follow once the founder accepts v3.3.
+
+### 17.6 Roadmap additions
+
+- **31 Dec 2026:** add L19–L26 and the three name questions to the counsel brief.
+- **31 Jan 2027:** founder checks anapana.com, .in and .co from a normal network; reserves the best fallback domains (needs founder approval under the zero budget). Documents revised with the Hurun counts.
+- **15 Feb 2027:** quiet guest test on the name.
+- **20 Feb 2027:** lawyer answers the three name questions.
+- **28 Feb 2027:** name decision.
+- **31 Mar 2027:** counsel answers L5 and L19 (OCI "mountaineering", foreigners and peaks).
+- **30 Apr 2027:** waitlist price survey, Weekend at ₹30,000 vs ₹36,000 (Mumbai, Pune, Dubai).
+- **31 Jul 2027:** OCI special permission applied for, if counsel advises.
+- **31 Aug 2027:** monsoon orders logged during the 2027 stay (issuer, date, places, dates) for every candidate route.
+- **31 Aug 2027:** partner group rates in writing from five lodges (7 rooms, Friday and Saturday, monsoon and dry season); the ten short-listed stays inspected.
+- **30 Sep 2027:** counsel answers L9 in full (staff rules and ratios) and L20–L26.
+- **31 Oct 2027:** list of activities to register (trekking, nature trail, rock climbing, rappelling, kayaking, temporary camping).
+- **30 Nov 2027:** founder's WFR.
+- **31 Dec 2027:** WFR and WFA course dates booked for guides (delivery March–May 2028).
+- **15 Jan 2028:** adventure registration filed (temporary certificate).
+- **31 Jan 2028:** insurance broker briefed. Gate 0 adds: lodge rates confirm a lodge cost of ₹8,000 or less (else set the Weekend price or two tiers); responsible-person decision (L22); ten corporate buyer conversations on Teams price and volume.
+- **29 Feb 2028:** one paying discovery stay each at Dharana and Atmantan (in a 2027 stay); quarterly watch on IHCL's Atmantan expansion until then.
+- **31 Mar 2028:** monsoon pilot routes fixed on private land, estates and village paths, each with a fallback; Forest approvals and approved-guide status; written crag consents; lakes chosen and licences applied for; insurance quotes in.
+- **30 Apr 2028:** final registration certificate; safety management system to ISO 21101; route evacuation plans and introductions to MMRCC and local rescue teams; transport standard; booking terms with the route-change rule, before pilot bookings open in May.
+- **15 May 2028:** insurance bound.
+- **31 May 2028:** WFR for every lead guide, WFA for assistants and Fellows; daily order check running for six districts; two inbound agents' price read on the Journey and an international edition.
+- **Feb–Apr 2029:** hired-camp test, two or three weekends on Rajgad/Torna at full price.
+- **30 Jun 2029 (Gate B):** camp purchase decision (go if two of three test weekends sell at full price); Retreat price (₹75,000 or ₹1,00,000); basecamp go or defer.
+- **31 Aug 2029:** camp site agreements, gram panchayat consent and temporary-camping registration. **October 2029:** camp opens.
+- **2029:** consider BIS certification to ISO 21101 and Ministry of Tourism adventure-operator recognition.
