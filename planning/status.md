@@ -33,27 +33,24 @@ Updated: 14 Dec 2026 (evening UTC). Update this file at the end of every work bl
 - **/y is private by obscurity, like /x:** noindex, not linked from the site. No personal details in the register: business wording only, with links to the documents.
 
 ## Where things stand
-- Business: published documents still show the v3.2 base case. Model v3.3 (`planning/model-v33.js`, decision log section 17) is the new proposed base after research round 1: investment ₹8.88 crore (was 7.45), EBITDA 2032 ₹6.23 crore (18%), payback 2033; Weekend ₹36,000 from launch (pilots ₹30,000), lodge cost ₹8,000 per guest-night, mobile camp from Oct 2029, monsoon pilots on private land, new insurance and site costs. Downside is worse than v3.2: bookings 35% lower needs ₹11.4 crore and does not pay back by 2040. Not yet propagated to the documents (list in section 17.5).
-- Research round 1 done and checked against source pages on 14 Dec (corrections in decision log 17.7; the Claude Docs still show the unchecked version): `planning/research/` friction dossier 1 (permissions, monsoon, safety, insurance), dossier 2 (market, competitors, lodges, name), name decision memo. Published as Claude Docs and on /x (Research group; short links /d/gojfpa, /d/ihmh4l, /d/991lx2).
-- Counsel brief: L19–L27 and an insurance-broker list added 14 Dec. L27 (the name) answer needed by 28 Feb 2027.
-- Website: live at anapana.gozaika.in; deploys on every push to `main`; `ignoreCommand` skips builds when no site file changed; retention production 1 week, others 1 day. /x is a library with Pagefind search and groups (`src/data/library.ts`). Business idea page has a pause control.
-- Brand: "Go out to go in."; One breath wordmark; breath 4 s in, 2 s still, 6 s out.
-- Network: Unrestricted since 14 Dec 2026 (founder's request; Default environment, so it applies to all the founder's sessions on it). The borrowed environment variables from the founder's other startup are dev keys; the founder said they may be reused.
-- Permissions: repo `.claude/settings.json` (broad allow list, writes anywhere, force-push denied, artifact publish hook). This session also has a copy in `/root/.claude/settings.json` because it started before the repo was attached; sessions started with the repo selected read the repo file.
+- **Re-orientation done (14 Dec 2026, decision log §18).** The Sahyadris were never top of the scorecard (7.09, fifth of 14); after research round 1 they score 6.53, sixth. Held, on the home market, the basecamp route, the founder's network and air links, with four reopen triggers at Gate 0. Positioning is movement and depth. Climbing is one add-on, First Rope, via a partner school (founder's proposal, adopted); the founder takes no role on rock. Walking is the body pillar ("the Line"); menus Body, Mind, Trail, Culture, Comfort; the Crossing is a test (Feb–Apr 2029); season plan adopted. Analysis: `planning/research/sahyadri-revaluation.md` (also a Claude Doc and on /x).
+- **Base case is model v3.4** (`planning/model-v34.js`, §18.3, figures in CLAUDE.md): investment ₹8.57 crore (about $970,000), 2032 EBITDA ₹6.27 crore (18%), payback 2033. v3.3 accepted by the founder's 14 Dec instruction to update the documents with the v3 findings.
+- **Propagation pass done 14 Dec:** business plan, catalogue, roadmap, app spec, website spec, counsel questions, geography scorecard, financial model sheet (now formula-driven with all v3.3/v3.4 inputs), model walkthrough (calculator ported to v3.4), investor deck, business idea page, brand kit; website catalogue and pages; /x re-exported. The three research docs now carry the checked text.
+- **Decision register live at /y** (`src/data/decisions.json`, ~110 entries, ids AREA-nn; protocol `planning/decisions-protocol.md`). Core tenets above.
+- **Website:** home page has the endless-stillness ring, pillars Out / In / Whole पूर्ण with new photos, no descender clipping, no Telugu anywhere (font removed). Site languages: English, Hindi, Marathi, Sanskrit.
+- **Name:** parked by the founder until the re-orientation is absorbed (BRND-09, due 28 Feb 2027); 17.4 labels not applied.
+- Brand: "Go out to go in."; One breath wordmark; breath 4 s in, 2 s still, 6 s out. Network unrestricted; borrowed dev keys may be reused. Permissions: repo `.claude/settings.json`.
 
 ## Next (in order)
-1. Founder's answers (asked 14 Dec): (a) take "Anapana" out of product names now ("guided practice", "The Circle", "the Basecamp"); (b) will they run the quiet guest test (12–15 people who have sat a course) in Jan–Feb 2027. Then prepare the test script and a neutral page.
-2. Propagation pass of v3.3 and research responses to all documents (section 17.5), together with the product-label change if approved; re-export /x; update CLAUDE.md base-case figures.
-3. Research files are checked against sources (decision log 17.7). Refresh the three research Claude Docs from the corrected Markdown in `planning/research/` (friction-permissions, friction-market, name-memo; ids in CLAUDE.md), re-export them to /x. Raise the WFR training line (₹26,100 a seat) in the next model run.
-4. Next deep dives: route dossiers on private land and estates for monsoon pilots; climbing-school and Ayurveda partner long-list; demand test design (interviews, waitlist with a free database).
+1. Founder's answers on /y (pending items, most urgent first): BRND-10 quiet guest test (due 15 Jan 2027), SITE-07 Resend key, STRA-12 hold the Sahyadris, SITE-06 domains, then the rest. Record answers in the register first, then propagate.
+2. Small follow-ups from the propagation pass: re-run the basecamp unit economics and the deck's 40% occupancy breakeven on v3.4; reconcile the app cost (deck ₹12 lakh first version vs brand.md ₹45 lakh) and the business plan's "app and team about ₹2.0 crore" against the model (about ₹1.7 crore); confirm the Hurun 1.42 lakh figure at source before investors see it; the deck's Stage 1/Stage 2 split (₹3.8 / ₹4.8 crore) is derived, check it against the gates.
+3. Deep dives (unchanged): route dossiers on private land and estates for monsoon pilots (now also camp sites in the Rajgad–Torna valley); partner climbing school (First Rope quotes) and Ayurveda long-list; demand test design (interviews, concept cards, waitlist with a free database, refundable holds from Nov 2027).
+4. Equal-scrutiny research on Rishikesh only if a Gate 0 reopen trigger fires.
 5. App: keep extending the spec; build starts September 2027.
 
 ## Waiting on the founder
-- The two answers in Next 1; the name decision by 28 Feb 2027.
-- Optional spend (breaks zero budget): register anapana.in, mauna.in, dahara.in (all free on 14 Dec 2026; about ₹2,000–2,500 for three).
-- New Resend key (enquiry emails fail: key rejected).
-- Native reader for Devanagari, Marathi and Telugu text, including the tagline translations.
-- Later: Cloudflare token permissions (Pages, Access, DNS) if the library moves behind an email login.
+- Everything pending on https://anapana.gozaika.in/y/ (14 items on 14 Dec 2026). The documents follow each item's recommended default until answered.
+- Native reader for Devanagari and Marathi text (SITE-08).
 
 ## Working rules
 - Decision log first, then every affected document, then re-export /x (CLAUDE.md "Shared documents").
