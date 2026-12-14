@@ -1915,7 +1915,7 @@
       "id": "SITE-06",
       "area": "SITE",
       "title": "Register three domains (optional spend)",
-      "status": "pending",
+      "status": "superseded",
       "owner": "founder",
       "score": 2,
       "raised": "2026-12-14",
@@ -1925,7 +1925,7 @@
       "recommendation": "Register all three now. It is cheap insurance for whichever name wins; losing one to a squatter would cost far more. Score 2: needed this quarter, nothing is blocked today.",
       "decision": null,
       "reason": "The roadmap has the founder reserving domains by 31 January 2027.",
-      "note": null,
+      "note": "Superseded 14 Dec 2026 by SITE-12: the name is now Bhuma (BRND-13).",
       "links": [
         {
           "label": "Decision memo on the name",
@@ -1942,7 +1942,7 @@
       ],
       "log": "update-v3.md §17.6, §17.7",
       "supersedes": null,
-      "supersededBy": null
+      "supersededBy": "SITE-12"
     },
     {
       "id": "SITE-07",
@@ -3542,17 +3542,17 @@
       "id": "BRND-13",
       "area": "BRND",
       "title": "Choose the new name",
-      "status": "pending",
+      "status": "decided",
       "owner": "founder",
       "score": 1,
       "raised": "2026-12-14",
       "due": "2027-02-28",
-      "decided": null,
+      "decided": "2026-12-14",
       "question": "Which name replaces “Anapana”? Shortlist, in order: Bhuma (भूमा, “the vast”, Chandogya Upanishad 7.23: “there is no joy in the small”; the outer vastness said of the self), Nivata (निवात, “windless”, Gita 6.19: a lamp in a windless place does not flicker), Mauna (मौन, “silence”), Dahara (दहर, the space in the heart as vast as the space outside; sounds close to Dharana, needs counsel). Your ideas checked: Poorna stays our Whole pillar (Purna Yoga holds the sound in US class 41; also means “finished”); Svarupa, Prajna and Padmam are blocked or loaded; Svabhava means “temperament” in Hindi.",
       "recommendation": "Read the four one-line stories aloud to five people (two of them foreign) by 31 January 2027; counsel searches Bhuma and Nivata with sound-alikes under L27; decide by 28 February 2027. Lean: Bhuma. Path and journey words (Yatra, Marga, Charaiveti) are taken or loaded, so the tagline carries the path, not the name.",
-      "decision": null,
-      "reason": "Founder, 14 Dec 2026: rename (BRND-09); ideas Poorna, Prajna, Svarupa, Svabhava, Padmam; focus dharana–dhyana.",
-      "note": null,
+      "decision": "Bhuma (भूमा, say “BHOO-mah”). It replaces “Anapana” everywhere from 14 Dec 2026, starting with the brand kit.",
+      "reason": "Founder, 14 Dec 2026: “Let’s settle on Bhuma. Apply this change everywhere.” It was first on the shortlist: the Upanishad’s word for the vast (Chandogya 7.23), owned by no lineage, only a dead US mark.",
+      "note": "Decided before the guest test and counsel’s search. Both stay as checks, not as a choice: counsel’s India and EU search is LEGL-09; reading the one-line story to a few people now only tunes how we say it.",
       "links": [
         {
           "label": "Name shortlist",
@@ -3995,6 +3995,168 @@
       ],
       "log": "status.md tenet 3",
       "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "area": "BRND",
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Display name “Bhuma”; Devanagari भूमा; say “BHOO-mah”. Descriptor and working company name, where one is needed: “Bhuma Journeys” (counsel confirms the company name). The guest story: “Bhuma is the Upanishad’s word for the vast. ‘There is no joy in the small.’ We take you to the wide places, so you find the wide place within.” The One breath wordmark is redrawn for BHUMA, with the still point above the U. Tagline, pillars, labels and vocabulary are unchanged. Records of the past (this register, the decision log, research notes, the name memo and shortlist) keep “Anapana” as history; every current document and the website use Bhuma. The public site does not mention the old name.",
+      "reason": "Applies BRND-13 in one pass, so no document is left half-renamed. Nothing was marketed under Anapana, so no “formerly” line is needed.",
+      "note": null,
+      "links": [
+        {
+          "label": "Brand kit",
+          "href": "/x/dvy24z37ezfd/brand-kit/"
+        },
+        {
+          "label": "Name shortlist",
+          "href": "/x/dvy24z37ezfd/name-shortlist/"
+        }
+      ],
+      "log": "update-v3.md §20",
+      "supersedes": null,
+      "supersededBy": null,
+      "id": "BRND-14",
+      "title": "How the name Bhuma is used",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2
+    },
+    {
+      "area": "LEGL",
+      "raised": "2026-12-14",
+      "due": "2027-02-28",
+      "decided": null,
+      "question": "The name was chosen before a trademark search in India, the EU and WIPO (those registers need a captcha; only the US was checked: one dead BHUMA mark). Ask counsel to search Bhuma, Bhooma and sound-alikes in classes 39, 41, 43 and 44 under L27, and file the word mark if clear?",
+      "recommendation": "Yes, by 28 February 2027. Spend nothing that is hard to undo (print, signage, a paid premium domain, the company name filing) until counsel answers. The website and documents cost nothing to change. If the search fails, fall back to Nivata, then Mauna. Score 1: everything brand-facing now rests on it.",
+      "decision": null,
+      "reason": "BRND-13 was decided ahead of the search.",
+      "note": null,
+      "links": [
+        {
+          "label": "Questions for lawyer and accountant",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        },
+        {
+          "label": "Name shortlist",
+          "href": "/x/dvy24z37ezfd/name-shortlist/"
+        }
+      ],
+      "log": "update-v3.md §20",
+      "supersedes": null,
+      "supersededBy": null,
+      "id": "LEGL-09",
+      "title": "Counsel clears “Bhuma” before money is spent on it",
+      "status": "pending",
+      "owner": "founder",
+      "score": 1
+    },
+    {
+      "area": "SITE",
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Keep the copy of the questions for the lawyer and accountant on /x as it is, including the founder’s own legal details.",
+      "reason": "Founder, 14 Dec 2026, answering the status note. /x stays noindex and unlinked (SITE-04); anyone with the link can read it.",
+      "note": null,
+      "links": [
+        {
+          "label": "Questions for lawyer and accountant",
+          "href": "/x/dvy24z37ezfd/counsel-questions/"
+        }
+      ],
+      "log": "update-v3.md §20",
+      "supersedes": null,
+      "supersededBy": null,
+      "id": "SITE-13",
+      "title": "The counsel questions stay on the open /x list",
+      "status": "decided",
+      "owner": "founder",
+      "score": 4
+    },
+    {
+      "area": "SITE",
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "The Vercel project is now “bhuma” (same project, same Git link). Added addresses: bhuma.gozaika.in (waits for its DNS record, SITE-15) and bhuma-journeys.vercel.app (live). anapana.gozaika.in keeps serving the site until the new address resolves, then redirects to it.",
+      "reason": "Founder, 14 Dec 2026: rename the project and the address if Claude has the access.",
+      "note": null,
+      "links": [
+        {
+          "label": "The website",
+          "href": "/"
+        }
+      ],
+      "log": "update-v3.md §20",
+      "supersedes": null,
+      "supersededBy": null,
+      "id": "SITE-14",
+      "title": "Vercel project renamed to “bhuma”",
+      "status": "decided",
+      "owner": "claude",
+      "score": 4
+    },
+    {
+      "area": "SITE",
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": null,
+      "question": "gozaika.in’s DNS is in a Cloudflare account Claude’s token cannot reach. Add a CNAME record: name “bhuma”, target “cname.vercel-dns.com”, proxy off (DNS only)? Or give the Cloudflare token DNS edit rights on that zone.",
+      "recommendation": "Add the record yourself (two minutes in Cloudflare). Then Claude moves the site’s canonical address to bhuma.gozaika.in and turns anapana.gozaika.in into a permanent redirect. Score 1: the site still shows the old address in the browser.",
+      "decision": null,
+      "reason": "Vercel accepted bhuma.gozaika.in on 14 Dec 2026; the name does not resolve yet.",
+      "note": null,
+      "links": [
+        {
+          "label": "The website",
+          "href": "/"
+        }
+      ],
+      "log": "update-v3.md §20",
+      "supersedes": null,
+      "supersededBy": null,
+      "id": "SITE-15",
+      "title": "Add one DNS record for bhuma.gozaika.in",
+      "status": "pending",
+      "owner": "founder",
+      "score": 1
+    },
+    {
+      "id": "SITE-12",
+      "area": "SITE",
+      "title": "Register the Bhuma domains (small spend)",
+      "status": "pending",
+      "owner": "founder",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": "2027-01-31",
+      "decided": null,
+      "question": "bhuma.com is taken (held since 2007, listed for sale at HugeDomains; the price page blocks automated reading) and bhuma.in is parked by someone (since 2021). Free on 14 Dec 2026: gobhuma.com, gobhuma.in, bhuma.co, bhuma.org, bhuma.app, bhuma.travel, bhumajourneys.com and .in. Register gobhuma.com and gobhuma.in now, about ₹2,400 for the first year before GST (Hostinger list prices: .com ₹1,499, .in ₹899; Cloudflare at cost is likely cheaper)? It breaks the zero budget.",
+      "recommendation": "Yes: gobhuma.com and gobhuma.in. “Go Bhuma” echoes “Go out to go in.”, reads cleanly abroad, and costs little. Open the HugeDomains page for bhuma.com in a browser and note the price, but do not buy it until counsel clears the name (LEGL-09) and money exists; HugeDomains prices are often a few lakh rupees. Skip .co and .org. Score 2: needed this quarter, nothing is blocked today.",
+      "decision": null,
+      "reason": "The name is now Bhuma (BRND-13); SITE-06 asked about the old candidates.",
+      "note": "Availability by RDAP and prices from Hostinger India, read 14 Dec 2026.",
+      "links": [
+        {
+          "label": "bhuma.com at HugeDomains",
+          "href": "https://www.hugedomains.com/domain_profile.cfm?d=bhuma.com"
+        },
+        {
+          "label": "Name shortlist",
+          "href": "/x/dvy24z37ezfd/name-shortlist/"
+        }
+      ],
+      "log": "update-v3.md §20",
+      "supersedes": "SITE-06",
       "supersededBy": null
     }
   ]
