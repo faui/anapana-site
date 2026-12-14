@@ -107,7 +107,8 @@
     "17.5": "175-what-each-change-touches-in-the-published-documents-for-the-propagation-pass",
     "17.6": "176-roadmap-additions",
     "17.7": "177-source-checks-14-dec-2026-after-the-network-was-opened",
-    "20": "20-the-name-is-bhuma-14-dec-2026"
+    "20": "20-the-name-is-bhuma-14-dec-2026",
+    "21": "21-independent-venture-review-14-dec-2026"
   },
   "decisions": [
     {
@@ -4158,6 +4159,267 @@
       ],
       "log": "update-v3.md §20",
       "supersedes": "SITE-06",
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-22",
+      "area": "STRA",
+      "title": "Sell before Gate 0: four paid prototype Weekends",
+      "status": "pending",
+      "owner": "founder",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": "2027-03-31",
+      "decided": null,
+      "question": "Run four paid prototype Weekends at about ₹36,000 between November 2027 and February 2028, sold to strangers under a registered partner’s licence and insurance, and make them the Gate 0 demand test? Gate 0 would fail if fewer than 3 of 4 run with 8 or more full-price guests, fewer than 25 payers are strangers, or a paid booking costs more than ₹15,000 to win. Adds to STRA-20 (holds and sign-ups stay).",
+      "recommendation": "Yes, if counsel confirms the partner route (add to L-questions). Holds and survey cards are too weak for a ₹1.7 crore commitment; four weekends cost almost nothing and are real evidence. Claude agrees with the review. Score 2: the partner and dates must be found in 2027.",
+      "decision": null,
+      "reason": "Independent venture review, 14 Dec 2026: not yet a good venture, an untested one; base case needs about 76% of plan volume for a 12% return.",
+      "note": null,
+      "links": [
+        {
+          "label": "Venture review (repository copy)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/venture-review.md"
+        },
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        }
+      ],
+      "log": "update-v3.md §21",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-23",
+      "area": "STRA",
+      "title": "Tighten Gates A and B, and a standing 65% rule",
+      "status": "pending",
+      "owner": "founder",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": "2028-01-31",
+      "decided": null,
+      "question": "Gate A (Sept 2028): 120 paying pilot guests, half strangers, and ₹40 lakh of October–December bookings, instead of 40 guests. Gate B (June 2029): the PROD-29 threshold (trailing revenue ₹3.0 crore or more) becomes the binding test, plus 25% rebooked or referred and partner-Weekend gross margin of 33% or more, instead of 300 guests. A standing rule: below 65% of plan revenue at any gate, the next tranche is not released. Amends STRA-05.",
+      "recommendation": "Yes. 40 guests is three groups and 300 guests is about a third of the plan’s own volume; the model shows no recovery of capital below 65% of plan. Score 3: needed before Gate 0.",
+      "decision": null,
+      "reason": "Independent venture review, 14 Dec 2026: not yet a good venture, an untested one; base case needs about 76% of plan volume for a 12% return.",
+      "note": null,
+      "links": [
+        {
+          "label": "Venture review (repository copy)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/venture-review.md"
+        },
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        },
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        }
+      ],
+      "log": "update-v3.md §21",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "CAMP-06",
+      "area": "CAMP",
+      "title": "Basecamp opens October 2031 by default",
+      "status": "pending",
+      "owner": "founder",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": "2028-01-31",
+      "decided": null,
+      "question": "Make October 2031 the default opening, with October 2030 allowed only if the camp runs at 40% or more for a full October–February season and its savings show in the accounts? Would supersede the date in CAMP-05; works with STRA-19 (Gate B2). Model: investment ₹8.99 crore against ₹9.13 crore, 2032 EBITDA ₹4.82 crore against ₹5.79 crore, payback 2034 against 2033.",
+      "recommendation": "Yes. ₹2.4 crore of the 2032 EBITDA rests on a basecamp margin uplift no gate measures before the ₹4.2 crore build; a year of waiting is cheap insurance on the largest cheque. Answer STRA-19 yes as well. Score 3.",
+      "decision": null,
+      "reason": "Independent venture review, 14 Dec 2026: not yet a good venture, an untested one; base case needs about 76% of plan volume for a 12% return.",
+      "note": null,
+      "links": [
+        {
+          "label": "Venture review (repository copy)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/venture-review.md"
+        },
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        }
+      ],
+      "log": "update-v3.md §21",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "CAMP-07",
+      "area": "CAMP",
+      "title": "Look for a master lease of an existing small property",
+      "status": "pending",
+      "owner": "founder",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": "2027-12-31",
+      "decided": null,
+      "question": "On the first India stay, look for an existing 10–14 key property that could be taken on a long lease and refitted, as an alternative to the garden-cottage build? It could bring owned-bed margins in 2029, avoid the farmland and building questions (L18, L30) and cut ₹2–3 crore of capital (estimate), but gives up the cottage design.",
+      "recommendation": "Yes, look; nothing is decided by looking. Report two or three candidates with rent and refit estimates before Gate 0. Score 3.",
+      "decision": null,
+      "reason": "Independent venture review, 14 Dec 2026: not yet a good venture, an untested one; base case needs about 76% of plan volume for a 12% return.",
+      "note": null,
+      "links": [
+        {
+          "label": "Venture review (repository copy)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/venture-review.md"
+        },
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        }
+      ],
+      "log": "update-v3.md §21",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "TEAM-05",
+      "area": "TEAM",
+      "title": "An operating partner with equity, signed by Gate 0",
+      "status": "pending",
+      "owner": "founder",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": "2027-09-30",
+      "decided": null,
+      "question": "Offer 10–20% vesting equity to an operator with a premium small-group record, make them the resident director and named responsible person if counsel agrees (LEGL-07), and make the signature a Gate 0 condition? Changes TEAM-03, where the operations head is a salaried hire.",
+      "recommendation": "Yes. A salaried hire carrying a founder’s risk is the weakest joint in the plan, and the founder is abroad until April 2028. Start the search in 2027. Score 2: finding the right person takes months.",
+      "decision": null,
+      "reason": "Independent venture review, 14 Dec 2026: not yet a good venture, an untested one; base case needs about 76% of plan volume for a 12% return.",
+      "note": null,
+      "links": [
+        {
+          "label": "Venture review (repository copy)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/venture-review.md"
+        },
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        }
+      ],
+      "log": "update-v3.md §21",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-31",
+      "area": "PROD",
+      "title": "Launch narrower",
+      "status": "pending",
+      "owner": "founder",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": "2028-01-31",
+      "decided": null,
+      "question": "Launch with two Weekend themes (Silent; Forts and Ghats), private groups of eight or more on the same format, six add-ons, the Day only as a taster on idle guide dates, and Journeys by enquiry only? Narrows stage 1 of PROD-29.",
+      "recommendation": "Yes. “When in doubt, cut rather than dilute” is tenet 1; a team of a handful of people cannot run every line at the quality bar in year one. Score 3.",
+      "decision": null,
+      "reason": "Independent venture review, 14 Dec 2026: not yet a good venture, an untested one; base case needs about 76% of plan volume for a 12% return.",
+      "note": null,
+      "links": [
+        {
+          "label": "Venture review (repository copy)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/venture-review.md"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §21",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "FINA-14",
+      "area": "FINA",
+      "title": "Re-base the model with honest people costs",
+      "status": "pending",
+      "owner": "founder",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": "2027-03-31",
+      "decided": null,
+      "question": "Build a v3.6 candidate with founder pay from 2028, guides at a realistic 170 field days, a Teams salesperson from 2029 and the operating partner’s equity, and with Teams and Journeys as upside rather than base (45% of 2032 revenue with no evidence)? Estimate: ₹1.5–2 crore more investment, ₹60–80 lakh less 2032 EBITDA.",
+      "recommendation": "Yes: Claude builds the candidate next to v3.5; the founder adopts it as the base or not. Score 2: investors and the Gate 0 set-aside should see honest numbers.",
+      "decision": null,
+      "reason": "Independent venture review, 14 Dec 2026: not yet a good venture, an untested one; base case needs about 76% of plan volume for a 12% return.",
+      "note": null,
+      "links": [
+        {
+          "label": "Venture review (repository copy)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/venture-review.md"
+        },
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
+        }
+      ],
+      "log": "update-v3.md §21",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-32",
+      "area": "PROD",
+      "title": "First Rope becomes a referral",
+      "status": "pending",
+      "owner": "founder",
+      "score": 4,
+      "raised": "2026-12-14",
+      "due": "2027-08-31",
+      "decided": null,
+      "question": "Refer guests who want to climb to the partner school, take no money and carry no liability, instead of selling First Rope as our add-on (§18.2)?",
+      "recommendation": "Yes. It earns almost nothing (dropping it moved 2032 EBITDA by +₹5 lakh in v3.4) and carries legal and insurance exposure. The walk is the body pillar. Score 4.",
+      "decision": null,
+      "reason": "Independent venture review, 14 Dec 2026: not yet a good venture, an untested one; base case needs about 76% of plan volume for a 12% return.",
+      "note": null,
+      "links": [
+        {
+          "label": "Venture review (repository copy)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/venture-review.md"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §21",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-24",
+      "area": "STRA",
+      "title": "Freeze the documents in the first half of 2027",
+      "status": "pending",
+      "owner": "founder",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": "2027-01-31",
+      "decided": null,
+      "question": "From January to June 2027, freeze the catalogue, brand and model, and track three numbers instead: paid deposits from strangers, written lodge rates, and operator conversations? Documents change only when a decision does.",
+      "recommendation": "Yes, with one exception: this rename pass and the v3.6 model candidate (FINA-14). About 140 decisions and twenty documents already exist; the next customer conversation is worth more than the next document. Score 2.",
+      "decision": null,
+      "reason": "Independent venture review, 14 Dec 2026: not yet a good venture, an untested one; base case needs about 76% of plan volume for a 12% return.",
+      "note": null,
+      "links": [
+        {
+          "label": "Venture review (repository copy)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/venture-review.md"
+        }
+      ],
+      "log": "update-v3.md §21",
+      "supersedes": null,
       "supersededBy": null
     }
   ]
