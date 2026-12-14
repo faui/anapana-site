@@ -181,53 +181,53 @@
     "friction-permissions": {
       "href": "/x/dvy24z37ezfd/friction-permissions/",
       "claude": "https://claude.ai/artifact/EoRkzXd6faWAvygk6A9BQo",
-      "bytes": 77986,
+      "bytes": 118774,
       "exportedAt": "2026-12-14",
-      "source": "rev 5",
+      "source": "rev 1",
       "figures": "0/0",
       "files": [
         {
           "label": "PDF",
           "href": "/x/dvy24z37ezfd/friction-permissions/anapana-friction-dossier-1-permissions.pdf",
-          "bytes": 164941
+          "bytes": 208093
         }
       ],
       "updated": "2026-12-14",
-      "inputs": "b44d878126dfbf26"
+      "inputs": "e1a68da3dbe44579"
     },
     "friction-market": {
       "href": "/x/dvy24z37ezfd/friction-market/",
       "claude": "https://claude.ai/artifact/SD1eVgaHXEdTK8SmikCL8k",
-      "bytes": 80078,
+      "bytes": 110793,
       "exportedAt": "2026-12-14",
-      "source": "rev 7",
+      "source": "rev 1",
       "figures": "0/0",
       "files": [
         {
           "label": "PDF",
           "href": "/x/dvy24z37ezfd/friction-market/anapana-friction-dossier-2-market-and-name.pdf",
-          "bytes": 189349
+          "bytes": 214475
         }
       ],
       "updated": "2026-12-14",
-      "inputs": "f405f10cf725ab3e"
+      "inputs": "f9666481b3eff66b"
     },
     "name-memo": {
       "href": "/x/dvy24z37ezfd/name-memo/",
       "claude": "https://claude.ai/artifact/GjuEqn2es6PkVhAvbr53M3",
-      "bytes": 15208,
+      "bytes": 21701,
       "exportedAt": "2026-12-14",
-      "source": "rev 2",
+      "source": "rev 1",
       "figures": "0/0",
       "files": [
         {
           "label": "PDF",
           "href": "/x/dvy24z37ezfd/name-memo/anapana-decision-memo-on-the-name.pdf",
-          "bytes": 53500
+          "bytes": 62859
         }
       ],
       "updated": "2026-12-14",
-      "inputs": "b19b718a10423688"
+      "inputs": "a66af089ba22df26"
     }
   },
   "updatedAt": "2026-12-14"

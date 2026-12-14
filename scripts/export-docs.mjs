@@ -201,6 +201,12 @@ async function buildDoc(key) {
   html = html.replace(/<li data-checked="(true|false)">/g, '<li>');
   // links
   html = rewriteClaudeLinks(html, key);
+  // bare URLs in text (source lists written as plain URLs) become links
+  let inA = false;
+  html = html.split(/(<[^>]+>)/).map((part) => {
+    if (part.startsWith('<')) { if (/^<a[\s>]/i.test(part)) inA = true; else if (/^<\/a>/i.test(part)) inA = false; return part; }
+    return inA ? part : part.replace(/https?:\/\/[^\s<>"']+[^\s<>"'.,;:)\]]/g, (u) => `<a href="${u}">${u}</a>`);
+  }).join('');
   html = html.replace(/<a href="(https?:\/\/[^"]+)"/g, '<a href="$1" target="_blank" rel="noopener noreferrer"');
   // tables scroll sideways on phones
   html = html.replace(/<table>/g, '<div class="tw"><table>').replace(/<\/table>/g, '</table></div>');
