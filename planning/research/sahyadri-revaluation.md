@@ -2,6 +2,8 @@
 
 Prepared 14 December 2026 for the founder. Adviser view (CMO and COO judgement). Not yet a decision: section 7 lists proposed decision-log entries for a new section 18 of `planning/update-v3.md`.
 
+**Note, 14 December 2026: figures superseded.** The base case is now model v3.5 (decision log §19.5): investment ₹913 lakh, 2032 revenue ₹3,306 lakh, 2032 EBITDA ₹579 lakh (18%), payback 2033. The downside figures below are updated to v3.5. Other model figures are the v3.3 figures this paper was written on; the analysis stands as published.
+
 ## How to read this
 
 - **Inputs.** `planning/update-v3.md` sections 0, 2, 6, 14, 15 and 17; the two friction dossiers (corrected and source-checked on 14 Dec 2026); the geography scorecard (`planning/exports/sheets/geography-scorecard.json`, revision 6); the product catalogue and `src/data/catalogue.ts`; the business plan export; `planning/model-v33.js`.
@@ -172,7 +174,7 @@ Verdict words: **Keep**, **Change**, **Drop**, **Test** (not in the base case).
 |---|---|---|---|---|
 | **Day**, ₹7,500 | Keep. A feeder, not a carrier (3% of 2032 revenue). | Trek groups at ₹700 to 2,300. Della day pass ₹2,000. Dharana's outings for its own guests. | The only day with four guided sits, a small group, good food and a door-to-door coach. Dharana's outings need a stay of two nights or more, at about ₹50,000 a person and up (summary). | Do not lead with Lohagad plus Bhaja: that is Dharana's morning. Lead with routes an estate guest does not get. Make each Day a stage of one long line (section 5.5). From Mumbai, sell only the near side (Karjat, Matheran, Lonavala): a 14-hour day with six hours on a coach is not luxury. Monsoon Day as in 17.3. |
 | **Weekend**, ₹36,000 (v3.3) | Keep. The core (22% of 2032 revenue). | A couple's two nights at The Machan or Radisson (₹36,000 to 46,000, room only, summary). Two nights at Dharana at about one and a half to three times our price (summary). | Everything arranged, two dawns of practice, one long walk, silence at night. For the camp weekends: a place no hotel reaches. | Themes re-ordered in 3.2. Single-room supplement in 3.5. |
-| **Journey**, ₹2,46,000 | Change. Keep as the flagship for diaspora and foreign guests. Stop treating it as base-case volume. | Abroad: Shakti (about $860 a night), Mountain Lodges of Peru (about $530 a day), both corrected. In India: five nights at Atmantan or Dharana for similar money. | The only walking journey through the Sahyadri forts and the Deccan caves with daily practice and a scholar. | (1) It is a road trip with walks: Ajanta to the Pune hills is a full day's drive. The website line "on foot, by kayak and by bicycle" overclaims. (2) "An art historian at Ellora and Ajanta" meets ASI rule 8(d): add both sites to L21. (3) The Igatpuri sit is unnamed (17.4). (4) Kolad rafting depends on a dam release: make it optional. (5) The model has Journeys at 22% of 2032 revenue (₹776 lakh, 250 guests). At half that volume: investment 943, 2032 EBITDA 544, payback 2034. Flag it as a tested downside. |
+| **Journey**, ₹2,46,000 | Change. Keep as the flagship for diaspora and foreign guests. Stop treating it as base-case volume. | Abroad: Shakti (about $860 a night), Mountain Lodges of Peru (about $530 a day), both corrected. In India: five nights at Atmantan or Dharana for similar money. | The only walking journey through the Sahyadri forts and the Deccan caves with daily practice and a scholar. | (1) It is a road trip with walks: Ajanta to the Pune hills is a full day's drive. The website line "on foot, by kayak and by bicycle" overclaims. (2) "An art historian at Ellora and Ajanta" meets ASI rule 8(d): add both sites to L21. (3) The Igatpuri sit is unnamed (17.4). (4) Kolad rafting depends on a dam release: make it optional. (5) The model has Journeys at 22% of 2032 revenue (₹776 lakh, 250 guests). At half that volume (model v3.5): investment 965, 2032 EBITDA 502, payback 2034. Flag it as a tested downside. |
 | **The Crossing** (new), 4 days, 3 nights, about ₹66,000 (guess) | Test, Feb to Apr 2029, with the hired camp. Not in the base. | Budget range treks at ₹1,500 to 3,900. No luxury version found (summary). | The moving product in a length Indians can take: a long weekend. Two camp nights and one lodge night, a ridge or a ghat path, a support vehicle, 12 to 14 hours of practice. | It replaces the hired-camp test "two or three weekends on Rajgad/Torna" in 17.6 with a sharper one. If it sells, it becomes the multi-day product for the home market and the Journey becomes "the Crossing plus the caves". |
 | **Short retreat**, ₹45,000 | Change. This line meets the incumbents head-on. | Dharana's 3 to 4 day programmes. Atmantan's 3 nights. | Less per night than either (₹22,500 against ₹23,000 to 50,000, summary), two nights midweek with no longer programme to buy, 15 hours of practice with walking. Not a clinic. | Launch in 2029 with two focuses only: Practice and Yoga. Hold "Ayurveda reset" for the basecamp, where the rooms and the doctor are. Drop the word "booster". March to May departures go to a cool lodge, not to tents: the model's 60% camp share is too high for the hot months. |
 | **Retreat**, ₹75,000, basecamp, Oct 2030 | Keep. Price test at Gate B (₹1,00,000). | Atmantan 5 nights from about $2,800. Dharana 3 nights from about £1,299 (both summary). Kaivalyadhama at ₹7,500 to 14,000 a week. Dhamma Giri, free. | 30 hours of practice with walking and one silent day, 12 suites, a third of Atmantan's price. | It is built for the weak seasons (monsoon, March to May). Tented suites in a Mulshi monsoon are a build-quality risk: specify hard roofs and dry practice space before Gate B. |
@@ -450,7 +452,7 @@ Two honest limits. Lines 2 and 3 are 43% of 2032 revenue and neither has a deman
 ### 6.2 The three biggest risks to this verdict
 
 **Risk 1. The guest will not pay luxury prices for a moving product when an estate sells the easy version.**
-Dossier 2 says it plainly: the gap "also means the market has not proven that Indians will pay luxury prices for the moving product". If Weekend bookings come in 35% lower, the investment is ₹11.4 crore with no payback by 2040.
+Dossier 2 says it plainly: the gap "also means the market has not proven that Indians will pay luxury prices for the moving product". If Weekend bookings come in 35% lower, the investment is ₹11.6 crore (1,164), 2032 EBITDA ₹189 lakh, with no payback by 2040 (model v3.5).
 
 Cheap tests:
 - **By 30 Apr 2027 (zero cost).** The planned waitlist price survey (Weekend at ₹30,000 against ₹36,000), with four concept cards added: Forts and Ghats in camp, the Monsoon Weekend on an estate, the Silent Weekend, the Crossing. Ask which one they would book first.
@@ -480,7 +482,7 @@ Cheap tests:
 
 **Also watch (not a test): an incumbent copies the moving product.** Keep the quarterly check on IHCL and Dharana to Gate 0. The answer is speed on camp sites, not a price cut.
 
-**A model risk to show investors plainly.** Journeys and Teams at half volume together: investment ₹10.2 crore, 2032 EBITDA ₹414 lakh (15%), payback 2035. Journeys alone at half: 943 / 544 / 2034. Teams alone at half: 969 / 493 / 2034.
+**A model risk to show investors plainly.** Journeys and Teams at half volume together (model v3.5): investment ₹10.4 crore (1,042), 2032 EBITDA ₹375 lakh (15%), payback 2036. Journeys alone at half: 965 / 502 / 2034. Teams alone at half: 989 / 453 / 2034.
 
 ---
 
@@ -534,7 +536,7 @@ Proposals until the founder accepts them. Each has the decision, the reason and 
    Documents: catalogue (a season table), website (seasons section), business plan ("The year at a glance", seasonal calendar), app specification (availability rules by date and route status).
 
 10. **Journey corrections.**
-    Decision: add Ajanta, Ellora and the Konkan forts to L21 (paid guiding inside ASI monuments). Make Kolad rafting optional. Correct "on foot, by kayak and by bicycle". Show Journeys at half volume as a named downside (943 / 544 / 2034).
+    Decision: add Ajanta, Ellora and the Konkan forts to L21 (paid guiding inside ASI monuments). Make Kolad rafting optional. Correct "on foot, by kayak and by bicycle". Show Journeys at half volume as a named downside (model v3.5: 965 / 502 / 2034).
     Reason: a headline inclusion (the art historian) meets a verified rule; the line carries 22% of 2032 revenue on the weakest demand signal.
     Documents: questions for lawyer and accountant, catalogue, website (Journeys), business plan (Journey, scenarios), investor deck (risks).
 
