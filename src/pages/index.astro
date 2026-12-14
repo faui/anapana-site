@@ -9,7 +9,7 @@ const arts = ['mist', 'ridge', 'cave', 'dawn', 'night', 'water', 'rock'];
 // "stillness" with no end: eight letters round the ring, the last S is also the first, so it reads stillnesstillness... for ever.
 const still = [...'STILLNES'];
 ---
-<Base title="Anapana" description="Days, weekends and journeys in the Sahyadri hills between Mumbai and Pune: walking, climbing and water by day, guided Anapana practice morning and evening. Monsoon pilots from June 2028.">
+<Base title="Anapana" description="Days, weekends and journeys in the Sahyadri hills between Mumbai and Pune: long walks by day, fort to fort, and guided Anapana practice morning and evening. Monsoon pilots from June 2028.">
 
   <section class="hero" id="hero">
     <Terrain mode="hero" id="hero-terrain" labels={false} />
@@ -18,7 +18,7 @@ const still = [...'STILLNES'];
       <p class="label brass hero-l">The Sahyadri hills · between Mumbai and Pune</p>
       <h1 class="hero-h"><span class="hl">Go out</span><span class="hl">to go <em>in.</em></span></h1>
       <div class="hero-foot">
-        <p class="lede hero-l2">Walking, climbing and water by day. Guided breath and silence morning and evening. Two hours from the city.</p>
+        <p class="lede hero-l2">Long walks by day, fort to fort. Guided breath and silence morning and evening. Two hours from the city.</p>
         <div class="hero-cta rv d3"><a class="btn solid" href="/journeys/">Find your trip</a><a class="btn" href="/build/">Build your trip</a></div>
       </div>
       <p class="status small rv d3"><span class="breath-dot"></span>Monsoon pilots from June 2028 · Full season from October 2028</p>
@@ -124,7 +124,7 @@ const still = [...'STILLNES'];
           ['13:00', 'Farm lunch', 'Jowar bhakri, pithla, whatever the garden gave this week.'],
           ['14:15', 'Rest, or a treatment', 'An abhyanga after the walk, if you added one.'],
           ['15:30', 'Afternoon practice', 'Walking practice by the water, then a sit.'],
-          ['17:45', 'Paddle at sunset', 'Flat water, a heron, no engine.'],
+          ['17:45', 'Sunset sit', 'Twenty minutes up to the viewpoint. Sit until the last ridge goes dark.'],
           ['21:00', 'Evening sit, then silence', 'Until breakfast. Fireflies in May.']
         ].map(([t, h, d]) => (
           <li class="tl-row"><span class="tl-t num">{t}</span><div><p class="tl-h">{h}</p><p class="small muted">{d}</p></div></li>
@@ -138,7 +138,7 @@ const still = [...'STILLNES'];
       <div>
         <p class="label">The year</p>
         <h2 class="split"><span class="split-line"><span>Six seasons,</span></span><span class="split-line"><span>not <em>four.</em></span></span></h2>
-        <p class="muted s-sub">Dated editions follow the Indian calendar of ritu. The monsoon is the busiest season in these hills, not a closed one.</p>
+        <p class="muted s-sub">Dated editions follow the Indian calendar of ritu. Something runs in every month. In the monsoon we walk private estates and village paths, never into closed forts or falls.</p>
       </div>
       <div class="wheel-wrap rv">
         <svg class="wheel" id="wheel" viewBox="0 0 520 520" role="img" aria-label="The six Indian seasons around the year">
@@ -184,10 +184,10 @@ const still = [...'STILLNES'];
       </div>
       <div class="example rv">
         <p class="label">For example</p>
-        <p class="ex-line"><span>Weekend</span><span class="num">{inr(30000)}</span></p>
-        <p class="ex-line"><span>First Climb</span><span class="num">{inr(5000)}</span></p>
+        <p class="ex-line"><span>Weekend</span><span class="num">{inr(36000)}</span></p>
+        <p class="ex-line"><span>Darshana talk</span><span class="num">{inr(3000)}</span></p>
         <p class="ex-line"><span>Abhyanga, 60 minutes</span><span class="num">{inr(4500)}</span></p>
-        <p class="ex-line ex-tot"><span>Per guest, before GST</span><span class="price num">{inr(39500)}</span></p>
+        <p class="ex-line ex-tot"><span>Per guest, before GST</span><span class="price num">{inr(43500)}</span></p>
       </div>
     </div>
   </section>
@@ -225,7 +225,7 @@ const still = [...'STILLNES'];
             <p class="ps-l">Today · Saturday</p>
             <p class="ps-h">Rajgad</p>
             <ul class="ps-rows">
-              <li><b>05:30</b> Guided sitting</li><li><b>07:30</b> Rajgad on foot</li><li><b>11:30</b> Yoga</li><li><b>14:15</b> Abhyanga · booked</li><li><b>17:45</b> Paddle</li>
+              <li><b>05:30</b> Guided sitting</li><li><b>07:30</b> Rajgad on foot</li><li><b>11:30</b> Yoga</li><li><b>14:15</b> Abhyanga · booked</li><li><b>17:45</b> Sunset sit</li>
             </ul>
           </div>
         </div>

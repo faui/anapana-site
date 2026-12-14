@@ -24,7 +24,7 @@ Lines kept from the search: चरैवेति "Keep walking" (Aitareya Brahm
 ## Idea
 Out and in are one breath. A journey out into the hills is the same movement as a journey inward.
 Three pillars = the whole person: **OUT** बाहर (body: long walks on ridges, forts, caves, water) · **IN** भीतर (mind: breath, yoga, silence, attention) · **WHOLE** पूर्ण (both as one: the land, the hosts, the care, each other). "Whole" replaced "One" on 14 Dec 2026 (founder): health and whole share a root (Old English hāl), and पूर्ण echoes the Isha Upanishad's "That is whole, this is whole". Visual language for Whole: a single form completed by its reflection in still water (a lone tree or hill mirrored at dawn or dusk); never a religious symbol.
-In the catalogue (v2): OUT = the trails of every Day, Weekend and Journey, and six Rock classes · IN = 4 to 30 hours of guided practice, from a Day to a Retreat · ONE = the treatments, the hosts and the land in its six seasons.
+In the catalogue (v3.4, decision log §18): OUT = the long walks of every Day, Weekend, Crossing and Journey (fort to fort, ghat paths, plateau to sea, "the Line"), with First Rope as the one rope add-on · IN = 4 to 30 hours of guided practice, from a Day to a Retreat · WHOLE = the treatments, the kitchens, the hosts and the land in its six seasons.
 
 ## Taglines
 - Primary: **Go out to go in.** (13 Dec 2026; was "Go out. Go in."). Going out is the means of going in, so the "to" stays. As a display headline, two lines: "Go out / to go *in.*" (italic on "in." only). Not "Get out to go in": "get out" reads as a dismissal in Indian English.
@@ -38,12 +38,12 @@ In the catalogue (v2): OUT = the trails of every Day, Weekend and Journey, and s
 ## Naming system
 - Seven product lines, in plain English and in this order: Anapana Days · Weekends · Journeys · Retreats · Short Retreats (three midweek days; focus named plainly: Practice, Yoga or Ayurveda reset; "booster" is internal only, it reads like medicine) · Teams (offsites) · Schools.
 - **Foundations**, free with every booking: Circle-up (30 min in person, the only required one) · Route briefing · Trail craft · Fort stories. Never "orientation" or "mandatory classes". In the app; watched on the coach by anyone who has not seen them.
-- Five groups of à la carte options, added to any line: **Body** (Ayurveda and massage) · **Mind** (private sits, yoga and breath) · **Rock** (climbing and mountaineering classes) · **Comfort** (rooms, cars, extra nights and gear rental) · **Culture** (kitchens, talks, music, recitation, art and village days).
+- Five groups of à la carte options, added to any line: **Body** (Ayurveda and massage) · **Mind** (private sits, yoga and breath) · **Trail** (First Rope, the dawn paddle where licensed, the e-bike day, a private guide for a longer route) · **Comfort** (rooms, cars, extra nights and gear rental) · **Culture** (kitchens, talks, music, recitation, art and village days).
 - Culture names: दर्शन Darshana talks (India's history and philosophy; darshana means a way of seeing) · बैठक Baithak evening (a seated evening of music or dance, explained) · Sanskrit recitation (five well-known verses, with meaning) · वारली Warli painting (the tribal art of the northern Sahyadris) · Kitchens of India and Village half day stay in English. Bhajan evenings are free and optional: "join in or listen".
 - Community: सेवा **Seva** (giving projects with a partner NGO) · संघ **Sangha** (the guest community in the app) · **Anapana Sessions** (one recorded music evening a season at the Vihara, every artist credited).
 - Treatments: the Sanskrit name first, then a plain description, then the minutes. "Abhyanga: full-body warm-oil massage, 60 minutes." अभ्यंग Abhyanga · पादाभ्यंग Pada abhyanga (foot and lower-leg massage with a kansa bowl) · शिरोधारा Shirodhara (warm oil poured in a steady stream on the forehead) · पोटली Potli (warm herbal poultice massage). A treatment with no Sanskrit name keeps its English one (Trekker's recovery); do not invent one.
-- Rock classes say what you will do: First Climb · Rock Skills · Lead and Trad · Pinnacle Day · Gorge Descent · Mountain Foundations.
-- Passes and membership: Ritu Pass (six Days, one in each season; ritu means season) · Rock Card · Wellbeing Card · Anapana Circle (annual membership).
+- Trail items say what you will do: First Rope (a half day on a single-pitch crag with a partner school). Never use "mountaineering", "expedition", "summit" or "peak" for anything we sell (§18).
+- Passes and membership: Ritu Pass (six Days, one in each season; ritu means season) · Wellbeing Card · Anapana Circle (annual membership).
 - Places: the basecamp is **Anapana Vihara**; its silent hall is **Dahara**.
 - Dated editions take the six Indian seasons (ṛtu): Vasant (Mar–Apr) · Grishma (May–Jun, fireflies) · Varsha (Jul–Aug, monsoon, Wari walk) · Sharad (Sep–Oct) · Hemant (Nov–Dec, Diwali coast) · Shishir (Jan–Feb, fort walks).
 
@@ -93,7 +93,7 @@ Calm, exact, warm, unhurried. A well-read guide talking, not a brochure.
 - Don't: epic, ultimate, bucket-list, hidden gem; transformational, healing, life-changing; guru talk; exclamation marks; promises about enlightenment.
 - Example: "We leave at 05:45. By seven you are on the ridge and the valley below is still full of cloud." not "Embark on an epic, life-changing sunrise trek!"
 - Wellbeing and safety claims: a treatment is described, never prescribed; a climb is taught, never conquered.
-  - Do: say what the treatment is and how long it takes; say the ratio and the grade (four guests to one instructor, top-rope climbs for beginners); name the qualification (an Ayurvedic doctor, BAMS; a certified instructor); say when it is closed (no Rock classes June to September); say the sits are Anapana's own and not a Vipassana course.
+  - Do: say what the treatment is and how long it takes; say the ratio and the grade (four guests to one instructor, top-rope climbs for beginners); name the qualification (an Ayurvedic doctor, BAMS; a certified instructor); say when it is closed (no First Rope June to September); say the sits are Anapana's own and not a Vipassana course.
   - Never: cures, treats, heals, detoxes, boosts immunity; an illness named beside a treatment; conquer, bag or beat a peak; safe, risk-free, guaranteed; what practice will do for you.
   - Examples: "Abhyanga: a full-body warm-oil massage. Sixty minutes, after the walk." not "Our healing Ayurvedic detox massage cures stress and fatigue." · "Pinnacle Day: one day on a Sahyadri pinnacle, two climbers to one instructor, by assessment. October to May." not "Conquer the Sahyadri's most extreme pinnacle. Totally safe!"
 
