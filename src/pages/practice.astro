@@ -2,11 +2,11 @@
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
 import Atmos from '../components/Atmos.astro';
-import { ladder, foundations, options, inr } from '../data/catalogue';
+import { ladder, foundations, options, freePractice, inr } from '../data/catalogue';
 const mind = options.filter((o) => o.group === 'mind');
 ---
-<Base title="Practice" description="Guided Anapana practice in every Anapana trip: 4 hours on a Day to 30 on a Retreat, plus yoga, breath work and twelve months of home practice in the app.">
-  <PageHead label="The practice" lines={['Breath in.', 'Breath <em>out.</em>']} lede="Anapana is the oldest instruction in meditation: sit, and notice the breath going in and out. Every trip includes it, guided, in the hills." art="night" k="head-practice" seed={7} />
+<Base title="Practice" description="One practice at the centre of every trip: steady attention, through the breath. 4 hours on a Day to 30 on a Retreat, and twelve months of home practice in the app. We never charge for the practice.">
+  <PageHead label="The practice" lines={['Breath in.', 'Breath <em>out.</em>']} lede="One practice is at the centre of every trip: steady attention, through the breath. It is taught in stated hours, in the hills, and we never charge for it." art="night" k="head-practice" seed={7} />
 
   <section class="sec">
     <div class="wrap pr-grid">
@@ -15,10 +15,21 @@ const mind = options.filter((o) => o.group === 'mind');
         <p class="muted">ānāpāna · āna, the in-breath; apāna, the out-breath. A palindrome: it reads the same going out and coming back.</p>
       </div>
       <div class="pr-txt rv d1">
-        <p class="pr-big">You walk all morning. By the time you sit, the body has stopped arguing. That is why the practice works better here than in the city.</p>
-        <p class="muted">Teachers have ten years or more of their own practice and training in a recognised tradition. Yoga teachers come from the Lonavala institute tradition. Sessions are Anapana's own, not the ten-day Vipassana courses at Dhamma Giri in Igatpuri, which are free and run on donations; if you want one of those, we will point you there.</p>
+        <p class="pr-big">You walk all morning. By the time you sit, the body has stopped arguing. That is why we walk before we sit.</p>
+        <p class="muted">A head teacher leads the practice, with ten years or more of their own. Yoga teachers are trained at established institutes. Our sessions are our own and claim no lineage. If you want a ten-day course, the free centres teach one, and we will point you there.</p>
         <p class="muted">After dinner there is an optional 30-minute satsang, free: a short reading, one question, then silence. Saturday night on Weekends, every night on Journeys and Retreats.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="sec-s rules">
+    <div class="wrap rules-grid">
+      <div class="rv"><p class="label">House rules</p><h2>Three, <em>kept gently.</em></h2></div>
+      <ol class="rules-list">
+        <li class="rv d1"><span class="num r-n">01</span>The first hour on the trail is walked in silence.</li>
+        <li class="rv d2"><span class="num r-n">02</span>One meal on every trip is eaten in silence.</li>
+        <li class="rv d3"><span class="num r-n">03</span>Phones stay away on the trail and at the table.</li>
+      </ol>
     </div>
   </section>
 
@@ -59,6 +70,13 @@ const mind = options.filter((o) => o.group === 'mind');
     </div>
   </section>
 
+  <section class="sec-s">
+    <div class="wrap f2">
+      <div><p class="label">Never charged</p><h2>We never charge for <em>the practice.</em></h2><p class="muted">The trips are priced. The practice is not, on a trip or off one.</p></div>
+      <ul class="m-list">{freePractice.map((f) => <li><span><b>{f.name}</b><span class="small muted">{f.text}</span></span><span class="m-free">Free</span></li>)}</ul>
+    </div>
+  </section>
+
   <section class="sec-s home"><div class="wrap"><p class="display home-t rv">Twelve months of home practice in the app after every trip. <em>Twenty minutes a day.</em></p></div></section>
 </Base>
 <style>
@@ -82,6 +100,12 @@ const mind = options.filter((o) => o.group === 'mind');
   .m-list li { display: flex; justify-content: space-between; gap: 20px; padding: 16px 0; border-top: 1px solid var(--line-2); }
   .m-list li > span:first-child { display: flex; flex-direction: column; } .m-list b { color: var(--chuna); font-weight: 400; font-size: 18px; }
   .m-p { color: var(--brass); white-space: nowrap; }
+  .m-free { color: var(--ghat-l); white-space: nowrap; font: 500 12px/1.6 var(--ui); letter-spacing: .14em; text-transform: uppercase; }
+  .rules-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
+  .rules-grid h2 { margin: 12px 0 0; }
+  .rules-list { list-style: none; margin: 0; padding: 0; }
+  .rules-list li { display: grid; grid-template-columns: 56px 1fr; padding: 20px 0; border-top: 1px solid var(--line); font-size: clamp(18px, 1.6vw, 22px); color: var(--chuna); }
+  .r-n { color: var(--brass); font-size: 14px; padding-top: 6px; }
   .home-t { font-size: clamp(32px, 4.4vw, 68px); max-width: 22ch; }
-  @media (max-width: 900px) { .pr-grid, .f2, .m-grid, .bar { grid-template-columns: 1fr; } .f2-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 900px) { .pr-grid, .f2, .m-grid, .bar, .rules-grid { grid-template-columns: 1fr; } .f2-grid { grid-template-columns: 1fr; } }
 </style>

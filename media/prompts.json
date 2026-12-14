@@ -38,12 +38,6 @@
       "alt": "A group walking single file along a plateau edge in winter light"
     },
     {
-      "key": "hero-schools",
-      "ratio": "16:9",
-      "prompt": "Teenage students in helmets and harnesses at the foot of a dark basalt crag watching an instructor tie a climbing knot, seen from behind and the side, faces not visible, green grass after the monsoon.",
-      "alt": "Students in helmets watching an instructor at the foot of a basalt crag"
-    },
-    {
       "key": "pillar-out",
       "ratio": "4:5",
       "prompt": "A climber with rope and helmet high on a dark basalt pinnacle in the Western Ghats, small in the frame, a sea of cloud filling the valley below, early morning light.",
@@ -96,12 +90,6 @@
       "ratio": "4:3",
       "prompt": "A circle of eight people aged 30 to 60, Indian and international, sitting on the grass of a basalt plateau in late afternoon, talking, a few notebooks, relaxed, wide view of the hills.",
       "alt": "A group sitting in a circle on a grassy plateau"
-    },
-    {
-      "key": "line-schools",
-      "ratio": "4:3",
-      "prompt": "A group of school students with small backpacks learning to read a map with an outdoor instructor on a laterite path, monsoon-green hills behind, documentary, faces small and not prominent.",
-      "alt": "Students reading a map with an instructor on a hill path"
     },
     {
       "key": "seva-village",

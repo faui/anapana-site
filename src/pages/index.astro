@@ -9,7 +9,7 @@ const arts = ['mist', 'ridge', 'cave', 'dawn', 'night', 'water', 'rock'];
 // "stillness" with no end: eight letters round the ring, the last S is also the first, so it reads stillnesstillness... for ever.
 const still = [...'STILLNES'];
 ---
-<Base title="Anapana" description="Days, weekends and journeys in the Sahyadri hills between Mumbai and Pune: long walks by day, fort to fort, and guided Anapana practice morning and evening. Monsoon pilots from June 2028.">
+<Base title="Anapana" description="Days, weekends and journeys in the Sahyadri hills between Mumbai and Pune: long walks by day, fort to fort, and guided practice morning and evening, never charged for. Practice at the centre. The land as the teacher. Monsoon pilots from June 2028.">
 
   <section class="hero" id="hero">
     <Terrain mode="hero" id="hero-terrain" labels={false} />
@@ -41,6 +41,7 @@ const still = [...'STILLNES'];
       <div class="st-side rv d2">
         <p class="dev st-dev">यावान्वा अयमाकाशस्तावानेषोऽन्तर्हृदय आकाशः</p>
         <p class="muted">As vast as the space outside, so vast is the space within.<br/><span class="small">After the Chandogya Upanishad, 8.1.3</span></p>
+        <p class="st-pos">Practice at the centre. <em>The land as the teacher.</em></p>
         <p>Anapana is the breath going out and coming back. It reads the same both ways. So does a good journey.</p>
       </div>
     </div>
@@ -51,8 +52,8 @@ const still = [...'STILLNES'];
       <div class="p-grid">
         {[
           { k: 'Out', dev: 'बाहर', v: 'ridge', s: 3, t: 'The body', d: 'Long walks on basalt ridges, to forts, caves and lakes, with the valley open below you.' },
-          { k: 'In', dev: 'भीतर', v: 'night', s: 5, t: 'The mind', d: 'From 4 to 30 hours of guided Anapana practice. Silence from nine at night until breakfast.' },
-          { k: 'Whole', dev: 'पूर्ण', v: 'water', s: 2, t: 'Both, as one', d: 'Ayurvedic care, village kitchens, the hosts and the six seasons. That is whole; this is whole.' }
+          { k: 'In', dev: 'भीतर', v: 'night', s: 5, t: 'The mind', d: 'From 4 to 30 hours of guided practice, never charged for. Silence from nine at night until breakfast.' },
+          { k: 'Whole', dev: 'पूर्ण', v: 'water', s: 2, t: 'Both, as one', d: 'The house table, the hosts, the land and its stories, the six seasons. That is whole; this is whole.' }
         ].map((p, i) => (
           <article class={`pillar rv d${i}`}>
             <Atmos k={`pillar-${p.k.toLowerCase()}`} variant={p.v} seed={p.s} class="p-art" />
@@ -70,8 +71,8 @@ const still = [...'STILLNES'];
   <section class="lines" data-hscroll>
     <div class="lines-head wrap">
       <div><p class="label">The catalogue</p>
-      <h2>Seven ways <em>in.</em></h2></div>
-      <p class="muted lines-sub">Every price covers transport from the city, guides, food, kit, the stay and the guided practice.</p>
+      <h2>Six ways <em>in.</em></h2></div>
+      <p class="muted lines-sub">Every price covers transport from the city, guides, the house table, kit and the stay. The guided practice comes with every trip, and we never charge for it.</p>
     </div>
     <div class="htrack">
       {products.map((p, i) => (
@@ -107,7 +108,7 @@ const still = [...'STILLNES'];
           </li>
         ))}
       </ol>
-      <p class="small muted ld-note">Guided by teachers with ten years or more of their own practice. Anapana's sessions are its own, not the Vipassana courses taught at Dhamma Giri in Igatpuri, which are free; guests who want a ten-day course are pointed there.</p>
+      <p class="small muted ld-note">Led by a head teacher with ten years or more of their own practice. Our sessions are our own and claim no lineage. If you want a ten-day course, the free centres teach one, and we will point you there.</p>
     </div>
   </section>
 
@@ -119,9 +120,9 @@ const still = [...'STILLNES'];
       <ol class="tl">
         {[
           ['05:30', 'Guided sitting', 'Ninety minutes in the dark, then tea.'],
-          ['07:30', 'Rajgad on foot', 'A steady three-hour climb. The valley below is still full of cloud.'],
+          ['07:30', 'Rajgad on foot', 'A steady three-hour climb, the first hour in silence. The valley below is still full of cloud.'],
           ['11:30', 'Yoga in the shade', 'Long, slow, on a teak deck.'],
-          ['13:00', 'Farm lunch', 'Jowar bhakri, pithla, whatever the garden gave this week.'],
+          ['13:00', 'Lunch at the house table', 'Jowar bhakri, pithla, whatever the garden gave this week. Vegetarian, as every meal is.'],
           ['14:15', 'Rest, or a treatment', 'An abhyanga after the walk, if you added one.'],
           ['15:30', 'Afternoon practice', 'Walking practice by the water, then a sit.'],
           ['17:45', 'Sunset sit', 'Twenty minutes up to the viewpoint. Sit until the last ridge goes dark.'],
@@ -178,7 +179,7 @@ const still = [...'STILLNES'];
           <a class={`mk rv d${Math.min(i, 3)}`} href={`/build/#${g.key}`}>
             <p class="label brass">{g.name}</p>
             <p class="mk-t">{g.title}</p>
-            <p class="small muted">{counts[g.key].length} options · from {inr(Math.min(...counts[g.key].map((o) => o.price)))}</p>
+            <p class="small muted">{counts[g.key].length === 1 ? 'One option' : `${counts[g.key].length} options`} · from {inr(Math.min(...counts[g.key].map((o) => o.price)))}</p>
           </a>
         ))}
       </div>
@@ -213,8 +214,8 @@ const still = [...'STILLNES'];
         <h2>Your trip, before,<br/>during and <em>after.</em></h2>
         <ul class="ab-list">
           <li><b>Foundations.</b> Route briefing, trail craft and fort stories before you arrive.</li>
-          <li><b>Practice.</b> Twenty minutes a day for twelve months after every trip.</li>
-          <li><b>Sangha.</b> Post a trip and let friends join your departure.</li>
+          <li><b>Practice.</b> Twenty minutes a day for twelve months after every trip. Never charged.</li>
+          <li><b>The guest community.</b> Post a trip and let friends join your departure.</li>
           <li><b>Highlights.</b> A short film of your trip, yours to keep or share.</li>
         </ul>
         <a class="link" href="/app/">See the app</a>
@@ -245,8 +246,9 @@ const still = [...'STILLNES'];
     <div class="wrap close-in">
       <Mark size={72} sw={1.2} />
       <h2 class="split"><span class="split-line"><span>Begin with</span></span><span class="split-line"><span>a <em>Day.</em></span></span></h2>
-      <p class="lede">{inr(7500)} from Mumbai or Pune. Four hours of guided practice, a ridge, breakfast and lunch, home for dinner.</p>
+      <p class="lede">{inr(7500)} from Mumbai or Pune. Four hours of guided practice, a ridge, breakfast and a vegetarian lunch, home for dinner.</p>
       <a class="btn solid" href="/enquire/">Enquire</a>
+      <p class="small muted close-free">Not ready for a trip? Join the weekly online sit, free for anyone. We never charge for the practice.</p>
       <div class="langs">
         <p class="dev">बाहर निकलो। भीतर उतरो।</p>
         <p class="dev">बाहेर पडा. आत उतरा.</p>
@@ -302,6 +304,7 @@ const still = [...'STILLNES'];
   .st-grid { display: grid; grid-template-columns: 1fr minmax(0, 520px); gap: clamp(40px, 6vw, 96px) clamp(40px, 6vw, 96px); align-items: end; }
   .st-big { grid-column: 1 / -1; }
   .st-side { grid-column: 2; }
+  .st-pos { font: 300 clamp(24px, 2.2vw, 32px)/1.25 var(--display); font-variation-settings: "SOFT" 100, "opsz" 144; color: var(--chuna); margin: 28px 0 18px; }
   .st-big { font-size: clamp(42px, 7vw, 120px); }
   .st-dev { font-size: clamp(22px, 2vw, 30px); color: var(--brass); line-height: 1.5; margin-bottom: 14px; }
   @media (max-width: 900px) { .st-grid { grid-template-columns: 1fr; } .st-side { grid-column: 1; } }
@@ -427,6 +430,7 @@ const still = [...'STILLNES'];
   .close { text-align: center; }
   .close-in { display: flex; flex-direction: column; align-items: center; gap: 28px; }
   .close .lede { margin: 0 auto; }
+  .close-free { max-width: 46ch; margin: 0 auto; }
   .langs { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 40px; margin-top: 36px; color: var(--muted); font-size: 18px; }
   .langs p { margin: 0; }
 </style>

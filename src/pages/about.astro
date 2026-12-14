@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
 import Atmos from '../components/Atmos.astro';
 ---
-<Base title="About" description="Anapana: why a company built on the breath going out and coming back, in the Sahyadri hills between Mumbai and Pune.">
+<Base title="About" description="Practice at the centre. The land as the teacher. Small hosted groups in the Sahyadri hills between Mumbai and Pune, with one practice on every trip, never charged for.">
   <PageHead label="About" lines={['Out and in', 'are one <em>breath.</em>']} art="dawn" k="head-about" seed={31} />
   <section class="sec">
     <div class="wrap ab">
@@ -11,10 +11,22 @@ import Atmos from '../components/Atmos.astro';
         <p class="ab-big">A journey out into the hills is the same movement as a journey inward. We built a company on that idea.</p>
       </div>
       <div class="rv d1">
-        <p class="muted">The name is a word about breath. In Pali and Sanskrit, ānāpāna is breathing in and out, the first thing taught on a meditation course. The word also reads the same backwards. So, we think, does a good trip: you go out, and you come back changed by having gone.</p>
-        <p class="muted">Anapana was started by a founder who grew up in Mumbai walking in the Sahyadri, spent twenty-five years building technology companies in the United States, and has kept a yoga and meditation practice for fifteen years. Long walks in other ranges made one thing plain: India's hills had everything except a company that put the walking, the practice, the food and the care together properly.</p>
-        <p class="muted">We start small and on foot. Monsoon pilots from June 2028 test everything at real prices. The full season opens in October 2028 with partner lodges. Our own basecamp, Anapana Vihara, follows in October 2030 if the first two years earn it.</p>
+        <p class="muted">The name is a word about breath. In Pali and Sanskrit, ānāpāna is breathing in and out. The word also reads the same backwards. So, we think, does a good trip: you go out, and you come back.</p>
+        <p class="muted">Anapana was started by a founder who builds technology companies and has walked these hills for years. Long walks in other ranges made one thing plain: India's hills had everything except a company that put one practice at the centre, and the walk, the table and the care around it.</p>
+        <p class="muted">We start small and on foot. Monsoon pilots from June 2028 test everything at real prices. The full season opens in October 2028 with partner lodges. Our own camp follows in October 2029, and the Basecamp, in garden cottages, in October 2030, each only if the years before have earned it.</p>
       </div>
+    </div>
+  </section>
+  <section class="sec-s pos">
+    <div class="wrap">
+      <p class="label">What we are</p>
+      <p class="display pos-t rv">Practice at the centre. <em>The land as the teacher.</em></p>
+      <p class="pos-c muted rv d1">Not a spa. Not a clinic. Not a trek group.</p>
+      <ol class="proofs">
+        <li class="rv d1"><span class="num p-n">01</span><span>One practice on every trip, in stated hours: 4 on a Day, 10 on a Weekend, 20 on a Journey. We never charge for it.</span></li>
+        <li class="rv d2"><span class="num p-n">02</span><span>Every trip leaves the gate, and the route decides where we sleep.</span></li>
+        <li class="rv d3"><span class="num p-n">03</span><span>Twelve to fourteen guests, one named host, one table. The table is vegetarian, seasonal and without alcohol.</span></li>
+      </ol>
     </div>
   </section>
   <section class="sec-s"><div class="wrap vals">
@@ -28,6 +40,11 @@ import Atmos from '../components/Atmos.astro';
 <style>
   .ab { display: grid; grid-template-columns: 1fr 1.3fr; gap: clamp(32px, 6vw, 96px); }
   .ab-big { font: 300 clamp(30px, 3.2vw, 48px)/1.2 var(--display); color: var(--chuna); }
+  .pos-t { font-size: clamp(34px, 4.6vw, 72px); max-width: 20ch; margin: 14px 0 18px; }
+  .pos-c { font-size: clamp(17px, 1.4vw, 20px); max-width: 52ch; margin-bottom: 28px; }
+  .proofs { list-style: none; margin: 0; padding: 0; max-width: 820px; }
+  .proofs li { display: grid; grid-template-columns: 56px 1fr; padding: 18px 0; border-top: 1px solid var(--line); color: var(--chuna); font-size: clamp(17px, 1.5vw, 21px); }
+  .p-n { color: var(--brass); font-size: 14px; padding-top: 5px; }
   .vals { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
   .v { border-top: 1px solid rgba(214,174,99,.45); padding-top: 18px; } .v h3 { margin-bottom: 10px; }
   .cr { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }

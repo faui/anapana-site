@@ -8,10 +8,10 @@ const i = products.findIndex((p) => p.slug === slug);
 const p = products[i];
 const heroPhoto: any = p.photo ? (photosData as any)[p.photo] : null;
 const next = products[(i + 1) % products.length];
-const arts: Record<string, string> = { days: 'mist', weekends: 'ridge', journeys: 'cave', 'short-retreats': 'dawn', retreats: 'night', teams: 'water', schools: 'rock' };
+const arts: Record<string, string> = { days: 'mist', weekends: 'ridge', journeys: 'cave', 'short-retreats': 'dawn', retreats: 'night', teams: 'water' };
 const picks: Record<string, string[]> = {
   days: ['recovery', 'first', 'kitchen', 'kit'], weekends: ['abhyanga', 'talk', 'first', 'single'], journeys: ['shirodhara', 'series', 'single', 'portrait'],
-  'short-retreats': ['doctor', 'sit', 'breath', 'night'], retreats: ['reset', 'sit', 'sanskritcourse', 'single'], teams: ['first', 'kitchenhands', 'baithak', 'talk'], schools: ['talk', 'kitchen', 'village', 'kit']
+  'short-retreats': ['yoga', 'abhyanga', 'recovery', 'night'], retreats: ['shirodhara', 'swedana', 'series', 'single'], teams: ['first', 'kitchenhands', 'baithak', 'talk']
 };
 const sugg = (picks[p.slug] || []).map((id) => options.find((o) => o.id === id)!).filter(Boolean);
 import photosData from '../../data/photos.json';
@@ -100,7 +100,7 @@ import { credit } from '../../data/photo';
 
   <section class="sec-s fnd">
     <div class="wrap fnd-grid">
-      <div><p class="label">Free with every booking</p><h3>Foundations</h3><p class="small muted">Watch in the app before you come, or on the coach with the trip lead.</p></div>
+      <div><p class="label">Free with every booking</p><h3>Foundations</h3><p class="small muted">Watch in the app before you come, or on the coach with the trip lead. We never charge for the practice: a talk with the teacher and a breath session are free on every trip.</p></div>
       <ul class="fnd-list">{foundations.map((f) => <li><span class="fnd-n">{f.name}</span><span class="small muted">{f.where}</span></li>)}</ul>
     </div>
     <div class="wrap"><ul class="terms small muted">{terms.map((t) => <li>{t}</li>)}</ul></div>

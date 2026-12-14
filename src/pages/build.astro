@@ -1,9 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
-import { products, options, optionGroups, passes, terms, GST_RATE, GST_LABEL, inr } from '../data/catalogue';
+import { products, options, optionGroups, passes, terms, freePractice, GST_RATE, GST_LABEL, inr } from '../data/catalogue';
 const data = { products: products.map((p) => ({ slug: p.slug, name: p.name, price: p.price, unit: p.unit, practice: p.practice, kicker: p.kicker })), options, GST_RATE, GST_LABEL };
 ---
-<Base title="Build your trip" description="Choose a base trip, add Ayurvedic treatments, practice, trail extras, culture and comfort, and see the price with GST shown by category.">
+<Base title="Build your trip" description="Choose a base trip, add Ayurvedic treatments, yoga, First Rope, culture and comfort, and see the price with GST shown by category. We never charge for the practice.">
   <section class="bh">
     <div class="wrap">
       <p class="label brass rv">Build your trip</p>
@@ -59,6 +59,11 @@ const data = { products: products.map((p) => ({ slug: p.slug, name: p.name, pric
                 </li>
               ))}
             </ul>
+            {g.key === 'mind' && (
+              <ul class="free">
+                {freePractice.map((f) => <li><span class="o-name">{f.name}</span><span class="small muted">{f.text}</span><span class="free-p">Never charged</span></li>)}
+              </ul>
+            )}
           </div>
         ))}
       </fieldset>
@@ -69,6 +74,7 @@ const data = { products: products.map((p) => ({ slug: p.slug, name: p.name, pric
         <div class="pass-grid">
           {passes.map((p) => <div class="pass"><p class="label brass">From {p.from}</p><p class="o-name">{p.name}</p><p class="small muted">{p.holds}</p><p class="num pp">{inr(p.price)} <s class="small muted">{inr(p.list)}</s></p></div>)}
         </div>
+        <p class="small muted pass-note">Every pass is used within twelve months. We sell nothing that runs longer.</p>
       </div>
     </div>
 
@@ -138,6 +144,12 @@ const data = { products: products.map((p) => ({ slug: p.slug, name: p.name, pric
   .opt .stepper { margin: 0 0 16px 42px; }
   .pass-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
   .pass:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .free { list-style: none; margin: 18px 0 0; padding: 0; border-top: 1px dashed var(--line); }
+  .free li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; padding: 14px 0 14px 42px; border-bottom: 1px solid var(--line-2); }
+  .free li .small { grid-column: 1; }
+  .free-p { grid-column: 2; grid-row: 1 / span 2; align-self: center; font: 500 11px/1 var(--ui); letter-spacing: .14em; text-transform: uppercase; color: var(--ghat-l); }
+  .pass-note { margin-top: 16px; }
+  @media (max-width: 600px) { .free li { grid-template-columns: 1fr; padding-left: 0; } .free-p { grid-column: 1; grid-row: auto; } }
   .pass { border: 1px solid var(--line); border-radius: 4px; padding: 22px; display: flex; flex-direction: column; gap: 8px; }
   .pp { color: var(--brass); margin-top: auto; font-size: 20px; }
   .b-sum { position: sticky; top: 100px; }
@@ -179,7 +191,7 @@ const data = { products: products.map((p) => ({ slug: p.slug, name: p.name, pric
   function render() {
     const p = cat.products.find((x: any) => x.slug === state.base) || cat.products[1];
     document.getElementById('g')!.textContent = String(state.g);
-    document.getElementById('gunit')!.textContent = p.unit === 'a guest-day' ? 'guest-days' : p.unit === 'a student-day' ? 'student-days' : state.g === 1 ? 'guest' : 'guests';
+    document.getElementById('gunit')!.textContent = p.unit === 'a guest-day' ? 'guest-days' : state.g === 1 ? 'guest' : 'guests';
     document.getElementById('sname')!.textContent = p.name;
     const lines: [string, number, string][] = [[`${p.name} × ${state.g}`, p.price * state.g, 'package']];
     Object.entries(state.q).forEach(([id, q]) => { const o: O = cat.options.find((x: O) => x.id === id); if (o) lines.push([`${o.name}${q > 1 ? ' × ' + q : ''}`, o.price * q, o.gst]); });

@@ -45,16 +45,6 @@
     "model": "black-forest-labs/flux-2-klein-4b",
     "take": 2
   },
-  "hero-schools": {
-    "avif": "/media/hero-schools.avif",
-    "webp": "/media/hero-schools.webp",
-    "w": 1536,
-    "h": 864,
-    "alt": "Students in helmets watching an instructor at the foot of a basalt crag",
-    "ai": true,
-    "model": "black-forest-labs/flux-2-klein-4b",
-    "take": 1
-  },
   "pillar-in": {
     "avif": "/media/pillar-in.avif",
     "webp": "/media/pillar-in.webp",
@@ -81,16 +71,6 @@
     "w": 1280,
     "h": 960,
     "alt": "A group sitting in a circle on a grassy plateau",
-    "ai": true,
-    "model": "black-forest-labs/flux-2-klein-4b",
-    "take": 1
-  },
-  "line-schools": {
-    "avif": "/media/line-schools.avif",
-    "webp": "/media/line-schools.webp",
-    "w": 1280,
-    "h": 960,
-    "alt": "Students reading a map with an instructor on a hill path",
     "ai": true,
     "model": "black-forest-labs/flux-2-klein-4b",
     "take": 1
