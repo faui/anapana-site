@@ -53,6 +53,7 @@ Pre-launch 2027: −17. Investment 745 (₹7.45 crore, ≈ $850,000); revenue 14
 - Wikimedia Commons: real photos of real places (`scripts/fetch-commons.mjs`), credited on `/credits/`.
 - Gemini: key works but image models need billing (not used: zero budget).
 - Node fetch needs `NODE_USE_ENV_PROXY=1` to use the proxy.
+- Network: Unrestricted (since 14 Dec 2026), so research can open source pages. The environment also holds dev keys from the founder's other startup (Supabase, Razorpay test, Resend, Turnstile, Upstash and others); the founder allows reusing them where the infrastructure fits.
 
 ## Rules
 - Real forts, caves and named places: real photographs only. AI images only for atmosphere, always labelled AI-generated with the model on `/credits/`.

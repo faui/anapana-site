@@ -8,19 +8,19 @@ Updated: 14 Dec 2026 (evening UTC). Update this file at the end of every work bl
 - Counsel brief: L19–L27 and an insurance-broker list added 14 Dec. L27 (the name) answer needed by 28 Feb 2027.
 - Website: live at anapana.gozaika.in; deploys on every push to `main`; `ignoreCommand` skips builds when no site file changed; retention production 1 week, others 1 day. /x is a library with Pagefind search and groups (`src/data/library.ts`). Business idea page has a pause control.
 - Brand: "Go out to go in."; One breath wordmark; breath 4 s in, 2 s still, 6 s out.
+- Network: Unrestricted since 14 Dec 2026 (founder's request; Default environment, so it applies to all the founder's sessions on it). The borrowed environment variables from the founder's other startup are dev keys; the founder said they may be reused.
 - Permissions: repo `.claude/settings.json` (broad allow list, writes anywhere, force-push denied, artifact publish hook). This session also has a copy in `/root/.claude/settings.json` because it started before the repo was attached; sessions started with the repo selected read the repo file.
 
 ## Next (in order)
 1. Founder's answers (asked 14 Dec): (a) take "Anapana" out of product names now ("guided practice", "The Circle", "the Basecamp"); (b) will they run the quiet guest test (12–15 people who have sat a course) in Jan–Feb 2027. Then prepare the test script and a neutral page.
 2. Propagation pass of v3.3 and research responses to all documents (section 17.5), together with the product-label change if approved; re-export /x; update CLAUDE.md base-case figures.
-3. Verification pass of research facts once the network allows opening pages (each dossier lists "pages to open").
+3. Verification pass of research facts against source pages (two helpers started 14 Dec, after the network was opened); then refresh the three research docs and /x copies.
 4. Next deep dives: route dossiers on private land and estates for monsoon pilots; climbing-school and Ayurveda partner long-list; demand test design (interviews, waitlist with a free database).
 5. App: keep extending the spec; build starts September 2027.
 
 ## Waiting on the founder
 - The two answers in Next 1; the name decision by 28 Feb 2027.
 - New Resend key (enquiry emails fail: key rejected).
-- Remove the other company's secrets from this environment, then allow Unrestricted network, so research can open source pages.
 - Native reader for Devanagari, Marathi and Telugu text, including the tagline translations.
 - Later: Cloudflare token permissions (Pages, Access, DNS) if the library moves behind an email login.
 
