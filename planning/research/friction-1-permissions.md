@@ -4,8 +4,15 @@ Prepared 14 December 2026 for Anapana. Launch: Friday 6 October 2028. Monsoon pi
 
 ## How to read this dossier
 
-- **Method.** All research was done with web search. I tried to open three pages directly (the Indian consulate in Birmingham's OCI page, the Maharashtra Tourism adventure policy PDF, and an English translation of the policy hosted by Viristar). All three were refused by this session's network (the hosts are not on the allowed list). I did not retry.
-- **So every fact below rests on a search-result summary, not on a page I read.** Each source is marked "summary". Treat figures, dates and quotes as leads to confirm, not as verified text. Where a search turned up nothing, I say "not found".
+- **Method (first pass, 14 Dec 2026).** The first draft was written from web-search summaries only. The network then refused the pages themselves.
+- **Fact-check (second pass, 14 Dec 2026).** The network was opened and the decision-relevant claims were checked against the pages themselves. Each checked claim now carries one of three markers:
+  - "verified (page read, 14 Dec 2026)": the page was opened and says what the dossier says.
+  - "corrected (page read)": the page was opened and the claim was wrong or incomplete; the text now follows the page.
+  - "summary": not checked against the page; still a lead to confirm. A claim with only a source number and no marker is also still summary.
+- **Verified on 14 Dec 2026:** the OCI notification S.O. 1050(E) (gazette copy); the 2019 and 2025 peak-climbing clauses (S.O. 4571(E) and S.O. 3986(E)); the Maharashtra adventure GR of 24 August 2021 (English text) and its land safety guidelines (Appendix C); most monsoon orders and incidents in section 3; the ASI list of protected monuments; the ASI guide policy (rule 8(d)); the UNESCO and PIB fort lists; MMRCC; the ASC360 rate sheet; Hanifl Centre and NOLS course pages.
+- **Still summary only:** the gazette text and S.O. number of the August 2025 OCI rule (only law-report and news pages were read); FEMA and MCA points (section 1.3, 1.4); national guidelines and BIS (2.3); Ministry of Tourism operator figures (the PDF returned an error); the Maharashtra 1962 rules and the state list of protected forts (the state archaeology site did not show a list); alcohol and drone rules; public liability products and exclusions; hospitals; kayaking.
+- **Pages that could not be reached:** egazette.gov.in and egazette.nic.in (no response); the ASI Chennai copy of the 1959 rules; the Ministry of Tourism question PDF (server error); the Bamako embassy release (not found); the two ASC360 documents on the trek operator site (now removed). District collector sites load, but their orders were not searched; news reports were used instead.
+- Where a search or a page turned up nothing, I say "not found".
 - **Dates.** "Date" is the date of the source page as shown in the search result. "Not shown" means the result gave no date.
 - **Severity scale.** *Could stop launch* / *Costs time or money* / *Minor*.
 - **Owners.** Founder, lawyer, accountant, ops (operations head from February 2028).
@@ -18,33 +25,35 @@ Prepared 14 December 2026 for Anapana. Launch: Friday 6 October 2028. Monsoon pi
 ### 1.1 Special permission for "mountaineering"
 
 **What the rule is.**
-- A Ministry of Home Affairs notification of 4 March 2021 (reported as S.O. 1050(E)) sets out OCI rights. It requires an OCI cardholder to get "special permission or a Special Permit" before research, missionary or Tabligh work, **mountaineering**, journalism, and internships or jobs at foreign missions. It also requires prior permission to visit protected, restricted or prohibited areas. [S1, S2, S3]
-- Permission comes from the "competent authority", the Foreigners Regional Registration Officer (FRRO), or the Indian mission. Indian missions say it is applied for online through a sub-portal "Apply for Special Permission (Only for OCI cardholders)" on ociservices.gov.in. [S3, S4, S5]
-- **"Mountaineering" is not defined** in anything I found. No source sets a height or says whether trekking counts. Not found.
-- **Processing time: not found.** No mission or FRRO publishes a time for special permission.
+- A Ministry of Home Affairs notification, S.O. 1050(E) dated 4 March 2021, made under section 7B(1) of the Citizenship Act, sets out OCI rights. Its text: "for undertaking the following activities, the OCI cardholder shall be required to obtain a special permission or a Special Permit, as the case may be, from the competent authority or the Foreigners Regional Registration Officer or the Indian Mission concerned, namely: (i) to undertake research; (ii) to undertake any Missionary or Tabligh or **Mountaineering** or Journalistic activities; (iii) [internships or jobs at foreign missions]; (iv) to visit any place which falls within the Protected or Restricted or prohibited areas". [S17, S3; verified (page read, 14 Dec 2026)]
+- Who grants it: "the competent authority or the FRRO or the Indian Mission concerned". The notification names no single office. [S17; verified (page read, 14 Dec 2026)]
+- How to apply: online, on the OCI portal. A 2021 embassy notice names a sub-portal "Apply for Special Permission (Only for OCI cardholders)" [S5; verified (page read, 14 Dec 2026)]. The Birmingham consulate points to https://ociservices.gov.in/onlineOCI/applyOnline and says that, except for protected and restricted area permits, prior permission for OCI cardholders is **free** ("on gratis basis"). [S4; verified (page read, 14 Dec 2026)] The portal's public pages repeat the rule and say "For requisite special permission, OCI Cardholder may visit https://ociservices.gov.in"; the form itself sits behind a login. [S18; verified (page read, 14 Dec 2026)]
+- **"Mountaineering" is not defined** in the notification or on the portal pages read. No height, no word on trekking. Not found.
+- **Processing time: not found.** The notification, the portal's public pages and the consulate page give no time. Not found.
 - **Owner-versus-guide question: not found.** No source says whether an OCI who only owns or directs a company, while Indian guides lead, needs permission.
 
 **A second, older rule that matters more than expected.**
-- A December 2019 amendment to the Foreigners Order, 1948 (reported 19–20 December 2019) says no foreigner or group of foreigners "shall climb or attempt to climb any mountain peak in India", except peaks opened for mountaineering or trekking, without the central government's written permission. [S7, S8]
+- The Foreigners (Amendment) Order, 2019 (S.O. 4571(E), order dated 19 December 2019) replaced paragraph 11B of the Foreigners Order, 1948, "Restrictions on mountaineering expeditions". So the rule is older than 2019; the 2019 order rewrote it. [S19; corrected (page read): the dossier called it a new 2019 rule]
+- **The clause was carried into the 2025 law.** The Immigration and Foreigners Order, 2025 (S.O. 3986(E), 1 September 2025, made under the Immigration and Foreigners Act, 2025) supersedes the Foreigners Order, 1948. Its paragraph 11(1) reads: "No foreigner or group of foreigners shall climb or attempt to climb any mountain peak in India, except those peaks with routes as specified in the First Schedule, — (a) without obtaining the prior permission in writing of the Central Government; and (b) without specification of route to be followed, attachment of a liaison officer and use of photographic and wireless communication equipment, as may be specified in this behalf by the Central Government." Paragraph 11(2): applications go to the Indian Mountaineering Foundation (IMF), New Delhi, on the form in the Second Schedule. [S38; corrected (page read): the dossier said this could not be confirmed]
+- The First Schedule lists open peaks in Himachal Pradesh, Jammu and Kashmir, Ladakh, Sikkim and Uttarakhand only. **No Maharashtra peak is listed.** So, read literally, any Sahyadri "mountain peak" needs prior written permission through the IMF. [S38; verified (page read, 14 Dec 2026)]
+- The Immigration and Foreigners (Exemption) Order, 2025 and the Immigration and Foreigners Rules, 2025 contain no exemption for OCI cardholders from this paragraph, and no peak clause of their own. [S39; verified (page read, 14 Dec 2026)]
 - An OCI cardholder is a foreign national in law, so this reads onto the founder. **It also reads onto every foreign guest** on a climbing class.
-- The open-peak lists and Indian Mountaineering Foundation (IMF) permits are about Himalayan peaks. No Sahyadri peak appears in anything I found. [S6, S7]
-- In 2025 India passed the Immigration and Foreigners Act, 2025 and new orders under it. **I could not confirm whether the peak-climbing clause was carried into the 2025 orders.** [S9]
-- Whether a Sahyadri fort, a pinnacle such as a "sulka", or a crag counts as a "mountain peak" is not addressed in anything I found.
+- Whether a Sahyadri fort, a pinnacle such as a "sulka", or a crag counts as a "mountain peak" is not defined in the 2025 Order. Not found.
 
 **Implication for Anapana.**
 - The likely reading is that walking up a fort on a public path is tourism, not mountaineering. But that is my inference, not a sourced rule.
 - The risk sits in two places: the founder personally leading climbs or rappels, and foreign guests climbing rock. Pinnacle climbs and technical rock routes look most like "mountaineering" or "climbing a peak".
 - If the lawyer is unsure, the safe path is to apply for special permission early, keep the founder out of any guiding role on rock until answered, and sell climbing to foreign guests only on crags the lawyer clears.
 
-**Action.** Lawyer to answer L5 (already in the brief) and the new question on the 2019 peak rule (L19 below) by 31 March 2027. If permission is advised, the founder applies on the OCI portal by 31 July 2027 (during the first India stay), giving six months before Gate 0. Owner: lawyer, then founder.
+**Action.** Lawyer to answer L5 (already in the brief) and the new question on the peak rule, now paragraph 11 of the 2025 Order (L19 below), by 31 March 2027. Ask also whether the IMF will accept or decline an application for a Sahyadri pinnacle. If permission is advised, the founder applies on the OCI portal by 31 July 2027 (during the first India stay), giving six months before Gate 0. Owner: lawyer, then founder.
 
 **Severity.** *Could stop launch* for the founder's operating role and for climbing sales to foreign guests. Treks and fort walks led by Indian guides look lower risk.
 
 ### 1.2 OCI status after an accident (new rule, August 2025)
 
-**What the rule is.** An MHA gazette notification dated 11–12 August 2025 makes OCI registration liable to cancellation if the holder is sentenced to two years or more, or is **charge-sheeted for an offence punishable with seven years or more**. Reports say this now applies for life, not only in the first five years. [S16]
+**What the rule is.** An MHA notification issued on 11 August 2025 under clause (da) of section 7D of the Citizenship Act makes OCI registration liable to cancellation if the holder "has been sentenced to imprisonment for a term of not less than 2 years", or "has been charge-sheeted for an offence entailing punishment of imprisonment for 7 years or more" (SCC Online's wording). All India Radio adds that it applies whether the conviction is in India or abroad, if the offence is recognised in Indian law. [S16; verified (page read, 14 Dec 2026), law-report and news pages only] The gazette text and S.O. number were not found; egazette.gov.in did not respond. The claim that it now applies for life, not only in the first five years, is in secondary reports only (summary).
 
-**Implication.** A serious guest injury or death can lead to a police case against the operator's directors. If the founder is charged with a serious offence, their right to live in India could be at risk. I did not verify which offences a fatal adventure accident usually brings; the lawyer should confirm (for example, death by negligence under section 106 of the Bharatiya Nyaya Sanhita). Police booked tour operators for promoting trips to a prohibited waterfall (Devkund, Raigad, 2025), so charges against operators do happen. [S49]
+**Implication.** A serious guest injury or death can lead to a police case against the operator's directors. If the founder is charged with a serious offence, their right to live in India could be at risk. I did not verify which offences a fatal adventure accident usually brings; the lawyer should confirm (for example, death by negligence under section 106 of the Bharatiya Nyaya Sanhita). Police booked seven tour operators and Instagram account holders for promoting trips to a prohibited waterfall (Devkund, Raigad, July 2026), so charges against operators do happen. [S49; corrected (page read): the case was in July 2026, not 2025]
 
 **Action.** Lawyer to advise on directors' criminal exposure and the OCI cancellation rule (new L22). Consider whether a resident Indian co-director should be the named "responsible person" on the adventure registration. Decide by Gate 0, end January 2028. Owner: lawyer, founder.
 
@@ -82,31 +91,39 @@ Prepared 14 December 2026 for Anapana. Launch: Friday 6 October 2028. Monsoon pi
 ### 2.1 Maharashtra Adventure Tourism Policy (GR of 24 August 2021)
 
 **What the rule is.**
-- Government Resolution No. TDS2020/09/प्र.क्र.490/पर्यटन, dated 24 August 2021, Tourism and Cultural Affairs Department. The cabinet approved it in July 2021. It covers land, air and water adventure activities. [S20, S21, S27]
-- **This is still the latest version I found.** No revised policy or 2026 draft was found. One blog describing a "2026 policy" looks unreliable and is ignored here.
-- **Who must register:** individuals, partnerships, companies, non-profits, clubs, resorts, adventure camps and training institutes that run any of about 25 listed activities. Trekking, rappelling, nature trails, temporary camping and rock climbing are on the list. [S20, S22, S25]
-- **Not covered:** school programmes, adventure races and competitions, and Forest Department safaris and nature trips where the Forest Department controls entry. [S24, S27]
-- **Process:** a temporary registration certificate from the Directorate of Tourism first, then a final certificate after equipment and staff qualifications are checked. A site inspection may follow. [S20, S24, S26]
-- **Fees (to confirm):** temporary registration ₹500 per activity, paid through the GRAS system; final certificate ₹1,500 per activity (an earlier draft said ₹3,000 per category); renewal ₹1,000 per activity. [S23]
-- **Validity:** temporary certificate one year (one source); final certificate three years. [S23, S24, S25]
-- **Insurance:** participants, and organisers present at the site, must have "adequate insurance cover". Organisers must explain all risks before the activity. **No minimum sum was found.** [S23]
-- **Safety:** the policy draws on ATOAI guidelines and IS/ISO 21101. Reports say it requires trained guides, rescue arrangements, first aid, safety equipment and approvals before activities. [S25, S29]
-- **Staff qualifications and guide-to-guest ratios: not found.** They are likely in the GR's annexures and the Maha Adventure Council safety guidelines, which I could not open.
-- **Committees:** state-level and divisional committees with land, air and water experts. [S26]
-- **Penalties:** a travel site says suspension, financial penalties and possible prosecution. Not confirmed in the GR text. [S26]
-- **Uptake:** the Directorate reported 809 applications and 692 certified operators (date not shown). [S26]
-- **Enforcement is real.** In February 2022 the Directorate issued a show-cause notice to an unregistered group after two trekkers died at Hadbichi Shendi (Thumbs Up Pinnacle) near Manmad, Nashik. In August 2026 the department issued a strong advisory to all operators after a rise in accidents. Pune officials have flagged unregistered operators running ziplining, trekking and water sports. [S25, S30, S31]
-- **History:** the policy follows a Bombay High Court PIL (Mahajan, after a 2006 trekking death) and two earlier GRs (26 June 2014 and 26 July 2018) that trekking groups challenged in court. [S29]
-- **Incentive:** the Maharashtra Tourism Policy 2024 (GR of 18 July 2024) offers registered, eligible adventure units 15% of eligible capital investment, up to ₹15 crore (one state presentation). [S28]
-- **Foreign ownership:** nothing found that bars an OCI-owned company from registering. Not found either way.
+All points below come from the English text of the GR on the Maharashtra Tourism site (the Maha Adventure Council translation; the Marathi GR prevails) unless another source is named. [S20, S22; verified (page read, 14 Dec 2026)]
 
-**Implication.** Registration is mandatory before any paid trek, climb, rappel or kayak session, including the June 2028 pilots. The plan says "registration filed February 2028". That leaves little slack if the final certificate needs an inspection, and the qualification rules are still unknown. The capital incentive could help the 2030 basecamp.
+- Government Resolution No. TDS2020/09/प्र.क्र.490/पर्यटन, dated 24 August 2021, Tourism and Cultural Affairs Department (GR code 202108241644238923). It covers land, air and water adventure activities. [S20; verified (page read, 14 Dec 2026)] The cabinet approved it in July 2021. [S27; summary]
+- **Still the latest version found.** No amendment GR was found on the Tourism site or in news. A Tourism presentation dated 18 June 2025 and an August 2026 advisory both refer to the 2021 policy. [S25, S58; verified (page read, 14 Dec 2026)]
+- **Who must register:** individuals (online or other), adventure tour operators (proprietors, partnerships, companies), non-profits, clubs and amateur organisers, service providers, aggregators, camps and resorts, and training institutes. [S20; verified (page read, 14 Dec 2026)] A Directorate official said 25 types of activity need registration. [S30; verified (page read, 14 Dec 2026)]
+- **Not covered:** competitions; experienced people climbing or trekking on their own responsibility, in groups of **15 or fewer** (this does not cover beginners or paying guests); school activities; and Forest-controlled jeep safaris and nature tours. Nature trails outside sanctuaries are covered. [S20; corrected (page read): the 15-person self-reliant exemption was missing]
+- **Temporary certificate:** apply online to the Director of Tourism, fee ₹500 through GRAS. "After applying for temporary registration, conditional permission will be given for organizing adventure tourism activities." Valid one year; one extension of six months at most, at the Director's discretion. Within that year the organiser must acquire the qualifications in the safety guidelines (certified equipment, trained staff and leaders, infrastructure). Documents: proof of entity, ID (Aadhaar, driving licence or voter ID), PAN, board resolution, office address proof, ITRs for two years and GST certificate if available, rent agreement, and an undertaking to follow the safety guidelines. [S20; verified (page read, 14 Dec 2026)]
+- **Final certificate:** apply at least 60 days before the temporary certificate expires. The divisional committee scrutinises (with a site inspection if needed) and acts within 30 days; the Adventure Tourism Activity Cell grants within 30 days of a complete file. Valid three years. [S20; verified (page read, 14 Dec 2026)]
+- **Fees:** ₹500 (temporary) and ₹1,500 (final) per activity. **Trekking, rappelling, nature trail, temporary camping and rock climbing count as one activity with one certificate.** Zipline, bike tours, cycling and ATVs each need their own. Kayaking falls in the "Water Sports Unit" (one certificate for the unit). Renewal ₹1,000 per activity; the GR says renewal is every two years, which does not match the three-year validity. [S20; corrected (page read): fees confirmed; the land grouping and the two-year renewal were missing]
+- **Districts:** registration for an office lets the organiser run nature trails, temporary camping, trekking and rappelling anywhere in Maharashtra. Activities at a fixed location need a certificate for each location. [S20; verified (page read, 14 Dec 2026)]
+- **Insurance:** "Individual participants as well as organizers who are actually present at the site of adventure activity, should have adequate insurance cover." Organisers must tell participants about the risks, adequate insurance and the need for it, and must follow the safety guidelines on insurance for participants, organisers, employees and contract staff. **No minimum sum.** [S20; verified (page read, 14 Dec 2026)]
+- **Safety rules in the GR itself:** guides and rotating teams on site; parental consent under 18; risk information sent online or by text at booking; police NOC where needed. One clause says that if an activity is run without following the rules and "any hazard is caused to people, then the concerned persons will be charged with culpable homicide"; another says "the organizer will be totally held liable" for an accident. [S20; verified (page read, 14 Dec 2026)]
+- **Staff qualifications and ratios (Appendix C, land safety guidelines, 129 pages).** These are written as guidelines for the organiser's own procedures, not as fixed legal numbers. [S37; corrected (page read): the dossier said not found]
+  - Treks, recommended: Grade C (easy) 1–10 guests need a leader and a co-leader, plus one support leader for each further 1–10; Grade B (steep or some technical difficulty) and Grade A (rock climbing) 1–8 guests need a leader and co-leader (plus a support leader for Grade A), plus one support leader for each further 1–6.
+  - Trek chief leader: First Aid and CPR certificate "mandatory"; basic mountaineering course "preferable".
+  - **Rock climbing chief leader: current Wilderness First Responder (WFR) or Wilderness Advanced First Aid with CPR is "mandatory"**; all leaders a basic rock climbing course or equal experience; assistant leaders preferably a basic mountaineering course.
+  - Other land activities: chief leader First Aid and CPR; WFR or WAFA "preferable"; assistant leaders Wilderness First Aid and CPR.
+- **Committees:** a state-level committee, divisional committees and an Adventure Tourism Activity Cell, each with land, air and water experts. [S20; verified (page read, 14 Dec 2026)]
+- **Penalties:** for running without registration, serious safety breaches or no expert guide: ₹2,000–10,000 for minor or medium breaches; ₹10,000 and sealing of equipment for running unregistered; ₹15,000 and sealing of equipment or office the second time; ₹25,000 and criminal action the third time. The Director may suspend or cancel registration and blacklist an organiser, after a hearing. Appeals within 30 days. Action under the GR is without prejudice to the criminal law and consumer law. [S20; corrected (page read): the dossier said penalties were not confirmed]
+- **Annual report:** every registered organiser files an online report for the previous financial year by 30 June. [S20; verified (page read, 14 Dec 2026)]
+- **Uptake:** 809 applications and 692 certified operators, reported 31 March 2026. [S26; verified (page read, 14 Dec 2026)]
+- **Enforcement is real.** After two trekkers died on 2 February 2022 descending Hadbichi Shendi (Thumbs Up Pinnacle) near Manmad, Nashik, the Directorate issued a show-cause notice to the unregistered agency. [S30; verified (page read, 14 Dec 2026)] On 22 August 2026 the Tourism Department issued a strong advisory to all operators after fatal accidents (a trekker's fall near Khopoli on 2 August, drownings near Malshej). [S25; verified (page read, 14 Dec 2026)] Pune officials have flagged unregistered operators. [S31; summary]
+- **History:** the GR recites two earlier GRs (26 June 2014 and 26 July 2018) challenged by Vasant Limaye and others in the Bombay High Court (writ petitions 8304/2014 and 490/2019). [S20; corrected (page read): the challengers are named in the GR; the Mahajan PIL is from a secondary source only]
+- **Incentive:** eligible adventure units get 15% of eligible capital investment or ₹15 crore, whichever is less, under the Tourism Policy 2024 (Tourism presentation, 18 June 2025). [S58; verified (page read, 14 Dec 2026)]
+- **Foreign ownership:** nothing in the GR bars an OCI-owned company from registering. The document list asks for an applicant ID (Aadhaar, driving licence or voter ID), which suggests the applicant should be a resident Indian. [S20; verified (page read, 14 Dec 2026), inference on the ID point]
+
+**Implication.** Registration is mandatory before any paid trek, climb, rappel or kayak session, including the June 2028 pilots. The GR gives "conditional permission" to operate once the temporary application is made, so the pilots can run on a temporary certificate. But the final certificate must follow within a year, and the qualifications must be in hand by then. Trekking, rappelling, camping and rock climbing need only one land certificate; kayaking needs a separate water certificate. Climbing classes need a chief leader with a current WFR or WAFA. The capital incentive could help the 2030 basecamp.
 
 **Action.**
-- Lawyer: obtain the Marathi GR and the safety annexures and answer L9 in full by 30 September 2027 (already planned), including staff certificates and ratios.
-- Founder: list the activities to register (trekking, nature trail, rock climbing, rappelling, kayaking, temporary camping if needed) by 31 October 2027.
-- Ops/founder: file for temporary registration as soon as the company and named staff exist, **by 15 January 2028** (during the second India stay), not February. Target the final certificate by **30 April 2028**, before pilot bookings open in May.
-- Ask the Directorate whether one registration covers all districts (Pune, Raigad, Thane, Nashik, Ahilyanagar, Satara).
+- Lawyer: read the Marathi GR against the English text and answer L9 by 30 September 2027 (already planned), including whether the Appendix C ratios and certificates are treated as binding at inspection.
+- Founder: list the activities to register (one land certificate: trekking, nature trail, rock climbing, rappelling, temporary camping; one water certificate if kayaking) by 31 October 2027.
+- Ops/founder: file for temporary registration as soon as the company and named staff exist, **by 15 January 2028** (during the second India stay), not February. Target the final certificate by **30 April 2028**, before pilot bookings open in May; the latest legal date is one year after the temporary certificate (18 months with the one extension).
+- Ask the Directorate which of our activities count as "fixed location" activities that need a certificate per site; the office certificate already covers trekking, camping and rappelling statewide.
 
 **Severity.** *Could stop launch* (and the pilots) if not in hand by May 2028.
 
@@ -135,58 +152,65 @@ Prepared 14 December 2026 for Anapana. Launch: Friday 6 October 2028. Monsoon pi
 
 ### 3.1 What the authorities do each year
 
-District collectors, sub-divisional officers (SDOs) and police issue prohibitory orders, now under **section 163 of the Bharatiya Nagarik Suraksha Sanhita (BNSS)** (section 144 CrPC before July 2024), often together with the Disaster Management Act, 2005. The Forest Department closes forts and trails it manages. Typical bans: groups of five or more near listed spots, entering water, going under waterfalls, selfies and reels, alcohol, and sometimes all trekking. **No exemption for registered or guided operators was found in any order.** In Raigad (2025), police booked seven tour operators and Instagram account holders for promoting trips to the banned Devkund waterfall. [S40, S42, S49]
+District collectors, sub-divisional officers (SDOs) and police issue prohibitory orders, now under **section 163 of the Bharatiya Nagarik Suraksha Sanhita (BNSS)** (section 144 CrPC before July 2024), often together with the Disaster Management Act, 2005. The Forest Department closes forts and trails it manages. [S40, S43; verified (page read, 14 Dec 2026)]
+
+There are two kinds of order, and the difference matters:
+- **Activity orders** keep a place open but ban risky acts: entering water, going under waterfalls, selfies and reels at cliffs, alcohol, loud music, vehicles near water. The Lonavala and Maval orders of 2025 and 2026, and the Junnar and Ambegaon order of 2026, are of this kind. In July 2026 the Pune collector said the Lonavala order "is not a ban on tourism". [S42, S44, S45; verified (page read, 14 Dec 2026)]
+- **Closures** stop all entry: Rajgad and Torna (2025, as reported by one outlet), Harishchandragad and the Alang–Madan–Kulang area (Forest, 2025), Devkund and Secret Point (Raigad, 2025 and 2026), Satara's tourist spots (2026), Thane's tourist spots, forts and water bodies (2026), Andharban (July–August 2025), and Sinhagad on red-alert days. [S43, S49, S50, S51, S52, S54, S46; verified (page read, 14 Dec 2026)]
+- **Five-or-more clauses** were in the Pune collector's orders of 14–17 July 2022 and 2–31 July 2024, and the Vasai (Palghar) police order of 25 June–8 July 2024. They were not in the reports of the 2025 and 2026 Lonavala orders. [S41, S40, S53, S42, S44; verified (page read, 14 Dec 2026)]
+- **No exemption for registered or guided operators was found in any order read.** In July 2026 Mangaon police booked seven tour operators and Instagram account holders for organising and promoting trips to Devkund during a BNSS 163 order (SDM Mangaon, 1 July–30 September 2026), under the offence of disobeying a public servant's order. [S49; corrected (page read): this was July 2026, not 2025]
 
 | District / area | Year | Dates | Places named | Source |
 |---|---|---|---|---|
-| Pune (collector) | 2022 | 14–17 July | 1 km around forts, waterfalls, tourist places incl. Sinhagad (Atkarwadi route), Lohagad, Rajgad, Visapur | S41 |
+| Pune (collector, s.144) | 2022 | 14–17 July | 1 km around: Sinhagad and Atkarwadi route; Lohagad, Visapur, Tikona, Tung; **Rajmachi trek**; Andharban, Kundalika valley; Rajgad, Torna; Jivdhan; Bhimashankar trek routes; others. No gathering of five or more | S41; verified (page read, 14 Dec 2026) |
 | Pune (collector) | 2023 | Not found | Not found | – |
-| Pune (collector, BNSS 163 + DM Act) | 2024 | 2–31 July | Bhushi dam, Bendewadi and Dahuli falls, Tiger and Lions Points, Rajmachi Point, Pavana dam, Tata dam, Ghubad lake (Maval); Mulshi dam, Tamhini Ghat forest, Milkybar falls (Mulshi); Khadakwasla, Warasgaon, Sinhagad surroundings (Haveli) | S40 |
-| Pune Forest (Bhimashankar sanctuary) | 2024 | 1 July–30 Sept | Nature trails and waterfalls (Kondhawal, Chondi); one report on Bhimashankar and Tamhini "till 1 September" (year not shown) | S47 |
-| Lonavala and Maval (collector, BNSS 163) | 2025 | about 11 June–31 Aug | Ekvira temple, Karla and Bhaje caves, Bhaje falls, **Lohagad, Visapur, Tikona** | S42 |
-| Bhor SDO (Velhe / Rajgad taluka) | 2025 | 22 June–30 Sept | **Rajgad, Torna**, Lingana, Madhe Ghat, Panshet, Varasgaon, Gunjawani dams; reported as a blanket ban including trekking | S43 |
-| Pune Forest (Sinhagad) | 2025–26 | Single days | Closed 29 May 2025 (inspection); 3–8 July 2026 (landslide at entrance, red alert); other red-alert days | S46 |
-| Lonavala rural police area (collector, BNSS 163) | 2026 | 6 July to 31 Aug, 6 pm–6 am; **revoked 16 July 2026** | Lohagad, Visapur, Tikona, Tung, Bhaje falls, Tiger, Lions, Shivling Points, Pawna dam | S44 |
-| Maval / Lonavala | 2026 | from about 12 July to 31 Aug | 10 spots; deep water, waterfalls, selfies | S44 |
-| Junnar and Ambegaon (SDO) | 2026 | from 8 July | Waterfalls, ghats, forts, dams | S45 |
-| Pune Forest (fort overnight stays) | 31 Dec 2025 | One night | No overnight stay at Sinhagad, Rajgad, Torna, Lohagad, Visapur, **Rajmachi** | S48 |
-| Raigad (district / Mangaon SDM) | 2025 | 17 June–30 Sept (other dates also reported) | Devkund falls, Secret Point, Tamhini (Raigad side); 1 km radius | S49 |
-| Raigad Fort footpath | 2025 | to 15 Aug | Stair path closed (ropeway open) | S49 |
-| Thane | 2021 | from 8 June, open-ended | 1 km around listed falls, lakes, dams incl. base of Mahuli fort, Siddhagad, Malshej | S50 |
-| Thane (Murbad / Malshej) | 2023 | to 31 Aug | Malshej Ghat, Padale dam, Siddhagad | S50 |
-| Thane (collector, DM Act) | Not shown | "Until further notice" | All tourist destinations, forts and water bodies | S50 |
-| Satara | 2025 | 20 June–19 Aug | Kaas plateau, Thoseghar, Vajrai, Lingmala falls, Ajinkyatara fort | S51 |
-| Satara | 2026 | July, "until further orders" | All destinations incl. Mahabaleshwar, Kaas, Thoseghar, Sajjangad, Vasota | S51 |
-| Ahilyanagar / Nashik Forest (Kalsubai–Harishchandragad sanctuary) | 2025 | late June–10 Aug | **Harishchandragad**, Sandhan Valley, Alang–Madan–Kulang, Ratangad; one report adds Kalsubai | S52 |
-| Bhandardara range (Forest) | Not shown | Season | 500 visitors a day at some spots; no entry after 3 pm for overnight visitors in sanctuary areas | S52 |
-| Nashik | 2026 (date conflicts) | Season | About 35 spots incl. Harihar, Anjaneri, Brahmagiri; Igatpuri falls and dams (Bhavali, Vaitarna, Darna). Harihar: 300 a day, groups over 20 register 72 hours ahead, entry closes 2 pm | S52 |
-| Palghar (Vasai police, s.144) | 2024 | 25 June–8 July | Water bodies, waterfalls | S53 |
-| Palghar (Jawhar SDO) | Not shown | to 30 Sept | Falls, dams, lakes in Jawhar and Mokhada | S53 |
-| Andharban and Kundalika valley (Forest, Sudhagad sanctuary) | 2025–26 | Closed 3 July 2025; reopened August with rules | Online booking only (booking.andharban.org), 700 a day (2026), age 16+, **Forest-approved guide mandatory** | S54 |
+| Pune (collector, BNSS 163 + DM Act) | 2024 | 2–31 July | Bhushi dam, Bendewadi and Dahuli falls, Tiger, Lions and Rajmachi Points, Pavana dam and others in nine talukas. No gathering of five or more; no deep water; no selfies or reels | S40; verified (page read, 14 Dec 2026) |
+| Pune Forest (Bhimashankar and Tamhini sanctuaries) | 2024 | From early July to 30 Sept (Lokmat) or to 1 Sept (FPJ) | Six named waterfalls in Bhimashankar and their connecting routes (Kondhwal, Chondi-Khopiwali, others); spots in Tamhini | S47; corrected (page read): the year of the "1 September" report is 2024; the closure named six waterfalls and routes, not all trails |
+| Lonavala and Maval (collector, BNSS 163) | 2025 | 11 June–31 Aug | Activity order at Ekvira temple, Karla and Bhaje caves and falls, **Lohagad, Visapur, Tikona**, Tiger, Lions, Shivling Points, Pawna dam. Breaches under BNS section 223. Not a closure | S42; corrected (page read): an activity order, not a closure of the forts |
+| Bhor SDO (Velhe / Rajgad taluka, DM Act + BNSS 163) | 2025 | 22 June–30 Sept | **Rajgad, Torna**, Lingana, Madhe Ghat, Panshet, Varasgaon, Gunjawani dams. Pune Pulse: "No trekking or entry to forts like Rajgad, Torna, Lingana". Punekar News lists only activity bans | S43; verified (page read, 14 Dec 2026); reports differ on whether trekking was banned |
+| Pune Forest (Sinhagad) | 2025–26 | Single days | Closed 29 May 2025 (inspection); 3 July 2026 (landslide at entrance); closed from 6 July 2026 to at least 8 July (heavy rain) | S46; corrected (page read): 3 July and 6–8 July 2026, not 3–8 July |
+| Lonavala rural police area (collector, BNSS 163) | 2026 | Imposed from midnight on 6 July; scheduled to 31 Aug (a 6 July report said 31 July); **revoked 16 July 2026** | Activity order at Ekvira, Karla and Bhaja caves, Bhaja falls, Lohagad, Visapur, Tikona, Tung, Tiger, Lions, Shivling Points, Pawna dam. Not a closure | S44, S42; corrected (page read): no "6 pm–6 am" limit was found; the FPJ report of 12 July 2026 on "10 spots till 31 August" describes the same order, not a second one |
+| Junnar and Ambegaon (SDO) | 2026 | From 8 July | Activity order at Shivneri, Chavand, Jivdhan, Hadsar, Nimgiri forts, Malshej, Naneghat, Bhimashankar, Kondhaval falls and others | S45; verified (page read, 14 Dec 2026) |
+| Pune Forest (fort overnight stays) | 31 Dec 2025 | One night | No overnight stay at Sinhagad, Rajgad, Torna, Lohagad, Visapur, **Rajmachi** | S48; verified (page read, 14 Dec 2026) |
+| Raigad (district) | 2025 | 17 June–30 Sept | Complete ban on entry: Devkund falls, Secret Point, Tamhini Ghat | S49; verified (page read, 14 Dec 2026) |
+| Raigad (SDM Mangaon, BNSS 163) | 2026 | 1 July–30 Sept | Devkund falls, Secret Point (Tamhini) and 1 km radius. Two tourists drowned; seven operators and account holders booked | S49; corrected (page read): added; this is the case the dossier dated 2025 |
+| Raigad Fort footpath | 2025 | To 15 Aug | Stair path closed (ropeway open); breaches under DM Act sections 51, 54, 56 | S49; verified (page read, 14 Dec 2026) |
+| Thane (collector, s.144 + epidemic and DM Acts) | 2021 | From 8 June | A COVID-era unlock order plus safety: listed falls, lakes, dams, incl. Mahuli and Siddhagad | S50; corrected (page read): the order was partly a COVID measure |
+| Thane (collector; Murbad / Malshej) | 2023 | To 31 Aug | Malshej Ghat | S50; verified (page read, 14 Dec 2026) |
+| Thane (collector, DM Act) | 2026 | From 6 July, "until further notice" | All tourist destinations, forts and water bodies | S50; corrected (page read): the year is 2026 |
+| Satara (collector) | 2025 | 20 June–19 Aug | Kaas plateau, Thoseghar, Vajrai, Lingmala falls, Ajinkyatara fort | S51; verified (page read, 14 Dec 2026) |
+| Satara (collector) | 2026 | From 7 July, "until further notice" | All destinations incl. Mahabaleshwar, Panchgani, Kaas, Thoseghar, Sajjangad, Vasota | S51; verified (page read, 14 Dec 2026) |
+| Ahilyanagar / Nashik Forest (Kalsubai–Harishchandragad sanctuary) | 2025 | Late June–10 Aug | Complete trekking ban: **Harishchandragad**, Sandhan Valley, Ratangad, Alang–Madan–Kulang; Pune Pulse adds Kalsubai | S52; verified (page read, 14 Dec 2026) |
+| Bhandardara range (Forest) | 2025 | Season | 500 visitors a day at other spots; no entry after 3 pm for overnight visitors in sanctuary areas | S52; corrected (page read): the year is 2025 |
+| Nashik (Superintendent of Police) | 2024 | From 12 July | Ban on mass gatherings at 35 spots incl. Harihar, Anjaneri, Brahmagiri, Igatpuri falls, Bhavali and Vaitarna dams | S52; corrected (page read): the year is 2024 |
+| Nashik Forest (Trimbakeshwar range) | 2026 | From 26 June | Harihar: 300 a day, prior permission, groups over 20 register 72 hours ahead, no entry after 2 pm | S52; verified (page read, 14 Dec 2026) |
+| Palghar (Vasai police, s.144) | 2024 | 25 June–8 July | Water bodies, waterfalls; no assembly of five or more | S53; verified (page read, 14 Dec 2026) |
+| Palghar (Jawhar SDO) | 2023 | To 30 Sept | Falls, dams, lakes in Jawhar and Mokhada | S53; corrected (page read): the year is 2023 |
+| Andharban and Kundalika valley (Forest, Sudhagad sanctuary) | 2025–26 | Closed 3 July 2025; reopened 9 Aug 2025 | Online booking only (booking.andharban.org); registered guide compulsory (2025); 700 a day, age 16+, Forest-appointed guide mandatory (2026); entry 6–11:30 am | S54; verified (page read, 14 Dec 2026) |
 
-- **Rajmachi:** no monsoon closure of the Rajmachi trail found, apart from Rajmachi Point (a Khandala viewpoint) in 2024 and the 31 December 2025 night ban.
-- **Tamhini:** covered by the Pune 2024 order and the Raigad 2025 order.
-- **2023 orders:** largely not found, except Thane (Malshej).
+- **Rajmachi:** the Rajmachi trek was in the Pune collector's 14–17 July 2022 order; Rajmachi Point (a Khandala viewpoint) was in the 2024 order; Rajmachi fort was in the 31 December 2025 night ban. [S41, S40, S48; corrected (page read): the dossier said no trail closure was found]
+- **Tamhini:** covered by the Pune 2024 order and the Raigad 2025 and 2026 orders. [S40, S49; verified (page read, 14 Dec 2026)]
+- **2023 orders:** largely not found, except Thane (Malshej) and Palghar (Jawhar).
 
 ### 3.2 Notable incidents
 
-- **Bhushi dam, Lonavala, 30 June 2024.** Five members of a Pune family were swept away by a waterfall stream near the Bhushi dam backwater. Three bodies were found on the day; two children were missing at first. The Shivdurga rescue team searched. The collector's July 2024 order followed. [S55]
-- **Pabe Ghat, June 2026.** A minibus carrying about 22 employees of a Mumbai firm back from a Rajgad trek went into a gorge; two died and about 20 were injured. [S85]
-- **Rajgad, October 2026.** A 35-year-old man collapsed and died while climbing Rajgad. [S85]
-- **Devkund, 2025.** Two tourists drowned; operators were booked. [S49]
-- **Hadbichi Shendi, February 2022.** Two trekkers died on a pinnacle climb run by an unregistered group. [S30]
+- **Bhushi dam, Lonavala, 30 June 2024.** A woman and four children from a Pune family were swept away by sudden flooding near a waterfall by the Bhushi dam. The collector's order of 2–31 July 2024 followed. [S55, S40; verified (page read, 14 Dec 2026)] Body recovery details and the Shivdurga search: summary.
+- **Pabe Ghat, 27 June 2026.** At about 2 am, a minibus carrying 22 employees of a Mumbai firm back from a Rajgad trek broke through a barrier on the last hairpin near Pabe and fell 40–50 feet into a gorge; two died and 20, including the driver, were injured. [S85; verified (page read, 14 Dec 2026)]
+- **Rajgad, 10 October 2026.** A 35-year-old man collapsed while climbing by the Pal Budruk route; he was carried down on a stretcher and declared dead at Velhe rural hospital. [S85; verified (page read, 14 Dec 2026)]
+- **Devkund, July 2026.** Two young men drowned after their group, turned away at the entry point, reached the waterfall by another path. Seven operators and account holders were booked. [S49; corrected (page read): July 2026, not 2025]
+- **Hadbichi Shendi, 2 February 2022.** Two trekkers died and one was injured descending the pinnacle with an unregistered agency. [S30; verified (page read, 14 Dec 2026)]
 
 ### 3.3 What this means for a June–September product
 
-- **The best-known monsoon places are the ones that close.** In 2025 Lohagad, Visapur, Tikona, Rajgad, Torna and Harishchandragad were all closed for most or all of the monsoon. Bhimashankar trails and Andharban closed too.
-- **Closures come with days of notice** and change mid-season (Lonavala, July 2026: imposed on 6 July, lifted on 16 July).
-- **Group size bites.** Orders that ban five or more people near a spot catch a guided group of six to twelve.
-- **No operator exemption** was found. Running a group into a closed area risks prosecution and, for the founder, the OCI rule in 1.2.
+- **Many of the best-known monsoon places close; others stay open with activity bans.** In 2025 Rajgad and Torna (reported), Harishchandragad, Ratangad, Sandhan Valley and the Alang–Madan–Kulang forts were closed for most of the monsoon; Andharban closed for five weeks. Lohagad, Visapur and Tikona stayed open under activity orders (no water, no cliff selfies, no alcohol) in 2025 and 2026. In 2024 six Bhimashankar waterfalls and their routes were closed. [S42, S43, S44, S47, S52, S54; corrected (page read): the dossier said Lohagad, Visapur and Tikona were closed]
+- **Orders come with days of notice** and change mid-season (Lonavala, July 2026: imposed from 6 July, revoked on 16 July; Satara and Thane closed all spots "until further notice" from 6–7 July 2026). [S44, S50, S51; verified (page read, 14 Dec 2026)]
+- **Group size can bite.** The Pune orders of 2022 and 2024 and the Vasai order of 2024 banned gatherings of five or more near listed spots, which catches a guided group of six to twelve. The 2025 and 2026 Lonavala orders, as reported, had no such clause. [S40, S41, S53; verified (page read, 14 Dec 2026)]
+- **No operator exemption** was found. Running a group into a closed area risks prosecution (BNS section 223, Disaster Management Act sections 51–56) and, for the founder, the OCI rule in 1.2. [S42, S49; verified (page read, 14 Dec 2026)]
 - **Insurance** may not pay for an incident inside a prohibited area (to confirm with insurers; see section 5).
 
 **Action.**
 - Founder: during the monsoon 2027 scouting stay, log every order that touches a candidate route (date issued, issuer, places, dates). By 31 August 2027.
-- Founder/ops: design monsoon pilot routes on private land, lodge estates, village paths and low-risk trails that are not on recent prohibited lists, each with a fallback route. No waterfalls, dam edges or stream crossings. By 31 March 2028.
+- Founder/ops: design monsoon pilot routes on private land, lodge estates, village paths and low-risk trails that are not on recent closure lists, each with a fallback route. Places under activity orders only (such as Lohagad and Visapur in 2025–26) can stay in the plan if the route avoids water and cliff edges. No waterfalls, dam edges or stream crossings. By 31 March 2028.
 - Ops: set up a daily check of collector, SDO, police and Forest notices for six districts during June–September 2028, and a guest-facing "route changed" rule in the booking terms (refund or switch). By 31 May 2028.
 - Lawyer: answer new L20 (can a registered, guided group get written permission inside an order's area?). By 30 September 2027.
 

@@ -19,12 +19,12 @@ Three points decide it for me.
 
 ## 3. The factors, one by one
 
-**Established** (all from search summaries in the dossier; no page was read):
-- VRI and Maharashtra use "Anapana" for a free schools programme. VRI reports 43 lakh students (its own count).
-- The Goenka tradition forbids charging for teaching. VRI sits at Igatpuri, on a Journey route.
-- No trademark on "Anapana" was found in India or the US. No history of VRI objecting to a business was found.
-- An Italian paid app and a UK jewellery brand use the name. No travel company does.
-- The word is a general Buddhist term; no lineage owns it.
+**Established** (first written from search summaries; fact-checked by reading pages on 14 Dec 2026, marked below):
+- VRI and Maharashtra use "Anapana" for a free schools programme, MITRA Upakram. Verified (page read, 14 Dec 2026): https://mitraupakram.vridhamma.org/ . **Corrected:** the "43 lakh students" figure was not found on any VRI page read; VRI pages give a target of 2.5 crore children (https://punna.dhamma.org/mitra.php). The "VRI and its authorized representatives only" quote was not found either.
+- The Goenka tradition forbids charging for teaching. Verified, and stronger than first written: VRI's own Anapana page says "there should be no charge whatsoever, in any manner, for attending a Anapana session" (https://www.vridhamma.org/What-is-Anapana). VRI sits at Igatpuri, on a Journey route (S).
+- No trademark on "Anapana" was found in the US: verified, the USPTO search returns no record of any status (14 Dec 2026). India: aggregator only; the IP India search needs a captcha and was not run. EU: not checked (EUIPO and TMview unreachable, WIPO captcha). No history of VRI objecting to a business was found (S).
+- An Italian paid app uses the name: verified, "Anapana: Meditazione Guidata" by Anapana srl, subscription, live since Dec 2024, updated Nov 2026 (https://apps.apple.com/it/app/anapana-meditazione-guidata/id6739505611). A UK jewellery brand used it (S; its site could not be opened). No travel company was found (S).
+- The word is a general Buddhist term; no lineage owns it (S).
 
 **Assumption** (nobody has tested these):
 - That core guests will mind. No guest has been asked.
@@ -47,7 +47,7 @@ Three points decide it for me.
 
 1. **A quiet guest test (zero cost, January–February 2027).** Twelve to fifteen people from the founder's own circle who fit the core guest. All have done at least one 10-day course. Include three serious old students and two teachers we might hire. Show the home page for two minutes. Ask open questions first: "Who runs this? What do you expect to pay? Does anything sit badly?" Ask about the name only at the end. **Clean result:** no more than two show unease, none thinks we are linked to VRI, and no serious old student objects. Four or more uneasy: rename, no more debate.
 2. **The lawyer (already planned; pull it forward to February).** Three questions. Is ANAPANA registrable as a plain word in 41 and 44 without a disclaimer? What does a full IP India search show, sound-alikes included, for ANAPANA and the fallbacks below? Does Anapana srl hold an EU mark in Class 9 or 41? **Clean result:** word mark likely in 39, 41 and 43, and no EU block on the app.
-3. **Domains.** Check anapana.com and .in from a normal network. If the .com is held and in use, that alone pushes toward a rename.
+3. **Domains. Checked 14 Dec 2026 (RDAP and public DNS).** anapana.com is held since 10 Apr 2003 (eNom, renews 10 Apr 2027) by an owner who is not public. It has **no website**, but it has a mail record, so it is probably used for email. anapana.co is held and parked ("recently registered", Namecheap; owner unknown). **anapana.in is free.** So the .com is held but not in public use. That does not by itself force a rename, but we cannot get the .com cheaply, and a guest who types anapana.com reaches nothing. Sources: https://rdap.org/domain/anapana.com ; https://rdap.nixiregistry.in/rdap/domain/anapana.in .
 4. **VRI contact: not before the decision.** VRI cannot give permission, because it does not own the word, and it will not bless a business. A "no" on record would make going ahead look like defiance. Instead, ask one senior old student or teacher, in private, as a fellow meditator. If the name is kept, send a short courtesy letter after the lawyer's view. It informs; it does not ask.
 
 Both clean: keep with mitigations. Either fails: rename.
@@ -64,30 +64,45 @@ Both clean: keep with mitigations. Either fails: rename.
 
 ## 6. Fallback names
 
-I ran one web search per name (summaries only, US index; no trademark register, no domain check). None found a travel or retreat brand under these names, but that is weak evidence. Devanagari and Marathi senses need a native reader. Ranked.
+I first ran one web search per name (summaries only). None found a travel or retreat brand under these names, but that is weak evidence. Devanagari and Marathi senses need a native reader. Ranked.
+
+**Fact-check, 14 Dec 2026: what changed.** I checked the USPTO register and the .com and .in domains for each name. India (IP India, captcha), the EU (EUIPO, TMview) and WIPO could not be searched. Results:
+
+| Name | US marks (USPTO, live) | .com | .in |
+|---|---|---|---|
+| Mauna | Plain MAUNA only in Class 20 (furniture). Hawaii resort marks MAUNA KEA RESORT, MAUNA KEA BEACH HOTEL (41, 43) and MAUNA LANI (43) | Held since 1999, parked, **for sale** (GoDaddy) | **Free** |
+| Dahara | None | Held since 2011 (Alpine Domains); a site is running but could not be opened | **Free** |
+| Umbara | UMBARA, Class 10 (medical goods), a Chinese individual | **Taken 16 Oct 2026** by a drop-catch registrar (likely a reseller) | **Taken 9 Sep 2026** (Namecheap); no site reached |
+| Karvi | KARVI pending, Class 25 (clothing) | Held since 2003, parked (GoDaddy) | **Taken** (Aug 2025): a live T-shirt shop called "Karvi" |
+
+What this means for the ranking:
+- **Mauna and Dahara stay first and second.** Both have a free .in and no US mark in our classes under the plain word. Mauna's .com could be bought; Dahara's .com is in use by someone.
+- **Umbara and Karvi are weaker than first written.** Both .in names are taken, and Karvi is now a live clothing brand in India. Karvi also has a pending US clothing mark. I would drop Karvi as a company name and keep it for the colour.
+- **Dahara's risk from Dharana is higher than first written.** Dharana at Shillim now sells fort treks and cave meditation in our hills (https://dharanaretreat.com/, read 14 Dec 2026). The two names sound alike and would sell overlapping trips. The lawyer's view is still needed before choosing Dahara.
+- None of this changes the main recommendation in section 1. It does change one input in section 4: the .com for Anapana is held but not live, so the domain test neither passes nor fails cleanly.
 
 **1. Mauna (मौन): "silence". Say "MOW-nah".**
 - Fit: you go out to find quiet, and the quiet is inside. It is the pause between two breaths. In Advaita, silence is the highest teaching.
 - Mark: five letters. The still point sits over the U. The cleanest fit of all.
-- Check: Mauna Kea Beach Hotel and Mauna Lani in Hawaii (US Class 43). In Hawaiian "mauna" means mountain: a happy accident, and a search problem. At home, "maun" also means the two-minute silence at a condolence. Test whether families hear "austere".
+- Check: Mauna Kea Beach Hotel and Mauna Lani in Hawaii hold live US marks in Classes 41 and 43 (verified on USPTO, 14 Dec 2026). They are compound names, so "Mauna" alone may still register; the lawyer decides. mauna.in is free; mauna.com is for sale. In Hawaiian "mauna" means mountain: a happy accident, and a search problem. At home, "maun" also means the two-minute silence at a condolence. Test whether families hear "austere".
 - Luxury: two syllables, one meaning, no explaining. In the family of Aman and Vana.
 
 **2. Dahara (दहर): "the small space in the heart, as vast as the space outside". Say "DAH-ha-ra".**
 - Fit: it is the source of our philosophy line. The most exact match to "Go out to go in." and to the founder's own path. No breath in it.
 - Mark: six letters. The still point sits over the gap in the middle, which suits the meaning.
-- Check: **Dharana at Shillim**, a direct rival in the same hills. This may block it. Ask the lawyer first. If cleared, this becomes my first choice.
+- Check: **Dharana at Shillim**, a direct rival in the same hills. It now sells fort treks and cave meditation too (verified 14 Dec 2026), so confusion is more likely. This may block it. Ask the lawyer first. If cleared, this becomes my first choice. No US mark for DAHARA; dahara.in is free; dahara.com is held and in use by someone.
 - Luxury: soft, rare, has a story worth telling once.
 
 **3. Umbara (उंबरा): Marathi for "threshold", the doorstep where outside meets inside. Say "OOM-ba-ra".**
 - Fit: to cross the threshold is to go out. The still point of the breath is a threshold too. Rooted in Marathi, not in any school of practice.
 - Mark: six letters, still point over the middle gap.
-- Check: my Marathi reading needs a native speaker (the word also names the cluster fig tree). Near "umbra" in English. No brand found, on one search.
+- Check: my Marathi reading needs a native speaker (the word also names the cluster fig tree). Near "umbra" in English. No brand found, on one search. **Corrected 14 Dec 2026:** umbara.in (Sep 2026) and umbara.com (Oct 2026) were both registered recently by others; a US mark UMBARA exists in Class 10 (medical goods).
 - Luxury: warm, unusual, easy abroad.
 
 **4. Karvi (कारवी): the Sahyadri shrub that flowers about once in eight years. Say "KAR-vee".**
 - Fit: rarity and patience; pure place. Weak on "in" and on breath. Already our signature colour.
 - Mark: five letters, still point over the R.
-- Check: sounds exactly like Karvy, the Hyderabad broker hit by a fraud case. A Marriott hall in Mahabaleshwar uses the word.
+- Check: sounds exactly like Karvy, the Hyderabad broker hit by a fraud case. A Marriott hall in Mahabaleshwar uses the word. **Corrected 14 Dec 2026:** karvi.in is a live Indian T-shirt shop called "Karvi"; karvi.com is parked; a US KARVI clothing mark (Class 25) is pending. Weak as a company name.
 - Luxury: scarcity is the oldest luxury idea.
 
 **5. Antaryatra (अंतर्यात्रा): "inner journey". Say "un-tar-YAH-tra".**
@@ -98,7 +113,9 @@ I ran one web search per name (summaries only, US index; no trademark register, 
 
 Set aside: Shwaas (unstable spelling, a known film), Soham (common first name), Laya (crowded), Machi (Malhar Machi resort nearby). Pravas, Ekaant and Prana stay on the avoid list.
 
-Sources for my checks, all summary-only: [Karvi Hall, Courtyard Mahabaleshwar](https://spalba.com/properties/courtyard-by-marriott-mahabaleshwar-516/karvi-hall-3149) · [Dharana rebrand](https://manifest-media.in/advertising/180924/landor-gives-hilton-shillim-resort-and-spa-a-refreshed-brand-identity.html) · [Antharyamin, Kerala](https://www.bookyogaretreats.com/antharyamin-resorts/21-day-meditation-and-mantra-chanting-retreat-in-kerala). The Hawaii, Karvy, Laya and "maun" points are my general knowledge, not checked.
+Sources for my first checks, summary-only: [Karvi Hall, Courtyard Mahabaleshwar](https://spalba.com/properties/courtyard-by-marriott-mahabaleshwar-516/karvi-hall-3149) · [Dharana rebrand](https://manifest-media.in/advertising/180924/landor-gives-hilton-shillim-resort-and-spa-a-refreshed-brand-identity.html) · [Antharyamin, Kerala](https://www.bookyogaretreats.com/antharyamin-resorts/21-day-meditation-and-mantra-chanting-retreat-in-kerala). Verified 14 Dec 2026: USPTO trademark search (tmsearch.uspto.gov) for each name; RDAP at https://rdap.org/domain/ and https://rdap.nixiregistry.in/rdap/domain/ for each .com and .in; https://karvi.in/ ; https://dharanaretreat.com/ . The Hawaii marks are now verified. The Karvy, Laya and "maun" points are my general knowledge, not checked.
+
+**Evidence quality (14 Dec 2026).** Verified by reading pages or registries: VRI's no-charge rule, MITRA basics and target, the US register for every name, domain status for every name, the Italian app, and Dharana's off-estate treks. Corrected: the 43 lakh figure and the "authorized representatives" quote (not found), Umbara and Karvi domains. Still unchecked: the India and EU registers (captcha or blocked; the lawyer must run them), whether Anapana srl holds an EU mark, who owns anapana.com and anapana.co, what runs on dahara.com, VRI objection history, and all guest-reaction assumptions.
 
 ## 7. What I would tell the founder face to face
 
