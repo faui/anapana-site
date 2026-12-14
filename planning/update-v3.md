@@ -701,3 +701,101 @@ Scenarios on v3.4 (investment / 2032 EBITDA / payback): asset-light with camp 44
 
 ### 18.6 What each change touches (propagation pass of 14 Dec 2026)
 Business plan; product catalogue and `src/data/catalogue.ts`; website pages and website specification; launch roadmap and checklist; app specification; questions for lawyer and accountant (L5 and L19 narrowed, L21 widened); financial model sheet and model walkthrough; investor deck; business idea page; brand kit (also Telugu out); geography scorecard sheet (new scores and notes); CLAUDE.md base-case figures; /x re-export. Labels from 17.4 are **not** applied: they wait for the name decision.
+
+## 19. Practice at the centre (14 Dec 2026): mission, price tier, halo, catalogue stages, model v3.5, the name
+
+Trigger: the founder's second note of 14 Dec 2026 (a sattvic immersion; practice at the centre and everything else reinforcing it; step away from luxury to "4-star, affordable but upscale"?; garden cottages; sattvic food; Kanha; timeshare; turn the Taj presence into an advantage; score every catalogue element; be brutally honest about constraints and competition; replace "Anapana"). Analysis: `planning/research/positioning-v4.md` (judgement), `planning/research/positioning-facts.md` (facts, sources), `planning/research/constraints-competition.md` (honest register: 33 constraints, six competitor tables, halo options), `planning/research/catalogue-scoring.md` (81 elements scored, five stages), `planning/research/name-sanskrit.md` (35 candidates, checks), `planning/model-v35.js` and `planning/model-v35-outputs.md`.
+
+### 19.1 Verdicts on the founder's ideas
+
+| Idea | Verdict | Why |
+|---|---|---|
+| A sattvic immersion "for recharging and resetting", eight dimensions | **Change.** One centre (steady attention, through the breath) and three supports (the walk; the table; the land and its stories). "Reset" and "recharge" stay out of copy. | Eight equal dimensions is a resort activity menu; outcome words break the voice rules; Kanha sells a "3-Day Reset". |
+| Practice at the centre; everything else reinforces it | **Accept.** The differentiated position. | No upscale Indian operator sells "everything reinforces one practice" (FACTS §3); Plum Village shows the form abroad. It is what "Go out to go in." already says. |
+| Hiking to improve breath, awareness and presence | **Change:** the walk is designed as practice (silent first hour, walking sits); we never promise what it improves; it must still be a great walk. | Outcome promises; the walk is the product guests can judge. |
+| Ajanta, Ellora and other trips as practice | **Accept for the caves; not forced on the forts.** | The caves were cut for this practice; a fort is a walk and a story. ASI rules: L21. |
+| Step away from luxury; "4-star", affordable | **Reject the price step; accept the restraint** (STRA-16, STRA-17). | We already sit under the estates (₹15,000–22,500 a guest-night all-in; Atmantan's floor about ₹23,000, Dharana higher). A cheaper tier cuts margin (v3.5: ₹30,000 Weekend at ₹6,500 stays 947 / 528 / 2034; ₹27,000 at ₹5,000 945 / 513 / 2034, against 913 / 579 / 2033). Free centres cap what practice can earn. IHCL wants to make Atmantan "more accessible" with 13 million members. The cost side is the real lever: the same ₹36,000 Weekend in simpler, characterful stays (₹6,500 a guest-night) gives 875 / 602 / 2033 (scenario until the lodge quotes, 31 Aug 2027). Packages are taxed at 5% either way, so a lower room tier does not lower the guest's GST. |
+| Differentiate on technology and mission | **Change:** technology is the backbone and the cost edge, not the reason to buy; mission differentiates only where it costs us something (practice never charged for; one host; twelve guests). | |
+| Garden cottages that evoke serenity | **Accept for the basecamp** (CAMP-05); the mobile camp stays tented. | Same date, gate and budget (₹4.2 crore; range ₹3.5–5.5 crore a guess); the basecamp serves the monsoon and hot season when tents are weakest. Buildings on leased farmland: L30 before any architect. |
+| Mountains, sea and heritage | **Accept inside STRA-02 only.** Sea is an October–May edition in other people's rooms; no owned coastal build (CRZ, L32). | |
+| Focus on dharana and dhyana | **Reject as a claim or a name; keep as an internal design rule.** Public word: "attention". | "Dharana" is the competitor's name (Dharana at Shillim); dhyana cannot be promised. |
+| Sattvic food as a high focus | **Accept with a limit** (PROD-26): vegetarian, seasonal, alcohol-free house table; "sattvic" claimed only in our own kitchen (camp Oct 2029, basecamp Oct 2030). Teams: PROD-27. | Sattvic food is a common claim (Kanha, SwaSwara, Vana, Shreyas, Woods at Sasan); execution is the difference. |
+| Timeshare on cottages | **Reject** (FINA-12). Safe alternative: small founding-guest credits used or refunded within 365 days (FINA-13, subject to counsel). | Holiday-club consumer record (NCDRC, 30 Oct 2026, no-refund clause "patently unfair"); advances are deposits unless used within 365 days (Companies (Acceptance of Deposits) Rules 2014); the bar on real-estate business for the investment route. Also found: STRA-14's holds for 2029 dates may breach the rule (OPER-06). |
+| Kanha (Heartfulness HQ) | **Learn, do not copy the economics.** Copy: free entry and paid depth; never invoice the practice; food as practice; land regeneration from lease signing; room grades around one practice; Teams as a year-long series. Do not copy: volunteers, donations, a guru, scale, free meals, a township. | Kanha's practice and dining-hall meals are free; rooms ₹250–5,000; retreats ₹15,000–26,000 plus stay (FACTS §1). |
+| High-profile competition as a halo | **Accept** (STRA-18). | See 19.2. |
+
+### 19.2 Mission, positioning and the contrast (STRA-15 pending, default adopted in the documents)
+
+- **Mission (default; wording the founder's to edit):** "We take small groups out into the Sahyadri hills to practise one thing: steady attention, through the breath. The walk, the table, the room and the stories of the land are there to hold that practice, and each is done to the standard of the best small outfitters in the world."
+- **Positioning line:** "Practice at the centre. The land as the teacher." Movement stays as how we practise: everything in STRA-13 holds (axis "stays on one estate → travels through the land"; never claim the premium end is empty). Order of the message: practice (why), movement (how), the land and its stories (with what). STRA-08 and BRND-03 unchanged.
+- **The contrast a guest repeats:** "At the estates you are treated inside the gate. With us you are taught outside it." Three proofs, said as facts with numbers, never as a comparison: (1) one practice on every trip, in stated hours, never charged for; (2) every trip leaves the gate and the route decides where we sleep; (3) twelve to fourteen guests, one named host, one table.
+- **The halo:** IHCL's Atmantan and Dharana at Shillim prove the price, the place and the category to guests and investors. We use that in the plan, deck and idea page; no competitor is named on any public page; no price comparison; never "for less". Biggest risk: IHCL moves into our band (it hits the Short retreat first; answer with proofs 1 and 2, not price).
+- **Tenet 1 (STRA-16 pending):** proposed "Uncompromised quality. Quiet comfort." Execution standard and price tier unchanged; "luxury" leaves our own description (BRND-12). status.md keeps the old wording until the founder answers.
+
+### 19.3 Decisions
+
+| Id | Decision | Owner |
+|---|---|---|
+| STRA-15 | Mission and positioning above | founder (pending, default adopted) |
+| STRA-16 | Tenet 1 wording | founder (pending) |
+| STRA-17 | Price tier held; nothing overnight below ₹13,500 a night; "affordable" answered by format (free practice → Day → Weekend) | claude |
+| STRA-18 | Halo and contrast | claude |
+| STRA-19 | Gate B2 on 30 Nov 2029 before the basecamp build contract | founder (pending, default yes) |
+| PROD-25 | One centre, three supports; practice never priced (private sit and breath clinic become free); house rules: silent first hour, one silent meal, phones away on the trail and at the table | claude |
+| PROD-26 | The house table | claude |
+| PROD-27 | House table for Teams | founder (pending) |
+| PROD-28 | Free basic practice and weekly online sit for anyone (touches APPS-05) | founder (pending, default yes) |
+| PROD-29 | The optimised catalogue: five stages and the cuts (19.4) | claude |
+| PROD-30 | Drop the e-bike day from the Trail menu (keep Journey day 6) | founder (pending, default yes) |
+| BRND-09 | **Rename** ("Anapana" stays the working name until chosen) | founder, decided 14 Dec 2026 |
+| BRND-10 | Superseded by BRND-13 (the test moves to candidate names) | – |
+| BRND-11 | Product labels without "Anapana", adopted now | claude |
+| BRND-12 | Vocabulary: no 4-star, affordable, value, reset, recharge, detox, dharana, dhyana or lineage about ourselves ("luxury" with STRA-16); use attention, quiet comfort, hosted, small group, the house table | claude |
+| BRND-13 | Choose the new name (19.6) | founder (pending) |
+| CAMP-05 | Basecamp in garden cottages (supersedes CAMP-02 in form) | claude |
+| FINA-10 | Set-aside question updated to ₹1.7 crore (v3.5 needs ₹1.69 crore in 2028) | founder (pending) |
+| FINA-11 | Model v3.5 is the base (supersedes FINA-09) | claude |
+| FINA-12 | No timeshare, fractional ownership, pre-sales or multi-year memberships; passes at most twelve months | claude |
+| FINA-13 | Founding-guest credits as a demand test if counsel clears | founder (pending) |
+| LEGL-08 | Counsel L28–L32 and an L21 addition | claude |
+| OPER-06 | Holds name a date within 365 days | claude |
+| OPER-07 | Private Journeys and Teams from 8 guests | claude |
+| MKTG-06 | Free entry, paid depth; three survey cards | claude |
+| TEAM-04 | Head teacher from launch (about ₹20 lakh a year), kitchen lead from mid-2029 (about ₹12 lakh) | claude |
+
+### 19.4 The catalogue, staged (PROD-29; full scores in catalogue-scoring.md)
+
+| Stage | Opens | Adds | Unlocks when |
+|---|---|---|---|
+| 0 | now → Sep 2028 | Free weekly sit, waitlist, survey, ₹5,000 holds (OPER-06), founding credits if cleared, monsoon pilots on private land, the lodge Morning test | – |
+| 1 | 6 Oct 2028 | Weekends ₹36,000 led by the Silent Weekend and Forts and Ghats (₹32,000 in the valley stay until the camp); Monsoon Weekend each June; Days ₹7,500; Teams ₹15,000 a guest-day once 40 pilot guests have paid; Journeys ₹2,46,000 made to order; Foundations, Satsang, Ritu Pass, 21 priced add-ons | Gate 0 and Gate A as decided |
+| 2 | 1 Mar 2029 | Short retreats (Practice, Yoga) at a cool lodge; Darshana Weekend; Firefly Nights; Sea Forts mango edition; sitar, Five verses, the Darshana series; Crossing test | Trailing 12-month revenue ≥ ₹2.0 crore; 25 departures with no serious incident; Weekend load ≥ 9 |
+| 3 | Oct 2029 | Our mobile camp: Forts and Ghats at full price; Journey nights 1–2 and midweek Short retreats in camp; the Crossing if its test passes; "sattvic" in our own kitchen | Gate B as decided; trailing revenue ≥ ₹3.0 crore |
+| 4 | Oct 2030 | The basecamp in garden cottages: Retreats, basecamp Weekends and Short retreats, the full Body menu, the Circle, Basecamp Sessions, the guest hour at the village school | Gate B2 (STRA-19): trailing ≥ ₹4.8 crore, camp ≥ 65 guest-nights Oct–Nov, 30 Retreat holds, L30 clear, two quotes within ₹3.5–5.5 crore |
+| 5 | 2032 | Second camp, phase-two cottages, international and Konkan Journey editions | Gate C; 2031 revenue ≥ ₹19.8 crore; 30% of domestic guests rebook within 12 months |
+
+Cut: Schools (lowest of 81: minors, the founder's OCI exposure, 30% margin), Paddle and Pedal, the Seasonal reset, Potli, the Ayurveda reset focus, the Sanskrit recitation course, the Wellbeing Card. Made free: private sit, breath clinic. Replaced if PROD-28 is adopted: the ₹499 home-practice subscription. Recommended at Gate B: drop the ₹12 lakh training wall. Thresholds: 70% of plan before adding products with no capex; 80% before committing capital (at 80% of plan volume v3.5 pays back in 2036; at 70%, after 2040). A missed threshold holds the stage.
+
+### 19.5 Model v3.5 (planning/model-v35.js, base V35; `node planning/model-v35.js --md`)
+
+V35 = v3.4 + guides tied to volume (60% variable up, 30% down) + head teacher (+29 investment, −10.5 EBITDA 2032) + kitchen lead (+20, −15.7) + priced practice removed (+1, −2.2) + Schools cut (+6, −17.9) + basecamp Body menu trimmed (0, −1.2). runModel(V34) reproduces v3.4 to the rupee.
+
+| ₹ lakh | v3.4 | v3.5 (base) |
+|---|---|---|
+| Investment (peak need incl. ₹75 lakh buffer) | 857 | **913** (₹9.1 crore, about $1.04 million) |
+| Low point of cumulative cash | 782 (2030) | 838 (2030) |
+| Revenue 2028 / 29 / 30 / 31 / 32 | 143 / 634 / 1,500 / 2,590 / 3,464 | 143 / 634 / 1,444 / 2,478 / 3,306 |
+| EBITDA 2028 / 29 / 30 / 31 / 32 | −92 / −88 / 25 / 366 / 627 (18%) | −97 / −109 / −5 / 327 / 579 (18%) |
+| Pre-launch 2027 | −17 | −17 |
+| 2028 cash need (loss + capex) | 164 | 169 |
+| Payback | 2033 | 2033 |
+
+Scenarios on v3.5 (investment / 2032 EBITDA / payback): simpler stays at ₹6,500 875 / 602 / 2033; bookings 20% lower 1,020 / 356 / 2036; bookings 35% lower 1,164 / 189 / after 2040; Journeys and Teams both at half 1,042 / 375 / 2036; Teams at 80% 944 / 529 / 2034; asset-light with camp 507 / 204 / 2036; asset-light no camp 466 / 152 / 2040; no camp 844 / 554 / 2033; Retreat ₹60,000 918 / 529 / 2034; Retreat ₹1,00,000 906 / 647 / 2033; Retreat taxed at 18% (L31) 914 / 569 / 2033; basecamp deferred a year 899 / 482 / 2034; Schools kept 907 / 597 / 2033; severe (half volume, prices −20%) 1,769 / −92 / never. Downsides are worse than on v3.4 because the two new people are fixed costs; Teams (2.97) and Journeys (2.98) score lowest on evidence and carry 45% of 2032 revenue, so both stay behind gates (Teams after 40 paid pilot guests; Journeys made to order).
+
+### 19.6 The name (BRND-09 decided: rename; BRND-13 pending)
+
+Shortlist, in order: **Bhuma** (भूमा, "the vast"; Chandogya 7.23–25: "the vast is joy; there is no joy in the small", then the same said of the self: outer vastness as inner vastness; no lineage owns it; only a dead US mark; bhuma.com for sale, bhuma.in parked, compound domains free), **Nivata** (निवात, "windless"; Gita 6.19, the lamp that does not flicker; Shvetashvatara 2.10, practice by water in a sheltered cave; both domains taken in 2025; Marathi echo निवांत used by small stays, one at Igatpuri), **Mauna**, **Dahara** (closest meaning, but sounds like Dharana; counsel first). The founder's ideas: Poorna stays the Whole pillar and the closing verse, not the name (PURNA YOGA and PURNAM YOGA hold the sound in US class 41; "finished" in Hindi and Marathi; two spellings); Svarupa (SVAROOPA live US class 41, a yoga lineage), Prajna (live US class 41 marks, three spellings), Svabhava (Hindi "temperament"; .in taken 10 Dec 2026), Padmam (the lotus is a party symbol; padmam.com a jewellery shop). Path words (Yatra, Marga, Pantha, Charaiveti) are taken or loaded: the tagline carries the path. India, EU and WIPO registers not searched (captcha): counsel under L27. Path to a decision: read the stories to five people (two foreign) by 31 Jan 2027; counsel by Feb 2027; decide by 28 Feb 2027.
+
+### 19.7 What each change touches (propagation pass of 14–15 Dec 2026)
+
+CLAUDE.md base figures (v3.5); status.md; brand.md (vocabulary, mission, labels); business plan (mission, positioning, contrast and halo, explicit constraints and competition, stages, v3.5); business idea page (same, shorter); catalogue (stages, cuts, practice free, house table, minimums); financial model sheet and walkthrough (v3.5); investor deck (positioning, competition and constraints slides, v3.5); roadmap (Gate B2, holds rule, free sit, head teacher, cottages, name path, L28–L32); counsel questions (L28–L32, L21); app spec (free practice default, no priced practice); website spec and the website (vocabulary, labels, catalogue cuts, house table); brand kit; Sahyadri re-evaluation (its downside figures to v3.4/v3.5). New documents on /x: positioning review, catalogue scoring, name shortlist.

@@ -3195,7 +3195,7 @@
       "id": "FINA-09",
       "area": "FINA",
       "title": "Model v3.4 is the base case",
-      "status": "decided",
+      "status": "superseded",
       "owner": "claude",
       "score": 1,
       "raised": "2026-12-14",
@@ -3222,23 +3222,23 @@
       ],
       "log": "update-v3.md §18.3",
       "supersedes": "FINA-07",
-      "supersededBy": null
+      "supersededBy": "FINA-11"
     },
     {
       "id": "FINA-10",
       "area": "FINA",
-      "title": "Raise the 2028 set-aside from ₹1.5 crore to ₹1.65 crore?",
+      "title": "Raise the 2028 set-aside from ₹1.5 crore to ₹1.7 crore?",
       "status": "pending",
       "owner": "founder",
       "score": 3,
       "raised": "2026-12-14",
       "due": "2028-01-31",
       "decided": null,
-      "question": "Gate 0 asks for ₹1.5 crore set aside for 2028. On v3.4, 2028 needs ₹1.64 crore (operating loss ₹92 lakh plus capex ₹72 lakh), ₹14 lakh more. Options: (a) set aside ₹1.65 crore; (b) keep ₹1.5 crore and draw on the plan’s ₹75 lakh buffer; (c) cut 2028 capex.",
-      "recommendation": "(a) ₹1.65 crore. The buffer is for surprises (monsoon refunds, insurance quotes above mid), not for a known gap; 2028 is the year with the least room to adjust.",
+      "question": "Model v3.5 needs ₹1.69 crore in 2028 (operating loss ₹97 lakh plus capex ₹72 lakh); the set-aside is ₹1.5 crore. Raise it to ₹1.7 crore?",
+      "recommendation": "Yes, raise it to ₹1.7 crore. The alternative is to defer about ₹20 lakh of 2028 capex, which would delay the app or the pilot kit.",
       "decision": null,
       "reason": null,
-      "note": null,
+      "note": "Updated 14 Dec 2026 from ₹1.64 crore (v3.4) to ₹1.69 crore (v3.5).",
       "links": [
         {
           "label": "Launch roadmap",
@@ -3332,7 +3332,7 @@
       "question": null,
       "recommendation": null,
       "decision": "Overnight products stay at about ₹15,000–22,500 a guest-night all-in; nothing overnight below ₹13,500 a night. “Affordable” is answered by format: free practice, then a Day, then a Weekend. A simpler, characterful lodge tier is a cost lever and a fallback, tested in the April 2027 survey and the August 2027 lodge quotes.",
-      "reason": "We already sit under the estates. A ₹24,000 Weekend cuts 2032 EBITDA from 627 to 520 and a ₹20,000 Weekend to 466 (₹ lakh, scratch runs of model v3.4); free centres cap what practice can earn; IHCL is moving into the accessible band with far greater reach.",
+      "reason": "We already sit under the estates. On model v3.5, a ₹30,000 Weekend in ₹6,500 stays cuts 2032 EBITDA from ₹5.79 crore to ₹5.28 crore, and a ₹27,000 Weekend in ₹5,000 stays to ₹5.13 crore; both push payback to 2034, while the same Weekend at ₹36,000 in simpler stays lifts it to ₹6.02 crore. Free centres cap what practice can earn; IHCL is moving into the accessible band with far greater reach.",
       "note": null,
       "links": [
         {
@@ -3454,7 +3454,7 @@
       "due": "2028-01-31",
       "decided": null,
       "question": "Apply the vegetarian, alcohol-free table to Teams offsites too?",
-      "recommendation": "Yes on every day we run; test it first in the ten buyer conversations. If more than three of ten refuse, allow the client’s own dinner on the last night, off our programme. Teams at 80% volume: investment ₹8.89 crore, 2032 EBITDA ₹5.75 crore, payback 2033 (scratch run).",
+      "recommendation": "Yes on every day we run; test it first in the ten buyer conversations. If more than three of ten refuse, allow the client’s own dinner on the last night, off our programme. If refusals cut Teams to 80% of plan: investment ₹9.44 crore, 2032 EBITDA ₹5.29 crore, payback 2034 (model v3.5).",
       "decision": null,
       "reason": "Teams are a large revenue line; corporate buyers may want a bar.",
       "note": null,
@@ -3607,7 +3607,7 @@
     {
       "id": "FINA-11",
       "area": "FINA",
-      "title": "Model v3.5: positioning inputs and the optimised catalogue",
+      "title": "Model v3.5 is the base case",
       "status": "decided",
       "owner": "claude",
       "score": 2,
@@ -3616,21 +3616,25 @@
       "decided": "2026-12-14",
       "question": null,
       "recommendation": null,
-      "decision": "Build model v3.5 on v3.4 with the positioning inputs (basecamp cottages, kitchen lead, head teacher, guides tied to volume, priced practice out) and the optimised catalogue; base decision recorded in §19.",
-      "reason": "The model must carry the new levers and one correction (guides were not tied to volume, which flattered downside cases).",
+      "decision": "Model v3.5 (planning/model-v35.js, base V35) replaces v3.4: v3.4 plus guides tied to volume (60% variable up, 30% down), a head teacher from launch (about ₹20 lakh a year), a kitchen lead from mid-2029 (about ₹12 lakh a year), priced practice removed, Schools cut and the basecamp Body menu trimmed. Investment ₹9.13 crore (about $1.04 million); revenue 2028–32 ₹143 / 634 / 1,444 / 2,478 / 3,306 lakh; EBITDA −97 / −109 / −5 / 327 / 579 (18% in 2032); payback 2033. runModel(V34) still reproduces v3.4 exactly.",
+      "reason": "The new direction has real costs (₹49 lakh of investment, about ₹26 lakh a year by 2032); keeping v3.4 would show investors a company we no longer plan to run. The lodge quotes of 31 Aug 2027 move one input that is already a scenario (simpler stays: 877 / 598 / 2033).",
       "note": null,
       "links": [
         {
-          "label": "Financial model",
-          "href": "/x/dvy24z37ezfd/financial-model/"
+          "label": "Model v3.5 outputs",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/model-v35-outputs.md"
         },
         {
-          "label": "Positioning v4 (analysis)",
-          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
+          "label": "Catalogue scoring and stages",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/catalogue-scoring.md"
+        },
+        {
+          "label": "Financial model",
+          "href": "/x/dvy24z37ezfd/financial-model/"
         }
       ],
       "log": "update-v3.md §19",
-      "supersedes": null,
+      "supersedes": "FINA-09",
       "supersededBy": null
     },
     {
@@ -3785,7 +3789,7 @@
     {
       "id": "TEAM-04",
       "area": "TEAM",
-      "title": "A head teacher of standing is the first practice hire",
+      "title": "Head teacher and kitchen lead",
       "status": "decided",
       "owner": "claude",
       "score": 3,
@@ -3794,7 +3798,7 @@
       "decided": "2026-12-14",
       "question": null,
       "recommendation": null,
-      "decision": "The first hire the positioning depends on is a head teacher of standing (own training, no lineage claim made for us), engaged part-time for pilots from June 2028 and full-time by launch; cost in model v3.5.",
+      "decision": "A head teacher of standing from launch (October 2028), about ₹20 lakh a year (own training; no lineage claimed for us); a kitchen lead from mid-2029, about ₹12 lakh a year. Before launch, freelance teachers run the pilots and the free sit. Both salaries are guesses until the first two job conversations, before Gate 0.",
       "reason": "Proof point 1 (one practice on every trip, taught the same way) needs a named teacher.",
       "note": null,
       "links": [
@@ -3803,8 +3807,132 @@
           "href": "https://github.com/faui/anapana-site/blob/main/planning/research/positioning-v4.md"
         },
         {
-          "label": "Financial model",
-          "href": "/x/dvy24z37ezfd/financial-model/"
+          "label": "Model v3.5 outputs",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/model-v35-outputs.md"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-29",
+      "area": "PROD",
+      "title": "The optimised catalogue: five stages and the cuts",
+      "status": "decided",
+      "owner": "claude",
+      "score": 2,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "The catalogue runs in five stages, each unlocked by a threshold. Stage 0 (now to Sep 2028): free weekly sit, waitlist, holds, monsoon pilots. Stage 1 (6 Oct 2028): Weekends led by the Silent Weekend and Forts and Ghats (₹32,000 in the valley stay until the camp), Days, Teams after 40 paid pilot guests, Journeys made to order, plus Foundations, the Ritu Pass and 21 priced add-ons. Stage 2 (1 Mar 2029, trailing 12-month revenue ≥ ₹2.0 crore): Short retreats, Darshana Weekend, Firefly Nights, Sea Forts. Stage 3 (camp, Oct 2029: Gate B plus ≥ ₹3.0 crore trailing). Stage 4 (basecamp, Oct 2030: Gate B2, STRA-19). Stage 5 (2032: Gate C plus 2031 revenue ≥ ₹19.8 crore and 30% domestic rebooking). Cut: Schools, Paddle and Pedal, the Seasonal reset, Potli, the Ayurveda reset focus, the Sanskrit recitation course, the Wellbeing Card. A missed threshold holds the stage: no new fixed cost until it is met.",
+      "reason": "81 elements scored on eight criteria (fit and margin weighted heaviest). Schools scores lowest of 81 (minors, OCI exposure, 30% margin, takes guides from the peak). At 80% of plan volume v3.5 pays back in 2036; at 70% after 2040, so anything that commits capital needs 80%.",
+      "note": "Partly supersedes PROD-18 (Paddle and Pedal) and the Schools segment (S9, §6).",
+      "links": [
+        {
+          "label": "Catalogue scoring and stages",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/catalogue-scoring.md"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        },
+        {
+          "label": "Model v3.5 outputs",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/model-v35-outputs.md"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "PROD-30",
+      "area": "PROD",
+      "title": "Drop the e-bike day?",
+      "status": "pending",
+      "owner": "founder",
+      "score": 4,
+      "raised": "2026-12-14",
+      "due": "2027-08-31",
+      "decided": null,
+      "question": "The e-bike day scores 1 of 5 on fit (a ride with no practice). Drop it from the Trail menu and keep it only on Journey day 6?",
+      "recommendation": "Yes: keep it on Journey day 6 only, drop it from the Trail menu. The documents follow this until you answer.",
+      "decision": null,
+      "reason": "The fit knock-out in the catalogue scoring.",
+      "note": null,
+      "links": [
+        {
+          "label": "Catalogue scoring and stages",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/catalogue-scoring.md"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-19",
+      "area": "STRA",
+      "title": "Gate B2 before the basecamp build",
+      "status": "pending",
+      "owner": "founder",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": "2028-01-31",
+      "decided": null,
+      "question": "Add a checkpoint on 30 November 2029, before the ₹3.4 crore build contract: trailing 12-month revenue ≥ ₹4.8 crore, camp ≥ 65 guest-nights in October–November, 30 Retreat holds for October–November 2030, counsel clear on buildings on leased land (L30), two quotes inside ₹3.5–5.5 crore. If it fails, the build waits a year.",
+      "recommendation": "Yes. Gate B (June 2029) comes before any camp evidence, and the basecamp is the one step that can sink the company. Adds to STRA-05 and CAMP-03; changes neither.",
+      "decision": null,
+      "reason": "Catalogue scoring, finding 5.",
+      "note": null,
+      "links": [
+        {
+          "label": "Catalogue scoring and stages",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/catalogue-scoring.md"
+        },
+        {
+          "label": "Launch roadmap",
+          "href": "/x/dvy24z37ezfd/roadmap/"
+        },
+        {
+          "label": "Model v3.5 outputs",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/model-v35-outputs.md"
+        }
+      ],
+      "log": "update-v3.md §19",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "OPER-07",
+      "area": "OPER",
+      "title": "Minimum group for private departures: 8",
+      "status": "decided",
+      "owner": "claude",
+      "score": 3,
+      "raised": "2026-12-14",
+      "due": null,
+      "decided": "2026-12-14",
+      "question": null,
+      "recommendation": null,
+      "decision": "Private Journeys and Teams run at list price from 8 guests or people (Weekends and Days stay at 6).",
+      "reason": "Break-even is about 6.6 Journey guests and 6 Teams people on a guessed cost split; 8 leaves a margin until real quotes (31 Aug 2027).",
+      "note": null,
+      "links": [
+        {
+          "label": "Catalogue scoring and stages",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/catalogue-scoring.md"
+        },
+        {
+          "label": "Product catalogue",
+          "href": "/x/dvy24z37ezfd/catalogue/"
         }
       ],
       "log": "update-v3.md §19",
