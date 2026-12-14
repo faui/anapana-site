@@ -1,7 +1,7 @@
 # ANAPANA — brand source of truth (v3 naming and voice added, placeholder name; trademark/domain NOT yet checked)
 
 ## Name
-**Anapana** (आनापान · Telugu ఆనాపాన) — say "AH-nah-PAH-nah".
+**Anapana** (आनापान) — say "AH-nah-PAH-nah".
 - Pali/Sanskrit ānāpāna = āna (in-breath) + apāna (out-breath): "breathing in and out". The first practice taught on a Vipassana course; the world centre of that tradition (Dhamma Giri, Igatpuri) is in these hills.
 - It is a palindrome: ANAPANA reads the same out and back. Out and in are one movement.
 - Hindi echo: आना–पाना = "to come, to find".
@@ -23,12 +23,13 @@ Lines kept from the search: चरैवेति "Keep walking" (Aitareya Brahm
 
 ## Idea
 Out and in are one breath. A journey out into the hills is the same movement as a journey inward.
-Three pillars = the whole person: **OUT** (body: trails, ridges, water, bikes) · **IN** (mind: breath, yoga, silence, attention) · **ONE** (spirit: the land, the hosts, each other; nothing left out).
+Three pillars = the whole person: **OUT** बाहर (body: long walks on ridges, forts, caves, water) · **IN** भीतर (mind: breath, yoga, silence, attention) · **WHOLE** पूर्ण (both as one: the land, the hosts, the care, each other). "Whole" replaced "One" on 14 Dec 2026 (founder): health and whole share a root (Old English hāl), and पूर्ण echoes the Isha Upanishad's "That is whole, this is whole". Visual language for Whole: a single form completed by its reflection in still water (a lone tree or hill mirrored at dawn or dusk); never a religious symbol.
 In the catalogue (v2): OUT = the trails of every Day, Weekend and Journey, and six Rock classes · IN = 4 to 30 hours of guided practice, from a Day to a Retreat · ONE = the treatments, the hosts and the land in its six seasons.
 
 ## Taglines
 - Primary: **Go out to go in.** (13 Dec 2026; was "Go out. Go in."). Going out is the means of going in, so the "to" stays. As a display headline, two lines: "Go out / to go *in.*" (italic on "in." only). Not "Get out to go in": "get out" reads as a dismissal in Indian English.
-- Hindi: बाहर निकलो। भीतर उतरो।  · Marathi: बाहेर पडा. आत उतरा.  · Telugu: బయటికి వెళ్ళు. లోపలికి రా.  (these render the old two-part line; all three need a native speaker, who should say whether to recast them with "to")
+- Hindi: बाहर निकलो। भीतर उतरो।  · Marathi: बाहेर पडा. आत उतरा.  (these render the old two-part line; both need a native speaker, who should say whether to recast them with "to")
+- **Languages (founder, 14 Dec 2026):** the website and brand materials use English, Hindi, Marathi and Sanskrit only. No Telugu anywhere on the site (the Telugu tagline, font and script were removed).
 - Secondary: "The long way in." · "Wander far. Arrive within." · "Two hours from the city. A long way from it." (Mumbai–Pune ads)
 - Philosophy line: "As vast as the space outside, so vast is the space within." — after Chandogya Upanishad 8.1.3 (यावान्वा अयमाकाशस्तावानेषोऽन्तर्हृदय आकाशः)
 - Closing blessing on every itinerary, email and last evening: सर्वे भवन्तु सुखिनः — "May all be well."
@@ -63,8 +64,8 @@ Ratio: ~60% ground (basalt or mist), 25% green, 10% chuna, 5% brass; karvi under
 
 ## Type (all Google Fonts, open licence)
 - **Fraunces** — display, Latin. Weight 300–400, large optical size, soft terminals (font-variation-settings "SOFT" 100, "opsz" 144). Italic for the one emphasised word. Wordmark letters: ANAPANA in Fraunces 300 caps, letter-spacing 0.32em (now drawn as paths inside the One breath wordmark; see Mark).
-- **Anek Latin / Anek Devanagari / Anek Telugu** (Ek Type, Mumbai) — interface and body in three scripts from one design. 400 body, 500–600 labels; labels in caps with 0.14em spacing; tabular numbers for km, metres, ₹.
-- **Tiro Devanagari Sanskrit** (plus Tiro Devanagari Marathi / Hindi for regional copy, **Tiro Telugu**) — display and quotations in Indian scripts; correct Sanskrit conjuncts; Marathi letterforms for ल and श.
+- **Anek Latin / Anek Devanagari** (Ek Type, Mumbai) — interface and body in two scripts from one design. 400 body, 500–600 labels; labels in caps with 0.14em spacing; tabular numbers for km, metres, ₹.
+- **Tiro Devanagari Sanskrit** (plus Tiro Devanagari Marathi / Hindi for regional copy) — display and quotations in Indian scripts; correct Sanskrit conjuncts; Marathi letterforms for ल and श.
 - Scale (px): 72 · 48 · 32 · 22 · 17 (body, line 1.6) · 14 · 12 label.
 - Fallbacks: Fraunces → Georgia, serif; Anek → system-ui, sans-serif; Tiro → "Noto Serif Devanagari", serif.
 
@@ -100,5 +101,8 @@ Calm, exact, warm, unhurried. A well-read guide talking, not a brochure.
 - Giving: partners, not saviours. Do: name the NGO and what the money buys; use the NGO's published numbers; show adults at work with consent; "with the village", not "for the poor"; say donations go to the NGO, never through Anapana. Never: photographs of children anywhere; poverty imagery; "helping the poor", "the less fortunate"; guests as rescuers or a school visit sold as a feel-good moment; credit taken for the NGO's work.
 
 ## App (planned; the founder is a tech entrepreneur — this is a differentiator)
-Guest app: Plan (departures, booking, UPI and international cards) · Ready (6-week prep from wearable data, kit list, medical and diet form) · Trail (offline topo maps, live position, elevation, place-triggered audio stories) · Breath (guided breath, yoga and timed sits tied to places on the route) · Safe (live group tracking to operations, weather and district-order alerts, satellite fallback, SOS) · Concierge (AI helper in English, Hindi, Marathi, Telugu with human handoff) · After (auto-built journal of the trip, a practice plan for home, referrals).
+Guest app: Plan (departures, booking, UPI and international cards) · Ready (6-week prep from wearable data, kit list, medical and diet form) · Trail (offline topo maps, live position, elevation, place-triggered audio stories) · Breath (guided breath, yoga and timed sits tied to places on the route) · Safe (live group tracking to operations, weather and district-order alerts, satellite fallback, SOS) · Concierge (AI helper in English, Hindi and Marathi with human handoff) · After (auto-built journal of the trip, a practice plan for home, referrals).
 Guide app: manifests, medical flags, go/no-go checklist, incident log. v3: the app is now costed in the model (first version ₹45 lakh and video library ₹15 lakh in 2027, releases after, a product engineer from 2028). Concierge moves to a later release; Share (trip posts friends can join, a private highlights reel) and Foundations modules are in the first versions.
+
+## Home breathing guide: endless stillness (14 Dec 2026)
+During the 2-second pause the ring shows the word STILLNESS set inside the circle, evenly spaced all the way round. Only eight letters are drawn (S T I L L N E S): the last S is also the first, so the ring reads stillnesstillness... with no end. The founder asked whether the "three S's at the top" were an opportunity; sharing the S is the answer, and it echoes the palindrome (the end of the word is its beginning, as the out-breath is the start of the next in-breath). "Stillness" stays the word: "pause" is mechanical, "silence" is about sound, "hold" suggests holding the breath, which Anapana does not do.
