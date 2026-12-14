@@ -37,12 +37,38 @@
       "mcp__Claude_Docs__query",
       "mcp__claude-artifacts",
       "mcp__Claude_Docs",
-      "Agent"
+      "Agent",
+      "Bash",
+      "Edit",
+      "Write",
+      "Read",
+      "Glob",
+      "Grep",
+      "WebFetch",
+      "WebSearch",
+      "Skill",
+      "SendMessage",
+      "TaskStop",
+      "mcp__claude-code-remote__send_later",
+      "mcp__claude-code-remote__create_trigger",
+      "mcp__claude-code-remote__update_trigger",
+      "mcp__claude-code-remote__delete_trigger",
+      "mcp__claude-code-remote__list_triggers",
+      "mcp__claude-code-remote__get_trigger",
+      "mcp__claude-code-remote__get_session",
+      "mcp__claude-code-remote__get_environment",
+      "mcp__claude-code-remote__read_documentation"
     ],
     "ask": [
       "mcp__claude-artifacts__delete_artifact",
       "mcp__claude-artifacts__delete_asset",
       "mcp__Claude_Docs__delete"
+    ],
+    "deny": [
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(git push origin --force:*)",
+      "Bash(git push origin -f:*)"
     ]
   },
   "hooks": {
@@ -58,5 +84,6 @@
         ]
       }
     ]
-  }
+  },
+  "autoContinueAtUsageLimit": true
 }

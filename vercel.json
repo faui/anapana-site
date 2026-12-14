@@ -3,6 +3,7 @@
   "framework": "astro",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "ignoreCommand": "git diff --quiet ${VERCEL_GIT_PREVIOUS_SHA:-HEAD^} HEAD -- src public api astro.config.mjs package.json package-lock.json tsconfig.json vercel.json",
   "cleanUrls": true,
   "trailingSlash": true,
   "headers": [

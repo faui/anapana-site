@@ -7,6 +7,12 @@ Anapana is a planned luxury adventure-and-practice outfitter in the Sahyadri hil
 - `planning/`: source of truth for the business decisions and the model (private repository; contains business and personal details, never publish it). Read `planning/update-v3.md` first (section 0 = verdicts on ideas; 11 = v3.1 assumptions; 12 = Trail Fellows; 13 = app decisions; 14 = current timeline and v3.2 base case). Model: `node planning/model-v32.js` (base case = `{ai:1}`; v3.1 kept for reference). `planning/brand.md` = brand rules. `planning/sources/` and `planning/deck/` = editable sources of the published pages and deck; `planning/exports/` = inputs of the shared-document export. The deploy script skips `planning/`, so `planning/` itself never reaches Vercel. Exported copies of the documents are published under `/x/` (see "Shared documents" below).
 - `/x` (`src/pages/x/index.astro`): the founder's list of the website-hosted document copies, each with a small "Claude ↗" link to the live version (owner only). The copies live under `/x/dvy24z37ezfd/<key>/`; the old list address `/x/dvy24z37ezfd/` redirects to `/x/`. Everything under `/x` is noindex (vercel.json headers, robots.txt), not in navigation, no sitemap. Founder's choice (13 Dec 2026): keep the /x route, no password.
 
+## How to work in this project
+- Start every session by reading this file, then `planning/status.md` (current state, next tasks, what waits on the founder), then the relevant section of `planning/update-v3.md`.
+- End every work block by updating `planning/status.md`, then commit and push. That file is the handoff between threads.
+- This thread orchestrates; helpers do bounded jobs: Sonnet for mechanical work, Opus for analysis and writing, Fable only for hard judgement calls. Check a helper's result before reporting it.
+- The founder wants autonomous, high-quality work: do not stop to ask when a sensible default exists; batch questions that truly need the founder.
+
 ## Published documents (claude.ai artifacts; links always open the latest version)
 | Document | URL | Slug |
 |---|---|---|
@@ -37,7 +43,7 @@ The founder shares the documents from https://anapana.gozaika.in/x/ (no password
 Pre-launch 2027: −17. Investment 745 (₹7.45 crore, ≈ $850,000); revenue 148 / 636 / 1,499 / 2,605 / 3,483 (2028–32); EBITDA −76 / −64 / 39 / 393 / 654 (19% in 2032); asset-light (no basecamp) ₹3.4 crore; bookings 35% lower ₹9.4 crore; payback 2033.
 
 ## Environment and media (cloud sessions)
-- Vercel: token saved as a network secret for `api.vercel.com`. Deploy: `NODE_USE_ENV_PROXY=1 node scripts/deploy-vercel.mjs . team_NAkhZyT8h7dhd1PVj6teXKVd anapana --prod` (the Vercel CLI cannot be used: it needs vercel.com, which the network blocks).
+- Vercel: deploys happen by pushing to `main` (the project is linked to the GitHub repository). `ignoreCommand` in vercel.json skips the build when no site file changed (src, public, api, config). Do not also run the API deploy script, or every change deploys twice; keep `NODE_USE_ENV_PROXY=1 node scripts/deploy-vercel.mjs . team_NAkhZyT8h7dhd1PVj6teXKVd anapana --prod` for emergencies only. Free (Hobby) tier: keep deployments few (retention: production 1 week, others 1 day) and the site output small (about 40 MB). Token saved as a network secret for `api.vercel.com`; the Vercel CLI cannot be used (vercel.com is blocked).
 - Cloudflare Workers AI (free tier, 10,000 neurons/day): token saved for `api.cloudflare.com`; account `6661e6f579f02ccb7e4d2721af4f2a16`; model `@cf/black-forest-labs/flux-2-klein-4b`. Script: `scripts/generate-media.mjs`.
 - Pixabay: key in env var `PIXABAY_API_KEY`; script `scripts/fetch-pixabay.mjs` (search → write `media/pixabay/picks.json` → fetch). Photos and short video loops.
 - Wikimedia Commons: real photos of real places (`scripts/fetch-commons.mjs`), credited on `/credits/`.
