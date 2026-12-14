@@ -29,31 +29,32 @@ const SITE = 'https://anapana.gozaika.in';
 const OUT = path.join(ROOT, 'public', 'x', TOKEN);
 const IN = path.join(ROOT, 'planning', 'exports');
 const MANIFEST = path.join(ROOT, 'src', 'data', 'shared-docs.json');
-const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'anapana-export-'));
+const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'bhuma-export-'));
 const TODAY = new Date().toISOString().slice(0, 10);
 
 // Every shared document. `claude` = the 22-character id in its claude.ai link; `ids` = other ids
 // (slugs) that may appear in links to it. Links between documents are rewritten to the local copies.
 const DOCS = {
-  'business-plan': { kind: 'doc', claude: 'Me9VJ2CBPU2HgsGCPAfzkH', ids: ['a7268603-ad95-446f-a4b8-085ecd754c52'], file: 'anapana-business-plan' },
-  'roadmap': { kind: 'doc', claude: 'EngsM6kP24UFEhoe5XPSNm', ids: ['6fa7d77f-34f0-4573-b52e-93c80e226f82'], file: 'anapana-launch-roadmap' },
-  'catalogue': { kind: 'doc', claude: 'U8kZsYHagAKGWpKJYvrDWe', ids: ['dbbbcc96-88b3-4a58-a44d-832933375cff'], file: 'anapana-product-catalogue' },
-  'app-spec': { kind: 'doc', claude: 'P2WhHGgopfdNXWNCyY7fai', ids: ['b25f181b-8fa1-4674-8cd1-78104d6f861b'], file: 'anapana-app-specification' },
-  'website-spec': { kind: 'doc', claude: 'DSqvt2qnvAnDZCHhgYTdpj', ids: ['64c96966-22f1-42da-97dc-96fb555de140'], file: 'anapana-website-specification' },
-  'counsel-questions': { kind: 'doc', claude: 'X9Hf8fFagtdon6hUW1rerT', ids: ['f41a601f-4c18-44f0-ae11-4b6ec80611f0'], file: 'anapana-questions-for-lawyer-and-accountant' },
-  'friction-permissions': { kind: 'doc', claude: 'EoRkzXd6faWAvygk6A9BQo', ids: ['6fc24621-f2b2-4c58-ba30-1fea681db7fc'], file: 'anapana-friction-dossier-1-permissions' },
-  'friction-market': { kind: 'doc', claude: 'SD1eVgaHXEdTK8SmikCL8k', ids: ['cc21ca46-2b1f-4a79-aa16-22239ebaeff5'], file: 'anapana-friction-dossier-2-market-and-name' },
-  'name-memo': { kind: 'doc', claude: 'GjuEqn2es6PkVhAvbr53M3', ids: ['7f7682ed-fe74-4506-826b-af169301fc82'], file: 'anapana-decision-memo-on-the-name' },
-  'sahyadri-revaluation': { kind: 'doc', claude: '9r3wiUvqEq3z9JcNVTqRK4', ids: ['47a25e30-3956-45ca-8f1c-d55a35cbffd7'], file: 'anapana-sahyadri-re-evaluation' },
-  'positioning-review': { kind: 'doc', claude: 'V8GrXGUQvtwMZu14zVuUuq', ids: ['e3c3dbf0-5cf4-43f9-bac5-00f024245404'], file: 'anapana-positioning-review' },
-  'catalogue-scoring': { kind: 'doc', claude: 'JfUMZm5FzAFzKGWgQ7tUci', ids: ['8f0a7a73-d69c-43df-acad-c2d65f27abdb'], file: 'anapana-catalogue-scoring' },
-  'name-shortlist': { kind: 'doc', claude: 'E19qAJAjLXffCoARwju94u', ids: ['694c3e95-fd14-42e9-8a76-d4e96e3db702'], file: 'anapana-name-shortlist' },
+  'business-plan': { kind: 'doc', claude: 'Me9VJ2CBPU2HgsGCPAfzkH', ids: ['a7268603-ad95-446f-a4b8-085ecd754c52'], file: 'bhuma-business-plan' },
+  'roadmap': { kind: 'doc', claude: 'EngsM6kP24UFEhoe5XPSNm', ids: ['6fa7d77f-34f0-4573-b52e-93c80e226f82'], file: 'bhuma-launch-roadmap' },
+  'catalogue': { kind: 'doc', claude: 'U8kZsYHagAKGWpKJYvrDWe', ids: ['dbbbcc96-88b3-4a58-a44d-832933375cff'], file: 'bhuma-product-catalogue' },
+  'app-spec': { kind: 'doc', claude: 'P2WhHGgopfdNXWNCyY7fai', ids: ['b25f181b-8fa1-4674-8cd1-78104d6f861b'], file: 'bhuma-app-specification' },
+  'website-spec': { kind: 'doc', claude: 'DSqvt2qnvAnDZCHhgYTdpj', ids: ['64c96966-22f1-42da-97dc-96fb555de140'], file: 'bhuma-website-specification' },
+  'counsel-questions': { kind: 'doc', claude: 'X9Hf8fFagtdon6hUW1rerT', ids: ['f41a601f-4c18-44f0-ae11-4b6ec80611f0'], file: 'bhuma-questions-for-lawyer-and-accountant' },
+  'friction-permissions': { kind: 'doc', claude: 'EoRkzXd6faWAvygk6A9BQo', ids: ['6fc24621-f2b2-4c58-ba30-1fea681db7fc'], file: 'bhuma-friction-dossier-1-permissions' },
+  'friction-market': { kind: 'doc', claude: 'SD1eVgaHXEdTK8SmikCL8k', ids: ['cc21ca46-2b1f-4a79-aa16-22239ebaeff5'], file: 'bhuma-friction-dossier-2-market-and-name' },
+  'name-memo': { kind: 'doc', claude: 'GjuEqn2es6PkVhAvbr53M3', ids: ['7f7682ed-fe74-4506-826b-af169301fc82'], file: 'bhuma-decision-memo-on-the-name' },
+  'sahyadri-revaluation': { kind: 'doc', claude: '9r3wiUvqEq3z9JcNVTqRK4', ids: ['47a25e30-3956-45ca-8f1c-d55a35cbffd7'], file: 'bhuma-sahyadri-re-evaluation' },
+  'positioning-review': { kind: 'doc', claude: 'V8GrXGUQvtwMZu14zVuUuq', ids: ['e3c3dbf0-5cf4-43f9-bac5-00f024245404'], file: 'bhuma-positioning-review' },
+  'catalogue-scoring': { kind: 'doc', claude: 'JfUMZm5FzAFzKGWgQ7tUci', ids: ['8f0a7a73-d69c-43df-acad-c2d65f27abdb'], file: 'bhuma-catalogue-scoring' },
+  'name-shortlist': { kind: 'doc', claude: 'E19qAJAjLXffCoARwju94u', ids: ['694c3e95-fd14-42e9-8a76-d4e96e3db702'], file: 'bhuma-name-shortlist' },
+  'venture-review': { kind: 'doc', claude: 'KB16fpKEYdGHwGH9m9WYMK', ids: ['9329fe6a-d463-44a9-ac02-4b7641f30f7e'], file: 'bhuma-venture-review' },
   'business-idea': { kind: 'page', claude: 'SPXbSrq4urZFnrX44UucNW', ids: ['cd99af00-3253-4101-ba8a-b71fd2a17b3b'], src: 'planning/sources/business-idea.html' },
   'model-walkthrough': { kind: 'page', claude: '4hFW2xDKeL3zNvNoMJcLmo', ids: ['1dea1a63-743a-4d36-92dc-8d0b15eabcda'], src: 'planning/sources/model-walkthrough.html' },
   'brand-kit': { kind: 'page', claude: 'DWbSFXuDfo2SecA4ujHA8X', ids: ['654f746d-3111-4cfa-9763-e5498ce945d8'], src: 'planning/sources/brand-kit.html' },
-  'investor-deck': { kind: 'deck', claude: 'EtFG1LmYUQC916DtZW8NRr', ids: ['706e85a8-5023-4464-bf68-6c5e82f7e93d'], src: 'planning/deck', file: 'anapana-investor-deck' },
-  'financial-model': { kind: 'sheet', claude: '81SCyndpY4GnY76TDiTABV', ids: ['38bf8133-fe7a-459a-a849-bbc4ebbd5ac4'], src: 'planning/exports/sheets/financial-model.json', file: 'anapana-financial-model' },
-  'geography-scorecard': { kind: 'sheet', claude: '8LsbtrSKbyZT9DAmNRr99o', ids: ['3b76495f-0f21-48ff-af3e-cd47046a41e6'], src: 'planning/exports/sheets/geography-scorecard.json', file: 'anapana-geography-scorecard' },
+  'investor-deck': { kind: 'deck', claude: 'EtFG1LmYUQC916DtZW8NRr', ids: ['706e85a8-5023-4464-bf68-6c5e82f7e93d'], src: 'planning/deck', file: 'bhuma-investor-deck' },
+  'financial-model': { kind: 'sheet', claude: '81SCyndpY4GnY76TDiTABV', ids: ['38bf8133-fe7a-459a-a849-bbc4ebbd5ac4'], src: 'planning/exports/sheets/financial-model.json', file: 'bhuma-financial-model' },
+  'geography-scorecard': { kind: 'sheet', claude: '8LsbtrSKbyZT9DAmNRr99o', ids: ['3b76495f-0f21-48ff-af3e-cd47046a41e6'], src: 'planning/exports/sheets/geography-scorecard.json', file: 'bhuma-geography-scorecard' },
 };
 const ID_TO_KEY = new Map();
 for (const [k, d] of Object.entries(DOCS)) for (const id of [d.claude, ...d.ids]) ID_TO_KEY.set(id, k);
@@ -113,13 +114,13 @@ function page({ title, body, downloads = [], footer = '', mainClass = 'doc' }) {
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#F7F6F1">
-<title>${esc(title)} · Anapana</title>
+<title>${esc(title)} · Bhuma</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/anek-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/doc.css">
 </head>
 <body>
-<header class="dh" data-pagefind-ignore><a class="back" href="../">${BACK}Anapana documents</a><div class="dl">${dl}</div></header>
+<header class="dh" data-pagefind-ignore><a class="back" href="../">${BACK}Bhuma documents</a><div class="dl">${dl}</div></header>
 <main class="${mainClass}">
 ${body}
 </main>
