@@ -583,11 +583,11 @@ Inputs: `planning/research/friction-1-permissions.md`, `friction-2-market-name.m
 - "Anapana Circle" → **"The Circle"**.
 - "Anapana Vihara" → **"the Basecamp"**, then the village's name once the site is chosen. (Also proposed in the memo: "Anapana Sessions" → "Basecamp Sessions"; review "Sangha".)
 - **No named sit at Igatpuri:** move the five-hour sit or do not name the town beside it.
-- **The name decision path:** a quiet guest test (12–15 people who have sat a 10-day course, incl. three serious old students and two possible teachers) and the lawyer's three questions (word mark in 41 and 44; full IP India search with sound-alikes; Anapana srl in the EU), both by February 2027. **Decide by 28 February 2027.** Both clean: keep, with a disclaimer and the label changes above. Either fails: rename. Fallbacks in order: **Mauna, Dahara** (if the lawyer clears it against Dharana), **Umbara, Karvi**. No VRI contact before the decision. The adviser's view: rename (about 70% confidence).
+- **The name decision path:** a quiet guest test (12–15 people who have sat a 10-day course, incl. three serious old students and two possible teachers) and the lawyer's answer to L27 (word mark in 41 and 44; full IP India search with sound-alikes; Anapana srl in the EU), both by February 2027. **Decide by 28 February 2027.** Both clean: keep, with a disclaimer and the label changes above. Either fails: rename. Fallbacks in order: **Mauna, Dahara** (if the lawyer clears it against Dharana), **Umbara, Karvi**. No VRI contact before the decision. The adviser's view: rename (about 70% confidence).
 
 ### 17.5 What each change touches in the published documents (for the propagation pass)
 
-- **Business plan:** v3.3 tables (investment ₹8.9 crore, peak, revenue, EBITDA, payback 2033), uses of funds (camp ₹70 lakh), Weekend unit economics with the lodge cost, products (monsoon repositioning, Weekend ₹36,000, Short-retreat partner, climbing hold for foreign guests, weak-route camp), competition (Atmantan under IHCL, Dharana), market sizing (Hurun, flagged), risks (monsoon orders, registration, OCI permission and status, insurance, transport, name), verification list (L19–L26 and the name questions), asset-light case (with and without camp), downside cases, roadmap.
+- **Business plan:** v3.3 tables (investment ₹8.9 crore, peak, revenue, EBITDA, payback 2033), uses of funds (camp ₹70 lakh), Weekend unit economics with the lodge cost, products (monsoon repositioning, Weekend ₹36,000, Short-retreat partner, climbing hold for foreign guests, weak-route camp), competition (Atmantan under IHCL, Dharana), market sizing (Hurun, flagged), risks (monsoon orders, registration, OCI permission and status, insurance, transport, name), verification list (L19–L27), asset-light case (with and without camp), downside cases, roadmap.
 - **Product catalogue** (and later `src/data/catalogue.ts`): Weekends ₹36,000 from October 2028 (pilots ₹30,000), basecamp Weekend ₹41,000; Monsoon Day and Monsoon Weekend text (no waterfalls; estates and villages; route-change rule); Forts and Ghats "in our own camp from October 2029"; Journey day 1 camp; Short retreats "at a partner lodge from 2029, then our camp"; Rock note for foreign guests; terms (route changes, foreign guests' own adventure cover); labels only if the founder adopts 17.4.
 - **Launch roadmap and checklist:** every dated item in 17.6; registration date moved to 15 Jan 2028; Gate A wording; Gate B adds the camp decision and the Retreat price.
 - **App specification:** booking terms with route-change and refund flow; operations console daily check of collector, SDO, police and Forest notices for six districts with a route status per departure; foreign guests' insurance upload; guide certification tracking (WFR, WFA, renewal dates); Forest bookings and permits per departure; camp inventory and site module (2029); labels if adopted.
@@ -595,14 +595,14 @@ Inputs: `planning/research/friction-1-permissions.md`, `friction-2-market-name.m
 - **Investor deck:** numbers slides and the ask (₹8.9 crore, about $1.0 million), uses of funds (camp), competition (IHCL Atmantan, Dharana), market (Hurun, flagged), risks (monsoon, permissions, insurance), roadmap.
 - **Financial model sheet:** the new inputs (lodge cost, Weekend price and elasticity, camp block, monsoon closures, new costs, basecamp delay), v3.3 outputs, the bridge and the scenario tables above.
 - **Model walkthrough:** one paragraph per new input, the v3.2 → v3.3 bridge, the camp-versus-basecamp answer.
-- Also: **Questions for lawyer and accountant** (add L19–L26 and the three name questions, pulled forward to February 2027); **brand kit** and **business idea page** only if the labels or the name change, plus figures where shown. CLAUDE.md base-case figures and `planning/status.md` follow once the founder accepts v3.3.
+- Also: **Questions for lawyer and accountant** (already carries L19–L27 and the broker brief since 14 Dec 2026; no change unless the founder alters the name path); **brand kit** and **business idea page** only if the labels or the name change, plus figures where shown. CLAUDE.md base-case figures and `planning/status.md` follow once the founder accepts v3.3.
 
 ### 17.6 Roadmap additions
 
-- **31 Dec 2026:** add L19–L26 and the three name questions to the counsel brief.
+- **Done 14 Dec 2026:** L19–L27 added to the counsel brief (L27 = the name, due 28 Feb 2027) with a brief for the insurance broker.
 - **31 Jan 2027:** founder checks anapana.com, .in and .co from a normal network; reserves the best fallback domains (needs founder approval under the zero budget). Documents revised with the Hurun counts.
 - **15 Feb 2027:** quiet guest test on the name.
-- **20 Feb 2027:** lawyer answers the three name questions.
+- **20 Feb 2027:** lawyer answers L27 (the name), ahead of its 28 Feb due date so the decision has a week.
 - **28 Feb 2027:** name decision.
 - **31 Mar 2027:** counsel answers L5 and L19 (OCI "mountaineering", foreigners and peaks).
 - **30 Apr 2027:** waitlist price survey, Weekend at ₹30,000 vs ₹36,000 (Mumbai, Pune, Dubai).
