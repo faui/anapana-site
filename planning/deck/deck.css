@@ -47,10 +47,11 @@ p { font-size:30px; line-height:1.4; font-weight:400; }
 
 /* cover */
 .cover-rings { position:absolute; left:940px; top:90px; }
-.wordmark { font-family:'Fraunces', Georgia, serif; font-size:120px; font-weight:300; letter-spacing:32px; line-height:1.05; color:#EEF1EC; }
+/* the One breath wordmark (inline svg, fine cut on the cover, nav cut in footers) */
+.wordmark { color:#EEF1EC; margin-top:8px; flex:none; align-self:flex-start; }
 .deva { font-family:'Tiro Devanagari Sanskrit', Georgia, serif; font-size:40px; line-height:1.4; }
 .dark .deva { color:#D6AE63; }
-.tagline { font-family:'Fraunces', Georgia, serif; font-style:italic; font-size:64px; font-weight:300; line-height:1.2; color:#D6AE63; }
+.tagline { font-family:'Fraunces', Georgia, serif; font-style:normal; font-size:64px; font-weight:300; line-height:1.1; color:#D6AE63; margin-top:24px; }
 .cover-desc { font-size:30px; line-height:1.4; color:#EEF1EC; width:900px; }
 
 /* statement */
