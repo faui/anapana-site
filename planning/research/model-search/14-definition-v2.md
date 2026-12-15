@@ -1,5 +1,7 @@
 # Bhuma, redefined: a school without walls (definition v2)
 
+> **Superseded on 15 December 2026 by `17-definition-v3.md`** (after the second review, `15-review-round-2.md`, and the model's revision D). Kept as the record of what the second reviewer read. Its money figures are the "kinder case" of v3.
+
 Date: 15 December 2026. Author: the orchestrating thread. Replaces `10-definition.md` (v1), which the first independent review judged "not yet" (`11-review-round-1.md`). Built on research lanes 01–08, the independent concepts in 09, the evidence in 12 and 13, and the candidate model `planning/model-v40.js`, revision C (outputs in `planning/model-v40-outputs.md`). Status: **a proposal**. Nothing here is decided. v3.5 stays the base case until the founder adopts STRA-26. Every money figure comes from the model. Prices are net of GST unless marked "paid". Tags: [V] opened at source, [S] search summary, [E] estimate; lane numbers point to the files in this folder.
 
 ## 0. The answer in a page

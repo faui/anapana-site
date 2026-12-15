@@ -1,10 +1,13 @@
-/* Bhuma model v4.0 CANDIDATE, revision C (15 Dec 2026): "a school without walls".
+/* Bhuma model v4.0 CANDIDATE, revision D (15 Dec 2026): "a school without walls".
    Not the base case. v3.5 (planning/model-v35.js) stays the base until the founder adopts STRA-26.
    Revisions B and C answer the first independent review (planning/research/model-search/11-review-round-1.md):
    the week is sold before the year; every price is the pass mark of its 2027 test and sits inside the ranges found; staff rooms,
    dearer rooms for the Forest weeks and a small membership are in the base; the dean and the operating partner are paid part-time
    until Terms are signed; the founder is paid only from earnings. Revision C adds batch Terms: a reunion batch or an association
    buys a Term for 24 to 30 people (the count of sponsored Terms is unchanged; some of them are larger).
+   Revision D answers the second review (15-review-round-2.md): the plan row carries a full-time commercial partner in India,
+   selling at three more points of revenue, a Forest Year that only 8% of week alumni buy, from 2031, and no batch Terms
+   (no batch has yet paid for a taught Term at a dry table). Revision C's lighter inputs are kept as a scenario.
 
    The business sells one format, the TERM: a dated residential cohort that lives by one routine (a sit at dawn that is never
    charged for, a long walk, a seminar, the house table, an evening with a master), on one subject of the land, taught by a
@@ -39,6 +42,7 @@ var BASE = {
   fwN:      [1, 3, 5, 7, 9],            // weeks a year (2028: the founding week in January, run only if 12 deposits are paid by 31 July 2027)
   fwSize:   [12, 16, 18, 20, 20],       // people a week: fellows and their partners, both full participants. 2028 is the pass mark itself.
                                         //   From 20, two tables of ten.
+  fwNights: 6,                          // a four-night week is a scenario
   fwUsd: 3000, fx: 88,                  // a fellow in a room alone, net; about US$3,540 paid, US$590 a night. Anchors: the physicians' association
                                         //   sells five nights in India at US$2,549 in a room alone, US$510 a night, to hundreds at a time [lane 12, V];
                                         //   a Vedanta academy in these hills sells five nights at US$2,550 in a room alone [lane 13, V]; a midlife
@@ -47,8 +51,8 @@ var BASE = {
   fwCouple: 0.4, fwPartner: 0.7,        // 40% of the people come as couples and share a room; the partner pays 70% (about US$2,480 paid)
   channel: 0.10, channelShare: 0.5,     // alumni bodies and associations take 10% on the half of the seats they bring
   /* --- the Forest Year: the alumni's next step --- */
-  fyN:      [0, 0, 1, 1, 2],
-  fySize:   [0, 0, 14, 16, 16],
+  fyN:      [0, 0, 0, 1, 1],            // from 2031: about 8% of the people who have done a week by then [review 2]
+  fySize:   [0, 0, 0, 12, 14],
   fyUsd: 7500,                          // net; about US$8,850 paid, for twelve months with two weeks. The precedent above charges US$20,000.
   /* --- sponsored Terms: an Indian group that already exists; three nights, midweek, twin share --- */
   spN:      [3, 6, 10, 15, 18],
@@ -59,7 +63,7 @@ var BASE = {
                                         //   night [lane 13, V]. Those prices carry an institution's name. A reunion batch buys a party package at
                                         //   ₹7,350 a head a night [lane 13, V]. No discount for the prototypes: the test passes only at this price.
   /* --- batch Terms: a reunion batch or an association; three nights, twin share, two tables; the same price a head --- */
-  btN:      [0, 2, 4, 5, 6],
+  btN:      [0, 0, 0, 0, 0],            // out of the plan until one batch has paid; revision C had 0, 2, 4, 5, 6
   btSize: 28,                           // classmates and partners; those who live abroad pay the same price in dollars
   btGift: 0.05,                         // of the fee, given to the batch's own gift to its college (or kept by the association)
   /* --- open Terms: the public; four nights, Sunday to Thursday, twin share --- */
@@ -98,7 +102,8 @@ var BASE = {
     practice:  { cost: 20, fte: [0.25, 0.5, 0.5, 1, 1] },  // head teacher of the practice (TEAM-04): trains the bench's practice teachers
     fellows:   { cost: 12, fte: [0, 0.5, 0.5, 1, 1] },     // admissions and the fellows' care
     coord:     { cost: 8,  fte: [1, 1, 1.5, 2, 2.5] },     // programme coordinators
-    accounts:  { cost: 15, fte: [0, 0, 0.5, 1, 1] },       // partnerships manager: by 2030 someone other than the founder closes 40% of sales
+    seller:    { cost: 25, fte: [0.5, 1, 1, 1, 1] },       // commercial partner: sells full time in India from July 2028; with equity [review 2]
+    accounts:  { cost: 15, fte: [0, 0, 0, 1, 1] },         // partnerships manager, once the volume is there
     editor:    { cost: 12, fte: [0.25, 0.5, 0.5, 1, 1] }   // editor and producer: the recordings, the list, the website
   },
   founderPay: [0, 30, 60, 90, 120],     // the target
@@ -106,6 +111,7 @@ var BASE = {
   teamScale: 1,                         // multiplier on every role but the dean and the operating partner (a smaller team in a slow case)
   mktFixed: [6, 10, 12, 15, 18], mktOpen: 0.06,            // paid media only for open seats
   salesTravel: [10, 12, 12, 14, 14],    // selling trips, in India and abroad
+  sellVar: 0.03,                        // of Term revenue: hosted visits, proposals, referral fees, the school's and the bodies' extras [review 2]
   admin: [15, 20, 24, 26, 28],          // office, accounts, legal, company insurance
   regTrain: [3, 3, 2, 2, 2],            // registration, first-aid training
   tech: [6, 8, 10, 10, 10],             // cloud and one part-time contractor; the founder builds the software
@@ -123,7 +129,7 @@ var BASE = {
   houseShare: 0.6,                      // share of all Term nights held in the house
 
   /* --- ownership (for the founder's income only) --- */
-  founderShare: 0.70                    // dean 10%, operating partner 10%, faculty and team pool 10%
+  founderShare: 0.60                    // dean 10%, operating partner 10%, commercial partner 10%, faculty and team pool 10%
 };
 
 function ext(a, b){ var o = {}, k; for (k in a) o[k] = a[k]; for (k in b) o[k] = b[k]; return o; }
@@ -144,7 +150,8 @@ function runModel(opt){
     function room(rate){ return (1 - hs) * rate + hs * o.houseVar; }
     function bench(days, leaders){ return (o.leaderDay * (leaders || 1) + o.hostDay + o.practiceDay) * days; }
     // one six-night week for fellows: faculty, their rooms (2) and the staff's (4), travel, the bench
-    var weekFixed = o.fwFaculty + 6 * 6 * o.facRoom * (1 - hs) + o.fwTravel + bench(7, 2);
+    var wn = o.fwNights, weekFixed = o.fwFaculty * (wn + 1) / 7 + 6 * wn * o.facRoom * (1 - hs) + o.fwTravel + bench(wn + 1, 2);
+    var yearWeek = o.fwFaculty + 6 * 6 * o.facRoom * (1 - hs) + o.fwTravel + bench(7, 2);          // the Forest Year's weeks stay six nights
 
     // Forest Weeks, and weeks bought whole from abroad (scenario)
     var fwW = v(o.fwN, i), fwF = fwW * at(o.fwSize, i), uW = v(o.uN, i), uF = uW * o.uSize;
@@ -152,13 +159,13 @@ function runModel(opt){
     var fwRoom = (1 - o.fwCouple) * room(o.roomWeek) + o.fwCouple * room(o.roomWeekDouble) / 2;   // average room cost a person a night
     var tables = at(o.fwSize, i) > 18 ? o.fwSecondTable : 0;
     L.week = (fwF * fwAvg + uF * o.uUsd) * o.fx * pi * lf / LAKH;
-    C.week = (fwF * (6 * fwRoom + o.fwKit) + uF * (6 * room(o.roomWeek) + o.fwKit) + fwW * (weekFixed + tables) + uW * (weekFixed + o.fwSecondTable)) * pi / LAKH
+    C.week = (fwF * (wn * fwRoom + o.fwKit) + uF * (6 * room(o.roomWeek) + o.fwKit) + fwW * (weekFixed + tables) + uW * (yearWeek + o.fwSecondTable)) * pi / LAKH
            + fwF * fwAvg * o.fx * pi * lf / LAKH * o.channel * o.channelShare + L.week * o.royalty;
 
     // the Forest Year (and an India edition, scenario): two more weeks a cohort, and the months between
     var fyC = v(o.fyN, i), fyF = fyC * at(o.fySize, i), inC = v(o.inN, i), inF = inC * o.inSize;
     L.year = (fyF * o.fyUsd * o.fx + inF * o.inPrice) * pi * lf / LAKH;
-    C.year = ((fyF + inF) * (12 * room(o.roomWeek) + o.fwKit) + (fyC + inC) * (2 * weekFixed + o.fyYear)) * pi / LAKH + L.year * o.royalty;
+    C.year = ((fyF + inF) * (12 * room(o.roomWeek) + o.fwKit) + (fyC + inC) * (2 * yearWeek + o.fyYear)) * pi / LAKH + L.year * o.royalty;
 
     // sponsored Terms: three nights, twin share
     var spT = v(o.spN, i), spG = spT * at(o.spSize, i);
@@ -180,7 +187,7 @@ function runModel(opt){
     C.online = (v(o.semN, i) * o.semSeats * o.semPrice * o.semShare + v(o.members, i) * o.memberFee * o.memberCost) * pi / LAKH;
 
     var rev = L.week + L.year + L.spon + L.batch + L.open + L.online, direct = C.week + C.year + C.spon + C.batch + C.open + C.online, gp = rev - direct;
-    var nights = (fwF + uF) * 6 + (fyF + inF) * 12 + (spG + btG) * 3 + opG * 4;
+    var nights = fwF * wn + uF * 6 + (fyF + inF) * 12 + (spG + btG) * 3 + opG * 4;
 
     // the leased house
     var houseCost = 0, houseCapex = 0;
@@ -191,12 +198,12 @@ function runModel(opt){
 
     // people and overheads
     var team = 0, k;
-    for (k in o.team) team += o.team[k].cost * o.team[k].fte[i] * (/dean|opPartner/.test(k) ? 1 : o.teamScale);
+    for (k in o.team) team += o.team[k].cost * o.team[k].fte[i] * (/dean|opPartner|seller/.test(k) ? 1 : o.teamScale);
     team *= wi;
     var fpTarget = o.founderPay[i] * wi;
     var usd = (fwF * fwAvg + uF * o.uUsd + fyF * o.fyUsd) * o.fx * pi * lf / LAKH;
     var over = (o.mktFixed[i] + o.salesTravel[i] + o.admin[i] + o.regTrain[i] + o.tech[i]) * o.overScale
-             + o.mktOpen * L.open + o.feesUsd * usd + o.feesInr * (rev - usd) + o.seva * rev;
+             + o.mktOpen * L.open + o.sellVar * (rev - L.online) + o.feesUsd * usd + o.feesInr * (rev - usd) + o.seva * rev;
     var before = gp - houseCost - team - over;                                  // EBITDA before the founder's pay
     var fp = o.founderFlex ? Math.min(fpTarget, Math.max(0, before)) : fpTarget;
     var ebitda = before - fp;
@@ -234,40 +241,43 @@ function runModel(opt){
 }
 
 var Z = [0, 0, 0, 0, 0];
-// the floor: the week sells only at the physicians' association's own price (US$3,000 paid, US$2,540 net), growth is slow, the team stays small
-var FLOOR = { fwUsd: 2540, fwN: [1, 2, 3, 4, 5], fwSize: [12, 14, 14, 16, 16], fyN: [0, 0, 0, 1, 1], fySize: [0, 0, 0, 12, 12],
-  spN: [3, 5, 9, 12, 16], spSize: [14, 14, 14, 14, 14], btN: [0, 1, 1, 2, 2], btSize: 24, opN: [1, 2, 3, 4, 4], opLoad: [10, 10, 10, 10, 10],
-  teamScale: 0.6, overScale: 0.8 };
+// the floor: the week sells only at US$3,000 paid, growth is slow, the team stays small
+var FLOOR = { fwUsd: 2540, fwN: [1, 2, 3, 4, 5], fwSize: [12, 14, 14, 16, 16], fyN: [0, 0, 0, 0, 1], fySize: [0, 0, 0, 0, 12],
+  spN: [3, 5, 9, 12, 16], spSize: [14, 14, 14, 14, 14], opN: [1, 2, 3, 4, 4], opLoad: [10, 10, 10, 10, 10], teamScale: 0.6, overScale: 0.8 };
+// revision C's lighter inputs, kept for the record: batch Terms, a Forest Year from 2030, no paid seller, lighter selling cost
+var KINDER = { btN: [0, 2, 4, 5, 6], fyN: [0, 0, 1, 1, 2], fySize: [0, 0, 14, 16, 16], sellVar: 0, founderShare: 0.70,
+  team: ext(BASE.team, { seller: { cost: 25, fte: Z }, accounts: { cost: 15, fte: [0, 0, 0.5, 1, 1] } }) };
 // India only: no fellows from abroad; the dean on a half retainer and a small team
 var INDIA = { fwN: Z, fyN: Z, teamScale: 0.5, overScale: 0.7,
   team: ext(BASE.team, { dean: { cost: 24, fte: [0.5, 0.5, 0.5, 0.5, 0.5] }, fellows: { cost: 12, fte: Z } }) };
+var DEAR = { roomTwin: 9375, roomSingle: 14375, roomWeek: 16875, roomWeekDouble: 21250, facRoom: 7500 };
 var SCENARIOS = [
-  ['Plan (v4.0 candidate, revision C)', {}],
+  ['Plan (v4.0 candidate, revision D)', {}],
   ['Floor: the week at US$3,000 paid, slow growth, a smaller team', FLOOR],
-  ['Plan, founder draws the full target pay from 2029 whatever the business earns', { founderFlex: false }],
+  ['The kinder case (revision C): batch Terms, a Forest Year from 2030, no paid seller, lighter selling cost', KINDER],
+  ['Volumes at 85%', { vol: 0.85 }],
   ['Volumes at 70%, a smaller team', { vol: 0.7, teamScale: 0.75 }],
-  ['Volumes at half, a smaller team', { vol: 0.5, teamScale: 0.6, overScale: 0.8 }],
   ['Ramp one year late', { lag: 1 }],
   ['Every Term price 10% lower', { lift: [0.9, 0.9, 0.9, 0.9, 0.9] }],
-  ['Forest Week at US$3,000 paid (US$2,540 net: the physicians\' association\'s own price a night)', { fwUsd: 2540 }],
-  ['Forest Week at US$4,000 paid (US$3,400 net)', { fwUsd: 3400 }],
-  ['Forest Weeks of 16, one table, no couples', { fwSize: [14, 16, 16, 16, 16], fwCouple: 0 }],
-  ['Forest Weeks at half, no Forest Year', { fwN: [1, 2, 3, 4, 5], fyN: Z, teamScale: 0.75 }],
+  ['Forest Week at US$3,000 paid (US$2,540 net)', { fwUsd: 2540 }],
+  ['The week passes, private Terms fail: no sponsored Terms, a smaller team', { spN: Z, teamScale: 0.75 }],
+  ['Private Terms pass, the week fails: India only, a small team', INDIA],
   ['No Forest Year', { fyN: Z }],
-  ['India only: no fellows from abroad, a small team', INDIA],
-  ['Sponsored and batch Terms at half', { spN: [2, 3, 5, 8, 9], btN: [0, 1, 2, 2, 3] }],
-  ['No batch Terms: every sponsored Term is a group of 14 to 16', { spN: [3, 8, 14, 20, 24], btN: Z }],
-  ['Sponsored and batch Terms at ₹60,000 a head', { spPrice: 60000 }],
-  ['Rooms 25% dearer', { roomTwin: 9375, roomSingle: 14375, roomWeek: 16875, roomWeekDouble: 21250, facRoom: 7500 }],
+  ['Sponsored Terms at ₹60,000 a head', { spPrice: 60000 }],
+  ['Rooms 25% dearer', DEAR],
   ['Faculty and bench 50% dearer', { spFaculty: 315000, opFaculty: 315000, fwFaculty: 600000, fwSecondTable: 90000, fyYear: 1230000, leaderDay: 15000, hostDay: 7500, practiceDay: 12000 }],
-  ['Floor, and rooms 25% dearer', ext(FLOOR, { roomTwin: 9375, roomSingle: 14375, roomWeek: 16875, roomWeekDouble: 21250, facRoom: 7500 })],
-  ['Upside: a name that has earned it: every Term price 15% higher from 2031', { lift: [1, 1, 1, 1.15, 1.15] }],
-  ['Upside: four weeks a year bought whole from abroad by 2032 (20 at US$5,000)', { uN: [0, 0, 1, 2, 4] }],
-  ['Upside: an India edition of the Forest Year from 2030 (16 at ₹3.5 lakh)', { inN: [0, 0, 1, 1, 2] }],
-  ['With a leased house from October 2030', { house: true }]
+  ['Floor, and rooms 25% dearer', ext(FLOOR, DEAR)],
+  ['A four-night week at US$2,500 paid (US$2,119 net)', { fwNights: 4, fwUsd: 2119, roomWeek: 11500, roomWeekDouble: 15000 }],
+  ['Lever: Forest Week at US$4,000 paid (US$3,400 net)', { fwUsd: 3400 }],
+  ['Lever: a name that has earned it: every Term price 15% higher from 2031', { lift: [1, 1, 1, 1.15, 1.15] }],
+  ['Lever: sponsored Terms of 18 from 2030', { spSize: [14, 14, 18, 18, 18] }],
+  ['Lever: a leased house from October 2030', { house: true }],
+  ['Lever: batch Terms as in revision C (2, 4, 5, 6 a year from 2029)', { btN: [0, 2, 4, 5, 6] }],
+  ['Lever: four weeks a year bought whole from abroad by 2032 (20 at US$5,000)', { uN: [0, 0, 1, 2, 4] }],
+  ['Three levers together: the name, the house, Terms of 18', { lift: [1, 1, 1, 1.15, 1.15], house: true, spSize: [14, 14, 18, 18, 18] }]
 ];
 
-module.exports = runModel; module.exports.runModel = runModel; module.exports.BASE = BASE; module.exports.SCENARIOS = SCENARIOS; module.exports.FLOOR = FLOOR;
+module.exports = runModel; module.exports.runModel = runModel; module.exports.BASE = BASE; module.exports.SCENARIOS = SCENARIOS; module.exports.FLOOR = FLOOR; module.exports.KINDER = KINDER;
 
 if (require.main === module){
   var MD = process.argv.indexOf('--md') >= 0, R = Math.round;
@@ -313,13 +323,13 @@ if (require.main === module){
     out.push('');
   }
   var m = runModel();
-  block('Model v4.0 candidate, revision C: the plan', m);
+  block('Model v4.0 candidate, revision D: the plan', m);
   block('The floor: the week at US$3,000 paid, slow growth, a smaller team', runModel(FLOOR));
 
   out.push('### One unit at 2028 prices (₹ lakh)'); out.push('');
   table(out, ['Unit', 'Guests', 'Revenue', 'Direct cost', 'Gross profit', 'Gross margin']);
   (function(){ var o = m.opt, g, r, c, b = function(days, l){ return (o.leaderDay * (l || 1) + o.hostDay + o.practiceDay) * days; };
-    var wf = o.fwFaculty + 36 * o.facRoom + o.fwTravel + b(7, 2);
+    var wf = o.fwFaculty + 36 * o.facRoom + o.fwTravel + b(7, 2);       // six nights
     var avg = o.fwUsd * (1 - o.fwCouple / 2 * (1 - o.fwPartner)), rm = (1 - o.fwCouple) * o.roomWeek + o.fwCouple * o.roomWeekDouble / 2;
     [12, 16, 20].forEach(function(g){ r = g * avg * o.fx; c = g * (6 * rm + o.fwKit) + wf + (g > 18 ? o.fwSecondTable : 0) + r * (o.channel * o.channelShare + o.royalty);
       out.push(row(['Forest Week (6 nights; fellows and partners)', g, n1(r / LAKH), n1(c / LAKH), n1((r - c) / LAKH), pct(1 - c / r)])); });
