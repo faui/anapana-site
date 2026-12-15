@@ -4111,11 +4111,11 @@
       "area": "SITE",
       "raised": "2026-12-14",
       "due": null,
-      "decided": null,
+      "decided": "2026-12-15",
       "question": "gozaika.in’s DNS is in a Cloudflare account Claude’s token cannot reach. Add a CNAME record: name “bhuma”, target “cname.vercel-dns.com”, proxy off (DNS only)? Or give the Cloudflare token DNS edit rights on that zone.",
       "recommendation": "Add the record yourself (two minutes in Cloudflare). Then Claude moves the site’s canonical address to bhuma.gozaika.in and turns anapana.gozaika.in into a permanent redirect. Score 1: the site still shows the old address in the browser.",
-      "decision": null,
-      "reason": "Vercel accepted bhuma.gozaika.in on 14 Dec 2026; the name does not resolve yet.",
+      "decision": "The founder renamed the gozaika.in DNS record from “anapana” to “bhuma” (15 Dec 2026). bhuma.gozaika.in is the site’s address; Claude moved the canonical address, the /x and short-link pages and the export to it. anapana.gozaika.in is set in Vercel to redirect permanently (308) to bhuma.gozaika.in, but it no longer has a DNS record, so it does not resolve (SITE-16).",
+      "reason": "Founder, 15 Dec 2026: “I changed anapana to bhuma in Cloudflare.”",
       "note": null,
       "links": [
         {
@@ -4128,9 +4128,9 @@
       "supersededBy": null,
       "id": "SITE-15",
       "title": "Add one DNS record for bhuma.gozaika.in",
-      "status": "pending",
+      "status": "decided",
       "owner": "founder",
-      "score": 1
+      "score": 4
     },
     {
       "id": "SITE-12",
@@ -4419,6 +4419,31 @@
         }
       ],
       "log": "update-v3.md §21",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "SITE-16",
+      "area": "SITE",
+      "title": "Keep the old address working as a redirect",
+      "status": "pending",
+      "owner": "founder",
+      "score": 1,
+      "raised": "2026-12-15",
+      "due": "2026-12-31",
+      "decided": null,
+      "question": "Renaming the DNS record removed anapana.gozaika.in, so every link already shared with the old address (short /d/ links, /x and /y, links inside the documents) now fails. Add the record back alongside the new one: CNAME “anapana” → “cname.vercel-dns.com”, proxy off? Vercel already redirects it to bhuma.gozaika.in (308) once it resolves.",
+      "recommendation": "Yes, add it back and keep it for at least a year. It costs nothing and no shared link breaks. Score 1: links you have sent are broken now.",
+      "decision": null,
+      "reason": "Found when the new address went live on 15 Dec 2026.",
+      "note": null,
+      "links": [
+        {
+          "label": "The website",
+          "href": "/"
+        }
+      ],
+      "log": "update-v3.md §20",
       "supersedes": null,
       "supersededBy": null
     }

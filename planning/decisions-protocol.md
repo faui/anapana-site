@@ -1,6 +1,6 @@
 # Decision register: protocol
 
-**The archive is `src/data/decisions.json`; the page is https://anapana.gozaika.in/y/** (noindex, not in navigation, same privacy as /x). Every decision, made or waiting, has one entry there. The decision log (`planning/update-v3.md`) keeps the reasoning; the register keeps the verdicts, their ids and their status, so documents can be checked against one baseline and cannot drift.
+**The archive is `src/data/decisions.json`; the page is https://bhuma.gozaika.in/y/** (noindex, not in navigation, same privacy as /x). Every decision, made or waiting, has one entry there. The decision log (`planning/update-v3.md`) keeps the reasoning; the register keeps the verdicts, their ids and their status, so documents can be checked against one baseline and cannot drift.
 
 ## The scheme
 - **Id: `AREA-nn`.** `AREA` is one of the twelve four-letter codes below; `nn` is a two-digit serial per area (`SITE-07`), three digits after 99 (`SITE-100`). Serials follow the order entries were added, not dates.

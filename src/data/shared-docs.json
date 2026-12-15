@@ -91,7 +91,7 @@
       "href": "/x/dvy24z37ezfd/business-idea/",
       "claude": "https://claude.ai/artifact/SPXbSrq4urZFnrX44UucNW",
       "bytes": 97533,
-      "exportedAt": "2026-12-14",
+      "exportedAt": "2026-12-15",
       "source": "planning/sources/business-idea.html",
       "files": [],
       "updated": "2026-12-14",
@@ -101,7 +101,7 @@
       "href": "/x/dvy24z37ezfd/model-walkthrough/",
       "claude": "https://claude.ai/artifact/4hFW2xDKeL3zNvNoMJcLmo",
       "bytes": 96158,
-      "exportedAt": "2026-12-14",
+      "exportedAt": "2026-12-15",
       "source": "planning/sources/model-walkthrough.html",
       "files": [],
       "updated": "2026-12-14",
@@ -111,7 +111,7 @@
       "href": "/x/dvy24z37ezfd/brand-kit/",
       "claude": "https://claude.ai/artifact/DWbSFXuDfo2SecA4ujHA8X",
       "bytes": 109252,
-      "exportedAt": "2026-12-14",
+      "exportedAt": "2026-12-15",
       "source": "planning/sources/brand-kit.html",
       "files": [],
       "updated": "2026-12-14",
@@ -121,7 +121,7 @@
       "href": "/x/dvy24z37ezfd/investor-deck/",
       "claude": "https://claude.ai/artifact/EtFG1LmYUQC916DtZW8NRr",
       "bytes": 78319,
-      "exportedAt": "2026-12-14",
+      "exportedAt": "2026-12-15",
       "source": "24 slides",
       "files": [
         {
@@ -143,7 +143,7 @@
         {
           "label": "Excel",
           "href": "/x/dvy24z37ezfd/financial-model/bhuma-financial-model.xlsx",
-          "bytes": 40163
+          "bytes": 40162
         }
       ],
       "updated": "2026-12-14",
@@ -159,7 +159,7 @@
         {
           "label": "Excel",
           "href": "/x/dvy24z37ezfd/geography-scorecard/bhuma-geography-scorecard.xlsx",
-          "bytes": 15006
+          "bytes": 15005
         }
       ],
       "updated": "2026-12-14",
@@ -319,5 +319,5 @@
       "inputs": "5de2e8c4acefb53b"
     }
   },
-  "updatedAt": "2026-12-14"
+  "updatedAt": "2026-12-15"
 }

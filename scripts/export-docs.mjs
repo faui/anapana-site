@@ -25,7 +25,7 @@ import sharp from 'sharp';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const TOKEN = 'dvy24z37ezfd';
 const BASE = `/x/${TOKEN}/`;
-const SITE = 'https://anapana.gozaika.in';
+const SITE = 'https://bhuma.gozaika.in';
 const OUT = path.join(ROOT, 'public', 'x', TOKEN);
 const IN = path.join(ROOT, 'planning', 'exports');
 const MANIFEST = path.join(ROOT, 'src', 'data', 'shared-docs.json');

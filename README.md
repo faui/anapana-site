@@ -48,7 +48,7 @@ Prompts and art direction: `media/prompts.json`. To use commissioned photography
 
 ## Deploy (Vercel)
     npx vercel deploy --prod --token <token>     # first run links or creates the project
-Then in Vercel, Project → Settings → Domains, add `anapana.gozaika.in`, and at the DNS provider for gozaika.in create
+Then in Vercel, Project → Settings → Domains, add `bhuma.gozaika.in`, and at the DNS provider for gozaika.in create
 `CNAME anapana → cname.vercel-dns.com`. HTTPS is issued automatically once DNS resolves.
 
 ## Accessibility and motion
