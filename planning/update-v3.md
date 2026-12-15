@@ -826,3 +826,79 @@ The founder asked for a big-picture qualitative and quantitative verdict from a 
 **Key numbers:** ₹2.42 crore of the ₹5.79 crore 2032 EBITDA rests on the basecamp margin uplift (Weekends 37% → 49%, Teams 36% → 46%, Days 40% → 55%), which no gate tests before the build; breakeven needs ₹15–16 crore of revenue a year from 2030; cash at risk ₹17 lakh to Gate 0, about ₹1.9 crore by end 2028, about ₹3 crore if stopped at Gate B, ₹8.4 crore at the 2030 low point.
 
 **Recommendations, recorded as pending items on /y (the founder decides; Claude agrees with each):** STRA-22 four paid prototype Weekends before Gate 0 with kill criteria; STRA-23 tighter Gates A and B and a standing 65%-of-plan rule; CAMP-06 basecamp opens October 2031 by default (and answer STRA-19 yes); CAMP-07 look for a master lease of an existing small property; TEAM-05 an operating partner with equity, signed by Gate 0; PROD-31 launch narrower; FINA-14 a v3.6 model candidate with honest people costs and Teams and Journeys as upside; PROD-32 First Rope becomes a referral; STRA-24 freeze the documents in the first half of 2027 and count three numbers. Not to be changed, in the reviewer's view: the Sahyadris, the price tier, practice never charged for, the gates and zero budget, the October 2028 launch.
+
+## 22. The model reopened (15 Dec 2026): a school without walls, tested on paper, not adopted
+
+### 22.1 The founder's note
+
+The founder reopened the model itself. In short: it makes no sense to compete with the well-funded estates (IHCL's Atmantan; Dharana at Shillim); find an unserved customer or an unfilled need; look worldwide at businesses that serve "out" and "in" together. Two seeds, given as ideas only: themed programmes with almost academic depth (history, music, food), and a "master class" in the gurukul form with plausible teachers. The founder's own test: the venture must be able to pay its founder well without the founder in daily operations, with the founder on strategy and business development. "As of now, I don't feel like we have identified the model." The instruction was to iterate until an independent reviewer finds the idea compelling.
+
+Recorded as two founder decisions: **STRA-25** (no head-on competition with the estates; the model is open; v3.5 stays the reference until a model is adopted) and **TEAM-06** (the founder's test).
+
+### 22.2 What was done
+
+All files are in `planning/research/model-search/`.
+
+1. Eight research lanes (`01`–`08`): expert-led learning travel; residential schools for adults; "out and in" businesses; who sells serious adult learning in India; unserved people and bulk channels; mastery ladders and the MasterClass economics; structures that pay a founder who is not in operations; what the Sahyadris can teach and who could teach it.
+2. An independent concept round (`09`), written without sight of the orchestrating thread's own hypothesis.
+3. Definition v1 (`10`) and candidate model v4.0 (`planning/model-v40.js`) → independent review 1 (`11`): **not yet, 3.0 of 5.**
+4. More evidence (`12` the week before the year, bodies abroad, tax and visa leads; `13` cohorts and prices) → definition v2 (`14`) → independent review 2 (`15`): **not yet, 3.1 of 5.** Its closing line: "The next review should read letters and deposits, not a third definition."
+5. More evidence (`16` employer-paid pre-retirement courses; homes a school offers its alumni) → the model re-based as the second review asked (revision D) → definition v3 (`17`) → independent review 3 (`18`): **not yet, 3.1 of 5.** "Has paper reached its limit? Yes."
+6. That review's corrections made in place: model revision E and the corrected v3. No fourth version and no fourth review: all three reviewers say the score measures evidence and there is none yet.
+
+Each reviewer was a separate Fable helper with no sight of the others' work before forming a view, ran the model itself and checked facts on the web.
+
+### 22.3 The candidate: a school without walls
+
+**Do not compete with the estates. Rent their quiet nights.** The estates sell rooms and treatment by the night, inside a gate. The candidate sells **a course of study, in a cohort, with a teacher who lives with the group, priced as tuition.** It owns the curriculum, the teachers' bench, the cohorts and the guest list, and no rooms.
+
+- **The person:** the accomplished professional at the handover (a partner or officer about to retire, the head of a family firm passing it on, the late-career Indian abroad). Tradition calls this the forest stage; nothing found in India serves it. The name's source describes the person: Narada in Chandogya 7 has mastered every science and is led up a ladder to *bhuma*.
+- **The Term:** one format. The sit at dawn (never charged for), a long walk on the land the subject belongs to, a seminar at one table with a scholar and readings sent in advance, the house table, a master in the evening. A lead scholar and a resident leader live with the group. Six to eight subjects from the land repeat each year (the caves and the old trade road, stone and water at the forts, the Deccan Traps, the monsoon, raga, the Bhakti poets, the Maharashtrian kitchen, the night sky). A ladder of seven rungs and a book each teacher signs; no certificate.
+- **The doors:** a private Term bought for a group (a peer forum, above all its over-fifties; or an employer, for the senior people it is about to retire and their partners); the Forest Week (six nights, for the late-career Indian abroad, sold through alumni and professional bodies); open Terms (the person at the handover who pays for themself; the showcase); the Forest Year from 2031 for week alumni. A leadership Term only if a business school signs. Family Terms and reunion-batch Terms are untested ideas outside the plan. No door is the anchor until a buyer names a price.
+- **Prices in the plan row:** private Term of three nights ₹85,000 a head; open Term of four nights ₹1,10,000; Forest Week US$3,540 paid for a fellow alone, US$6,020 for a couple; Forest Year US$8,850 paid. **Prices the model needs, and the ones to name first:** ₹1,00,000 a head and US$4,250 paid.
+- **Borrowed standing:** an institute that reviews the curriculum; two bodies that carry the week; an editorial charter of seven points (sources first, no politics, a plural faculty, a plain practice, nothing promised but the work, sites as teachers, yearly review).
+- **People:** a dean of studies and an operating partner, each with about 10% equity; a head teacher of the practice; a bench paid by the day. Selling is either a commercial partner with 10% (the founder keeps other work and gives eight to ten hours a week) or the founder full time. The founder holds no operating role in either case.
+
+### 22.4 The figures (candidate model v4.0, revision E; `node planning/model-v40.js`; outputs in `planning/model-v40-outputs.md`)
+
+| ₹ lakh | Honest plan | Floor: tests pass, growth is slow | The prices the model needs, 85% of plan volume | Three levers earned | v3.5 (base case) |
+|---|---|---|---|---|---|
+| Revenue 2028–32 | 84 / 253 / 479 / 872 / 1,143 | 80 / 164 / 286 / 422 / 659 | 2032: 1,115 | 2032: 1,351 | 143 / 634 / 1,444 / 2,478 / 3,306 |
+| EBITDA before founder pay, 2030 / 2031 / 2032 | −54 / −5 / 66 | −100 / −109 / −66 | −17 / 49 / 140 | −35 / 185 / 310 | −5 / 327 / 579 |
+| Investment | 304 | 516 | 236 | 369 | 913 |
+| The business pays the founder, 2030 / 2031 / 2032 | 0 / 0 / 66 | 0 / 0 / 0 | 0 / 49 / 140 | 0 / 110 / 157 | none before 2031 |
+| Capital still out, end 2032 | 279 | 491 | 211 | 126 | – |
+| Capital earned back before any founder pay | 2036 | never | 2033 | 2032 | 2033 |
+
+- Gross margin 30–37%. Rooms are 31% of revenue. Cash at risk: ₹27 lakh by end 2027, ₹108 lakh by end 2028, ₹205 lakh by end 2029. Sale value in 2032 on the plan row: nil.
+- "Pays the founder" is pay alone, up to a target of ₹1.57 crore in 2032 (₹1.2 crore at 2028 wages, a placeholder until the founder sets the real mark). Profit beyond it repays capital first.
+- **Price matters about three times as much as volume:** one point of price is worth ₹9.6 lakh of 2032 earnings, one point of volume ₹3.5 lakh. At the prices to test and full plan volume the founder is paid 13 / 103 / 157 on ₹194 lakh.
+- Other runs at the plan's prices (volumes at 85%, a late ramp, prices 10% lower, rooms 25% dearer, one door failing, dollar prices rising 3% in place of 6%, a dearer seller) pay the founder nothing or ₹2–39 lakh in 2032.
+- **The founder sells** (no commercial partner, no partnerships manager): 0 / 44 / 118 on ₹231 lakh; at the prices to test and 85% of volume, 11 / 98 / 157 on ₹174 lakh.
+- The three levers are a name that has earned 15% on price from 2031, a leased house from October 2030 and private Terms of 18 from 2030; each must show up in evidence.
+- The first paper version's kinder inputs gave 48 / 110 / 157 on ₹170 lakh; the second reviewer showed why they were too kind.
+
+### 22.5 The finding
+
+1. **A differentiated idea exists.** All three reviewers scored the difference 4 of 5. The nearer rivals are executive education and the teaching ashrams, not the estates.
+2. **Nobody sells this to the person at the handover.** Whether that person will buy is not shown: nobody has been asked.
+3. **On paper it does not meet the founder's test (TEAM-06).** It is priced like education and costed like travel. The business exists only about a fifth above the prices trusted names charge today, and no file shows whether buyers will pay that.
+4. **Four wishes cannot all hold in this category:** a new premium name, no assets, no founder in operations, good income within five years. v3.5 says so (₹9.13 crore, no founder pay before 2031), the candidate says so, and the venture review and three model reviews say so. One has to give: time (a patient school), assets (a house early), the name (run under an institution that owns the customers), the founder's distance (the founder leaves other work and sells), or stop. Or the market has to supply the higher price.
+5. **Paper has reached its limit.** Three reviews scored 3.0, 3.1 and 3.1 against a bar of 4.0. The third: by this bar "compelling" comes at Gate A (30 September 2027) at the earliest, and more likely after one season. The scores that hold the verdict down move only on names and money: a dean, a body, a buyer, a deposit.
+6. **Odds [E], the third reviewer's:** about 1 in 30 that the founder earns ₹75 lakh a year or more from this by 2031, 1 in 14 by 2033; 1 in 8 for a sound small business that pays less; 7 in 10 that the tests stop it in 2027–28, most of those stops costing nothing or under ₹27 lakh.
+
+### 22.6 Verdicts on the founder's two ideas (CMO and COO)
+
+- **Themed programmes with academic depth: accepted, as the Terms, under one promise.** Six to eight subjects that repeat, not a wide calendar; midweek; sold first to groups whose bill someone else pays, with open seats as the showcase. A calendar of varied themes needs a donor or a famous name every week (the famous residential schools are charities). Carnatic music has no root in these hills; the local music is Hindustani. International texts enter the seminar, not the itinerary.
+- **A master class in the gurukul form: the form accepted, the word and the screen rejected.** The teacher lives with the cohort; there is a ladder and a book. No celebrity and no video catalogue (FrontRow shut in 2023). "Gurukul" is not used in any public text.
+
+### 22.7 Decisions and pending items
+
+- **STRA-25** (founder, decided): Bhuma does not compete head-on with the estates; the model is open again; v3.5 stays the reference base case until a model is adopted by its own decision.
+- **TEAM-06** (founder, decided): the founder's test for any model: it can pay its founder well; it runs without the founder in daily operations; the founder's work is strategy and business development.
+- **STRA-26** (pending, founder, score 1, due 10 Jan 2027): test the school without walls before choosing a model? Recommended default: yes, test, do not adopt. Step one is free: 25 conversations and five quotes by 28 February 2027 (five scholars who could be dean, six officers of alumni and professional bodies and a business school, six buyers of a private Term, eight possible fellows unknown to the founder; three houses and two operating partners for written terms). The higher price is named first: ₹1,00,000 a head for a private Term, US$4,250 for the week. Pass: one dean and one body willing in principle, and three buyers who name a price, a month and seats. Fail: stop, having spent nothing. No document changes while it is a test. The kit is section 14 of `17-definition-v3.md`.
+- **STRA-27** (pending, founder, score 2, due 28 Feb 2027): which of the four wishes gives. Recommended default: time, entered one free step at a time, with the higher price tested in every conversation and a borrowed name explored in the same ten weeks; decide with the log of conversations in hand.
+- **Not asked for now:** money. Step two (the first units, at most ₹27 lakh in 2027) would come as its own item after 28 February; FINA-01 (zero budget) stands.
+- **On hold while STRA-26 is open** (notes added to each): STRA-22 (paid prototype Weekends), FINA-14 (a v3.6 model candidate), PROD-31 (launch narrower), CAMP-07 (a master lease), and the deep dives of the Next list that assume the outfitter model. TEAM-05 (an operating partner with equity) and STRA-24 (the document freeze) stand under either model and are worth answering now.
+- **Would change only if the founder later adopts the candidate, each by its own superseding entry:** the catalogue (PROD-29), the base model (FINA-11), the camp and basecamp (CAMP-05), the founder's timeline within STRA-04 (the launch date itself stays), the hiring plan (TEAM-03).
+- **Nothing is propagated.** No published document, /x copy or site page changes. The proposal is not published on /x: it is a working paper and it discusses the founder's own position.

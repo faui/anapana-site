@@ -1,6 +1,6 @@
 {
   "_note": "The founder's decision register: the archive of every decision, shown at /y. Protocol: planning/decisions-protocol.md. Ids are permanent: never renumber or reuse; a changed decision gets a new id and the old one becomes \"superseded\" with supersededBy. Published with the site: business wording only, no personal details. logAnchors: node scripts/decision-log-anchors.mjs --write.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "logUrl": "https://github.com/faui/anapana-site/blob/main/planning/update-v3.md",
   "scores": [
     {
@@ -97,6 +97,11 @@
     "15": "15-founder-ideas-round-5-13-dec-2026-verdicts",
     "16": "16-breath-motion-the-one-breath-wordmark-and-the-tagline-13-dec-2026",
     "17": "17-research-round-1-14-dec-2026-what-changes",
+    "18": "18-re-orientation-on-the-big-idea-14-dec-2026-region-re-scored-catalogue-re-cut-climbing-becomes-an-add-on",
+    "19": "19-practice-at-the-centre-14-dec-2026-mission-price-tier-halo-catalogue-stages-model-v35-the-name",
+    "20": "20-the-name-is-bhuma-14-dec-2026",
+    "21": "21-independent-venture-review-14-dec-2026",
+    "22": "22-the-model-reopened-15-dec-2026-a-school-without-walls-tested-on-paper-not-adopted",
     "2a": "2a-foundations-free-included-with-every-booking-new",
     "2b": "2b-culture-new-fifth-à-la-carte-menu-paid",
     "2c": "2c-other-additions",
@@ -107,8 +112,26 @@
     "17.5": "175-what-each-change-touches-in-the-published-documents-for-the-propagation-pass",
     "17.6": "176-roadmap-additions",
     "17.7": "177-source-checks-14-dec-2026-after-the-network-was-opened",
-    "20": "20-the-name-is-bhuma-14-dec-2026",
-    "21": "21-independent-venture-review-14-dec-2026"
+    "18.1": "181-the-scorecard-re-scored",
+    "18.2": "182-decisions",
+    "18.3": "183-model-v34-planningmodel-v34js-full-tables-in-planningmodel-v34-outputsmd-node-planningmodel-v34js---md",
+    "18.4": "184-questions-for-the-founder-on-y-each-with-a-default-that-the-documents-follow-until-answered",
+    "18.5": "185-other-decisions-of-14-dec-2026",
+    "18.6": "186-what-each-change-touches-propagation-pass-of-14-dec-2026",
+    "19.1": "191-verdicts-on-the-founders-ideas",
+    "19.2": "192-mission-positioning-and-the-contrast-stra-15-and-stra-16-adopted-by-the-founder-14-dec-2026",
+    "19.3": "193-decisions",
+    "19.4": "194-the-catalogue-staged-prod-29-full-scores-in-catalogue-scoringmd",
+    "19.5": "195-model-v35-planningmodel-v35js-base-v35-node-planningmodel-v35js---md",
+    "19.6": "196-the-name-brnd-09-decided-rename-brnd-13-pending",
+    "19.7": "197-what-each-change-touches-propagation-pass-of-1415-dec-2026",
+    "22.1": "221-the-founders-note",
+    "22.2": "222-what-was-done",
+    "22.3": "223-the-candidate-a-school-without-walls",
+    "22.4": "224-the-figures-candidate-model-v40-revision-e-node-planningmodel-v40js-outputs-in-planningmodel-v40-outputsmd",
+    "22.5": "225-the-finding",
+    "22.6": "226-verdicts-on-the-founders-two-ideas-cmo-and-coo",
+    "22.7": "227-decisions-and-pending-items"
   },
   "decisions": [
     {
@@ -4175,7 +4198,7 @@
       "recommendation": "Yes, if counsel confirms the partner route (add to L-questions). Holds and survey cards are too weak for a ₹1.7 crore commitment; four weekends cost almost nothing and are real evidence. Claude agrees with the review. Score 2: the partner and dates must be found in 2027.",
       "decision": null,
       "reason": "Independent venture review, 14 Dec 2026: not yet a good venture, an untested one; base case needs about 76% of plan volume for a 12% return.",
-      "note": null,
+      "note": "On hold while STRA-26 is open (15 Dec 2026): the answer may change the question. See decision log §22.",
       "links": [
         {
           "label": "Venture review (repository copy)",
@@ -4266,7 +4289,7 @@
       "recommendation": "Yes, look; nothing is decided by looking. Report two or three candidates with rent and refit estimates before Gate 0. Score 3.",
       "decision": null,
       "reason": "Independent venture review, 14 Dec 2026: not yet a good venture, an untested one; base case needs about 76% of plan volume for a 12% return.",
-      "note": null,
+      "note": "On hold while STRA-26 is open (15 Dec 2026): the answer may change the question. See decision log §22.",
       "links": [
         {
           "label": "Venture review (repository copy)",
@@ -4295,7 +4318,7 @@
       "recommendation": "Yes. A salaried hire carrying a founder’s risk is the weakest joint in the plan, and the founder is abroad until April 2028. Start the search in 2027. Score 2: finding the right person takes months.",
       "decision": null,
       "reason": "Independent venture review, 14 Dec 2026: not yet a good venture, an untested one; base case needs about 76% of plan volume for a 12% return.",
-      "note": null,
+      "note": "Stands under either model (decision log §22, 15 Dec 2026): worth answering now. The candidate of STRA-26 also needs an operating partner as the responsible person.",
       "links": [
         {
           "label": "Venture review (repository copy)",
@@ -4324,7 +4347,7 @@
       "recommendation": "Yes. “When in doubt, cut rather than dilute” is tenet 1; a team of a handful of people cannot run every line at the quality bar in year one. Score 3.",
       "decision": null,
       "reason": "Independent venture review, 14 Dec 2026: not yet a good venture, an untested one; base case needs about 76% of plan volume for a 12% return.",
-      "note": null,
+      "note": "On hold while STRA-26 is open (15 Dec 2026): the answer may change the question. See decision log §22.",
       "links": [
         {
           "label": "Venture review (repository copy)",
@@ -4353,7 +4376,7 @@
       "recommendation": "Yes: Claude builds the candidate next to v3.5; the founder adopts it as the base or not. Score 2: investors and the Gate 0 set-aside should see honest numbers.",
       "decision": null,
       "reason": "Independent venture review, 14 Dec 2026: not yet a good venture, an untested one; base case needs about 76% of plan volume for a 12% return.",
-      "note": null,
+      "note": "On hold while STRA-26 is open (15 Dec 2026): the answer may change the question. See decision log §22.",
       "links": [
         {
           "label": "Venture review (repository copy)",
@@ -4411,7 +4434,7 @@
       "recommendation": "Yes, with one exception: this rename pass and the v3.6 model candidate (FINA-14). About 140 decisions and twenty documents already exist; the next customer conversation is worth more than the next document. Score 2.",
       "decision": null,
       "reason": "Independent venture review, 14 Dec 2026: not yet a good venture, an untested one; base case needs about 76% of plan volume for a 12% return.",
-      "note": null,
+      "note": "The model search of 15 Dec 2026 (decision log §22) reached the same conclusion: the next step is conversations, not documents. STRA-26 names them.",
       "links": [
         {
           "label": "Venture review (repository copy)",
@@ -4444,6 +4467,134 @@
         }
       ],
       "log": "update-v3.md §20",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-25",
+      "area": "STRA",
+      "title": "No head-on competition with the estates; the model is open again",
+      "status": "decided",
+      "owner": "founder",
+      "score": 1,
+      "raised": "2026-12-15",
+      "due": null,
+      "decided": "2026-12-15",
+      "question": null,
+      "recommendation": null,
+      "decision": "Bhuma does not compete head-on with the well-funded estates. The business model is open again: the founder asks for a differentiated model that serves a customer or a need nobody serves. Model v3.5 (FINA-11) stays the reference base case, and every decided item stands, until a model is adopted by its own decision.",
+      "reason": "Founder’s note of 15 Dec 2026: the estates are established and well funded; “I don’t feel like we have identified the model.”",
+      "note": "A candidate, “a school without walls”, was defined and judged three times by independent reviewers on 15 Dec 2026: different (4 of 5), honest, and not yet compelling on paper (3.0, 3.1 and 3.1 of 5 against a bar of 4.0). What to do with it is STRA-26.",
+      "links": [
+        {
+          "label": "The proposal: a school without walls (definition v3)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/model-search/17-definition-v3.md"
+        },
+        {
+          "label": "Independent review, round 3",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/model-search/18-review-round-3.md"
+        },
+        {
+          "label": "Candidate model v4.0: tables",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/model-v40-outputs.md"
+        }
+      ],
+      "log": "update-v3.md §22.1",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "TEAM-06",
+      "area": "TEAM",
+      "title": "The founder’s test for any model",
+      "status": "decided",
+      "owner": "founder",
+      "score": 1,
+      "raised": "2026-12-15",
+      "due": null,
+      "decided": "2026-12-15",
+      "question": null,
+      "recommendation": null,
+      "decision": "Any model for Bhuma must pass three tests. It can pay its founder well. It runs without the founder in daily operations. The founder’s work is strategy and business development.",
+      "reason": "Founder’s note of 15 Dec 2026.",
+      "note": "On paper neither v3.5 nor the candidate of §22 passes within five years; STRA-27 asks what gives. If a model is adopted on this test, the founder’s place in the timeline (within STRA-04) and the hiring plan (TEAM-03) change by their own entries.",
+      "links": [
+        {
+          "label": "The proposal: a school without walls (definition v3)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/model-search/17-definition-v3.md"
+        },
+        {
+          "label": "Independent review, round 3",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/model-search/18-review-round-3.md"
+        }
+      ],
+      "log": "update-v3.md §22.1",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-26",
+      "area": "STRA",
+      "title": "Test the school without walls before choosing a model",
+      "status": "pending",
+      "owner": "founder",
+      "score": 1,
+      "raised": "2026-12-15",
+      "due": "2027-01-10",
+      "decided": null,
+      "question": "Test the candidate model, “a school without walls”, before choosing a base model? Step one costs nothing: 25 conversations and five quotes by 28 February 2027 (five scholars who could be dean; six officers of alumni and professional bodies and a business school; six buyers of a private Term; eight possible fellows abroad; three houses and two operating partners for written terms). Pass: one dean and one body willing in principle, and three buyers who name a price, a month and seats. Fail: stop, having spent nothing. Options: (a) test it, keep v3.5 as the reference; (b) adopt it now as the base model; (c) drop it and keep the outfitter model; (d) pause the venture.",
+      "recommendation": "(a). Three independent reviewers found the idea different and the paper honest, and none found it compelling (3.0, 3.1, 3.1 of 5): the score waits on evidence, not on more writing. Name the higher price first in every conversation (₹1,00,000 a head for a private Term, US$4,250 for the week): the model works only about a fifth above what trusted names charge today. No money is asked for and no document changes while it is a test. Score 1: the people abroad who matter are in India from late December to February.",
+      "decision": null,
+      "reason": "Decision log §22: at today’s trusted prices the candidate needs ₹3.0 crore and pays its founder nothing before 2032 (₹66 lakh then); a fifth dearer, at 85% of plan volume, ₹2.4 crore and ₹49 lakh in 2031, ₹1.4 crore in 2032. Nobody has yet been asked.",
+      "note": "The conversation kit (one page to send, five questions, the log, how to read it) is section 14 of the proposal. Step two, the first paid units at up to ₹27 lakh in 2027, would come as its own item after 28 February; FINA-01 stands.",
+      "links": [
+        {
+          "label": "The proposal: a school without walls (definition v3)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/model-search/17-definition-v3.md"
+        },
+        {
+          "label": "Independent review, round 3",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/model-search/18-review-round-3.md"
+        },
+        {
+          "label": "Candidate model v4.0: tables",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/model-v40-outputs.md"
+        }
+      ],
+      "log": "update-v3.md §22.7",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "STRA-27",
+      "area": "STRA",
+      "title": "Four wishes cannot all hold: which gives",
+      "status": "pending",
+      "owner": "founder",
+      "score": 2,
+      "raised": "2026-12-15",
+      "due": "2027-02-28",
+      "decided": null,
+      "question": "A new premium name, no assets, no founder in operations, and good income for the founder within five years cannot all hold in this category. Which gives? (a) Time: a patient school, funded one step at a time, paying from 2031–32. (b) Assets: a house leased or built early, as v3.5 planned. (c) The name: run Terms under an institution that already owns the customers. (d) The founder’s distance: the founder sells full time from 2028, a partner still runs the days. (e) Stop: keep the practice, the site and the name as a free project. The one other way out is a price about a fifth higher than trusted names charge today, which only buyers can supply.",
+      "recommendation": "(a), entered one free step at a time, with the higher price tested in every conversation of STRA-26 and (c) explored in the same ten weeks. Decide on 28 February 2027 with the log in hand, not before. Score 2: it shapes everything after the conversations, and nothing before them.",
+      "decision": null,
+      "reason": "Model v3.5 (₹9.13 crore, no founder pay before 2031), the candidate model, the venture review and three reviews of the candidate all reach this finding.",
+      "note": null,
+      "links": [
+        {
+          "label": "The proposal: a school without walls (definition v3)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/model-search/17-definition-v3.md"
+        },
+        {
+          "label": "Independent review, round 3",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/model-search/18-review-round-3.md"
+        },
+        {
+          "label": "Independent review, round 2",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/model-search/15-review-round-2.md"
+        }
+      ],
+      "log": "update-v3.md §22.5",
       "supersedes": null,
       "supersededBy": null
     }
