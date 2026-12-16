@@ -902,3 +902,86 @@ Each reviewer was a separate Fable helper with no sight of the others' work befo
 - **On hold while STRA-26 is open** (notes added to each): STRA-22 (paid prototype Weekends), FINA-14 (a v3.6 model candidate), PROD-31 (launch narrower), CAMP-07 (a master lease), and the deep dives of the Next list that assume the outfitter model. TEAM-05 (an operating partner with equity) and STRA-24 (the document freeze) stand under either model and are worth answering now.
 - **Would change only if the founder later adopts the candidate, each by its own superseding entry:** the catalogue (PROD-29), the base model (FINA-11), the camp and basecamp (CAMP-05), the founder's timeline within STRA-04 (the launch date itself stays), the hiring plan (TEAM-03).
 - **Nothing is propagated.** No published document, /x copy or site page changes. The proposal is not published on /x: it is a working paper and it discusses the founder's own position.
+
+## 23. The rooted-origin angle (16 Dec 2026): a kept valley, a way to run the product and not a model
+
+### 23.1 The founder's note
+
+A different angle. In Guatemala, cacao has deep cultural and spiritual roots, and some businesses have built a fair, origin-led trade on it; the founder named one (the Entre Nubes origin of a small cacao house at Lake Atitlán) and asked for it to be researched. Then: can Bhuma set itself apart along these lines? Two limits, in the founder's words: "I do not want to run education company. I also do not want to be in farming or food supply chain." The aim: still an adventure and wellness travel product, set apart by a creative combination of what is true of the culture and the geography. Points from the earlier search may be combined.
+
+Recorded as one founder decision, **STRA-28** (not an education company, not farming or a food supply chain; adventure and wellness travel, set apart by the culture and geography of the place), and as the founder's answer to **STRA-26** (the school without walls is not pursued).
+
+### 23.2 What was done
+
+All in `planning/research/origin-angle/` (private working papers; not on /x).
+
+- **Four research files** (Opus helpers, checked): `01-source-cacao.md` (the cacao business), `02-rooted-travel.md` (35 travel businesses built on a root and a fair deal), `03-sahyadri-roots.md` (what in these hills could play cacao's part), `04-structures.md` (structures that pay an owner outside daily operations).
+- **A candidate model**, `planning/model-v41.js` (tables in `planning/model-v41-outputs.md`): "a kept valley". Not the base case.
+- **An evaluation**, `05-evaluation.md`, of fifteen possibilities along the angle.
+- **An independent review** (Fable helper, `06-review.md`): NOT YET, 2.7 of 5. No arithmetic error; the inputs were too kind and several claims unproven. Sixteen changes required; all made in revision 2 of the paper and revision B of the model, with one difference stated (the pass mark of the first test).
+- **A second check** of the revision (Opus helper, `07-review-round-2.md`).
+- **One primary source read at source twice:** a Nashik cave inscription (Senart, Epigraphia Indica VIII, no. 12) records a lasting gift, placed with two weavers' guilds, "not to be repaid, their interest only to be enjoyed", to give cloth money to "the twenty monks who keep the vassa in my cave", and "proclaimed (and) registered at the town's hall".
+
+### 23.3 What the cacao business is
+
+- It trades as Cacao Source, at Lake Atitlán, founded in 2019 by two foreigners. Entre Nubes is one of about nine origins it buys from, not a farm of its own. About 39 named women roast and peel the beans at home.
+- It is a sound small business: about US$0.6–0.7 million a year [E]. It sells at US$49–73 a kilo against US$3–4 for ordinary beans.
+- It publishes what it pays: farmers took 36.7% of revenue, the women 12.8%, the team of nine 17.6%. It shows no profit line.
+- It sells only through people who already lead a circle. Its two journeys a year are the way into that network, not a profit line.
+- It keeps an honest line on tradition: a Maya fire ceremony is one thing, its own circle another.
+- **Its founders live there, work in it daily and are paid as staff.** The pattern buys trust. It does not buy an owner's income. The founder's example does not pass the founder's test (TEAM-06).
+
+### 23.4 The candidate: a kept valley
+
+- **The Sahyadri equivalent of cacao is a place, not a substance:** a forest valley kept by its villages, with sacred groves (3,229 in Maharashtra, 241 in Pune district), a river's source, an old paved pass and a monsoon table cooked by named women's groups. The caves on the passes give the story.
+- **The pattern.** One named valley under an open agreement made in the village's own meeting. We host one group at a time for three nights: the old road walked with village guides, the house table, a village table, the morning sit. In the rains, one house. A stated share of every bill (5% in the model, with a floor of ₹3 lakh a year) goes to the valley's own body, printed on the bill and published each year. No rite is ever sold. The holders tell their own story; a historian reads the inscriptions; the house practice claims no link to the caves.
+- **What does not carry over from cacao:** the monthly re-order, the rite as product, health claims, a premium for fairness alone, and an owner's income.
+- **Possibilities rejected:** a ceremony at the centre; a product of the land sold on (the founder's limit); a monsoon cure; the caves or the forts as the product; the Warkari walk; a village stay network at this tier; retreat leaders at retail prices; a hosted unguided route (later, if at all).
+
+### 23.5 The figures (candidate model v4.1, revision B; `node planning/model-v41.js`; ₹ lakh)
+
+Costed with private guests in rooms alone (₹11,500 a guest-night), GST on the 5% tour route (the tax on rooms is a cost), every decided role in (TEAM-04), the operating partner's 10% share (TEAM-05), selling at 4%, refunds at 3%.
+
+| Case | Investment | Before founder pay 2030 / 31 / 32 | Capital still out, end 2032 |
+|---|---|---|---|
+| Plan: 24 private groups a year by 2032, decided prices, rooms rented | 816 | −156 / −181 / −194 | 791 |
+| Good case: 36 groups a year at ₹9.72 lakh, six weeks from abroad, rooms rented | 442 | −96 / −68 / −25 | 417 |
+| The same on the 18% GST route (the buyer pays ₹11.47 lakh) | 342 | −74 / −30 / 26 | 317 |
+| Good case with one house leased and run by a local team | 475 | −95 / −7 / 81 | 450 |
+| The same at 85% of volume | 539 | −110 / −50 / 27 | 514 |
+| The same with no weeks from abroad | 677 | −127 / −103 / −61 | 652 |
+| Likely demand as the reviewer reads it (10 groups and 2 weeks by 2032) | 833 | −157 / −186 / −199 | 808 |
+| Good case as the first draft costed it (withdrawn) | 199 | −10 / 63 / 152 | 174 |
+
+- **One departure (2028 prices):** a private stay at ₹8.10 lakh a group earns ₹1.19 lakh (15%); at ₹9.72 lakh, ₹2.67 lakh (27%); a week from abroad at US$3,000 a head, ₹13.68 lakh (36%); a public Weekend at ₹36,000, nothing. Rooms with their tax take about half the bill.
+- **What ₹60 lakh for the founder needs** (2032, 2028 wages): 36 groups a year, six weeks from abroad and a leased house. **What ₹1.2 crore needs:** 51 groups, which one house with one group at a time cannot hold (about 180–192 nights is its year), or ₹11.9 lakh a group.
+- **Above the decided tier:** ₹9.72 lakh is ₹27,000 a guest-night for twelve; STRA-17 sets ₹15,000–22,500.
+- **Cash at risk** if the venture went ahead on this model and then stopped: ₹22 lakh by the end of 2027, about ₹1.1 crore by the end of 2028, ₹2.1–2.5 crore by the end of 2029.
+
+### 23.6 The finding
+
+1. **The pattern sets Bhuma apart, and is cheap and true.** An estate cannot say "named hosts, a printed share, no rite sold, one valley known well".
+2. **It is not a model.** In rented rooms, with a hired team, at this size, even the good case loses money. The only case that pays has a house of its own, and then it pays about ₹81 lakh in 2032 with ₹4.5 crore still out.
+3. **Three searches now reach the same wall** (v3.5, the school, the kept valley). On paper, no version pays a founder well within five years from outside daily operations, as a new name without beds of its own. The product is not the problem; the structure is. STRA-27 stands, and is reworded.
+4. **Two things hold across all three:** the buyers that pay best are a whole group with a shared purse and a group from abroad paying in dollars; and beds the business controls make the margin. The kept house of this section and the basecamp of v3.5 are one question (CAMP-07).
+5. **Nobody has been asked.** Every price anchor found is a taught programme under a known name. The next information must come from buyers, not from a fourth model.
+6. **A lesson for any later model:** v3.5 and v4.0 do not cost the tax on rented rooms on the 5% route, rooms alone for senior groups, or refunds. A re-base (FINA-14) must.
+
+### 23.7 Verdicts on the founder's ideas (CMO and COO)
+
+- **Set Bhuma apart on the cacao pattern: accepted as the way to run the product.** One valley, named hosts paid as experts, a printed and published share, the rains and the road, no rite sold.
+- **As a source of income: rejected.** The example itself pays its founders staff wages.
+- **Fair practice shown: accepted, with care.** A floor and a share, paid by the company under a written agreement, checked each year. The body is chosen by the village's meeting. Counsel first (GST on the line, tax at source, foreign guests).
+- **"Sacred" as a selling word: rejected.** We sell the walk, the bed, the table and the guide. What is sacred in the valley stays the valley's, unpriced and unstaged.
+- **Bhimashankar as the first valley: not as a site.** It has the best root and the hardest law: host villages inside a sanctuary, an eco-sensitive zone, Scheduled Area land. The house and the law choose the valley; the root comes third.
+
+### 23.8 Decisions and pending items
+
+- **STRA-28** (founder, decided 16 Dec 2026): Bhuma is not an education company and is not in farming or a food supply chain. The product is adventure and wellness travel, set apart by the culture and geography of the place.
+- **STRA-26** (founder, answered 16 Dec 2026): the school without walls is not pursued; its test is not run. Its research on buyers stays in use. Recorded from the founder's note; the founder may correct it.
+- **STRA-29** (pending, founder, score 2, due 28 Feb 2027): keep the kept-valley pattern as the way the product is run, whichever model is adopted? Recommended default: yes to the pattern, no to the model. Nothing changes until a model is adopted: giving (STRA-09), the price tier (STRA-17) and the first valley each change only by their own entries, after counsel.
+- **STRA-30** (pending, founder, score 1, due 10 Jan 2027): ask buyers before any more modelling: thirty free conversations by 28 February 2027. Ask first what the group paid for its last retreat and where; then name the offer with tax (₹9.72 lakh plus GST for a group in rooms alone; US$3,000 a head plus tax for a week). Ten forum moderators, seven team leaders or bookers, three possible patrons, ten organisers abroad; written whole-house rates from three houses. Pass: five written dates in India and one organiser abroad who returns with ten names. It replaces the test of STRA-26. Recommended default: yes.
+- **STRA-27** (pending, founder, due 28 Feb 2027): reworded after the school was set aside. Decide with the log of STRA-30 in hand.
+- **On hold while STRA-30 and STRA-27 are open** (notes updated): STRA-22, FINA-14, PROD-31, CAMP-07, and the deep dives of the Next list. TEAM-05 and STRA-24 still stand under any model.
+- **Not asked for:** money. FINA-01 (zero budget) stands.
+- **Nothing is propagated.** No published document, /x copy or site page changes. The papers are not published on /x: they are working papers and they discuss the founder's own position.
