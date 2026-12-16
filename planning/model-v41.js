@@ -101,7 +101,9 @@ var BASE = {
   centre: {
     opPartner: { cost: 30, fte: [0.85, 1, 1, 1, 1] },          // operating partner: responsible person, leads the first valley (TEAM-05)
     teacher:   { cost: 20, fte: [0.25, 1, 1, 1, 1] },          // head teacher of the practice, from launch (TEAM-04 as decided). A day
-                                                               //   teacher is still paid on every departure: a small double count, kept.
+                                                               //   teacher is still paid on every departure: a double count of ₹10 to 21
+                                                               //   lakh in 2032, kept, and set against what the model leaves out (the
+                                                               //   evaluation, section 6.1).
     kitchen:   { cost: 12, fte: [0, 0.5, 1, 1, 1] },           // kitchen lead from mid-2029 (TEAM-04 as decided): the house table is
                                                                //   cooked in a partner's kitchen and still has to be ours
     accounts:  { cost: 7,  fte: [0.25, 0.5, 0.5, 1, 1] },
@@ -121,7 +123,9 @@ var BASE = {
   /* --- overheads (₹ lakh, by year, at 2028 prices) --- */
   mktFixed: [6, 8, 8, 10, 10], mktOpen: 0.08,              // paid media only for open places
   sellVar: 0.04,                                           // of private revenue: hosted visits, proposals, and the 10 to 15% that
-                                                           //   offsite bookers and forum facilitators take on the stays they bring
+                                                           //   offsite bookers and forum facilitators take on the stays they bring.
+                                                           //   Also charged on weeks from abroad, whose organiser's 10% is already in
+                                                           //   abYield: a double count of about ₹11 lakh in 2032, kept (as above).
   salesTravel: [6, 8, 10, 10, 10],
   admin: [15, 20, 24, 26, 28],                             // office, accounts, legal, company insurance (as v4.0)
   regTrain: [4, 3, 3, 3, 3],                               // operator registration, first-aid and rescue training
@@ -138,7 +142,8 @@ var BASE = {
   houseMin: 30,                   // ₹ lakh a year at 2028 prices: the least rent an owner would sign for
   houseStaff: 40,                 // ₹ lakh a year at 2028 wages
   houseVar: 2200,                 // ₹ a guest-night: food, laundry, power
-  houseShare: 0.7                 // share of the first valley's guest-nights held in the house
+  houseShare: 0.7                 // share of the first valley's guest-nights held in the house: a house of twelve rooms does not hold
+                                  //   sixteen in rooms alone. NONE of the house's terms has been quoted: the case is a hypothesis.
 };
 
 function ext(a, b) { var o = {}, k; for (k in a) o[k] = a[k]; for (k in b) o[k] = b[k]; return o; }

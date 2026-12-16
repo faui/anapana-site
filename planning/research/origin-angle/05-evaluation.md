@@ -1,8 +1,10 @@
-# The rooted-origin angle: evaluation (16 December 2026, revision 2)
+# The rooted-origin angle: evaluation (16 December 2026, revision 3)
 
 Private working paper. It answers the founder's note of 16 December 2026 (`00-brief.md`). It changes no decision and no document. Research: `01-source-cacao.md`, `02-rooted-travel.md`, `03-sahyadri-roots.md`, `04-structures.md`. Model: `planning/model-v41.js`, revision B (tables in `planning/model-v41-outputs.md`). Every rupee figure below comes from that model unless a file is named. Marks: [V] read at source, [S] secondary, [E] estimate.
 
 **Revision 2.** An independent reviewer read the first draft and judged it NOT YET (2.7 of 5; `06-review.md`). It found no arithmetic error. It found the inputs too kind and several claims unproven. Its corrections are made here and in the model. The first draft's best case paid ₹1.52 crore in 2032. Costed honestly, the same case loses ₹25 lakh. Section 13 lists what changed.
+
+**Revision 3.** A second, independent checker confirmed every figure against the model and found no error in the code (`07-review-round-2.md`). Scores unchanged at 2.7. Its verdicts: as an engine for income, NO; the pattern as a feature of whichever model is adopted, not yet; the paper, eleven smaller changes, none of which alters the conclusion. They are made here.
 
 ## 0. The answer in a page
 
@@ -12,7 +14,7 @@ Private working paper. It answers the founder's note of 16 December 2026 (`00-br
 
 **The idea: a kept valley.** Bhuma works in one named valley under an open agreement with its villages. We host one group at a time, for three nights. Guests walk an old road with the people whose villages keep it. They eat at the house table and at a village table. They sit each morning. In the rains they stay in one house. A stated share of every bill goes to the valley's own body, with a floor, and the account is published each year. No rite is ever sold.
 
-**The Sahyadri equivalent of cacao is a place, not a substance:** a forest valley kept by its villages, with sacred groves, a river's source, an old paved pass and a monsoon table cooked by named women's groups. The caves on the passes give it a story.
+**The Sahyadri equivalent of cacao is a place, not a substance:** a valley kept by its villages, with sacred groves, an old pass, a monsoon table and hosts who speak in their own names. The caves on the passes give it a story. **One caution up front:** the fullest version of this root (a river's source, organised women's groups, forest titles, an NGO with an 18-year record) is in the Bhimashankar forest, where the law makes hosting hardest. Nearer the houses, in Mulshi or Maval, the groves, caves and passes are there, and the organised village bodies have not been found (section 9). The pattern is strongest where the product is hardest to run.
 
 **What the model says, costed honestly** (₹ lakh; private guests in rooms alone; tax on rooms counted; every decided role in):
 
@@ -25,17 +27,17 @@ Private working paper. It answers the founder's note of 16 December 2026 (`00-br
 
 - **Rented rooms take the margin.** A private stay at ₹9.72 lakh earns ₹2.7 lakh (27%). The public Weekend at ₹36,000 earns nothing.
 - **The one line that carries is the week from abroad:** ₹13.7 lakh a week (36%). Without it the good case with a house loses ₹61 lakh in 2032. No such week has price proof.
-- **The best case here is small.** With a leased house, the business earns ₹81 lakh in 2032 before the founder is paid (₹62 lakh in 2028 wages), with ₹4.5 crore still out. The mark of ₹1.2 crore needs 51 groups a year, which one house with one group at a time cannot hold.
+- **The best case here is small, and it is a hypothesis.** With a leased house, the business earns ₹81 lakh in 2032 before the founder is paid (₹62 lakh in 2028 wages), with ₹4.5 crore still out. No owner has quoted a rent. On the same sales, that ₹81 lakh runs from ₹14 lakh to ₹1.45 crore as the house's terms move (section 6.5). The mark of ₹1.2 crore needs 51 groups a year, more than one house with one group at a time is likely to hold.
 - **Nobody has been asked.** No buyer, no village, no forest officer and no house owner.
 
 **The founder's own example does not pass the founder's test.** The cacao founders live at the lake, work in the business daily, pay themselves what their staff earn and report no profit line [V]. The pattern buys trust. It does not buy an owner's income.
 
-**Three searches now reach the same wall.** The outfitter with a basecamp (v3.5), the school (v4.0) and the kept valley (v4.1) each differ in product. None, on paper, pays a founder well within five years from outside daily operations, as a new name without beds of its own. The product is not the problem. The structure is (STRA-27).
+**On shared, untested inputs, none of three models passes the founder's test.** The outfitter with a basecamp (v3.5) earns on paper, but it needs ₹9.1 crore and the founder in daily operations. The school (v4.0) and the kept valley (v4.1) keep the founder out of operations and do not earn enough. These are not three separate findings: the three share their room costs, their wages and their unproven volumes. What they share is the lesson: changing the product has not changed the result (STRA-27).
 
 **Recommendation.**
 
-1. **Keep the pattern, not the model.** One named valley, named hosts paid as experts, a printed and published share, the rains and the road, no rite sold. These are cheap, true and hard for an estate to say. Carry them into whichever model is adopted.
-2. **Do no more modelling until buyers have spoken.** Thirty free conversations by 28 February 2027. Ask first what the group paid for its last retreat, and where. Then name our price with tax.
+1. **Keep the pattern, not the model.** One named valley, named hosts paid as experts, a printed and published share, the rains and the road, no rite sold. It is true, and an estate cannot match it in full: it can print a levy, but not hosts who speak for their own valley. It is not free: the share is ₹40 lakh a year by 2032 in the good case, half of what the house case earns. Carry it into whichever model is adopted, with that price in view.
+2. **Do no more modelling until buyers and house owners have spoken.** Thirty free conversations by 28 February 2027. Ask first what the group paid for its last retreat, and where. Then name our price with tax. In the same weeks, three written quotes for a whole house on a lease.
 3. **Keep the job.** Answer STRA-27 with that log in hand.
 
 ## 1. What the cacao business is
@@ -129,11 +131,12 @@ Scores 1–5, 5 best (for risk, 5 = lowest). [E] throughout.
 **The keep, redesigned after review.**
 
 1. **A floor and a share.** A fixed sum each year, paid whatever is sold (₹3 lakh in the model), and 5% of every bill above it. The floor pays for access, not for performance. Without it the first year pays a whole valley ₹2.2 lakh; one women's group there earned ₹1.03 lakh in a season on its own [V].
-2. **A guard against too much.** In the good case the keep reaches ₹40 lakh a year by 2032. Bodies that have handled ₹25 lakh once would then have a small company as their largest funder: expect capture, quarrels and politicians. Above a set yearly sum, the rest goes into a lasting fund whose yield alone is spent. That is the inscription's own form: "not to be repaid, their interest only to be enjoyed". It needs a trust and counsel.
+2. **A guard against too much.** In the good case the keep reaches ₹40 lakh a year by 2032. Bodies that have handled ₹25 lakh once would then have a small company as their largest funder: expect capture, quarrels and politicians. Above a set yearly sum (₹15 lakh at 2028 prices is the working figure [E]), the rest goes into a lasting fund whose yield alone is spent. That is the inscription's own form: "not to be repaid, their interest only to be enjoyed". It needs a trust and counsel.
 3. **Which body.** The village meeting decides, not the company. The candidates each leave someone out: the forest department's committee (the guard is its secretary, and one such drew the complaints about accounts); the two title-holding committees (two villages only); a panchayat (party politics); a women's federation (men, and other hamlets). A trusted NGO witnesses the choice. The company takes no seat.
-4. **Who holds the money.** The guest pays the company. The company pays the body under the written agreement, within 30 days of each stay, and a public ledger shows each payment. So the business does hold the money for a short time, and says so. No guest pays the body direct: a foreign guest's payment to an unregistered body could count as a foreign contribution [E; ask counsel].
-5. **Three tax questions for counsel.** Does GST fall on the keep's line (the model assumes yes: it is part of the price)? Is tax deducted at source on payments to the body? Is the keep a business cost under contract, or a gift?
+4. **Who holds the money.** The guest pays the company. The company pays the body under the written agreement, within 30 days of each stay, and a public ledger shows each payment. So the business does hold the money for a short time, and says so. No guest pays the body direct: a foreign guest's payment to an unregistered body could count as a foreign contribution [E; ask counsel]. One gap remains: if more than half of the company were held from abroad, the company's own payment might count as one too [E; ask counsel].
+5. **Four tax questions for counsel.** Does GST fall on the keep's line (the model assumes yes: it is part of the price)? Is tax deducted at source on payments to the body? Is the keep a business cost under contract, or a gift? And if it is paid under contract, must a body that receives more than ₹20 lakh a year register for GST and charge 18% on it (about ₹7 lakh more a year by 2032 on the 5% route [E])?
 6. **Checked.** A yearly account by an outside accountant. No fair-deal claim found anywhere has an independent check. Ours should.
+7. **Its price.** The keep is ₹40 lakh of the ₹81 lakh the house case earns in 2032. Printed on top of the price, as the Moroccan house does, the case earns ₹1.17 crore and the guest pays 5% more.
 
 **The calendar: the road and the rains.**
 
@@ -167,11 +170,14 @@ All figures: `node planning/model-v41.js` (revision B), ₹ lakh.
 
 - **Rooms are bought from partner houses.** Private guests sleep in rooms alone or in a house taken whole: ₹11,500 a guest-night with all meals (forums and senior teams alone at ₹13,500; families share). The first draft had them sharing at ₹7,500.
 - **Tax.** Prices are net of GST. On the 5% tour route the buyer pays 5% on top, and the 18% tax on rooms is a cost to the business. On the 18% route the buyer pays 18% on top and the business reclaims its tax. The model uses the 5% route and shows the other [S; a question for the accountant].
-- **What the buyer pays.** ₹9.72 lakh net is ₹10.21 lakh on the 5% route or ₹11.47 lakh on the 18% route. US$3,000 net is US$3,150 or US$3,540.
+- **What the buyer pays.** ₹9.72 lakh net is ₹10.21 lakh on the 5% route or ₹11.47 lakh on the 18% route. US$3,000 net is US$3,150 or US$3,540. For a buyer who cannot claim the tax back (a forum, a family, a group from abroad), the 18% route is a price 12% higher. Its better figures below are a price rise by another name.
 - **Prices rise 6% a year, as costs do.** By 2032 the "₹9.72 lakh" group pays ₹12.27 lakh and the "US$3,000" head pays US$3,787. A case with prices rising 3% is shown.
 - **People as decided.** The head teacher from launch and the kitchen lead from mid-2029 (TEAM-04). The operating partner takes 10% of what the business earns, on top of salary (TEAM-05 offers 10–20% equity).
 - **Also in:** selling at 4% of private revenue, refunds at 3% of revenue, the keep at 5% with a floor.
 - **Not in:** the cost of capital (at 12%, ₹50–100 lakh a year on the sums below [E]), and the founder's own unpaid years from April 2028 to the end of 2030.
+- **Counted twice (too harsh), 2032.** A day teacher is paid on every departure beside the full-time head teacher: ₹10–21 lakh. Selling at 4% is also charged on weeks from abroad, whose organiser's 10% is already in the price: about ₹11 lakh.
+- **Left out (too kind), 2032.** In rented cases a group that takes a house whole pays for its empty beds: ₹27–62 lakh at ₹13,000–15,000 a head-night. Tax on overheads and coaches cannot be reclaimed on the 5% route: about ₹10 lakh [E]. A leased house needs an upkeep fund: ₹5–10 lakh [E].
+- **Net:** the two roughly cancel. The rented cases are about right, or ₹20–40 lakh kind (the checker's reading).
 
 ### 6.2 One departure (2028 prices, net of GST)
 
@@ -247,16 +253,33 @@ Investment 475. "Before founder pay" is after the operating partner's share.
 
 The same rupee cannot both pay the founder and repay the capital. With the founder paid, no case returns the capital.
 
+**The leased house is a hypothesis.** It is the only case that pays, and none of its terms has been quoted. Good case with a leased house, 2032, before founder pay:
+
+| The house's terms | Investment | Before founder pay, 2032 |
+|---|---|---|
+| As modelled: rent 20% of the rooms' rate with a ₹30 lakh minimum; staff ₹40 lakh; food and power ₹2,200 a guest-night; 70% of guest-nights in the house; refit ₹1.2 crore | 475 | 81 |
+| Every guest-night in the house (it holds sixteen in rooms alone) | 459 | 145 |
+| Half the guest-nights in the house | 525 | 28 |
+| Rent 30% of the rooms' rate | 484 | 59 |
+| Staff ₹60 lakh | 505 | 57 |
+| Food and power ₹3,500 a guest-night | 495 | 59 |
+| The owner's minimum ₹50 lakh | 510 | 57 |
+| Refit ₹2 crore | 555 | 81 |
+| Rent 30%, staff ₹60 lakh and food ₹3,500 together | 535 | 14 |
+| The keep printed on top of the price | 440 | 117 |
+
+The model puts 70% of guest-nights in the house because a house of twelve rooms does not hold sixteen people in rooms alone, and public dates may sit elsewhere. That splits some groups across two properties, which the promise of a house to themselves does not allow. A house of sixteen rooms mends it and costs more to lease.
+
 ### 6.5 What the model says
 
 1. **Rented rooms and a hired team cannot be carried at this size.** In 2032 the centre costs about ₹2.6 crore a year (people 145, overheads 115). At a 29% margin that needs ₹9 crore of revenue. The good case has ₹8.1 crore, and it is the ceiling of one house.
 2. **The public cannot carry it.** The open Weekend earns nothing a departure, before its own advertising.
-3. **A leased house is the condition.** It lifts the margin from 29% to 50% in 2032 and turns −25 into 81. Before sales exist it only adds cost: on the plan it raises the money needed from 816 to 938.
+3. **A leased house is the condition, on paper.** It lifts the margin from 29% to 50% in 2032 and turns −25 into 81. That follows from one unquoted input: a guest-night in the house costs about ₹4,900 against ₹13,570 rented. Before sales exist the house only adds cost: on the plan it raises the money needed from 816 to 938.
 4. **The weeks from abroad are worth ₹1.4 crore a year** in the good case with a house. Half of them: −66. Twelve people at US$2,500: the case earns 15, not 81.
 5. **Price next.** Ten per cent off every price: −62. A year's delay: −45. Ten per cent less volume: −35.
 6. **What ₹60 lakh for the founder needs** (2032, in 2028 wages, six weeks from abroad, ₹9.72 lakh a group): 36 groups a year with a leased house; 52 on the 18% route in rented rooms; 75 on the 5% route in rented rooms.
-7. **What ₹1.2 crore needs:** 51 groups with a leased house; or 36 groups at ₹11.9 lakh a group, which is ₹1.32 lakh a head for a forum of nine before tax.
-8. **Capacity is a limit.** The first draft said it was not. One house, one group at a time, holds about 36 to 40 private stays, six weeks from abroad, four rains weeks and six Weekends: 180 to 192 nights (section 6.6). Fifty-one groups are 225 nights. The promise that makes the product caps the pay.
+7. **What ₹1.2 crore needs:** 51 groups with a leased house; or, also with the house, 36 groups at ₹11.9 lakh a group, which is ₹1.32 lakh a head for a forum of nine before tax.
+8. **Capacity is a limit.** The first draft said it was not. One house, one group at a time, holds about 36 to 40 private stays, six weeks from abroad, four rains weeks and six Weekends: 180 to 192 nights. That figure is a judgement, not a finding (section 6.6). Fifty-one groups are 225 nights. The promise that makes the product caps the pay.
 9. **The valley's share is real money.** ₹3 lakh in 2028, ₹40 lakh in 2032, about ₹97 lakh over five years in the good case.
 
 ### 6.6 The year in one house (good case, 2032)
@@ -264,20 +287,26 @@ The same rupee cannot both pay the founder and repay the capital. With the found
 | Month | Private stays | Weeks from abroad | Rains weeks | Open Weekends | Nights taken |
 |---|---|---|---|---|---|
 | October | 5 | | | 1 | 17 |
-| November | 5 | | | 1 | 17 |
-| December | 4 | 2 | | 1 | 26 |
+| November | 4 | 1 | | 1 | 20 |
+| December | 3 | 2 | | 1 | 23 |
 | January | 4 | 2 | | | 24 |
-| February | 5 | | | 1 | 17 |
+| February | 4 | 1 | | 1 | 20 |
 | March | 4 | | | 1 | 14 |
 | April | 2 | | | | 6 |
 | May | 1 | | | | 3 |
 | June | 1 | | 1 | | 9 |
-| July | 1 | 1 | 1 | | 15 |
-| August | 2 | 1 | 1 | | 18 |
-| September | 2 | | 1 | 1 | 14 |
+| July | 2 | | 1 | | 12 |
+| August | 3 | | 1 | | 15 |
+| September | 3 | | 1 | 1 | 17 |
 | **Year** | **36** | **6** | **4** | **6** | **180** |
 
-[E] December and January are full: groups from abroad come then, and so do forums. April and May are hot. More than this needs a second house.
+[E] One way the year could fall; a judgement, not a finding. Three limits are firmer than the count of nights.
+
+- **Weekends.** October to March has about 26. In this table 24 private stays, six weeks from abroad and five open Weekends fall in those months: 35 bookings that would each like one. At least nine private stays must run midweek, so about a third of the cool-season buyers must be company teams.
+- **Changeover.** A day between groups adds about 50 days to the 180 nights.
+- **When groups from abroad come.** December and January, for family and weddings (`model-search/05`). Four weeks fit there. The fifth and sixth sit in November and February here, which is a hope. If they do not sell, the good case loses about a third of its dollar weeks.
+
+December and January run at three nights in four. More than this needs a second house.
 
 ### 6.7 Against the other models
 
@@ -291,46 +320,60 @@ The same rupee cannot both pay the founder and repay the capital. With the found
 
 **What can and cannot be said.** Both candidates lean on the same two buyers: a group with a shared purse, and a group from abroad paying in dollars. The first draft said the teaching "was not what made the school's numbers" and that travel in place of education "costs nothing on paper". Neither is shown, and both are withdrawn. The model gives the same price with and without teaching because the same price was typed in. Every price anchor found is a taught programme under a known name. Whether a week without teaching sells at that price is not known.
 
-**The larger point.** The model that earns most on paper is the one with its own beds. Here too, the only case that pays has a house. The kept house of this paper and the basecamp of v3.5 are the same question (CAMP-07).
+**The larger point, as a hypothesis.** The model that earns most on paper is the one with its own beds, and here too the only case that pays has a house. In v4.1 that follows from a rent nobody has quoted, so it is a thing to test, not a result. The kept house of this paper and the basecamp of v3.5 are the same question (CAMP-07), and written quotes can answer part of it for nothing.
 
 ## 7. The founder's test (TEAM-06)
 
 | Test | Reading |
 |---|---|
-| **It can pay its founder well** | No, on this evidence. The best case that one house can hold earns ₹81 lakh in 2032 before the founder is paid (₹62 lakh in 2028 wages), with ₹4.5 crore still out. It needs 36 groups a year at ₹9.72 lakh, six weeks from abroad at US$3,000, and a leased house. The reviewer reads likely demand at 5 to 10 groups a year from the founder's own circle and one or two weeks from abroad. |
+| **It can pay its founder well** | No, on this evidence. The best case that one house can hold earns ₹81 lakh in 2032 before the founder is paid (₹62 lakh in 2028 wages), with ₹4.5 crore still out. It needs 36 groups a year at ₹9.72 lakh, six weeks from abroad at US$3,000, and a leased house on terms nobody has quoted. The reviewer reads likely demand at 5 to 10 groups a year from the founder's own circle and one or two weeks from abroad. |
 | **It runs without the founder in daily operations** | Yes on paper: an operating partner with a share and a local team run the days. But that one person is the responsible person, the safety lead and the head of the valley: a single point of failure. |
-| **The founder's work is strategy and business development** | It is selling: about 42 sales a year by 2032 (36 groups and six weeks), or 12 to 15 patrons. A hired seller at ₹45 lakh adds ₹2.1 crore to the money needed. |
+| **The founder's work is strategy and business development** | It is selling: 36 groups a year by 2032 and six organisers abroad, each of whom must then fill about sixteen places; or 12 to 15 patrons. A hired seller at ₹45 lakh adds ₹2.1 crore to the money needed. |
 
-**The four wishes still cannot all hold** (STRA-27). Three searches now say so.
+**The four wishes still cannot all hold** (STRA-27). A third model on the same untested inputs gives the same answer.
 
 **The job.** Keep it. The cash at risk if the venture goes ahead on this model and then stops: ₹22 lakh by the end of 2027; about ₹1.1 crore by the end of 2028; ₹2.1–2.5 crore by the end of 2029.
 
 ## 8. Proof before any spend
 
-**Step zero: thirty conversations by 28 February 2027, free.** The reviewer asked for thirty in place of twelve, and for a harder pass. Both are right.
+**Step zero: thirty conversations by 28 February 2027, free.** The first reviewer asked for thirty in place of twelve and a harder pass. The second asked for a pass that costs the buyer something. Both are right.
 
 **Ask in this order.** First: "What did your group pay for its last retreat, a head, and where did you go?" Then: rooms alone or shared, a dry table or not, a facilitator or not. Only then name the offer and the price with tax.
 
-| Who | How many | The offer | Pass |
-|---|---|---|---|
-| Moderators and learning chairs of peer forums in Mumbai and Pune | 10 | "Three nights, your forum alone in one house, rooms alone, ₹9.72 lakh plus GST for the group." | Three name a date in writing |
-| Heads of leadership teams, and the people who book their offsites | 7 | The same, with a dry table | Two name a date in writing |
-| Possible patrons: companies or family offices | 3 | "Four stays a year for three years, your name in the published account." | One asks for terms |
-| Organisers of groups of Indians abroad | 10 | "Six nights, your group alone, US$3,000 a head plus tax." | One organiser returns with ten names |
+| Who | How many | The offer |
+|---|---|---|
+| Moderators and learning chairs of peer forums in Mumbai and Pune | 9 | "Three nights, your forum alone in one house, rooms alone, ₹9.72 lakh plus GST for the group." |
+| Heads of leadership teams, and the people who book their offsites | 6 | The same, with a dry table |
+| Possible patrons: companies or family offices | 6 | "Four stays a year for three years, your name in the published account." |
+| Organisers of groups of Indians abroad | 9 | "Six nights, your group alone, US$3,000 a head plus tax." |
 
-**Why a written date and not a deposit yet.** The reviewer's pass is a signed date with a deposit. No company and no licensed partner exists before mid-2027, so nobody can lawfully take one. A written date is the pass for step zero. The deposit is the pass for step one, and only that one counts as proof.
+**The pass is a signed letter of intent.** One page: the price with tax, the dates, a deposit and the day it falls due once a contract can be made, signed by the person who holds the budget. No company and no licensed partner exists before mid-2027, so no money can lawfully be taken yet. A signature with authority can be given today, and it costs the signer something. A date named in conversation is a courtesy and does not count.
 
-Also, at no cost: written whole-house rates, weekend and midweek, from three houses. One conversation with the NGO that has worked in the Bhimashankar villages since 2007, and one with a grove-conservation NGO, on whether a village would want this and on what terms.
+**Count strangers apart from the founder's own circle.** A letter from a friend is worth less than one from a stranger.
 
-**What the log decides.**
+| Result by 28 February 2027 | Reading |
+|---|---|
+| Three letters from groups or patrons in India, at least one from a stranger, and one organiser abroad who returns with ten names | Pass. Go to step one. |
+| One or two letters, or letters only from the founder's circle | Neither. One more month, to 31 March 2027, then read again. |
+| No letter and no names | Stop work on group-led models. Answer STRA-27 from what is left. |
 
-- *What groups paid last year* tells us whether ₹9.72 lakh is near or far. If the going rate is the Lonavala rate, group-led models end here.
-- *Written dates from groups abroad* tell us whether the one line that carries is real.
-- *The house rates* tell us whether the unit margin can pass 35%.
+**Test the house in the same weeks, for nothing.** Three written quotes for a whole house taken on a lease: rent, term, the owner's minimum, upkeep, the number of rooms. Only houses outside any sanctuary and its eco-sensitive zone, on land that can lawfully be leased. Also the weekend and midweek rates for the same houses taken whole for three nights. This is CAMP-07; its hold lifts for quotes alone.
+
+**Also, at no cost:**
+
+- One conversation with a Buddhist scholar or body in Maharashtra, before anything is designed around the caves' story.
+- One with the NGO that has worked in the Bhimashankar villages since 2007, and one with a grove-conservation NGO, on whether a village would want this and on what terms.
+
+**What each answer means for STRA-27, written down now.**
+
+| The log shows | Then |
+|---|---|
+| Groups paid about the Lonavala rate last year (₹3,000–15,000 a head a day), and no letters | (e): keep it as a free project or a small side business |
+| Letters at the price, and a lease that keeps the house's margin above 45% | (b) with (d): a leased house, the founder selling, one step at a time |
+| Letters at the price, and no house that can be leased on such terms | Group stays in rented rooms do not pay. Wait for a house, or (e) |
+| Names from abroad, and no letters in India | The dollar week is the only live line. One prototype week under a partner's licence, nothing else |
 
 **Step one, only if step zero passes:** two paid private stays, with deposits, between November 2027 and February 2028, under a registered partner's licence and insurance. This would re-cut STRA-22 (four public Weekends), since the public Weekend earns nothing and proves little.
-
-**Stop rule:** if no forum names a date and no organiser abroad returns with names by 28 February 2027, stop work on group-led models and answer STRA-27 from what is left.
 
 ## 9. Which valley: the house and the law choose, not the root
 
@@ -355,6 +398,8 @@ Also, at no cost: written whole-house rates, weekend and midweek, from three hou
 | **Bhimashankar–Ahupe–Bhorgiri** | The strongest root; organised village bodies; an NGO with an 18-year record | Every point above |
 
 Scout Mulshi and Maval for the house. Learn from the Bhimashankar villages and their NGO how an agreement is made, without planning to host there.
+
+**What survives away from Bhimashankar.** The caves and the old road are in Maval (Bhaja, Karla, the Bor ghat traffic) [S, `03`]. Groves stand across the district (241 in Pune) [V]; none in Mulshi or Maval was researched by name. What has not been found there: an organised women's group that cooks for visitors, village bodies with forest titles, an NGO with a long record. So near the lawful houses the fair-deal half of the pattern would be built from nothing, with a village meeting that has not done this before. That takes a year or more of visits before the first guest, and it may not come. Say so to any buyer: the first valley will be named when its villages have agreed, not before.
 
 ## 10. If the pattern is kept: what it would touch
 
@@ -408,7 +453,7 @@ Nothing changes now. If a later decision carries the pattern into the adopted mo
 | 6. Withdraw "capacity is not the limit"; show the calendar | Yes (6.5, 6.6). |
 | 7. Rewrite the valley section | Yes (9). |
 | 8. Redesign the keep | Yes (5). |
-| 9. Harden step zero | Thirty conversations; last year's price asked first. A written date, not a deposit, is the pass, for the reason given (8). |
+| 9. Harden step zero | Thirty conversations; last year's price asked first. No deposit can lawfully be taken before a company or a licensed partner exists; after the second check the pass is a signed letter of intent that names one (8). |
 | 10. Remove the continuity sentence; say how Buddhist voices take part | Yes (0, 3). |
 | 11. Flag the decisions the candidate breaks | Yes (10). |
 | 12. Correct the facts | Yes: the Moroccan levy, the 28 of 116, the six brands, the Goa anchor; the Nashik source is added to `03`. |
@@ -418,3 +463,21 @@ Nothing changes now. If a later decision carries the pattern into the adopted mo
 | 16. Add the patron option; say why forts and the Warkari walk are out | Yes (4, 8). |
 
 Where this revision is harsher than the review's own corrected case (which paid ₹10–60 lakh in 2032): it also restores the full-time head teacher, allows 3% for refunds and gives the keep a floor.
+
+**After the second check** (`07-review-round-2.md`; arithmetic confirmed, eleven smaller changes):
+
+| The check asked | Done |
+|---|---|
+| 1. Show how the house case moves with its terms; call it a hypothesis | Yes (0, 6.4, 6.5, 6.7, 7). |
+| 2. Do not sell Bhimashankar's root in section 0 while section 9 rules it out | Yes (0, 9). |
+| 3. A pass that costs the buyer something; strangers counted apart; the middle case defined | Yes: a signed letter of intent (8). |
+| 4. The keep: GST registration of the body, a foreign-held company, the set sum, the pattern's cost | Yes (5). |
+| 5. Rephrase "three searches reach the same wall" and "beds earn most" | Yes (0, 6.7, 7). |
+| 6. Say the 18% route is a 12% price rise for most buyers | Yes (6.1). |
+| 7. Call capacity a judgement; add weekends and changeover; move the July and August weeks | Yes (6.5, 6.6). |
+| 8. State the double counts | Yes (6.1). The model is left as it is: what it counts twice and what it leaves out roughly cancel. |
+| 9. Note what is not costed | Yes (6.1). |
+| 10. A conversation with a Buddhist scholar or body | Yes (8). |
+| 11. Two small wordings | Yes (6.5, 7). |
+
+Also taken from the check: house quotes in the same ten weeks, six patron conversations in place of three, and what each answer means for STRA-27 written down now (8).
