@@ -260,3 +260,15 @@ No health claims for the seasons.
 - The Maharashtra rule on who may give Ayurvedic treatment; whether buying household food for guests touches the Biological Diversity Act (for counsel).
 - First-hand: a gram sabha conversation in one Bhimashankar village and one Junnar pass village; Kalpavriksh's view on a per-guest grove fund.
 - Not checked by a native Marathi reader or a subject specialist.
+
+## Addendum (16 December 2026): the Nashik endowment, read at source
+
+Added by the author of `05-evaluation.md` after the independent review (`06-review.md`) noted that the paper quoted an inscription this file did not hold. Read at source by the author and again by the reviewer.
+
+- **Source.** E. Senart, "The Inscriptions in the Caves at Nasik", *Epigraphia Indica* VIII, no. 12, pp. 82–83 [V] https://archive.org/download/EpigraphiaIndica/Epigraphia_Indica_djvu.txt
+- **Date.** "In the year 42, in the month Vesakha". "About 120 CE" is one reading of the era [E]. Give the year as the stone gives it, or say "about 1,900 years ago".
+- **Donor.** Ushavadata, son of Dinika, son-in-law of the ruler Nahapana. A ruler's kinsman, not a merchant. The same text records far larger gifts to gods and Brahmanas.
+- **The gift.** The cave, and 3,000 kahapanas placed with two weavers' guilds at Govardhana: 2,000 with one and 1,000 with the other. "Not to be repaid, their interest only to be enjoyed."
+- **Its use.** The interest on the 2,000 is cloth money: "to every one of the twenty monks who keep the vassa in my cave, a cloth money of twelve (kahapanas)". The interest on the 1,000 is money for outside life.
+- **The public record.** "All this has been proclaimed (and) registered at the town's hall, at the record office, according to custom."
+- **What it supports.** That a rains stay in these caves was paid for by a lasting gift, with the capital kept whole and the account made public. It does not support "the first retreats", "merchants built the caves" as a general claim, or any continuity with a practice taught today.
