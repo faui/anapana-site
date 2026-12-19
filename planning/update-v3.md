@@ -987,3 +987,187 @@ Costed with private guests in rooms alone (₹11,500 a guest-night), GST on the 
 - **On hold while STRA-30 and STRA-27 are open** (notes updated): STRA-22, FINA-14, PROD-31, CAMP-07, and the deep dives of the Next list. TEAM-05 and STRA-24 still stand under any model.
 - **Not asked for:** money. FINA-01 (zero budget) stands.
 - **Nothing is propagated.** No published document, /x copy or site page changes. The papers are not published on /x: they are working papers and they discuss the founder's own position.
+
+## 24. The slow build (19 Dec 2026): what to start now, and what it would take
+
+### 24.1 The founder's request
+
+After being brought up to speed, the founder asked to keep exploring the big idea, and then: "What can I start now that I can slowly mature in, let's say, 3 to 4 years? Maybe the first year I mature it periodically so I have minimal investment into it. But I keep exploring sort of the logistics, the app, the website, and maybe even digital advertising. To gauge the interest level. And early adopters. … and then even explore some go to market or business partnerships. And after it seems like this is doable, in a year I start to actually make some investments." The founder added that circles in Mumbai can help (intellectual communities, scientists, retired scientists, people in private enterprise), named an income mark for the owner within three to four years (₹132 lakh a year in the model; the figure stays out of the register), and said that no large investment is possible before then, but that this should not limit the analysis: "Let's see what it takes to pursue something like this."
+
+The frame as read (to be confirmed by the founder; `planning/research/slow-build/00-brief.md` §1): a slow build; the founder runs the business from Mumbai from about 2029–30 and convenes its gatherings while a local team runs the days; guests from abroad first, with the founder's own circles; the kept valley of §23 as the setting; very comfortable, very safe and professionally run, never opulent.
+
+This is not a fourth product on the old plan. It changes the pace, the founder's role and the first guest, which §23.6 said were the things that had not been changed. It is recorded as an exploration: **nothing is decided and v3.5 stays the reference base case.**
+
+### 24.2 What was done
+
+All in `planning/research/slow-build/` (private working papers; not on /x).
+
+- **Four research files** (Opus helpers, checked): `01-precedents.md` (how gatherings and their places began, and who paid for the place), `02-audience-and-channels.md` (who can be reached from abroad, what they pay, what they fear, which channels work), `03-ground-and-costs.md` (houses, partners, visas, tax, a costed prototype, what may be done before a company exists), `04-income.md` (how long founder-led firms took to pay their owners; memberships; five routes on paper).
+- **A spot check of fourteen outside facts at source** (Sonnet helper): eight confirmed; the rest sit inside filed accounts or refused pages, and the paper says where it relies on one.
+- **An exploration model**, `planning/model-v42.js` (tables in `planning/model-v42-outputs.md`), revision B. Not the base case. It keeps the cost discipline of v4.1 revision B.
+- **The paper**, `05-the-slow-build.md`, revision 3.
+- **An independent review** of revision 1 (Opus helper, `06-review.md`): **yes, with changes**; 3 of 5 for the honesty of the figures, 4 for the 2027 programme, 3 for the gate, 4 for usefulness. No arithmetic error; four of the good case's inputs were too kind. Eleven changes required; all made in revision B of the model and revision 2 of the paper. The good case's 2032 income fell from ₹170 lakh to ₹45 lakh, and the middle case no longer earns in any year.
+- **A second check** of the revision (Opus helper, `07-check.md`): **fit after small fixes**. Five hand checks from the model's inputs agree; every figure in the paper's tables matches the model; the code has no error of logic that moves a headline. Ten of the eleven changes were done and one partly. Eleven fixes to wording, none to a table, all made in revision 3. The three that mattered: the summary left out the one other route to the mark (a house the business itself leases and refits), one sentence was harsher than the model, and staying small pays its way only from 2031.
+
+### 24.3 What the research found
+
+- **The pace is right.** Almost every lasting case began as a paid gathering in someone else's place, filled by the founder's own network and repeated until oversubscribed. A place came three to ten years later, on someone else's asset, or never. Cases that bought a place early with debt or members' money lost control of it. Nobody found their first guests by advertising.
+- **Where founders earn well:** a salary from a mid-sized gathering business, or high-priced journeys sold by partners who hold the audience (one pilgrimage led by an Indian teacher since 1988: US$7,450 a head for 14 days, sold on commission by a magazine and meditation centres, no place of its own [V]).
+- **No case reached this income in three to four years from a part-time start.** The firms that pay their owners well took ten to thirty years, or paid at a sale.
+- **Price.** US$3,000 for six nights (about US$500 a night) is the top of what practitioners pay and the middle of what Indians abroad pay at one comfortable retreat house near Lonavala. Leaders who bring their own circle do not pay retail: they buy a ground package (about US$1,700–2,000 a head) and set their own price.
+- **Reach.** In year one only two groups can be reached cheaply: Indians abroad who practise, and people who bring their own circle. Borrowed trust comes first; listing platforms take 15–18% and own the guest (the largest was declared bankrupt on 1 Oct 2026 [V]). Cold paid traffic tests words, not demand.
+- **The ground.** Houses with 12–14 rooms with their own bathrooms are scarce: Karjat, Lonavala, Pawna, Maval; none found in Mulshi. A block rate near ₹9,700 a guest-night looks possible; no written quote exists. No lease or management contract on a house of ten rooms or more was found. A licensed partner can sell as principal and hold deposits before a company exists. The e-Tourist visa fits a stay with walks, a sit and conversations [E]; a paid speaker from abroad does not fit; nothing is called a course.
+- **Membership** is small everywhere: 150–200 members at ₹40,000 by year three to five. Its worth is the list that fills the weeks.
+
+### 24.4 The idea as defined
+
+- **In one line:** a small circle of people who practise and like to think, and the valley where they meet.
+- **What is sold:** the gathering. Six nights in one house in one valley for 12–14 guests who applied, a room of one's own, priced in dollars. An early sit (never charged for, PROD-25), a walk with a named guide from the valley, the house table (PROD-26), a free afternoon, an evening conversation with a fellow guest worth hearing on four nights. No curriculum, certificate or tuition (STRA-28). The kept-valley pattern of §23 as it stands.
+- **Three ways it fills:** our own list (the letter and the monthly hour); a body abroad that sells to its members at the full price less 10%; a leader's week (a teacher abroad buys a ground package at about US$2,000 a head net and sets their own price; no voices, the founder two days on site).
+- **Other lines:** private stays of three nights for a group that already exists (about ₹9.72 lakh); a ten-night journey sold by partners abroad on commission (the reviewer's addition; to be tested in conversation); a paid circle later, one year at a time (FINA-12).
+- **How it is run:** in 2028 and 2029 a licensed ground partner sells as principal and runs the days to a standard the founder writes; from 2030, if the gates are passed, its own registration and a team.
+
+### 24.5 The figures (exploration model v4.2, revision B; `node planning/model-v42.js`; ₹ lakh)
+
+Dollar prices are in 2028 money and rise 6% a year with the rupee held at ₹88. "Owner's income" is what the year earns before the founder is paid and before tax on profit.
+
+| Shape | Owner's income 2028 / 29 / 30 / 31 / 32 | Capital |
+|---|---|---|
+| Stay small: a partner runs every departure; gatherings 1, 2, 3, 4, 5; no team, no house | −18 / −17 / −16 / −11 / −5 | 84 |
+| Stay small at US$3,500 | −15 / −12 / −7 / 2 / 12 | 49 |
+| The middle: a team of 5 to 7 from 2030, rooms bought, gatherings 2, 4, 7, 10, 12 | −16 / −32 / −48 / −35 / −17 | 202 |
+| The good case: gatherings 2, 5, 10, 14, 16; a managed house from Oct 2030 (the owner takes 60%, least rent ₹30 lakh); a circle of 150 by 2032 | −16 / −23 / −7 / 7 / 45 | 89 |
+| The good case at US$3,500 | −10 / −9 / 26 / 60 / 109 | 55 |
+| The good case at US$4,000 | −5 / 6 / 60 / 113 / 174 | 35 |
+| The good case at US$3,500, no house, rooms at the block rate | −6 / 4 / 47 / 86 / 134 | 37 |
+| The good case at US$3,500 in a leased house (we pay a ₹1.2 crore refit) | −10 / −9 / 48 / 146 / 215 | 134 |
+
+- **2027 costs about ₹7 lakh in every case:** counsel 2, two flights 2.4, two visits on the ground 1.4, tools and one small paid test of words 1.1, photographs 0.5.
+- **One departure (2028 prices):** a gathering of 14 from our own list at US$3,000 in bought rooms earns ₹8.53 lakh (25%); a leader's week at US$2,000 net, ₹7.07 lakh; at US$3,500, ₹13.08 lakh; at the block rate, ₹10.57 lakh; a private stay, ₹2.28 lakh. The founding gathering (12 guests, a partner at 15%) leaves ₹6.87 lakh, ₹4.55 lakh with ten guests, and breaks even at about US$2,200 a head.
+- **What the mark of ₹132 lakh takes:** at US$3,000 in bought rooms, 25 full weeks a year; a season holds about twenty. At US$3,500, 17; at US$4,000, 12 or 13. The good case needs US$3,675 a head in 2028 money (about US$4,640 charged in 2032) to reach it in 2032, and US$4,180 to reach it in 2031. The one other route is the leased house of the table's last row: ₹151 lakh in 2032 at US$3,000, ₹146 lakh in 2031 at US$3,500, with ₹1.3–1.9 crore at risk; no such lease was found, and the frame rules out a large investment before the venture has earned.
+- **What moves it (the middle case, 2032):** as it stands −17; US$3,500, 31; US$4,000, 79; the block rate, 22; prices rising 3% while costs rise 6%, −71; volumes at 60%, −82; a hired seller, −76; likely demand with the full team, −117.
+- **At risk:** ₹7 lakh by the end of 2027, ₹25 lakh by the end of 2028, ₹54–64 lakh by the end of 2029.
+- **Odds [E]:** stopped at a gate with under ₹25 lakh spent, about 50%; a small living venture that costs or pays its founder up to ₹15 lakh a year, 35–40%; on the good case's path at US$3,500 or more by the end of 2030, 5–10%; the mark by 2032, about 5%.
+- **Two quiet inputs, stated:** filling costs 10% of revenue from our own list and 10% to a body abroad (at 12.5% on our own list the good case earns ₹38 lakh in 2032); twelve room-nights a gathering are bought for the founder and the voices (at fourteen, ₹42 lakh).
+- **The model departs from two decided roles and says so:** a valley manager, not an operating partner on a share (TEAM-05, pending); the head teacher from 2030, not from launch (TEAM-04). With the decided team the middle case costs ₹27–47 lakh a year more in 2028–30.
+
+### 24.6 Year one and the gate
+
+- **Start four things in 2027:** a signed monthly letter (from January, to 200–400 people invited one by one); a monthly online hour, a sit and then a conversation with one voice (from March); thirty conversations (ten organisers, leaders and partners abroad, six voices, six holders of a group budget, five bodies of Indians abroad or alumni batches, three house owners or managers); and **one founding gathering, 9–15 January 2028**: twelve guests, six nights, a house taken whole, a licensed partner on the ground, twelve founding places at US$3,000 against a stated standing price of US$3,500, two of them at cost for organisers abroad.
+- **Do not start seven things:** the app; advertising to strangers beyond one small test of words; a membership; a company, until the gate; any lease; any hire; public Weekends.
+- **Dates:** counsel's six questions and the conversations from now; written quotes from three houses and two partners in March–April; the page in May; the partner signed by June; refundable deposits through the partner from July; a visit in the rains; the paid test of words in September; **go or no-go on Friday 15 October 2027 at ten deposits**; the gate at the end of February 2028.
+- **The gate.** Required: (G1) the gathering ran with ten or more guests at the founding price, six or more living abroad, four or more who did not know the founder before 2027; (G2) the ground cost came within 10% of ₹19.5 lakh for twelve, ₹4 lakh or more was left, no serious incident; (G3) a written block rate for a house of 14 rooms at or under ₹10,000 a guest-night with meals, before tax; (G4) counsel has answered and nothing blocks. Deciding between Pass and Half: (G5) one organiser, body or leader abroad signed for 2028–29 with a deposit, and a second holds a date in writing. Signals: (G6) eight guests would return or send someone at US$3,500; (G7) two private groups hold a date with a signed form.
+- **Outcomes.** Pass: form the company and fund 2028 (about ₹18 lakh more). Half: a second gathering in December 2028 through the same partner at the standing price; no company, no hire. Ran short: no money goes in. Did not run: every deposit returned, about ₹5 lakh spent, keep the letter and the hour if they are alive.
+- **Later stages** follow the same rule: 2028 prove, 2029 repeat, 2030 choose between growing (only if the 2029–30 season sold eight or more gatherings at US$3,500 or more and the block rate is in writing) and staying small on the partner.
+
+### 24.7 Verdicts (CMO and COO)
+
+- **Start now and mature it slowly: accepted.** It is how the lasting cases began, and it is the cheapest way to learn the two numbers that decide everything: the price a stranger abroad will pay, and the price of a room in a house taken whole.
+- **A first year at almost no cost: accepted, with honest hours.** About ₹7 lakh and eight to ten hours a week, plus about three weeks on the ground.
+- **Explore the logistics: accepted, narrowly.** Only what one gathering needs.
+- **Explore the app: rejected for 2027.** Software keeps demand; it does not make it. One page, one form and a list. A booking page for organisers comes after the gate.
+- **The website: accepted, as one page** for the founding gathering.
+- **Digital advertising to gauge interest: accepted small and late.** It can test words and audiences. It cannot read demand for a week at this price from an unknown name. Demand is read from deposits.
+- **Go-to-market and partnerships: accepted as the main work.**
+- **Invest after a year if it looks doable: accepted, at a gate with numbers.**
+- **An international audience: accepted for price, with care for reach.**
+- **The circles in Mumbai: accepted as voices and introductions**, not as two hundred guests from abroad.
+- **A theme of shared understanding: kept as the private reason.** In public it reads as a movement; say "people who practise and like to think".
+- **The income mark within three to four years: rejected as a plan.** Not in 2030. In 2032 at the earliest without a large investment, only in the good case and only at about US$3,700 a head. The venture should be treated as paying its owner nothing before 2031, and other income kept.
+- **The middle is the shape to avoid.** A team ahead of sales at US$3,000 in bought rooms loses the most.
+
+### 24.8 Decisions and pending items
+
+- **STRA-31** (pending, founder, score 1, due 10 Jan 2027): take the slow build as the working frame for 2027? Recommended default: yes, as a working frame. v3.5 and the launch of 6 October 2028 stay on file as the reference until a gate replaces them. If taken, STRA-04, TEAM-06, TEAM-05, TEAM-04 and the first guest change later, each by its own entry and only after the gate.
+- **STRA-32** (pending, founder, score 1, due 10 Jan 2027): year one as in §24.6, with the founding gathering of 9–15 January 2028 and the gate at the end of February 2028. Recommended default: yes. If taken, it re-cuts the thirty conversations of STRA-30 and replaces the four Weekends of STRA-22 with the one gathering.
+- **FINA-15** (pending, founder, score 2, due 31 Jan 2027): a budget of about ₹7 lakh for 2027, by line, as the exception FINA-01 asks for. Nothing is spent until the founder says yes to a line.
+- **Notes updated:** STRA-30, STRA-27, STRA-29, STRA-22, TEAM-05, CAMP-07 (no large house found in Mulshi; a written block rate before any lease).
+- **Not changed:** every decided item. STRA-28, STRA-25, STRA-16, BRND-12, PROD-25, PROD-26, FINA-12 and the name stand under the slow build as they are.
+- **Nothing is propagated.** No published document, /x copy or site page changes. The papers are not published on /x: they are working papers and they discuss the founder's own position.
+
+## 25. The slow build, round 2 (19 Dec 2026): the structure folded in, and the direction that came out
+
+### 25.1 The founder's request
+
+Asked whether the three structure directions proposed earlier on 19 Dec should be folded into the slow build, the founder said: "Sure. Let's fold all of our learnings and the items you listed into this new direction. Please note that this is a general exploration. And we are bouncing ideas, so don't let my ideas restrict or impose artificial constraints on your analysis. Let what I say be used to … suss out what my intent is." The three directions: beds without capital (houses others own, used or run for a share); the format under licence; a patron or institution that owns the demand.
+
+So this round reads the founder's words for intent and treats travel, the gathering and "abroad first" as means that may change. **It is an exploration. Nothing is decided and v3.5 stays the reference base case.**
+
+### 25.2 What was done
+
+All in `planning/research/slow-build/` (private working papers; not on /x).
+
+- **A brief** (`08-brief-round-2.md`): the intent as read, eight findings of the earlier rounds taken as given, the three directions.
+- **Three research files** (Opus helpers, each read and checked): `09-licence.md`, `10-beds-without-capital.md`, `11-institutions-and-patrons.md`.
+- **An independent strategist** (Fable helper, `12-independent-shapes.md`), who did not see the orchestrator's view: a reading of the intent, ten shapes tested (five new to the files), a recommendation, year one.
+- **The model extended**, `planning/model-v42.js`: revision C (three new lines, all off unless a case turns them on: an institution's stay, named support, a licence; the thin company; room rates that change by year), then **revision D** after two independent readings. Revision B prints unchanged, line for line.
+- **An independent check of revision C** (Opus helper, `14-model-check.md`): **fit after fixes**. No arithmetic error and six hand checks agreeing, but eight inputs too kind and eight mismatches between the first draft of the paper and the model. All taken in revision D: the room rate follows the weeks of the house taken in a year; the partner's fee carries its 18% tax; an operations lead from mid-2030; a second convener at ₹25 lakh; gatherings of 13, not 14; company stays cost 8% to sell; ten company stays and ₹10 lakh of named support at high demand. The top case fell from ₹158 lakh in 2032 to ₹83 lakh (₹104 lakh if the partner can be paid as a handler).
+- **An independent review of the paper's revision 2** (Opus helper, `15-review.md`): **fit after fixes**, scored 4, 3, 3 and 4 of 5 (honesty of the figures, soundness of the direction, quality of the year-one tests, usefulness). A fresh run of the model matched the saved tables and two hand checks agreed. Its three main points: the central figures sat on cliff edges in the room rule (one gathering fewer cost a whole year's better rate); the circle's central case was kinder than the test year one sets; the test of 30 June counted promises and had gaps. All fourteen fixes are made, in the model (the room rate now falls in a straight line between twelve weeks and twenty; private stays count two of the founder's days) and in **the paper, `13-the-direction.md`, revision 3**. The middle case fell from ₹34 lakh in 2032 to ₹30 lakh, and the circle is now shown on the terms year one tests (₹43 lakh in 2032, not ₹65 lakh).
+- **A last check of revision 3** (`16-check.md`): **fit after small fixes**. A fresh run of the model matched the saved tables; every table cell in the paper matches the model; all fourteen required fixes and the six optional ones are made. Six small points in the prose and one of wording were found and corrected in place.
+
+### 25.3 What the research found
+
+- **Beds without capital: yes, in steps.** No villa manager publishes owner terms. Weekday nights in these hills sit 55 to 70% empty [S], so an owner gains from a midweek block. Central terms, none quoted [E]: a written week ₹8,700 a head-night with meals (round 1 used ₹9,700; list is ₹11,500); a season of twenty weeks ₹7,500, with a straight line between twelve weeks and twenty; a managed house with the owner on 40% and a least rent of ₹15 lakh. A managed house pays little below 15 weeks a year, so not before 2031. Ask a small owner-run resort of 12 to 20 rooms first, within about 30 minutes of the chosen valley; run Sunday to Saturday morning so the owner keeps Saturday night. A guaranteed allotment turns an empty week into a debt (eight weeks: about ₹60 lakh with tax).
+- **The format under licence: discipline now, income not before 2031.** Every paid licence found rests on a name that already sells; a format cannot be owned; no second-home estate in India was found paying an outside name. One licensed house would leave about ₹5.8 lakh a year [E]. Taking another's format under licence does not fit (a course, a lineage or a festival). What is worth doing now costs almost nothing: a versioned written standard, a host manual, the village ledger in a fixed public form, the name registered (LEGL-09), guest data owned in every contract.
+- **A patron or institution: the floor, not the engine.** Owner-led companies are the one account that may pay clearly above cost: ₹30,000 to 40,000 a head-night to an unknown host [E]. It is the least sure price in the round: every price found near it carries a known name, and the one executive retreat found without one cost ₹12,500. Known names sell open programmes at ₹70,000 to 1 lakh [V/S]. A stay of twelve for three nights leaves ₹1.4 to 4.4 lakh. No Indian company was found buying from one host by yearly agreement, so company stays are repeat sales, not accounts. University groups pay at or below the cost of the room; science bodies and foundations are voices, not accounts; patrons pay for a name (₹5 to 15 lakh a year for a new series [E]); CSR money cannot reach a company and sponsorship is a sale at 18% GST [S; counsel].
+- **The strategist's diagnosis.** Three rounds priced the least scarce thing, rooms. People who convene for a living are paid by peers' yearly dues, by a name built over ten years or more, by gifts, or by a trade the room feeds; never by the margin on rooms. The founder's scarce assets are who answers their messages and what they can build.
+
+### 25.4 The direction as defined
+
+- **In one line: a circle with a valley, run as a thin company.** A small paying circle of people who practise and like to think; one kept valley where it meets, and where guests from abroad, members' companies and a partner's journey also come; a company that owns its people and its standard and borrows the rest.
+- **Two rules.** Own the demand and the standard, and borrow the rest (beds from an owner, the ground from a licensed partner, the payer and the name from a company, a leader or a body abroad). Sell first to the people who already answer (the founder's own circles, in India and abroad together), then to strangers through a founding week.
+- **What is sold:** the circle (twelve people, about ten afternoons a year with a working scientist or scholar, one week a year in the valley; yearly dues, one year at a time, FINA-12; price to test ₹1.2 lakh in India, US$2,500 abroad [E]; the sit never charged for, PROD-25); the gathering (six nights, 12 to 13 guests, priced in dollars; kept to learn the price, and grown only if January 2028 fills at the standing price); a company's stay (three nights midweek); a journey when a seller abroad asks; named support for the scholars' places. Later: chairs of further circles in other cities ("license people, not houses").
+- **The thin company.** A licensed partner runs the ground in every year. Hosts, guest relations, accounts and, from mid-2030, an operations lead are the only staff. Something comes in house only when its fee has been more than its salary for two seasons running; on the figures that is not before about 25 departures a year.
+- **Where the join is weak, stated.** The circle sells in Mumbai to peers and the gathering sells abroad to strangers: two ways of selling, and the founder sells both. The members' week is sold near cost, so the valley gives the circle its identity more than its income. The borrowed house may not stand in the kept valley.
+- **Lines it presses on, stated:** the engine is dues, not travel, which presses on STRA-28 (the founder's; not a school: no curriculum, no certificate, nobody taught); the founder chairs and hosts (a strict reading of TEAM-06); the first buyers are people the founder knows, not people abroad first. Kept: PROD-25, PROD-26, BRND-12, STRA-16, FINA-12, the valley's share, the name.
+
+### 25.5 The figures (exploration model v4.2, revision D; ₹ lakh; owner's income)
+
+| Shape and demand by 2032 | 2030 / 2031 / 2032 | Capital |
+|---|---|---|
+| Gatherings, low (5 gatherings, 6 private stays), thin | −2 / 9 / 20 | 40 |
+| Gatherings, middle (8 gatherings, 2 journeys, 6 company stays), thin | 2 / 6 / 30 | 52 |
+| The same with the business's own team from 2030 | −20 / −6 / 30 | 107 |
+| Gatherings, high (10 gatherings, 4 journeys, 10 company stays, 150 members), thin | 42 / 44 / 83 | 38 |
+| The same with the business's own team from 2030 | 42 / 38 / 96 | 44 |
+| A circle with a valley on the terms year one tests (48 members at ₹1.2 lakh, 60% of dues spent on serving them, 8 departures) | 8 / 39 / 43 | 27 |
+| The same with an operations lead from mid-2030 | 0 / 21 / 23 | 29 |
+| The same circle if dues hold at ₹1.7 lakh and half is kept | 23 / 60 / 65 | 18 |
+| A circle with a valley, good (72 members at ₹2.4 lakh, 13 departures at US$3,500) | 83 / 89 / 140 | 6 |
+
+- The gathering rows pay the partner 15% on everything bought, with tax, in every year. Rooms cost ₹8,700 a head-night up to twelve weeks of the house a year, falling in a straight line to ₹7,500 at twenty. One gathering fewer in each year takes about ₹13 lakh off. If the partner can be paid as a handler from 2030 (25% on what it handles, the company holding the house contract and its own registration), 2032 is 46 at middle demand and 104 at high: an upside, not the plan. The circle's dues and its cost to serve are untested; the strategist's own central run (₹1.7 lakh, half kept, rooms at list) gave 11 / 39 / 42.
+- **Structure cuts the capital at risk by half or more. If a written rate near ₹8,700 can be had, it turns round 1's losing middle into a small earner; at ₹9,700 the middle still loses. It does not bring the top outcome sooner.** At risk by the end of 2027, 2028, 2029: ₹7 lakh, ₹18 to 22 lakh, ₹18 to 34 lakh (round 1: 7, 25, 54 to 64).
+- **Rooms at list price sink every case** (high demand, thin: −39 in 2032). The room rate is the largest lever found in any round and nothing is quoted.
+- **The mark of ₹132 lakh** is not reached in 2030 in any shape. In 2032 it needs high demand and about US$3,400 to 3,700 a head (round 1's good case needed US$3,675), or the circle's good case, whose dues are twice the price year one tests. Odds [E]: by 2032 about 5% (3 to 6%), as in round 1, since nothing in round 2 is evidence of demand; by 2030 under 2%. The strategist's odds hang on the first test: about 15% if ten people pay founding dues in 2027, 2% if fewer than five do.
+- **The likeliest good outcome:** ₹20 to 65 lakh a year by 2031–32, needing ₹20 to 55 lakh of capital on the way (the deepest point of cash, with a buffer). A little under one in two: a test in 2027 or the gate stops it with under ₹25 lakh spent.
+- **The gathering cases are fragile.** Without journeys or without company stays, high demand pays ₹19 to 23 lakh in 2032; at 85% of volume, 34; with prices rising 3% while costs rise 6%, 6. A team sized for sales that do not come loses ₹27 to 39 lakh a year at 60% of middle volume.
+- **The founder's days:** 40 on site in 2032 at low demand, 86 at middle, 125 at high (shared with a second convener); with the circle as the engine about 46 in the valley and 30 in the chair by 2032, about three days a week of work in all [E].
+
+### 25.6 Year one: what changes
+
+The four things of §24.6 stand (the letter, the monthly hour, thirty conversations, the founding gathering of 9–15 January 2028), and so does the budget of about ₹7 lakh (FINA-15), with one possible advance.
+
+- **One earlier test, the founding circle.** The monthly hour runs open from March to June. Counsel is asked by 31 May 2027 who may receive dues and how. By 30 June ten people pay founding dues (₹60,000 in India, US$1,250 abroad, for six months from July, returned if the circle does not form); if the lawful route is not yet open, each signs a pledge with a payment date and only those who pay within 30 days of the route opening count. Ten or more: the circle forms and fills half the founding gathering. Five to nine: one circle at the founding price, no second planned, tested again at the gate. Fewer than five: the circle is dropped as the engine and the gathering goes on alone. From July the afternoon is closed and paid, with one open evening a quarter. If payment must wait, up to ₹1.8 lakh is advanced for the voices at six afternoons and repaid from dues.
+- **What a pass proves.** Dues of ₹1.2 lakh a year in India, not ₹1.7 lakh; the split of members abroad is recorded. The first members know the founder, so a **stranger test** runs from September to November: each member brings one guest to a paid evening, and the guests who ask to join a second circle are counted. The first six months' cost to serve is measured against the dues.
+- **The thirty conversations, re-cut:** ten in the founder's own trade and circles; six organisers, leaders and partners abroad; five voices; four holders of a group budget (two owner-led companies, a forum moderator, one family or firm asked for ₹5 to 8 lakh towards the scholars' places); two bodies abroad; three house owners or managers. Each ends with three requests: a founding due, a name to meet, a date held in January.
+- **Three written asks, by email, none signed:** from each house within about 30 minutes of the chosen valley, a rate for one week, for twelve weeks and for a season of twenty, Sunday to Saturday morning, and what is owed for a week left empty; from each of two licensed partners, the fee at one, five and fifteen departures and what it is charged on; from one company, a held date with a signed form at a stated price.
+- **The gate of February 2028.** G3, the room rate, has two levels: a written week at or under ₹9,000 a head-night lets gatherings be planned as a growing line; between ₹9,000 and ₹10,000 the weeks are kept only as the circle's week and the founding gathering; above ₹10,000 it fails, as before. G7 becomes one company holding a date at ₹30,000 a head-night or more, or two groups at about ₹9.72 lakh. New, G8, the partner's written fee at five and fifteen departures: at or under 15% on everything or 25% on what it handles lets gatherings grow; at 20% or 30%, the circle's week only. New, G9, a gate for the circle as the engine: eight of ten founding members renew at full dues and three or more guests from the stranger test ask to join.
+- **Still not to start:** the app, advertising to strangers beyond one small test (which reads words, not demand), a company until counsel or the gate requires one, any lease or allotment, any hire, public Weekends, any licence talk, any managed house, a second circle before the first has renewed.
+
+### 25.7 Verdicts (CMO and COO)
+
+- **Beds without capital: accepted, in steps, each after proof.** A written week now; more weeks at a lower rate when deposits show them; a managed house not before 2031.
+- **The format under licence: rejected as a source of income before 2031; accepted as discipline now.** Licensing people (chairs) before houses.
+- **A patron or institution that owns the demand: accepted as the floor, rejected as the engine.** Two or three owner-led companies and one named supporter let a small venture pay its way.
+- **A paying circle as the engine (the strategist's): accepted as the lead candidate and the first thing to test,** because it is the cheapest real answer available and it sells to people who already answer. Wholly unproven at any price; the founder decides whether it sits within STRA-28.
+- **Guests from abroad first: changed.** Both together, the founder's own circles first; the January week is still the test of what a stranger abroad pays.
+- **Not in daily operations: accepted as "no logistics", not as "not present".** For its first five years a convening business is its founder in the room.
+- **The income mark within three to four years: rejected again as a plan,** on corrected figures and by two readings made apart. The venture is planned as paying its owner nothing before 2030.
+- **More modelling: rejected.** Four papers have run the same guesses through new structures. The next figures come from ten members, an owner, a partner and a buyer.
+
+### 25.8 Decisions and pending items
+
+- **No new item.** The three pending items of §24.8 are reworded to carry round 2: **STRA-31** (the working frame is now the direction of §25.4, and the founder is asked whether a paying circle whose high point is travel sits within STRA-28, and whether they will chair and host), **STRA-32** (year one as in §24.6 with the changes of §25.6), **FINA-15** (about ₹7 lakh as before, plus an advance of up to ₹1.8 lakh if dues must wait; ten founding dues would bring in about ₹6 lakh, of which ₹2.4 to 3 lakh is left after the afternoons).
+- **Notes added to pending items:** FINA-15, TEAM-05, CAMP-07, STRA-30.
+- **Not changed:** every decided item, STRA-28, TEAM-04 and TEAM-06 among them.
+- **Nothing is propagated.** No published document, /x copy or site page changes. The papers are not published on /x.
