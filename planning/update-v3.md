@@ -1171,3 +1171,11 @@ The four things of §24.6 stand (the letter, the monthly hour, thirty conversati
 - **Notes added to pending items:** FINA-15, TEAM-05, CAMP-07, STRA-30.
 - **Not changed:** every decided item, STRA-28, TEAM-04 and TEAM-06 among them.
 - **Nothing is propagated.** No published document, /x copy or site page changes. The papers are not published on /x.
+
+### 25.9 The founder's answer of 20 Dec 2026: chair and host
+
+- **The founder's words (20 Dec 2026):** "yes in room as chair and host, about 75 days a year". This answers the second of the two questions inside STRA-31 (§25.8), which the thread also put in its closing message of 19 Dec.
+- **Recorded as TEAM-07 (decided, founder).** If the direction of §25.4 is taken, the founder chooses the members and the voices, chairs the circle and hosts in the valley, about 75 days a year in the room by 2032 (model revision D: about 46 days in the valley and about 30 in the chair). A partner runs transport, rooms, kitchens and guides.
+- **How it sits with TEAM-06 (this thread's reading, for the founder to correct).** TEAM-06 is not changed. Convening is not daily operations, so that test stands. TEAM-06 named strategy and business development as the founder's work; TEAM-07 adds convening to it.
+- **What it does not answer.** The first question of STRA-31 (does a paying circle whose high point is travel sit within STRA-28) and the choice (a) to (d). STRA-31 stays pending, with a note. STRA-32 and FINA-15 stay pending. Also open, from §7 of the paper and kept out of the register: whether the venture alone must pay the founder's income, or other work may carry part of it for some years.
+- **What changes.** Nothing in the model (revision D already has the founder in the room), no published document, no /x copy, no site page.

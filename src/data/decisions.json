@@ -1,6 +1,6 @@
 {
   "_note": "The founder's decision register: the archive of every decision, shown at /y. Protocol: planning/decisions-protocol.md. Ids are permanent: never renumber or reuse; a changed decision gets a new id and the old one becomes \"superseded\" with supersededBy. Published with the site: business wording only, no personal details. logAnchors: node scripts/decision-log-anchors.mjs --write.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "logUrl": "https://github.com/faui/anapana-site/blob/main/planning/update-v3.md",
   "scores": [
     {
@@ -158,7 +158,8 @@
     "25.5": "255-the-figures-exploration-model-v42-revision-d--lakh-owners-income",
     "25.6": "256-year-one-what-changes",
     "25.7": "257-verdicts-cmo-and-coo",
-    "25.8": "258-decisions-and-pending-items"
+    "25.8": "258-decisions-and-pending-items",
+    "25.9": "259-the-founders-answer-of-20-dec-2026-chair-and-host"
   },
   "decisions": [
     {
@@ -4746,7 +4747,7 @@
       "recommendation": "(a). Two readings made apart, this thread’s and an independent strategist’s, reached the same view. The three earlier rounds all asked the margin on bought rooms to pay the owner, and rooms can be bought by anyone. What is scarce is who answers the founder’s messages. So sell first to those people, as a circle with yearly dues, and let the week in the valley be its high point. Be plain about the money. After two independent readings and their corrections, the exploration model puts the owner’s income by 2031–32 at ₹20 to 65 lakh a year in the likeliest good outcome, needing ₹20 to 55 lakh of capital on the way. On the dues year one actually tests (₹1.2 lakh a year) a circle of 48 members pays about ₹43 lakh in 2032, or ₹23 lakh once an operations lead is hired. ₹80 to 140 lakh comes only at the top, at about one chance in twenty. In a little under half of all outcomes a test in 2027 or the gate stops it with under ₹25 lakh spent. Running thin (a partner on the ground, a house by the week, nothing brought in house until its fee has exceeded its salary for two seasons) halves the capital at risk. If a house can be had near ₹8,700 a guest-night, it also turns the losing middle of the first costing into a small earner; at ₹9,700 that middle still loses. It does not bring the top outcome sooner. Rooms bought at list price sink every case, and no room rate, partner’s fee or dues figure has yet been quoted or paid. Treat the venture as paying its owner nothing before 2030. Score 1: the people to talk to are in India until February, and the year’s dates run back from a gathering in January 2028.",
       "decision": null,
       "reason": "Decision log §24 and §25: seven research files, an independent strategist who worked without sight of this thread’s view, an exploration model (v4.2, revision D), an independent check of the model (fit after fixes: the first costing of round 2 was too kind and was corrected, which cut its top case by about 40%) and an independent review of the paper (fit after fixes: 4, 3, 3 and 4 of 5 for honesty of the figures, soundness of the direction, the year-one tests and usefulness; all fourteen fixes made). A last check of the revised paper found it fit after small fixes, all made.",
-      "note": "An exploration, not a model adopted: v3.5 stays the reference base case. Taking the frame changes no decided item now. These would change later, each by its own entry and only after the gate: the launch date and the founder’s place in the timeline (STRA-04); the founder’s test (TEAM-06, the founder’s alone to change); the operating partner (TEAM-05); the head teacher and kitchen lead (TEAM-04); the first guest. What stands either way: STRA-25, STRA-16, BRND-12, PROD-25, PROD-26, FINA-12 and the name. The three structure directions the founder asked to fold in, in short: houses that others own, yes in steps (a written week, then more weeks at a lower rate once deposits show them, a managed house not before 2031); the format under licence, discipline now and no income before 2031, and chairs of further circles before houses; a patron or an institution that owns the demand, the floor and not the engine (owner-led companies first, as repeat sales and not yearly accounts; one named supporter for the scholars’ places). Where the join is weak: the circle sells to peers in Mumbai and the gathering to strangers abroad, and the founder sells both; the members’ week is sold near cost; the house must stand within about 30 minutes of the valley. The gathering for guests from abroad is kept to learn the price and grows only if January 2028 fills at the standing price. Not recommended: any further model on paper.",
+      "note": "An exploration, not a model adopted: v3.5 stays the reference base case. Taking the frame changes no decided item now. These would change later, each by its own entry and only after the gate: the launch date and the founder’s place in the timeline (STRA-04); the founder’s test (TEAM-06, the founder’s alone to change); the operating partner (TEAM-05); the head teacher and kitchen lead (TEAM-04); the first guest. What stands either way: STRA-25, STRA-16, BRND-12, PROD-25, PROD-26, FINA-12 and the name. The three structure directions the founder asked to fold in, in short: houses that others own, yes in steps (a written week, then more weeks at a lower rate once deposits show them, a managed house not before 2031); the format under licence, discipline now and no income before 2031, and chairs of further circles before houses; a patron or an institution that owns the demand, the floor and not the engine (owner-led companies first, as repeat sales and not yearly accounts; one named supporter for the scholars’ places). Where the join is weak: the circle sells to peers in Mumbai and the gathering to strangers abroad, and the founder sells both; the members’ week is sold near cost; the house must stand within about 30 minutes of the valley. The gathering for guests from abroad is kept to learn the price and grows only if January 2028 fills at the standing price. Not recommended: any further model on paper. 20 Dec 2026: the founder answered the second question: yes, chair and host, about 75 days a year in the room (TEAM-07). Still open: the first question and the choice (a) to (d).",
       "links": [
         {
           "label": "Round 2: the direction (revision 3)",
@@ -4868,6 +4869,35 @@
         }
       ],
       "log": "update-v3.md §24.8",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "TEAM-07",
+      "area": "TEAM",
+      "title": "The founder chairs and hosts: about 75 days a year in the room",
+      "status": "decided",
+      "owner": "founder",
+      "score": 1,
+      "raised": "2026-12-20",
+      "due": null,
+      "decided": "2026-12-20",
+      "question": null,
+      "recommendation": null,
+      "decision": "If the direction of STRA-31 (a circle with a valley, run thin) is taken, the founder takes the convening role: chooses the members and the voices, chairs the circle and hosts in the valley, about 75 days a year in the room by 2032. A partner runs transport, rooms, kitchens and guides.",
+      "reason": "Founder’s answer of 20 Dec 2026 to the second question inside STRA-31.",
+      "note": "Recorded from the founder’s reply in the thread, not from an answer by id: the founder may correct it. STRA-31 itself stays pending: its first question (does a paying circle sit within STRA-28) and the choice (a) to (d) are open. TEAM-06 is not changed. This thread’s reading: convening is not daily operations, so that test stands, and convening now counts as the founder’s work beside strategy and business development. The 75 days are the exploration model’s figure for 2032 (v4.2, revision D): about 46 days in the valley and about 30 in the chair.",
+      "links": [
+        {
+          "label": "Round 2: the direction (revision 3)",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/slow-build/13-the-direction.md"
+        },
+        {
+          "label": "Exploration model v4.2: tables",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/model-v42-outputs.md"
+        }
+      ],
+      "log": "update-v3.md §25.9",
       "supersedes": null,
       "supersededBy": null
     }
