@@ -1179,3 +1179,43 @@ The four things of §24.6 stand (the letter, the monthly hour, thirty conversati
 - **How it sits with TEAM-06 (this thread's reading, for the founder to correct).** TEAM-06 is not changed. Convening is not daily operations, so that test stands. TEAM-06 named strategy and business development as the founder's work; TEAM-07 adds convening to it.
 - **What it does not answer.** The first question of STRA-31 (does a paying circle whose high point is travel sit within STRA-28) and the choice (a) to (d). STRA-31 stays pending, with a note. STRA-32 and FINA-15 stay pending. Also open, from §7 of the paper and kept out of the register: whether the venture alone must pay the founder's income, or other work may carry part of it for some years.
 - **What changes.** Nothing in the model (revision D already has the founder in the room), no published document, no /x copy, no site page.
+
+## 26. The founder's note of 20 Dec 2026: guests in India and abroad, the founder's own circle as advisers; the paying circle withdrawn as the engine
+
+### 26.1 What the founder said
+
+- **Written, 20 Dec 2026, after the spoken summary of §25:** "this will be still run as a business, and it would be soliciting international and domestic customer base [...] the context that we are evaluating right now is to target a demographic that is [...] more keen on intellectual curiosity, spiritual growth [...] and not as much on luxury travel. Does that change any of your thinking?"
+- **Said aloud just before, as this thread heard it (not typed; the founder is asked to confirm):** the intent needs adjusting. The connections in Mumbai (scientists, friends in private enterprise) were named as advisers in setting up the business, not as people to recruit as clients.
+- **So round 2 misread one thing.** §25 took the founder's line of 19 Dec ("I can certainly lean on many connections I have in Mumbai [...] to move this forward") as first buyers. Round 1 was nearer: "accepted as voices and introductions" (§24.7). The lesson is a working rule in `planning/status.md`: ask before building on a guess about the founder's own circle.
+
+### 26.2 What changes
+
+1. **The engine.** A paying circle drawn from the founder's own circle is withdrawn, as the engine and as the first test. What is sold is the gathering of §24.4, with the journey beside it, to guests in India and abroad. A circle may come later from past guests, one year at a time (FINA-12), as §24.4 had it.
+2. **The founder's own circle.** A council of five to seven advisers: asked for judgement, for introductions and, where willing, for an evening as a voice. Not asked to buy. Not counted in any test.
+3. **The first guests are harder to find.** The cheap early test of §25.6 (ten founding dues by 30 June 2027) goes with the circle. The first proof is again ten refundable deposits by 15 October 2027. Round 1 found that almost every lasting place of this kind began with guests from the founder's own circles, and that nobody found first guests by advertising. If nobody who knows the founder is to be invited, the first week must fill through someone else's following (a leader's week, a body abroad) or by introduction. The founder is asked which.
+4. **The audience and the price.** People who come for ideas and inner growth pay for depth, not comfort. They compare the week with retreats and study journeys, not with lodges. Round 1's research: at home the serious practitioners abroad pay US$105 to 330 a night, and US$3,000 for six nights sits at the top of what they pay; teachers who lead retreats charge their own guests US$2,000 to 2,500 a week. The income mark needs US$3,675 a head at high demand to be reached in 2032, and US$4,950 to be reached in 2030 (§25.5). So this audience and the mark pull apart, and the low and middle rows are the ones to plan on. The better-paying half is the curious: a ten-night journey sold by study-travel bodies abroad at US$4,800 to 5,500 a head leaves ₹10.4 to 16.4 lakh a departure. The price for a guest in India is not known.
+5. **Two questions fall away:** whether a paying circle sits within STRA-28, and the chair's 30 days a year in TEAM-07.
+
+### 26.3 What stands
+
+- **The thin company of §25.4:** it owns its list and its written standard; it borrows beds from a house owner by the week, the ground from a licensed partner, names from leaders, bodies abroad and companies.
+- **Year one of §24.6,** with the written asks and the marks of §25.6 that do not concern the circle.
+- **The figures of §25.5 for gatherings run thin (₹ lakh; owner's income 2028 to 2032; capital).** Low −14 / −9 / −2 / 9 / 20 (40). Middle −9 / −12 / 2 / 6 / 30 (52). High −9 / 12 / 42 / 44 / 83 (38); the high row needs ten company stays a year and a circle of 150 past guests by 2032. At risk by the end of 2027, 2028, 2029: 7; 18 to 22; 18 to 33. No new model was run: these are rows of model v4.2, revision D.
+- **The founder in the valley in 2032:** 40 days at low demand, 86 in the middle, 125 at the top.
+- **The verdict on the income mark (§24.7) and the odds of §24.5.** The note makes the start harder, not easier, so the odds are not raised. Other income is kept. No further model on paper.
+- **STRA-16.** Quiet comfort is already the rule. This thread's note: for this audience the yardstick is the best retreat houses and study journeys, not lodges. The tenet's wording is the founder's and is not changed here.
+
+### 26.4 Verdicts (CMO and COO)
+
+- **A business that sells to guests in India and abroad: accepted.** It is round 1's shape.
+- **The audience named, ideas and inner growth before comfort: accepted.** The gathering was written for it. Its cost is the price ceiling of §26.2.
+- **The founder's own circle as advisers: accepted.** It is worth most as introductions to leaders and bodies who already have such guests, and as voices in the room. For this audience, who is in the room is a large part of what is bought.
+- **Advertising as the way to find strangers: still small and late (§24.7).** The note does not change what a cold advertisement can read.
+- **The guest in India: accepted, with the price unknown.** Asked in the conversations, not planned on.
+
+### 26.5 Decisions and pending items
+
+- **No new item.** **STRA-31** is reworded: the frame is the gathering in one valley, sold to guests in India and abroad, run thin; the circle is withdrawn; three options in place of four. **STRA-32** is reworded: year one of §24.6 with a council of advisers, the written asks and the marks; no dues, no founding circle. A note is added to **FINA-15** (no advance for the afternoons) and to **STRA-30**.
+- **TEAM-07 is not changed** (decided, founder). This thread's reading: its hosting half stands; with no circle there is nothing to chair. The founder may correct it.
+- **Open with the founder:** to confirm what was heard about advisers; and whether anyone who already knows the founder may be invited as a first guest.
+- **Nothing is propagated.** No published document, /x copy or site page changes.
