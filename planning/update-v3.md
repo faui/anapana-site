@@ -1219,3 +1219,56 @@ The four things of §24.6 stand (the letter, the monthly hour, thirty conversati
 - **TEAM-07 is not changed** (decided, founder). This thread's reading: its hosting half stands; with no circle there is nothing to chair. The founder may correct it.
 - **Open with the founder:** to confirm what was heard about advisers; and whether anyone who already knows the founder may be invited as a first guest.
 - **Nothing is propagated.** No published document, /x copy or site page changes.
+
+## 27. A lower price and more volume (20 Dec 2026): the week re-cut for about US$1,800; volume on borrowed beds does not pay
+
+### 27.1 The founder's note
+
+- **Written, 20 Dec 2026:** "lets focus on the target volem side. $3000 in additon to airfare is quite expensive an dluxary travel territory. i am not sure we can cost that much. That price will also rule out pretty much the Indian market or make it very, very thin. So we'll have to lower the price, but we'll have to look at volume to increase [...] the revenue or margins. [...] Is this going to be feasible? Are there creative ways to structure something like this? Perhaps we can settle on a more reasonable earnings target for myself in this context."
+- **Read as:** the price is to come down; a guest who lives in India is to be within reach; the owner's income target may come down too, which is the fourth wish of STRA-27 giving. The two questions of §26.5 were not answered; the work went on from the reading of §26.
+
+### 27.2 What was done
+
+- **Three helpers:** what the repository already knows (`planning/research/volume/01`), what a mid-priced product at volume looks like in India (`02`), and how lower-priced, higher-volume places abroad are built and what they pay (`03`).
+- **A what-if on model v4.2, revision D** (`node planning/model-v42-volume.js`). It keeps that model's cost lines and thin terms and changes only what a cheaper, larger week changes. The model itself is untouched and its tables print as before. No ramp is modelled: the yearly rows are one mature year at 2028 prices.
+- **The paper** `planning/research/volume/04-lower-price-more-volume.md` (revision 3) and **an independent check** `05-check.md`, in two passes, each "fit after small fixes". The first pass found the week costed a little too cheaply and the income figure too kind. The second found the programme sold by the day costed too kindly. Every fix is applied.
+- **One correction in the open.** Mid-work the founder was told the owner might plan on ₹25 to 40 lakh a year. The check found that too kind: it rested on fixed costs of ₹50.5 lakh, on weeks always full, and on a week costed a little too cheaply. The figure below replaces it.
+
+### 27.3 What it found (2028 prices, before GST)
+
+- **The market.** Retreat weeks in India are listed to guests from abroad at US$199 to 1,897 on the 13 prices shown of 625 listings, the middle near US$450. In India, trust-run places charge ₹0 to 2,500 a night with meals, a middle band ₹2,500 to 8,000, then almost nothing until estates at ₹34,500 to 42,000 a room-night. US$3,000 is above every listed price.
+- **The bed.** A shared bed with meals in a good house near Mumbai costs about ₹38,800 (US$441) for six nights with tax. That is the going price of a whole week. Every layer of the thin structure (GST on rooms, the partner's fee, selling, the valley's share, card fees) is charged on the room money too.
+- **Where a week leaves nothing:** US$2,150 as first costed (14 guests, rooms alone); US$1,320 re-cut (20 guests sharing, a scholar in residence, a coach); US$980 in a plain house.
+- **The re-cut week at US$1,800** leaves ₹6.18 lakh when twenty come, about 85% of what the US$3,000 week left. With 18 guests ₹4.95 lakh; with 16, ₹3.71 lakh. At US$1,500 it leaves ₹2.30 lakh; at US$1,200, a loss.
+- **Sharing costs demand.** Guests over 35 avoid shared baths; a room shared with a stranger is a larger ask; twenty is harder to fill than fourteen. A room alone stays on the list.
+- **Guests in India.** A three-night stay leaves nothing below about ₹50,000 a head in a good house and ₹36,500 in a plain one. A Day at ₹7,500 leaves nothing. STRA-17's floor and its answer by format hold.
+- **The shelf.** As a retreat US$1,800 is three to four times the going rate. As a study journey with a scholar it is under the going rate of about US$350 to 570 a day, part of which is this model's own guess.
+- **Volume.** ₹50 lakh for the owner needs 19 full weeks in a lean company or 25 with the thin team of model v4.2: 380 to 500 guests. One house holds about twenty weeks a season.
+- **Terms beat volume.** A midweek block at ₹4,500 a head-night, with rooms billed apart from meals at 5% GST, lifts the week from ₹6.18 to ₹8.81 lakh. Over eleven weeks that is worth more than four extra weeks.
+- **Sell the days, not the nights.** A five-night programme where each guest books and pays a listed house for the bed. At ₹12,000 a day the guest pays about ₹89,200 (US$1,013) in all with tax and a shared bed, about a third less a night than the shared week. With 40 guests it leaves ₹2.68 lakh; with 30, ₹0.55 lakh; at ₹10,000 a day, a loss. It does not reach India's middle band and it pays less than the week.
+- **The year at the founder's own days.** Eleven weeks (about 75 days) at US$1,800 leave the owner ₹1 lakh in a lean company (fixed costs ₹67.5 lakh) and ₹18 lakh in the smallest one (₹50.5 lakh), and only if every week fills to twenty. With 18 guests a week, a loss of ₹13 lakh and a gain of ₹4 lakh. On the better terms, full, ₹29 lakh and ₹46 lakh; on the thin team of model v4.2, a loss of ₹3 lakh. ₹25 lakh needs fifteen full weeks on the terms costed; ₹40 lakh needs eighteen.
+- **The founding week** at US$1,500 needs 17 guests to leave ₹4 lakh, not 10; at US$1,800 it needs 12.
+- **The house.** Twenty sharing, the founder and the scholar fill twelve of fourteen rooms and staff take the last two. No 14-room house with own baths has been found in the chosen valley.
+
+### 27.4 Verdicts (CMO and COO)
+
+- **Lower the price: accepted, by re-cutting the week and not by a discount.** Twenty guests, shared rooms, one scholar in residence, a coach. The lead price is US$1,800.
+- **Volume as the way to earn: rejected on this structure.** A company that buys its beds near Mumbai cannot sell at the going price of a retreat week in India. Volume belongs to places that own their land.
+- **The guest who lives in India: reached by resident places and the free hour.** Not by a cheaper overnight stay. STRA-17 stands.
+- **Three beds and two prices for one programme: accepted.** It is how centres price, and two prices are usual and open in India. Resident places stay at a fifth: each costs about ₹0.5 lakh of the week's margin.
+- **Sunday to Friday in a house that is empty midweek, with rooms billed apart from meals: accepted, and it is the first thing to ask a house.**
+- **A plain house or farm rooms: a serious look, asked of houses beside the first.** Own bath and a good bed stay.
+- **Sell the days, not the nights: rejected as an earner.** One question on it goes to counsel (18% GST on a programme without a bed, against 5% on a tour with one). It needs 40 guests each time and three or four lawful houses close together.
+- **Other people's followings: a filler, not the engine.** The limit is finding leaders who fill twenty places in India, and the leader's room, not the price.
+- **A study journey through bodies abroad: accepted as the better-paying line.** It is slow to place.
+- **One large gathering a year: rejected as the engine.**
+- **A house of our own with an operating partner: later, and only on proof.**
+- **An income for the owner to plan against: about ₹25 lakh a year at 2028 prices by 2032, as the good outcome.** It needs three things at once: a lean company, every week full at twenty, and better terms that no house has yet quoted. Without the better terms it needs fifteen full weeks. On the terms costed, at the founder's 75 days, plan on a loss to ₹18 lakh. Nothing before 2030. Before company tax; no head teacher (TEAM-04) or operating partner (TEAM-05) on the payroll. In one year's money it is about what the US$3,000 week promised (§26's ₹20 to 30 lakh in 2032 money is ₹16 to 24 lakh at 2028 prices): the lower price costs little income and adds none. The figure is the founder's to set and their personal mark is kept out of the register.
+
+### 27.5 Decisions and pending items
+
+- **STRA-33** (pending, founder, score 1, due 10 Jan 2027): the week re-cut for a lower price: twenty guests, shared rooms, three beds and two prices, Sunday to Friday. Recommended default: yes, and ask houses about a plain house in the same letter.
+- **Notes added to pending items:** STRA-32 (its price lines follow STRA-33; the founding week then needs 17 guests), STRA-31 (its figures read as an order of size), STRA-27 (the income expected may be set lower).
+- **Not changed:** every decided item. STRA-17's floor of ₹13,500 a night is not crossed by any price recommended here.
+- **Open with the founder:** the income to plan against; and, from §26.5, what was heard about advisers and who may be invited as a first guest.
+- **Nothing is propagated.** No published document, /x copy or site page changes.
