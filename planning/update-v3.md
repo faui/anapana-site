@@ -1272,3 +1272,44 @@ The four things of §24.6 stand (the letter, the monthly hour, thirty conversati
 - **Not changed:** every decided item. STRA-17's floor of ₹13,500 a night is not crossed by any price recommended here.
 - **Open with the founder:** the income to plan against; and, from §26.5, what was heard about advisers and who may be invited as a first guest.
 - **Nothing is propagated.** No published document, /x copy or site page changes.
+
+## 28. Tents (22 Dec 2026): canvas as an extra bed beside a house; no camp of our own before proof
+
+### 28.1 The founder's note
+
+On 22 December 2026 the founder asked three things: whether tent-based accommodation, with a natural feel and reasonable comfort, is an opportunity; what the comparative economics are in Rajasthan and similar places; and whether tents help raise volume while keeping capital under control. Read as a follow-on to §27: a week on borrowed beds near Mumbai cannot be sold cheaply at volume because the bed costs too much, so would beds of our own under canvas cut that cost for far less money than a building?
+
+### 28.2 What was done
+
+- Three research files in `planning/research/tents/`: what the files already hold (`01`), camps in Rajasthan, Kutch and elsewhere (`02`), and tents in the Sahyadris: prices, rain, heat and land rules (`03`).
+- A what-if on model v4.2 revision D (`node planning/model-v42-tents.js`). It takes the shared week of §27 and changes only where the guests sleep. The model itself is unchanged.
+- The paper `04-tents.md` (revision 3) and an independent check in two passes (`05-check.md`). The first pass found the first draft too kind to tents in five places; the second found the revision too harsh to borrowed tented stays and to a year with a convener. All fixes are applied.
+
+### 28.3 What it found (₹ lakh, 2028 prices, before GST; every camp figure is an estimate, none quoted)
+
+- **Rajasthan, Kutch and the tent cities.** A finished tent with its share of common buildings costs ₹15 to 20 lakh at 80 tents and more (a listed operator's own figure). The bare tent is ₹1 to 2.5 lakh of that. The camp on record that worked was 69% full for about four months at an average ₹9,800 a tent, paid a fifth of revenue as royalty, and had a state festival to bring the crowd. One that failed cost ₹24 to 25 crore, ran 35% full and was shut after one season on river rules. The operator's rule is break-even at 30 to 40% of the whole year. Camps pay where the place cannot be had any other way, or someone else brings the crowd, and at scale. The trade is leaving canvas for semi-permanent rooms.
+- **The Sahyadris.** A tent with a bed and a bath sells at about ₹5,000 to 9,500 a night for two, a little under a room. The lakeside trade sells a night at ₹1,100 to 2,000 a head and has drawn notices, demolitions and seizures. Open canvas has about 150 nights, mid-October to mid-March: 16 to 18 weeks of six nights. State policy names tents as allowed on farm land; a farm's registration stops at eight units; dam-side land is the main danger.
+- **A camp of our own, twelve tents.** ₹100 lakh plain, ₹180 lakh at our standard, ₹300 lakh at the standard of the tent cities. Carrying it costs ₹75, ₹110 and ₹160 lakh a year (crew, land, striking and pitching, a fifth of the build, interest), guests or no guests.
+- **When it pays.** In the camp the week of twenty at US$1,800 leaves ₹14.1 lakh before what the camp carries, against ₹6.2 lakh in the borrowed house. At our standard the camp beats the borrowed house from 14 full weeks a year (18 like for like, with the partner's fee off the house's rooms) and does not beat the house on better terms within a season. Plain: 9 weeks and 14.
+- **The year.** Eleven full weeks, lean company: ₹1 lakh in the borrowed house, ₹29 lakh on better terms, a loss of ₹22 lakh in a camp at our standard (plain: ₹17 lakh). Sixteen full weeks, with one convener for the weeks past the founder's eleven: ₹6 lakh, ₹48 lakh and ₹24 lakh (plain: ₹65 lakh), before the operating partner a camp needs (₹20 to 30 lakh). Six weeks of twenty in a camp at our standard: a loss of ₹93 lakh, against ₹30 lakh in the house.
+- **Price.** Sixteen full weeks leave the owner nothing at US$1,650 in the borrowed house, US$1,560 in a camp at our standard, US$1,440 in the house on better terms, US$1,360 in a plain camp.
+- **Four tents beside a borrowed house.** About ₹26 lakh. The week grows from twenty to twenty-eight guests and leaves ₹1.4 to 4.7 lakh more a week if four to eight places fill, ₹1.0 lakh less if none do.
+- **A tented stay that already stands.** At the middle of the published prices it leaves ₹5.65 lakh a week, a little under the borrowed house; with a fifth off for a midweek block, ₹8.65 lakh, level with the house on better terms (lower published price ₹8.31 lakh, upper ₹2.89 lakh). On like terms it is about level with a house. It matches the borrowed house at about ₹8,800 a tent-night for two with all meals, before tax, at today's prices.
+- **Hire from event firms, and letting our camp at weekends:** neither pays.
+
+### 28.4 Verdicts (CMO and COO)
+
+- **Canvas as part of the product: accepted.** It suits the season and the land.
+- **Canvas as the way to volume or a low price: rejected.** Tents do not bring guests. A camp rewards weeks already sold and punishes a thin year. It lowers the break-even price by about US$100 at our standard.
+- **A camp of our own now: rejected.** It is smaller than a building and not small, it wears out in about five years, and at the founder's eleven weeks it loses. To be looked at again only after two seasons sold close to full (sixteen weeks for a plain camp, eighteen at our standard), only if it is still ahead after an operating partner (TEAM-05) and a convener are paid, only if no block rate beats it, and after counsel answers on land.
+- **Four tents beside a borrowed house: accepted as the first use, when weeks of twenty are filling.** The tent is the lowest of the bed prices, at about US$1,500. The first house is asked now whether its ground, water and waste allow it.
+- **A tented stay that already stands: one question in the letter to houses, not a plan.**
+- **Terms before canvas.** A midweek block rate from a house is worth more than a camp at any number of weeks a season holds.
+- **The six-tent moving camp of the outfitter plan (CAMP-04, CAMP-03): not touched.**
+
+### 28.5 Decisions and pending items
+
+- **CAMP-08** (pending, founder, score 3, due 28 Feb 2027): canvas in steps, no camp of our own now. Recommended default: yes.
+- **Note added to STRA-33:** its option (b) may include a tented stay that already stands, under the block rate above.
+- **Not changed:** every decided item (CAMP-04, CAMP-05, PROD-19, STRA-16, STRA-17 among them). No price here crosses the floor of STRA-17.
+- **Nothing is propagated.** No published document, /x copy or site page changes.

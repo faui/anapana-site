@@ -1,6 +1,6 @@
 {
   "_note": "The founder's decision register: the archive of every decision, shown at /y. Protocol: planning/decisions-protocol.md. Ids are permanent: never renumber or reuse; a changed decision gets a new id and the old one becomes \"superseded\" with supersededBy. Published with the site: business wording only, no personal details. logAnchors: node scripts/decision-log-anchors.mjs --write.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "logUrl": "https://github.com/faui/anapana-site/blob/main/planning/update-v3.md",
   "scores": [
     {
@@ -107,6 +107,7 @@
     "25": "25-the-slow-build-round-2-19-dec-2026-the-structure-folded-in-and-the-direction-that-came-out",
     "26": "26-the-founders-note-of-20-dec-2026-guests-in-india-and-abroad-the-founders-own-circle-as-advisers-the-paying-circle-withdrawn-as-the-engine",
     "27": "27-a-lower-price-and-more-volume-20-dec-2026-the-week-re-cut-for-about-us1800-volume-on-borrowed-beds-does-not-pay",
+    "28": "28-tents-22-dec-2026-canvas-as-an-extra-bed-beside-a-house-no-camp-of-our-own-before-proof",
     "2a": "2a-foundations-free-included-with-every-booking-new",
     "2b": "2b-culture-new-fifth-à-la-carte-menu-paid",
     "2c": "2c-other-additions",
@@ -171,7 +172,12 @@
     "27.2": "272-what-was-done",
     "27.3": "273-what-it-found-2028-prices-before-gst",
     "27.4": "274-verdicts-cmo-and-coo",
-    "27.5": "275-decisions-and-pending-items"
+    "27.5": "275-decisions-and-pending-items",
+    "28.1": "281-the-founders-note",
+    "28.2": "282-what-was-done",
+    "28.3": "283-what-it-found--lakh-2028-prices-before-gst-every-camp-figure-is-an-estimate-none-quoted",
+    "28.4": "284-verdicts-cmo-and-coo",
+    "28.5": "285-decisions-and-pending-items"
   },
   "decisions": [
     {
@@ -4911,7 +4917,7 @@
       "recommendation": "(a), and ask houses about (b) in the same letter. The founder’s point holds: US$3,000 is above every price shown for a retreat week in India, and above what this audience pays. The lower price comes from a different week, not from a discount. At US$1,800 a full week of twenty leaves ₹6.2 lakh, about 85% of what the dearer week left; with 18 guests ₹5.0 lakh, with 16 ₹3.7 lakh. More guests at a lower price is not the way to earn here: a shared bed with meals costs about ₹38,800 for the six nights with tax, which is the going price of a whole retreat week in India, so the week leaves nothing below about US$1,320 (US$980 in a plain house). What moves the result is the house’s terms: a midweek block at ₹4,500 a head-night, with rooms billed apart from meals, lifts the week to ₹8.8 lakh. Ask the first house one question: twin beds in ten rooms, a block from Sunday to Friday, rooms and meals billed apart. Score 1: the price goes on the first page of the founding gathering and into the first conversations.",
       "decision": null,
       "reason": "Sharing may cut demand: guests over 35 avoid shared baths, and a room shared with a stranger is a larger ask, so the room alone stays on the list. Twenty places are harder to fill than fourteen. At the founding price the first week needs 17 guests to leave ₹4 lakh, not 10. A year of eleven full weeks leaves the company’s owner ₹1 to 18 lakh at the terms costed and about ₹29 lakh on the better terms; fifteen full weeks on the terms costed leave about ₹25 lakh. All of it is before company tax. No house, partner or scholar has quoted any of these rates. A year like that needs a lean company and every week full at twenty; with 18 guests a week it leaves a loss on the terms costed. A programme sold by the day, with each guest booking a listed house for the bed, was tested and is not put forward: it leaves less than the week and still does not reach the middle prices of India. An independent check passed the arithmetic in two rounds after small fixes, and they are applied.",
-      "note": "Recorded from the founder’s note of 20 Dec 2026, which asked for a lower price and a look at volume. Figures at 2028 prices, before GST, from a what-if on model v4.2 (planning/model-v42-volume.js); the model itself is unchanged. If (a) or (b) is taken, the price lines of STRA-32 follow.",
+      "note": "Recorded from the founder’s note of 20 Dec 2026, which asked for a lower price and a look at volume. Figures at 2028 prices, before GST, from a what-if on model v4.2 (planning/model-v42-volume.js); the model itself is unchanged. If (a) or (b) is taken, the price lines of STRA-32 follow. 22 Dec 2026 (decision log §28): option (b) may include a tented stay that already stands; it beats a borrowed house only under about ₹8,800 a tent-night for two with all meals, before tax, at today’s prices. See CAMP-08.",
       "links": [
         {
           "label": "The paper: a lower price and more volume",
@@ -4931,6 +4937,43 @@
         }
       ],
       "log": "update-v3.md §27.5",
+      "supersedes": null,
+      "supersededBy": null
+    },
+    {
+      "id": "CAMP-08",
+      "area": "CAMP",
+      "title": "Tents: an extra bed beside a house first; no camp of our own before proof",
+      "status": "pending",
+      "owner": "founder",
+      "score": 3,
+      "raised": "2026-12-22",
+      "due": "2027-02-28",
+      "decided": null,
+      "question": "Use canvas as a place for guests to sleep? (a) In steps, with no camp of our own now. Step one costs nothing: in the same letter as the houses, ask two or three tented stays for a Sunday-to-Friday block rate, and ask the first house whether its ground, water and waste allow four tents with baths. Step two, once weeks of twenty are filling: four tents of ours beside the house (about ₹26 lakh), sold as the lowest of the bed prices at about US$1,500. Step three, a camp of twelve tents, is looked at only after two seasons sold close to full (sixteen weeks for a plain camp, eighteen at our standard), only if it is still ahead after an operating partner and a convener are paid, only if no block rate beats it, and after counsel answers on land. (b) Build a camp of twelve tents sooner (₹1.0 to 1.8 crore). (c) No canvas at all. (d) Something else.",
+      "recommendation": "(a). Canvas suits the product: the season for open canvas here, mid-October to mid-March, is our season, and state policy names tents as allowed on farm land. But tents do not bring guests, and near Mumbai and Pune a good tent sells a little under a room, not above it. A camp of our own turns a cost by the night into a cost by the year: about ₹1.8 crore to build at our standard and ₹1.1 crore a year to carry. It beats a borrowed house only from fourteen full weeks of twenty a year, and in a year of eleven weeks it loses ₹22 lakh where the house leaves ₹1 lakh. A midweek block rate from a house is worth more than a camp at any number of weeks a season holds. Four tents beside a house add ₹1.4 to 4.7 lakh to a week when four to eight of the places fill. Score 3: nothing is spent now, and the two questions travel with the letter to houses.",
+      "decision": null,
+      "reason": "Every camp figure is an estimate; no maker, operator, landowner or house has quoted. Where tented camps pay in India, the place cannot be had any other way or someone else brings the crowd, and they run at 80 tents or more; none of that holds here. A thin year in a camp costs far more than in a borrowed house: six weeks of twenty lose about ₹93 lakh against ₹30 lakh. A season holds 16 to 18 weeks of six nights; the camp is struck for the rains and is too hot from mid-March. Sixteen weeks are more than the founder has offered to host; with a convener for the rest, a year of sixteen full weeks leaves about ₹24 lakh in a camp at our standard, before the operating partner a camp needs, against ₹48 lakh in a house on better terms. A farm’s registration stops at eight units, so twelve tents need another route, which is a question for counsel. Dam-side land is the main legal danger. Four tents lose about ₹1 lakh a week if none of their places fill, and it is not known whether guests from abroad at this price will sleep under canvas. A tented stay that already stands is about level with a house on like terms: it beats the borrowed house only under about ₹8,800 a tent-night for two with all meals, before tax, at today’s prices, and its standard and quiet are not yet seen. An independent check passed the arithmetic in two rounds after fixes, and they are applied.",
+      "note": "Recorded from the founder’s note of 22 Dec 2026, which asked whether tents are an opportunity, what camps in Rajasthan and similar places show, and whether tents raise volume while keeping capital small. Figures at 2028 prices, before GST, from a what-if on model v4.2 (planning/model-v42-tents.js); the model itself is unchanged. It does not touch the moving camp of the plan on file (CAMP-04, CAMP-03) or the garden cottages (CAMP-05).",
+      "links": [
+        {
+          "label": "The paper: tents",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/tents/04-tents.md"
+        },
+        {
+          "label": "Independent check",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/tents/05-check.md"
+        },
+        {
+          "label": "Tented camps in Rajasthan, Kutch and elsewhere",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/tents/02-tent-economics-india.md"
+        },
+        {
+          "label": "Tents in the Sahyadris",
+          "href": "https://github.com/faui/anapana-site/blob/main/planning/research/tents/03-tents-in-the-sahyadris.md"
+        }
+      ],
+      "log": "update-v3.md §28",
       "supersedes": null,
       "supersededBy": null
     }

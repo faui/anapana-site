@@ -85,6 +85,15 @@ function f(x, d) { return M.f(x, d); }
 function row(cells) { return md ? '| ' + cells.join(' | ') + ' |' : cells.join('  ·  '); }
 function head(cells) { console.log(row(cells)); if (md) console.log('|' + cells.map(function () { return '---'; }).join('|') + '|'); }
 
+/* ---- shared by the tables below and by planning/model-v42-tents.js ---- */
+var S = DESIGNS.shared, S24 = DESIGNS.shared24, P = DESIGNS.simple, A = DESIGNS.asCosted;
+var BETTER = { heads: 20, o: ext(S.o, { gwRoom: 4500, gwExtraRooms: Math.round(OWN * SINGLE / 4500), gstRooms: 0.05 }) };   // a midweek block, rooms billed apart from meals
+var FH = PEOPLE.founderHosts.cost + OVER, HO = PEOPLE.hosted.cost + OVER, HS = PEOPLE.house.cost + OVER;
+var SMALLEST = 8 + 12 + 3.5 + 27;                // the smallest year: one host, one for guests, half an accounts post; model v4.2's overheads of 2029 (27),
+                                                 //   a year in which that model ran four gatherings. Too kind for 11 weeks and more (the check, 05)
+var LEAN = 1.5 * 8 + 12 + 3.5 + 40;              // a fair lean year: one and a half hosts, one for guests, half an accounts post; overheads of 2030 (40)
+
+function print() {
 console.log((md ? '## ' : '') + '1. One week at each price (₹ lakh a week, 2028 prices; sold to strangers at 15% of the price)\n');
 console.log('Room rates a head-night with meals: alone ₹' + SINGLE + ', sharing ₹' + TWIN + ', plain house sharing ₹' + SIMPLE + ' [E].\n');
 head(['Design', 'Price a head', 'Revenue', 'Cost', 'Left', 'Left a head (₹)', 'Margin']);
@@ -116,8 +125,6 @@ function year(name, parts, people, founder) {
   parts.forEach(function (p) { gp += p.n * p.w.gp; guests += p.n * p.heads; what.push(p.n + ' × ' + p.label); });
   console.log(row([name, what.join('; '), f(guests), f(gp), f(people.cost, 1), f(gp - people.cost - OVER), founder]));
 }
-var S = DESIGNS.shared, S24 = DESIGNS.shared24, P = DESIGNS.simple, A = DESIGNS.asCosted;
-var BETTER = { heads: 20, o: ext(S.o, { gwRoom: 4500, gwExtraRooms: Math.round(OWN * SINGLE / 4500), gstRooms: 0.05 }) };   // a midweek block, rooms billed apart from meals
 year('The week as costed, for contrast', [{ n: 10, heads: 14, w: week(A, 3000, 0.10), label: 'weeks of 14 at US$3,000' }], PEOPLE.founderHosts, 'about 70 days');
 year('Shared weeks, the founder hosts', [{ n: 10, heads: 20, w: week(S, 1500), label: 'weeks of 20 at US$1,500' }], PEOPLE.founderHosts, 'about 70 days');
 year('Shared weeks through a cool season', [{ n: 20, heads: 20, w: week(S, 1500), label: 'weeks of 20 at US$1,500' }], PEOPLE.hosted, 'a few weeks');
@@ -140,10 +147,6 @@ function takes(label, w, heads, fixed, note) {
   var c = function (t) { var x = n(t); return x == null ? 'never' : (x > 40 ? x + ' (more than a year holds)' : String(x)); };
   console.log(row([label, f(w.gp, 2), f(fixed, 1) + ' (' + note + ')', c(25), c(50), c(75), n(50) == null ? '–' : f(n(50) * heads)]));
 }
-var FH = PEOPLE.founderHosts.cost + OVER, HO = PEOPLE.hosted.cost + OVER, HS = PEOPLE.house.cost + OVER;
-var SMALLEST = 8 + 12 + 3.5 + 27;                // the smallest year: one host, one for guests, half an accounts post; model v4.2's overheads of 2029 (27),
-                                                 //   a year in which that model ran four gatherings. Too kind for 11 weeks and more (the check, 05)
-var LEAN = 1.5 * 8 + 12 + 3.5 + 40;              // a fair lean year: one and a half hosts, one for guests, half an accounts post; overheads of 2030 (40)
 takes('The week as costed: 14 at US$3,000, own list at 10%', week(A, 3000, 0.10), 14, FH, 'the founder hosts');
 takes('Shared week: 20 at US$1,800', week(S, 1800), 20, FH, 'the founder hosts');
 takes('Shared week: 20 at US$1,800', week(S, 1800), 20, LEAN, 'the founder hosts, a lean company');
@@ -268,3 +271,8 @@ head(['The week', 'Left a week', 'Weeks', 'Smallest company (' + f(SMALLEST, 1) 
 })();
 console.log('\nPeople: hosted = ' + PEOPLE.hosted.name + ' (' + PEOPLE.hosted.cost + '). Founder hosts = ' + PEOPLE.founderHosts.name +
   ' (' + PEOPLE.founderHosts.cost + '). House = ' + PEOPLE.house.name + ' (' + PEOPLE.house.cost + ').');
+}
+
+if (require.main === module) print();
+module.exports = { M: M, thin: thin, DESIGNS: DESIGNS, week: week, leaderWeek: leaderWeek, SINGLE: SINGLE, TWIN: TWIN, SIMPLE: SIMPLE, OWN: OWN,
+  X_GOOD: X_GOOD, BETTER: BETTER, OVER: OVER, PEOPLE: PEOPLE, SMALLEST: SMALLEST, LEAN: LEAN, FH: FH, FX: FX, LAKH: LAKH };
